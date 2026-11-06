@@ -1,0 +1,88 @@
+{
+  "species": "뱀수문장",
+  "sourceReady": true,
+  "status": "original_pose_source_and_scoped_runtime_visual_pass",
+  "date": "2026-11-05",
+  "mode": "built-in image_gen",
+  "sheet": "Sheets/뱀수문장.png",
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  "references": [
+    {
+      "path": "PoseOriginals/뱀수문장/OriginalStates.png",
+      "role": "immutable original per-state pose/camera/gaze/framing authority"
+    },
+    {
+      "path": "References/dd-rattler.png",
+      "url": "https://image.pngaaa.com/120/1262120-middle.png",
+      "search": "darkestDungeon snake pliskin adder rattle enemy sprite",
+      "role": "actual related DD serpent DRAWING STYLE ONLY, opened"
+    },
+    {
+      "path": "References/dd-collector.png",
+      "url": "https://bogleech.com/vgmonsters/dd-collector.png",
+      "role": "actual DD cloth/ink style only"
+    }
+  ],
+  "prompts": [
+    "STYLE TRANSFER EDIT ONLY. Image1 ORIGINAL Snake Gatekeeper contact sheet is ABSOLUTE pose/camera authority: top Idle/Ready/Attack, bottom-middle Dead. Preserve each source EXACT full-body arrangement, head yaw/pitch, direct PALE EYES LOOKING AT THE CAMERA/PLAYER, foreshortening, coiled-tail footprint and weapon placement. Idle holds polearm diagonally upward at image-left; Ready has polearm raised back near shoulder with free claw reaching low forward; Attack thrusts spear FORESHORTENED diagonally OUT TOWARD VIEWER at image-right, not horizontal profile fencing; Dead slumps forward over same coiled body with polearm down. Do NOT invent new poses, turn head/body sideways, change coiled footprint/weapon design or add a dramatic side swing. Bottom-left original empty Stunned: separately repaint original Idle with minimal frontal head/shoulder droop, same camera and coil, not a new pose. Image2 ACTUAL Darkest Dungeon Rattler is related-creature DRAWING STYLE ONLY; image3 ACTUAL DD Collector is cloth/ink style only. Never take their side-view composition/anatomy. Repaint original gray naga, aged-brass collar/cuffs, dark headdress and long straight double-edge spear in DD's selective irregular hand ink, substantial connected opaque black shadow masses, quiet broad matte gray skin and very limited brass light. No uniformly lit low-poly triangular scale facets, tidy vector stroke, tiny scale grids, scratches or added spikes. Preserve original proportions, gear, count of2 arms, exact grip/finger contact on straight shaft, severe mature serpent identity. Original4 states faithful plus frontal minimal Stunned, exact3x2 layout1536x1024, whole weapon/tail inside respective cells. TRUE alpha ZERO beyond opaque characters, no aura/fog/halo/smoke/ground/drop shadow/paper/text/grid.",
+    "Edit image1 faithful original-pose Snake Gatekeeper sheet ONLY two corrections; image2 ORIGINAL poses controls camera/geometry and image3 ACTUAL DD Rattler controls drawing style only. Keep all5 poses, direct-camera eyes/body, coil proportions, exact grips and foreshortened outward-camera Attack spear completely unchanged. 1) Snake skin is smooth scales, NOT fur: remove repeated little black triangular/furry shadow teeth across belly/tail/arms. Use quiet broad desaturated gray skin planes and just4-5 LARGE curved ventral-scale bands on front lower body, with a few irregular broad opaque black shadow cuts. Retain connected deep black underside and hand-ink variable contours, do not make neat vector tiles or noise. 2) Bottom-middle Dead original has eyes CLOSED: repaint both lids fully shut/dark, no white eye light, preserve exact forward-slumped pose with hands on lowered polearm. No new collapse or camera change. Same3x2 composition1536x1024, true alpha ZERO outside opaque artwork, no fog/halo/ground/drop shadows."
+  ],
+  "originalPoseReview": {
+    "passed": true,
+    "notes": "Individual original Idle/Ready/Attack/Dead reopened and compared to whole final image. Same camera-facing serpent head and white slit gaze; Idle upward-left polearm; Ready raised-back weapon/free low forward claw; Attack outward-camera foreshortened spear and same torso/coil; Dead forward slump over coil/closed eyes/down polearm. Empty original Stunned became separately authored minimal head/shoulder droop with same frontal camera and coil.",
+    "states": {
+      "Idle": true,
+      "Ready": true,
+      "Attack": true,
+      "Dead": true,
+      "Stunned": "new minimal frontal droop, original missing"
+    }
+  },
+  "review": {
+    "drawing": "Selective hand-ink, large connected black underside/cloth and broad matte skin. Initial repeated furry shadow triangles removed and replaced with quiet curved ventral bands; no duplicate fine scale authoring.",
+    "design": "Original mature guardian head/headdress/aged collar and polearm retained; DD Rattler's side-view/anatomy was not adopted.",
+    "palette": "Desaturated gray skin, deep neutral shadows, dark dull-brass accents and pale eyes focus.",
+    "geometry": "Original grip/shaft axis and body/coil proportions preserved; no clipping, five state paintings distinct where original states differ.",
+    "alpha": {
+      "zeroFraction": 0.5651505788,
+      "cornerAlpha": 0,
+      "emptyRegionMax": 1
+    },
+    "limits": "Scoped actual Unity visual capture review passed; physical input/hit dispatch and DPS/balance are not claimed by this art inspection."
+  },
+  "history": "Earlier side-thrust candidate archived in History/B3PriorPose/뱀수문장.*",
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/뱀수문장-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  },
+  "runtimeReview": {
+    "passed": true,
+    "report": "B3-RuntimeVisualReview.json",
+    "scope": "Actual existing Unity capture Idle/Ready/Attack/Stunned/Dead and all authored weak/body-circle screenshots compared with immutable original states and related actual DD references at gameplay size. Visual geometry review, not input-hit resolution or DPS/balance testing.",
+    "notes": "Original hood/head gaze, spear held high Ready, outward two-hand spear Attack and bowed low coiled Dead retained. Broad ventral bands, solid black undersides and connected pen shadows; no backdrop. Two weak centers on coil/abdomen; cyan circle is central coil/body core, spear/upper head remain outside authored core.",
+    "captureFiles": [
+      "Screens/뱀수문장-Ready.png",
+      "Screens/뱀수문장-Attack.png",
+      "Screens/뱀수문장-Dead.png",
+      "Screens/뱀수문장-Idle.png",
+      "Screens/뱀수문장-Stunned.png"
+    ],
+    "followUp": null
+  }
+}

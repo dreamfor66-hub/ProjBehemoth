@@ -1,0 +1,63 @@
+{
+  "species": "가시등시련수",
+  "file": "Sheets/가시등시련수.png",
+  "generationMode": "built-in image_gen; transparent_background=true",
+  "prompt": "Use case: style-transfer. Asset type: 2D GAME ENEMY five-pose production sprite sheet, landscape 1536x1024 exactly, TRUE transparent alpha.\nFirst input is actual Darkest Dungeon RELATED creature art controlling drawn design, ink and material simplification. Second input actual DD1 combat controls palette/value hierarchy. LAST input is current game identity/silhouette/view only, DO NOT inherit its clean polygonal planes or smooth synthetic contours. Use DD's mature authored volume, deep irregular ink-black occlusion and lighting-led partial visibility, not a darkened version of last image.\nRedraw same identity so context-free it belongs in a Darkest Dungeon sequel. Selective broad hand-ink outlines and large connected interior black masses, only two or three broad muted material planes. Mature menace/weight, NO smooth clean vector facets, NO 3D modeling, no micro cracks, tiny scratches, surface noise or many teeth in contours. Lit face/equipment edges local, most unlit surfaces almost black.\nLAYOUT STRICT: Three columns x two rows, equal 512x512 cells. Top row: Idle / Ready / Attack. Bottom row: Stunned / Dead / EMPTY. Exactly FIVE distinct individually drawn WHOLE BODY poses. Standing scale/camera/body proportions same in all poses; painted anticipation and painted impact rather than rotating/squashing one image. Body entirely within own cell including weapons, plenty transparent gutters, no drawing across 512/1024px divisions or horizontal512 line. No grid lines, captions, UI, no border, no ground shadows, no smoke/aura/glow/dust. All unpainted background pixels genuinely alpha0, not an opaque checkerboard. Lower-right cell wholly empty transparent.\nSubject identity: a massively hunchbacked armored trial beast with hulking low broad body, TWO thick long arms and TWO short planted legs, gray-blue natural carapace, exactly four or five LARGE ivory triangular spikes along its back, long narrow pale skull-face, small yellow eyes and yawning dark maw with only a few broad fangs. Preserve silhouette/scale/body-plan from last image but replace polygon block construction with organic DD demon-gargoyle anatomy. No wings, no tail, no added little spikes. Large knuckles and nails connect correctly. Most plates near black, a few cool slate upper planes with ivory skull focal. IDLE hunched claw-fists near ground, READY raises right fist beside head bracing other arm, ATTACK one broad downward fist slam with shoulders over braced knuckles; STUNNED one knee dips and skull hangs slack, DEAD falls onto side with heavy shell still intact. Each whole beast contained in cell, no rock rubble/dust or VFX.",
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-gargoyle.png",
+    "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png",
+    "E:/Github/Proj_Behemoth/Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가시등시련수_Idle.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "review": {
+    "drawing": "Selective hand-ink, major connected interior shadows, broad matte quiet planes. Compared to actual related DD creature supplied FIRST; source identity LAST. Removed old uniformly legible clean vector facet construction.",
+    "design": "Low hulking skull-faced shell beast, large dorsal spikes, two thick long arms and two short legs retained. Ready fist pulled back; Attack planted downward knuckle slam; recoil/dead distinct.",
+    "geometry": "Skull/jaw and big nail-knuckle structure checked. Standing silhouettes fit own cells; attack foreknuckles stay in panel. No extra wing/tail.",
+    "palette": "Restrained grey/olive/brick-brown materials with focal pale face/equipment, deep black masses. No unmotivated yellow wash; small warm metal allowed.",
+    "sourceVisualReview": "source review pass; final installed-size/runtime pending root",
+    "alpha": "Numeric scan follows; hidden RGB background visible in tool preview is not alpha.",
+    "finalScope": "Source artwork reviewed for ink, mature design, palette hierarchy and coherent geometry. Installed size/composition remains root verification."
+  },
+  "crops": [],
+  "alphaAnalysis": {
+    "size": [
+      1536,
+      1024
+    ],
+    "zeroFraction": 0.5714696248372396,
+    "emptyCellVisiblePixelCount_gt16": 0,
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "sourceReady": false,
+  "originalPoseReview": {
+    "passed": false,
+    "notes": "Rejected after direct original-vs-candidate five-state camera/gaze/pose comparison. Latest rule: DD is drawing style ONLY.",
+    "failedStates": {
+      "Ready": "Original right foreclaw reaches OUT toward viewer-left at shoulder level; candidate curls fist UP beside head.",
+      "Attack": "Original foreshortened claw/fist punches toward viewer; candidate knuckle slams downward.",
+      "Dead": "Original belly-low frontal slump with face between paws; candidate full side fall."
+    }
+  }
+}

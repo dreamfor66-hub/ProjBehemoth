@@ -1,0 +1,58 @@
+{
+  "species": "납골당의종",
+  "file": "Sheets/납골당의종.png",
+  "sourceReady": true,
+  "generationMode": "built-in image_gen; transparent_background=true",
+  "prompt": "Use case: style-transfer, precise preservation. The FIRST input contact sheet contains the FIVE ABSOLUTE pose/composition/camera/identity authorities, in top row Idle/Ready/Attack, bottom row Stunned/Dead/empty. The SECOND input is actual Darkest Dungeon artwork for DRAWING STYLE ONLY. Do NOT copy its side-view composition, anatomy, pose, outfit or character design. Repaint each of the five existing paintings in the first sheet into the DD hand-ink technique while preserving that image's exact camera yaw/pitch, face direction and pupil gaze, limb positions/bends, torso angle, silhouette proportions, head/body ratio, weapon angles and foreshortening, all overlap order, clothing/equipment construction and pose expression. The monster faces THE VIEWER/player when it does in the original. Never turn it sideways to copy a DD profile. Do not design new poses, no new species proportions, no new equipment, no added mouth/teeth/fingers. Keep exactly each original pose. This is not a redesign. Preserve original intended material colors, improving DD value hierarchy without changing identity. Style transfer means selective expressive thick hand ink, connected internal black shadow masses, broad quiet matte material colors and very sparse softly brushed highlights, no vector bevel tiles and no grain/noise/speckled grime. Mature tension comes from ink/light, not changed anatomy. Output a 1536x1024 transparent production sheet with THREE columns TWO rows: same original cell Idle top-left, Ready top-middle, Attack top-right, Stunned bottom-left, Dead bottom-middle, EMPTY bottom-right. Each whole pose centered inside its 512px cell with transparent gutter, same natural body size between poses, no clipped fingertips/weapon/tail. Do NOT spread or re-angle limbs to fill the cell. Genuine transparent background alpha0, opaque figures; NO glow/halo/fog/cast shadow/vignette/cell separators/text.  The subject is the SAME squat walking split bronze bell with one yellow slit-pupil eye inside black cloth, thin skeletal arms, thick wrapped legs and feet, top bronze ring. Preserve bell proportions not an oval shield. Idle image-LEFT arm extends half-up sideways, right arm low, pendulum hangs DOWN center. Ready BOTH skeletal arms raised to sides, pendulum/chain swings horizontally to IMAGE-RIGHT. Attack image-LEFT claw is enlarged foreshortened toward VIEWER at upper-left, right claw low/right, pendulum enlarged in front lower-center/right on diagonal chain. Stunned still STANDING hunched, both arms fully lowered, half-closed eye, pendulum down. Dead bell lies tilted down/right, both skeletal palms spread on floor in front, image-left foot extends far LEFT, closed eye, pendulum near bottom-center. Preserve all exact limb angles, front gaze and ring/chain/cloth layout. No cracks or extra carvings added. Images 2 and 3 are actual DD technique only: skeletal bone ink and occult shadow, not pose/character design.",
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/납골당의종/OriginalStates.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-BoneRabble.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-Collector.png"
+  ],
+  "generatedSource": "C:\\Users\\user\\.codex\\generated_images\\01a1a7ad-3bb8-7af3-a7dc-3b1ab610afe5\\exec-d674ca9c-36c4-4e21-8e47-44ca84de2e5f.png",
+  "provenanceFile": "References/B1-SubjectReferences.json",
+  "originalPoseReview": {
+    "passed": true,
+    "notes": "Directly opened all five original state PNGs and the original contact sheet. Compared each new pose, camera yaw/pitch, gaze, limb bends, equipment/string connections and silhouette to its corresponding original. The subject is the SAME squat walking split bronze bell with one yellow slit-pupil eye inside black cloth, thin skeletal arms, thick wrapped legs and feet, top bronze ring. Preserve bell proportions not an oval shield. Idle image-LEFT arm extends half-up sideways, right arm low, pendulum hangs DOWN center. Ready BOTH skeletal arms raised to sides, pendulum/chain swings horizontally to IMAGE-RIGHT. Attack image-LEFT claw is enlarged foreshortened toward VIEWER at upper-left, right claw low/right, pendulum enlarged in front lower-center/right on diagonal chain. Stunned still STANDING hunched, both arms fully lowered, half-closed eye, pendulum down. Dead bell lies tilted down/right, both skeletal palms spread on floor in front, image-left foot extends far LEFT, closed eye, pendulum near bottom-center. Preserve all exact limb angles, front gaze and ring/chain/cloth layout. No cracks or extra carvings added. Images 2 and 3 are actual DD technique only: skeletal bone ink and occult shadow, not pose/character design."
+  },
+  "review": {
+    "drawing": "Actual subject-relevant DD source opened and compared: selective hand-ink contours and connected internal black shapes replace the original geometric color facets. Soft brushed highlights remain restrained at 300–500 px gameplay size.",
+    "design": "Original species anatomy, head/body ratio, outfit, material identity and all five authored compositions retained. DD supplies drawing technique only; no DD profile, pose, equipment or anatomy substitution.",
+    "palette": "Original material colors retained under a broad dark-value hierarchy and scarce pale highlights; no neon, overall yellow tint or equal bright plane lighting.",
+    "geometry": "Five original state silhouettes, front-facing camera/gaze where authored, connected joints, overlap order and equipment perspectives compared. Full figures fit separate sheet cells.",
+    "result": "Source and original-pose review passed; installed gameplay composition and interaction verification pending root."
+  },
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "alphaReview": {
+    "corners": "alpha 0",
+    "emptyCellMaxAlpha": 1,
+    "edgeMaxAlpha": 1,
+    "notes": "Displayed dark gradient is transparent RGB. Only alpha 0/1 residual in empty cell/outer edge; actual figure alpha bounds are separated within each cell at threshold 24. No visible opaque fog/background."
+  },
+  "crops": [],
+  "sourceSha256": "7a198c39e228c544763b3a86c17d31aa56c52ed962eaffe592f0cdc397bfe7e2",
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/납골당의종-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  }
+}

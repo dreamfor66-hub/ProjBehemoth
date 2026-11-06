@@ -147,21 +147,16 @@ internal static class WorldRenewalPreparation
     internal static void UpdateArtRevision()
     {
         var paths = Directory.GetFiles("Assets/Art/World", "*.png", SearchOption.AllDirectories).ToList();
-        // Companions may live outside World alongside their editable pose PNGs.
-        // Follow their authored dependencies rather than a one-dog filename list.
-        foreach(var guid in AssetDatabase.FindAssets("t:CompanionData"))
-            paths.AddRange(AssetDatabase.GetDependencies(AssetDatabase.GUIDToAssetPath(guid),true)
+        // Include the actual playable scene/data dependencies: player selections,
+        // every monster pose/portrait, companions, rewards and shop art may live
+        // outside World. No hand-maintained species/image list can stay complete.
+        foreach(var scene in EditorBuildSettings.scenes.Where(s=>s.enabled))
+            paths.AddRange(AssetDatabase.GetDependencies(scene.path,true)
                 .Where(p=>p.EndsWith(".png",StringComparison.OrdinalIgnoreCase)));
-        // Combat assets remain ordinary PNGs beside native Sprite geometry wrappers.
-        foreach (var list in Directory.GetFiles(Folder + "CombatMood", "*AssetFiles.json"))
-        {
-            var wrapped = JsonUtility.FromJson<PathList>("{\"paths\":" + File.ReadAllText(list) + "}");
-            paths.AddRange(wrapped.paths.Where(File.Exists));
-        }
         using var sha = SHA256.Create();
         var projectRoot = Path.GetFullPath(".").TrimEnd(Path.DirectorySeparatorChar) + Path.DirectorySeparatorChar;
         var normalized = paths.Select(Path.GetFullPath).Distinct().OrderBy(p => p).ToArray();
-        var signature = "world-renewal-1|" + string.Join("|", normalized.Select(p => p.Substring(projectRoot.Length).Replace('\\','/') + ":" + BitConverter.ToString(sha.ComputeHash(File.ReadAllBytes(p)))));
+        var signature = "installed-presentation-2|" + string.Join("|", normalized.Select(p => p.Substring(projectRoot.Length).Replace('\\','/') + ":" + BitConverter.ToString(sha.ComputeHash(File.ReadAllBytes(p)))));
         var revision = BitConverter.ToString(sha.ComputeHash(Encoding.UTF8.GetBytes(signature))).Replace("-", "");
         foreach (var guid in AssetDatabase.FindAssets("t:ExplorationSettings"))
         { var settings = Load<ExplorationSettings>(AssetDatabase.GUIDToAssetPath(guid)); Backup(AssetDatabase.GetAssetPath(settings)); settings.presentationRevision = revision; EditorUtility.SetDirty(settings); }

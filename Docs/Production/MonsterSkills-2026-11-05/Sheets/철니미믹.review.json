@@ -1,0 +1,82 @@
+{
+  "species": "철니미믹",
+  "file": "Sheets/철니미믹.png",
+  "sourceReady": true,
+  "generationMode": "built-in image_gen; transparent_background=true; original per-state pose-preserving style transfer",
+  "prompt": "Use case: precise style-transfer of FOUR EXISTING POSE PAINTINGS, NOT new pose or concept design.\nINPUT ROLES: image1 actual Darkest Dungeon creature is DRAWING TECHNIQUE ONLY, never camera/pose/identity. Images2,3,4,5 are immutable project originals Idle,Ready,Attack,Dead in that order. Transfer the selective irregular hand ink, large connected shadow masses, quiet matte broad local-color planes and mature severe rendering from1 onto EXACT poses in2-5. No pixel art; paint clean high-resolution brush/ink art. Preserve ALL original identities, body proportions, camera yaw/pitch, head/gaze, limbs and equipment positions, attack direction, foreshortening, original silhouette and overlap. Absolutely do not turn screen-facing attacks into lateral DD combat poses. Do not use DD1 pose as reference. No facet tessellation or triangles tiled across every surface; keep organic broad material forms and few contour cuts. No added scratches/noise/grunge/detail. Same palette families and local costume colors, deeper selective occlusion as DD drawing requires, not uniformly darkening.\nOUTPUT 1536x1024 transparent sheet,3cols x2rows,512px cells. top=exact Idle/Ready/Attack from images2/3/4. bottom=Stunned / exact Dead from image5 / EMPTY. Each original whole source composition is uniformly fitted to its cell without rotating/mirroring/recomposing. Transparent gutters; no pose crossing cell bounds; no labels/grid/ground shadow/fog/halo. True alpha0 in background. Stunned has no authored original: add only slight front-facing bent-knee recoil consistent with original Idle camera, never substitute or change any existing state. DEAD MUST PRESERVE original death arrangement (even if seated/frontal/unchanged), do not invent a side fall. Geometry must remain undistorted and hands genuinely grip the same weapons.\nSpecific original-pose locks: Iron-toothed living wooden and brass chest, vertical yelloweye in brass star lidplaque, offwhite limbs with dark claws and pale fangs, pink thick tongue. Preserve original front3quartercamera, chestproportions and wholeequipment. Idle both claws sideopen, lid mouth moderatelyopen and tongue hanging forward then curving SCREENRIGHT. Ready similar wholefront3quarter pose but bodymoreupright and tongue SHORT inside mouth, both claws spreadlow, lid NOT hyperextended vertical. Attack chesttilts toward viewer, near SCREENLEFT claw reaches strongly foreshortened atcamera, otherclaw upperright, tongue LONG downforward curling RIGHT; feet planted, faceforward; no lateralprofile chest. Dead low FRONTAL collapse with lidhead bowed forward and eye CLOSED, both arms splayed foregroundleft/right, tongue draped downright, legslow; no sidefall. Uca1 styleonly, no crabparts or redshell copied.",
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-UcaCrusher.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/철니미믹/Idle.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/철니미믹/Ready.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/철니미믹/Attack.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/철니미믹/Dead.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "originalPoseReview": {
+    "passed": true,
+    "notes": {
+      "Idle": "Original front-three-quarter chest/lid, side claws and tongue curving down-right retained.",
+      "Ready": "Original same camera with upright chest, short curled tongue and low spread claws retained.",
+      "Attack": "Original foreshortened near claw screen-left, open lid toward viewer and long down-right tongue retained.",
+      "Dead": "Original low frontal collapsed chest, closed eye, splayed limbs and draped down-right tongue retained."
+    },
+    "Stunned": "No authored Stunned original exists. Newly painted small recoil retaining Idle camera is new-state work, not a preservation claim."
+  },
+  "review": {
+    "drawing": "Compared full output with actual related DD creature: broad selective irregular hand ink and connected black occlusion, restrained broad material planes; original broad plates retained without added tiny facets.",
+    "design": "Original monster identity and per-state action/camera retained; no DD lateral battle pose substituted.",
+    "palette": "Original local material colors retained with deeper selective shadows and limited focal light.",
+    "geometry": "Original silhouette, limb overlap, foreshortening and equipment positions directly compared for all four original states.",
+    "limits": "Source-art inspection only. Installed composition/scale and actual Charge weakpoint review remain root runtime work."
+  },
+  "crops": [
+    {
+      "state": "Dead",
+      "x": 502,
+      "y": 630,
+      "width": 532,
+      "height": 374
+    }
+  ],
+  "previousRejectedPose": "RejectedPose/철니미믹.png",
+  "alphaAnalysis": {
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "zeroFraction": 0.5385220845540365,
+    "sixthCellVisiblePixels_gt16": 91
+  },
+  "referenceSha256": {
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-UcaCrusher.png": "4a1b2ff8635b2294cde748d0e660b08d2a230cc262e18c920c908ddd018f37f2",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/철니미믹/Idle.png": "0701ce371c33bc445cac04b8b2303d4c269e37a30e079e9d352e48abaade28ee",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/철니미믹/Ready.png": "dcdc6b17dbcefac6fb71bebd47b8ddb35785803fdc867ad6b2e0fbd45178fc77",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/철니미믹/Attack.png": "4594d67da2be928eb7a8b8d1f3769367c88964b3257bb5c652116e8bef4f096b",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/철니미믹/Dead.png": "e92f26a21017249d4ca2adf583b77f2d9aafe842ec838eed39b3f4c58b31be32"
+  },
+  "cropReview": "Top-left sheet pixel rectangles preserve complete silhouettes that extend a few pixels past nominal grid. Neighbor bodies remain outside each rectangle.",
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/철니미믹-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  }
+}

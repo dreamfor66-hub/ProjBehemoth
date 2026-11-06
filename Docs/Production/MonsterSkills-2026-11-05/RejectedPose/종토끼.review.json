@@ -1,0 +1,60 @@
+{
+  "species": "종토끼",
+  "file": "Sheets/종토끼.png",
+  "sourceReady": false,
+  "generationMode": "built-in image_gen; transparent_background=true",
+  "prompt": "Use case: style-transfer. Asset type: 2D GAME ENEMY five-pose production sprite sheet, landscape 1536x1024 exactly, TRUE transparent alpha.\nFirst input is actual Darkest Dungeon RELATED creature art controlling hand drawing, severe mature character design, ink and material simplification. Second input actual DD1 combat controls palette/value hierarchy. LAST input current game identity/silhouette/view only. Do NOT retain its vector facets or uniformly outlined cells; paint entirely in first image's selective hand ink and large black occlusions.\nRedraw same identity so context-free it belongs in a Darkest Dungeon sequel. Selective broad hand-ink outlines and large connected interior black masses, only two or three broad muted material planes. Mature menace/weight, NO smooth clean vector facets, NO 3D modeling, no micro cracks, tiny scratches, surface noise or many teeth in contours. Lit face/equipment edges local, most unlit surfaces almost black.\nLAYOUT STRICT: Three columns x two rows, equal 512x512 cells. Top row: Idle / Ready / Attack. Bottom row: Stunned / Dead / EMPTY. Exactly FIVE distinct individually drawn WHOLE BODY poses. Standing scale/camera/body proportions same in all poses; painted anticipation and painted impact rather than rotating/squashing one image. Body entirely within own cell including weapons, plenty transparent gutters, no drawing across 512/1024px divisions or horizontal512 line. No grid lines, captions, UI, no border, no ground shadows, no smoke/aura/glow/dust. All unpainted background pixels genuinely alpha0, not an opaque checkerboard. Lower-right cell wholly empty transparent.\nSubject LAST identity: BELL RABBIT, a stocky menacing anthropomorphic grey-white hare, small angry narrow pale eyes, one long upright ear and one bent at middle, broad clawed forepaws and large planted rear feet, small tail. Dark charcoal short shoulder cowl, brown diagonal leather harness across chest supporting ONE tarnished brass bell at sternum. Preserve grey-white hare, asymmetric ears, bell and cowl; don't invent canine snout, red torn flesh, horns, weapons or humanoid clothing. Actual DD Gnasher is small beast anatomy/tension and fur mass authority; use selective irregular ink with deep connected black shadows, matte broad fur clumps, only a few contour tufts. Creature must feel feral sly and uncomfortable, not cute toy/Pokemon with glossy eyes. Reduce large white exposure: shadow-side fur is deep grey, only face brow and upper forearm tufts pale ivory. IDLE claws poised low, hunched feet; READY sinks onto hind legs pulling both paws toward chest, ears tense; ATTACK aggressive forward claw swipe with one forearm reaching and ears swept back, bell still attached; STUNNED one ear drops and head slumps, knees buckle; DEAD hare curled on side with slack ears and bell visible. TWO forepaws/TWO hind feet, correctly connected shoulders and claws, no fur confetti or halo. Every ear tip fits panel.",
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-Gnasher-DD1.png",
+    "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png",
+    "E:/Github/Proj_Behemoth/Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_종토끼_Idle.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "review": {
+    "drawing": "Complete result compared with actual related DD image supplied FIRST. Selective hand ink and connected black interior shadow, broad limited material/fur planes, mature pose character.",
+    "design": "Preserved stocky hare, one upright ear/one bent ear, bell/harness and short cowl. Gnasher used for feral small-beast tension and connected shadow. Pale fur reduced to selected exposed tufts, no canine redesign.",
+    "geometry": "Two forepaws and two rear feet, shoulder-to-claw relation checked; bell attached to strap in each pose, ears full and uncut. Ready gathered paws differs from attack extended arm.",
+    "palette": "Restrained slate-grey/brown/ivory, large black masses, only small pale equipment/face exposure; no glossy bright toy surface.",
+    "sourceVisualReview": "passes source art inspection; installed-size/runtime pending root"
+  },
+  "crops": [],
+  "alphaAnalysis": {
+    "size": [
+      1536,
+      1024
+    ],
+    "zeroFraction": 0.6559747060139974,
+    "emptyCellVisiblePixelCount_gt16": 0
+  },
+  "referenceSha256": {
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-Gnasher-DD1.png": "15b3b45e2da34c6966886c07b1c5380a937901611d8c2396a48ff799187c32f8",
+    "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png": "25bdaa56efd136cb77015c3c3344387e094c92d3c26507ffe551c1da09912ff5",
+    "E:/Github/Proj_Behemoth/Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_종토끼_Idle.png": "275a4bcd43b791f414a4c256bc604f4a32622adb93868e218ee8c7d663ea2eb4"
+  },
+  "originalPoseReview": {
+    "passed": false,
+    "notes": "Rejected after direct original-vs-candidate five-state camera/gaze/pose comparison. Latest rule: DD is drawing style ONLY.",
+    "failedStates": {
+      "Ready": "Original bent knees, ears both angled backward, right front paw low and left fist pulled back; candidate upright ears and both paws tucked before chest.",
+      "Attack": "Original foreshortened right fist aimed toward viewer-left/camera, face forward; candidate left paw reaches laterally right.",
+      "Dead": "Original frontal crouched/slumped hare head down between front paws; candidate curled side-sleep."
+    }
+  }
+}

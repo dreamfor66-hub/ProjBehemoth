@@ -1,0 +1,52 @@
+{
+  "species": "고블린사냥꾼",
+  "file": "Sheets/고블린사냥꾼.png",
+  "sourceReady": false,
+  "generationMode": "built-in image_gen; transparent_background=true",
+  "prompt": "Create NEW original production paintings from the subject description below, using the FIRST actual Darkest Dungeon sprite as the PRIMARY pictorial authority for BOTH hand drawing technique and mature character design. This must look as if Chris Bourassa's Darkest Dungeon production team painted a new sequel enemy, not a clean angular cartoon repainted darker. Draw irregular selective brush-ink contours, broad connected black shadow shapes swallowing parts of the anatomy, simple organically curving local-color silhouettes, quiet broad flat matte hand-painted middle tones and scarce sharp warm highlights; NO speckles, corrosion mottling, film grain or dry-brush noise. Bold expressive anatomy and credible sinister gravity; never a toy, chibi mascot, vector icon, cel-shaded 3D or geometric low-poly monster. Absolutely NO patchwork triangle/quadrilateral bevel facets, no little polygon highlights tiled over every limb. Vary line thickness naturally, use rounded anatomical masses where anatomy is round; don't keep the old polygon contour. Keep the same species identity described, NOT the old drawing style. The LAST input is existing project identity only; thoroughly redesign its illustration. No tracing/copying any DD enemy; create new poses of the project's creature. Draw FIVE distinct entire-body paintings on a 1536x1024 sheet with 3 columns,2 rows: top Idle/Ready/Attack, bottom Stunned/Dead/EMPTY. 512x512 equal cells, each full creature contained with transparent gutters, no labels/grid lines. Static, individually authored anticipation, exact striking instant, real hurt posture and collapsed death. All body parts stay anatomically connected; preserve same body mass/view across poses. Background is truly alpha=0 everywhere outside creature; NO gradient/halo/fog/shadow/ground/effect/panel/background paint. Characters opaque, clean anti-aliased contour. Empty bottom-right contains NOTHING. Subject: Goblin Hunter. A LANKY mature goblin raider, long curved pointed ears, long hooked nose with fierce narrow shadowed eyes, sinewy wiry long limbs with lean hands/feet, muted desaturated gray-green skin, olive hood and simple brown leather harness/tunic/forearm wraps. A simple straight wooden SPEAR with iron leaf point, dagger sheathed on waist. Build a believable murderous wilderness raider like actual DD first input's hooded brigand, with torso longer/smaller skull and threatening greedy face, NOT big-headed game mascot and NOT original vector shapes. No baby eyes/round cheeks/no spiky armor. Deep black hood, black shadow on neck/underarms, only sparse ear/nose/knuckle highlights. Maintain original identity not identical polygon silhouette. Both hands actually grip the straight shaft when used, anatomical wrists. IDLE crouched and spear angled upright; READY spear pulled back over shoulder ready for thrust; ATTACK two-hand violent low spear thrust at impact aimed forward/down right; STUNNED recoils with spear lowered; DEAD collapsed on side with spear flat. Full spear fits cell and remains collinear, preserve coherent body volume.",
+  "references": [
+    "Docs/Production/MonsterSkills-2026-11-05/References/DD-BrigandCutthroat.png",
+    "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_고블린사냥꾼_Idle.png"
+  ],
+  "subjectReference": "Actual DD Brigand Cutthroat isolated sprite; hooded wilderness raider design/anatomy/ink authority.",
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "review": {
+    "drawing": "Organic hand-ink contour, large connected blacks and quiet broad material values replace clean vector facets; compared directly with actual subject source again after generation at 512px cells.",
+    "design": "Lanky mature raider with narrow eyes and hooked nose; olive hood, harness, spear and sheathed dagger retained.",
+    "palette": "Muted gray/olive/brown, parchment/ivory accents and large black shadows; sparse local light without global yellow tint.",
+    "geometry": "Spear blade/shaft collinear in every frame; both grip hands correctly support shaft; limb and foot connections checked.",
+    "result": "Source ready for installation. Final in-game composition pending root.",
+    "history": "V1 preserved under History/B1-v1; rejected for toy/vector anatomy."
+  },
+  "crops": [
+    {
+      "state": "Dead",
+      "x": 480,
+      "y": 512,
+      "width": 560,
+      "height": 512
+    }
+  ],
+  "provenanceFile": "References/B1-SubjectReferences.json",
+  "originalPoseReview": {
+    "passed": false,
+    "notes": "Rejected after latest explicit user correction: all original state composition, pose and player-facing gaze must remain. Prior creative redraw is not accepted."
+  }
+}

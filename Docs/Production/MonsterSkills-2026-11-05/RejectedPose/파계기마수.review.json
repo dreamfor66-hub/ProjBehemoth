@@ -1,0 +1,83 @@
+{
+  "species": "파계기마수",
+  "sourceReady": false,
+  "status": "rejected_latest_user_camera_pose_preservation",
+  "date": "2026-11-05",
+  "mode": "built-in image_gen",
+  "sheet": "Sheets/파계기마수.png",
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  "references": [
+    {
+      "path": "References/dd-swinetaur.png",
+      "url": "https://bogleech.com/vgmonsters/dd-swinetaur.png",
+      "search": "darkestDungeon swinetaur centaur monster sprite",
+      "role": "actual related armored centaur DD original, FIRST primary style/design input, opened"
+    },
+    {
+      "path": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_파계기마수_Idle.png",
+      "role": "identity-only last input, opened"
+    }
+  ],
+  "prompts": [
+    "Primary reference image1 is ACTUAL Darkest Dungeon Swinetaur, the related armored centaur creature. Use its adult horror silhouette weight, selective broken hand-ink, irregular connected dark shadows and matte purposeful armor language to invent a NEW original undead horse-centaur knight. Do not copy pig features/weapon. Image2 old project monster ONLY supplies identity cues: four-legged skeletal horse with dark tail and humanoid armored torso growing from forequarters, a horned pale closed grille helmet, dark plate armor, faded claret tabard and one attached claret banner behind shoulder (simple small pale eclipse-ring sign), a long broad-blade halberd. Retain those cues and body volume, but completely discard its cheerful bright bone, smooth polygon plate lighting, straight triangular cloth surfaces and model-sheet cartoon stiffness. Draw an adult martial horror in the exact same hand-painted ink medium as DD Swinetaur: most underside and torso lost into one black mass, a few asymmetric gray armor highlights, incomplete yellowed bone highlights, heavy dull cloth falling in simple broad folds. No tiny scratch noise, repeating contour teeth, fresh bright gold or plate shards. FOUR anatomically connected equine legs/hooves, torso/arms integrated properly, hands close on straight halberd shaft. Five separately authored full-body poses with intact weapon/banner: top Idle (grounded four hooves), Ready (forelegs braced with shoulders drawing halberd back), Attack (front hoof steps and torso commits forward halberd thrust); bottom Stunned (bent knees and dropped head/grip), Dead (entire horse/knight corpse crumples on its side), sixth blank. 3x2 invisible equal-square sheet landscape1536x1024, generous35px clear cell margins, no clipping/overlap. Opaque art on alpha ZERO background. No ground, paper, smoke/fog/aura/drop shadows, no text/grid.",
+    "Edit target image1 original undead-centaur combat sheet. Keep these EXACT mature hand-ink character designs, armor/bone/claret material, poses and connected black shadows; image2 actual DD Swinetaur stays style authority. Fix sheet framing ONLY: top-middle raised halberd extends left into the neighboring cell, and top-right thrust blade nearly clips the right image edge. Provide at least40px clear transparent margin around all COMPLETE weapons/banner/hooves in each of the equal3x2 cells. Reduce each whole drawing in its own cell equally about15% if needed while preserving proportions; do NOT squash/stretch or shorten weapons/horse body to fit. Bottom dead entire body plus halberd also inside its own cell. No new ornament, no drawing-style change. Preserve true alpha zero outside subjects, no background haze, no ground/halo/shadow. Output1536x1024."
+  ],
+  "review": {
+    "drawing": "Revised against actual DD Swinetaur: irregular dark plate ink, broad connected underside shadows and physical yellowed bone anatomy now replace original clean bright polygon planes.",
+    "design": "Undead martial horse-centaur, mature physical weight, helmeted threatening torso, four bony horse legs and full integrated equine lower body. Claret banner/halberd identity retained.",
+    "palette": "Suppressed steel gray and yellowed bone in selected light, muted oxblood cloth; large neutral blacks. Fine matte grain assessed at 300-500px and not mistaken for required noise.",
+    "geometry": "Five distinct horse/torso poses; hand grips attached halberd shaft, weapon remains straight. Initial near-cropped blades reframed through imagegen. Custom crops capture whole ready blade/attack tail/dead spear.",
+    "limits": "Actual in-game body scale and runtime review remain root responsibility."
+  },
+  "crops": [
+    {
+      "state": "Idle",
+      "x": 0,
+      "y": 0,
+      "width": 500,
+      "height": 512
+    },
+    {
+      "state": "Ready",
+      "x": 500,
+      "y": 0,
+      "width": 500,
+      "height": 512
+    },
+    {
+      "state": "Attack",
+      "x": 1000,
+      "y": 0,
+      "width": 536,
+      "height": 512
+    },
+    {
+      "state": "Stunned",
+      "x": 0,
+      "y": 512,
+      "width": 490,
+      "height": 512
+    },
+    {
+      "state": "Dead",
+      "x": 500,
+      "y": 512,
+      "width": 550,
+      "height": 512
+    }
+  ],
+  "latestUserCorrection": "DD is drawing style only; preserve original front-facing camera, gaze and authored per-state pose. Prior generation invented poses / side views and cannot be installed."
+}

@@ -1,0 +1,82 @@
+{
+  "species": "숯불도롱뇽",
+  "sourceReady": true,
+  "status": "original_pose_source_and_scoped_runtime_visual_pass",
+  "date": "2026-11-05",
+  "mode": "built-in image_gen",
+  "sheet": "Sheets/숯불도롱뇽.png",
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  "references": [
+    {
+      "path": "PoseOriginals/숯불도롱뇽/OriginalStates.png",
+      "role": "immutable original camera/per-state pose authority"
+    },
+    {
+      "path": "References/dd-crocodile.png",
+      "url": "https://bogleech.com/vgmonsters/dd-crocodile.png",
+      "search": "darkestDungeon crocodilian monster sprite",
+      "role": "actual related DD reptilian boss DRAWING STYLE ONLY, opened"
+    }
+  ],
+  "prompts": [
+    "Faithful POSE-LOCKED style-transfer repaint of image1 ORIGINAL Charcoal Salamander states. Image1 is absolute camera/pose/outline/proportion authority, NOT a redesign moodboard. Top Idle/Ready/Attack and bottom-middle Dead must reproduce exactly source: squat four-legged lizard looking DIRECTLY OUT toward player in frontal3quarter view, raised flame-tipped tail behind head, four broad planted feet. Idle head/mouth mid-open; Ready lower loaded crouch with jaw poised toward camera; Attack one huge foreclaw reaches FORESHORTENED OUT AT PLAYER and jaws open toward player; Dead low prone folded-forward body with closed eyes and tail curled down as original. Preserve these limb placements, back crest/large plate arrangement, head yaw/pitch/eye direction and camera; no side-profile crocodile composition, no new leap/side charge, no horns or wings. Bottom-left originally missing Stunned: author minimal head-droop in same frontal Idle arrangement, not new viewpoint. Image2 ACTUAL Darkest Dungeon Crocodilian is related creature DRAWING STYLE ONLY. Repaint original large charcoal armor plates into selective hand pen contours and connected opaque ink-black interior shadows, few broad irregular dim-gray material fields with dirty-yellowed belly and tiny orange opaque tail flame. Dark mature predatory character without changing original anatomy. No uniform vector triangular facets, tiny scale grids, extra spikes/noise/scratches or furry shadow-teeth. Quiet major surfaces and restricted local light, no fake simplification by blur. Five complete separate paintings in3x2 exact invisible equal cells1536x1024 with intact feet/tail/flame, true alpha ZERO background. No smoke/fog/aura/halo/light bloom/ground/drop shadow/paper/text/grid."
+  ],
+  "originalPoseReview": {
+    "passed": true,
+    "notes": "Reopened individual original Idle/Ready/Attack/Dead and compared final. Original frontal3quarter camera and camera-facing eyes retained, broad4-legged planted lizard pose, raised flame tail arrangement and plate/crest silhouette. Ready lower loaded crouch; Attack original enlarged outward foreshortened front claw/jaws, not side-profile leap. Dead matches original low prone closed-eye posture with original tail flame retained. Missing original stun: new minimal frontal head droop in Idle arrangement.",
+    "states": {
+      "Idle": true,
+      "Ready": true,
+      "Attack": true,
+      "Dead": true,
+      "Stunned": "new minimal frontal head droop, original missing"
+    }
+  },
+  "review": {
+    "drawing": "Selective DD Crocodilian hand ink, large connected black armor-joint/underside masses, quiet dim charcoal plates with broad bone belly planes replace original flat uniform vector fill. Fine matte grain remains limited at cell gameplay size.",
+    "design": "Original adult reptilian threat/pose/identity retained without adopting DD Crocodilian side camera or adding horns/wings.",
+    "palette": "Charcoal/black, restrained dirty bone belly and local opaque amber flame/eyes, no unmotivated yellow body drift.",
+    "geometry": "Four original legs and source claw/tail connections retained, complete framing and no new deforming motion.",
+    "alpha": {
+      "zeroFraction": 0.6249758403,
+      "cornerAlpha": 0,
+      "emptyRegionMax": 1
+    },
+    "limits": "Scoped actual Unity visual capture review passed; physical input/hit dispatch and DPS/balance are not claimed by this art inspection."
+  },
+  "history": "Original task's invented side/leap candidate archived in History/B3PriorPose/숯불도롱뇽.*",
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/숯불도롱뇽-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  },
+  "runtimeReview": {
+    "passed": true,
+    "report": "B3-RuntimeVisualReview.json",
+    "scope": "Actual existing Unity capture Idle/Ready/Attack/Stunned/Dead and all authored weak/body-circle screenshots compared with immutable original states and related actual DD references at gameplay size. Visual geometry review, not input-hit resolution or DPS/balance testing.",
+    "notes": "Original low four-leg camera, crouched Ready, open maw/near right claw Attack and closed-eye folded Dead retained. Source tail flame retained. Black hide/throat structure reads at actual size without source vector facets. Weak center on shoulder/back; body circle follows broad forebody core, tail/outer toes outside authored core.",
+    "captureFiles": [
+      "Screens/숯불도롱뇽-Ready.png",
+      "Screens/숯불도롱뇽-Attack.png",
+      "Screens/숯불도롱뇽-Dead.png",
+      "Screens/숯불도롱뇽-Idle.png",
+      "Screens/숯불도롱뇽-Stunned.png"
+    ],
+    "followUp": null
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "species": "금먹는두꺼비",
+  "file": "Sheets/금먹는두꺼비.png",
+  "generationMode": "built-in image_gen; transparent_background=true",
+  "prompt": "Use case: style-transfer. Asset type: 2D GAME ENEMY five-pose production sprite sheet, landscape 1536x1024 exactly, TRUE transparent alpha.\nFirst input is actual Darkest Dungeon RELATED creature art controlling hand drawing, severe mature character design, ink and material simplification. Second input actual DD1 combat controls palette/value hierarchy. LAST input current game identity/silhouette/view only. Do NOT retain its vector facets or uniformly outlined cells; paint entirely in first image's selective hand ink and large black occlusions.\nRedraw same identity so context-free it belongs in a Darkest Dungeon sequel. Selective broad hand-ink outlines and large connected interior black masses, only two or three broad muted material planes. Mature menace/weight, NO smooth clean vector facets, NO 3D modeling, no micro cracks, tiny scratches, surface noise or many teeth in contours. Lit face/equipment edges local, most unlit surfaces almost black.\nLAYOUT STRICT: Three columns x two rows, equal 512x512 cells. Top row: Idle / Ready / Attack. Bottom row: Stunned / Dead / EMPTY. Exactly FIVE distinct individually drawn WHOLE BODY poses. Standing scale/camera/body proportions same in all poses; painted anticipation and painted impact rather than rotating/squashing one image. Body entirely within own cell including weapons, plenty transparent gutters, no drawing across 512/1024px divisions or horizontal512 line. No grid lines, captions, UI, no border, no ground shadows, no smoke/aura/glow/dust. All unpainted background pixels genuinely alpha0, not an opaque checkerboard. Lower-right cell wholly empty transparent.\nSubject identity: the LAST image's sinister squat HOODED FROG MERCHANT mutant: olive gray amphibian skin, one half-lit golden slit eye under broad charcoal cloth hood, wide downturned frog mouth with only two small fangs, thick folded haunches and broad webby feet, dark cloak and muted brown shoulder pack. Two leather-gloved hands grip a large brown purse with pale drawcord before belly and a smaller tan coin sack at side. Preserve hood, broad low silhouette, bags and withdrawn suspicious merchant character. Related Esquire only teaches monstrous character tension and selective DD costume ink, no gun/wig/insect changes. Face must feel mature uncomfortable cunning rather than cute/grinning. Very few robe folds, mostly connected shadow, olive-grey forehead and dull brown leather planes, no vector triangles/no wrinkles everywhere. IDLE crouched protectively over purse; READY draws gloved right arm/purse back and opens mouth threateningly while bracing left hand; ATTACK low forward lunging bite while clutching bags close and one forearm reaches; STUNNED recoils crouched with head drooping and sack slipped to side; DEAD slumped on side under cloak, mouth slack, bags and pack still attached. Two arms/two legs. No gold shower, no background, no aura. Full silhouette each cell.",
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-Esquire.png",
+    "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png",
+    "E:/Github/Proj_Behemoth/Assets/Art/Combat/Lore01/T_Sprite_Monster_후드행상변이_Idle.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "review": {
+    "drawing": "Selective hand-ink, major connected interior shadows, broad matte quiet planes. Compared to actual related DD creature supplied FIRST; source identity LAST. Removed old uniformly legible clean vector facet construction.",
+    "design": "Current GUID-resolved installed identity is hooded squat frog merchant with purse/pack/tan side bag. Preserved hooded suspicious merchant, not unused NativeMonsterFrames coin-necklace frog. Distinct lift/lunge/recoil/collapse.",
+    "geometry": "Hands close round purse drawcord; two arms/two haunches; feet coherent. No extra limbs or independent floating bag. Hood/mouth identity maintained.",
+    "palette": "Restrained grey/olive/brick-brown materials with focal pale face/equipment, deep black masses. No unmotivated yellow wash; small warm metal allowed.",
+    "sourceVisualReview": "source review pass; final installed-size/runtime pending root",
+    "alpha": "Numeric scan follows; hidden RGB background visible in tool preview is not alpha.",
+    "finalScope": "Source artwork reviewed for ink, mature design, palette hierarchy and coherent geometry. Installed size/composition remains root verification."
+  },
+  "crops": [],
+  "alphaAnalysis": {
+    "size": [
+      1536,
+      1024
+    ],
+    "zeroFraction": 0.6255118052164713,
+    "emptyCellVisiblePixelCount_gt16": 0,
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "sourceReady": false,
+  "originalPoseReview": {
+    "passed": false,
+    "notes": "Rejected after direct original-vs-candidate five-state camera/gaze/pose comparison. Latest rule: DD is drawing style ONLY.",
+    "failedStates": {
+      "Ready": "Original sack lifted by rear right arm beside head, front open mouth; candidate lowers sack and changes supporting forelimb.",
+      "Attack": "Original frontward lunging sack strike with purse behind raised shoulder; candidate lateral claw reach with purse low.",
+      "Dead": "Original frontal low slump clutching bag; candidate lies sideways."
+    }
+  }
+}

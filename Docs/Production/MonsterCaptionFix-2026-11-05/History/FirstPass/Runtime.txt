@@ -1,0 +1,61 @@
+Existing Unity Editor. Scoped monster-relative attack captions, runtime clones only. No art, balance or FX suite.
+PASS review actors use runtime data clones
+PASS spider normal TMP fits: AttackName
+PASS spider normal TMP fits: ChargeTime
+PASS spider normal authored attack name visible
+PASS spider normal countdown visible
+FAIL spider normal status is within 120 logical units of its own current painting; gap=124.0
+PASS spider normal entire status block stays below top HUD and inside gameplay area
+METRIC spider normal painting=(x:-128.84, y:-150.00, width:257.69, height:178.24) status=(x:-140.75, y:152.28, width:281.50, height:88.32)
+PASS spider caption follows an unclamped actor translation of +80 x
+PASS spider charge TMP fits: AttackName
+PASS spider charge TMP fits: ChargeTime
+PASS spider charge authored attack name visible
+PASS spider charge countdown visible
+FAIL spider charge status is within 120 logical units of its own current painting; gap=124.0
+PASS spider charge entire status block stays below top HUD and inside gameplay area
+METRIC spider charge painting=(x:-128.84, y:-150.00, width:257.69, height:178.24) status=(x:-140.75, y:152.28, width:281.50, height:88.32)
+PASS review actors use runtime data clones
+PASS three actors 해골 전사 TMP fits: AttackName
+PASS three actors 해골 전사 TMP fits: ChargeTime
+PASS three actors 해골 전사 authored attack name visible
+PASS three actors 해골 전사 countdown visible
+PASS three actors 해골 전사 status is within 120 logical units of its own current painting; gap=104.5
+PASS three actors 해골 전사 entire status block stays below top HUD and inside gameplay area
+METRIC three actors 해골 전사 painting=(x:-550.00, y:-215.00, width:360.00, height:357.29) status=(x:-510.75, y:246.80, width:281.50, height:88.32)
+PASS three actors 고블린사냥꾼 TMP fits: AttackName
+PASS three actors 고블린사냥꾼 TMP fits: ChargeTime
+PASS three actors 고블린사냥꾼 authored attack name visible
+PASS three actors 고블린사냥꾼 countdown visible
+PASS three actors 고블린사냥꾼 status is within 120 logical units of its own current painting; gap=120.0
+FAIL three actors 고블린사냥꾼 entire status block stays below top HUD and inside gameplay area
+METRIC three actors 고블린사냥꾼 painting=(x:-162.50, y:-150.00, width:324.99, height:298.26) status=(x:-140.75, y:268.21, width:281.50, height:88.32)
+PASS three actors 거미 TMP fits: AttackName
+PASS three actors 거미 TMP fits: ChargeTime
+PASS three actors 거미 authored attack name visible
+PASS three actors 거미 countdown visible
+FAIL three actors 거미 status is within 120 logical units of its own current painting; gap=124.0
+PASS three actors 거미 entire status block stays below top HUD and inside gameplay area
+METRIC three actors 거미 painting=(x:241.16, y:-215.00, width:257.69, height:178.24) status=(x:229.25, y:87.28, width:281.50, height:88.32)
+PASS three simultaneous full status blocks do not overlap
+PASS review actors use runtime data clones
+PASS wide bell review includes two real spawned support actors
+PASS wide bell with supports TMP fits: AttackName
+PASS wide bell with supports TMP fits: ChargeTime
+PASS wide bell with supports authored attack name visible
+PASS wide bell with supports countdown visible
+PASS wide bell with supports status is within 120 logical units of its own current painting; gap=17.2
+PASS wide bell with supports entire status block stays below top HUD and inside gameplay area
+METRIC wide bell with supports painting=(x:-247.78, y:-195.52, width:495.56, height:485.95) status=(x:265.03, y:216.21, width:281.50, height:88.32)
+PASS review actors use runtime data clones
+PASS crab retains actual authored directional guard
+PASS guard crab TMP fits: AttackName
+PASS guard crab TMP fits: ChargeTime
+PASS guard crab TMP fits: DirectionalGuardLabel
+PASS guard crab authored attack name visible
+PASS guard crab countdown visible
+PASS guard crab status is within 120 logical units of its own current painting; gap=17.2
+PASS guard crab entire status block stays below top HUD and inside gameplay area
+METRIC guard crab painting=(x:-156.75, y:-169.75, width:313.50, height:313.50) status=(x:174.00, y:-119.01, width:281.50, height:143.32)
+PASS saved monster/attack assets retain their authored serialized values
+COMPLETE failures=4; screenshots require actual visual review.

@@ -22,6 +22,7 @@ internal static class ExplorationArtPreparation
         if (EditorApplication.isCompiling || EditorApplication.isUpdating || EditorApplication.isPlayingOrWillChangePlaymode || EditorApplication.timeSinceStartup < next) return;
         next = EditorApplication.timeSinceStartup + 3;
         if (!Directory.Exists("Assets/Art/World/Exploration") || !Directory.Exists(Report)) return;
+        PrepareApertureShadows();
         const string layoutRequest = "Docs/Production/Exploration-2026-10-31/BackgroundRevision/Layout.request";
         if (File.Exists(layoutRequest))
         {
@@ -41,10 +42,15 @@ internal static class ExplorationArtPreparation
         var floors = AssetDatabase.FindAssets("t:FloorArtwork").Select(g => AssetDatabase.LoadAssetAtPath<FloorArtwork>(AssetDatabase.GUIDToAssetPath(g)))
             .Where(f => f != null && f.walls != null && f.openings?.Length >= 3 && f.openings.All(s => s != null)).ToArray();
         var objects = AssetDatabase.FindAssets("t:RoomObjectData").Select(g => AssetDatabase.LoadAssetAtPath<RoomObjectData>(AssetDatabase.GUIDToAssetPath(g))).ToArray();
-        var paths = Directory.GetFiles("Assets/Art/World/Exploration", "*.png").Concat(floors.SelectMany(f => f.openings.Append(f.walls)).Select(AssetDatabase.GetAssetPath)).Distinct().OrderBy(p => p);
-        var signature = "integration-v5\n" + string.Join("\n", paths.Select(p => p + ":" + File.GetLastWriteTimeUtc(p).Ticks + ":" + new FileInfo(p).Length))
+        var companions = AssetDatabase.FindAssets("t:CompanionData").Select(g => AssetDatabase.LoadAssetAtPath<CompanionData>(AssetDatabase.GUIDToAssetPath(g))).Where(c=>c!=null).ToArray();
+        var paths = Directory.GetFiles("Assets/Art/World/Exploration", "*.png")
+            .Concat(floors.SelectMany(f => f.openings.Concat(RoomPaintings(f))).Select(AssetDatabase.GetAssetPath))
+            .Concat(companions.SelectMany(CompanionPaintings).Select(AssetDatabase.GetAssetPath)).Distinct().OrderBy(p => p);
+        var signature = "integration-v14-import-aware-local-exposure\n" + string.Join("\n", paths.Select(p => p + ":" + File.GetLastWriteTimeUtc(p).Ticks + ":" + new FileInfo(p).Length))
+            + "\n" + string.Join("\n", paths.Select(path => "imported:" + path.Replace('\\', '/') + ":" + AssetDatabase.GetAssetDependencyHash(path.Replace('\\', '/'))))
             + "\n" + string.Join("\n", floors.Select(f => f.name + ":" + string.Join(";", (f.openingPlacement ?? Array.Empty<Rect>()).Select(r => r.x + "," + r.y + "," + r.width + "," + r.height))))
             + "\n" + string.Join("\n", objects.Select(o => o.name + ":" + string.Join(",", new[] { o.front, o.side, o.rear, o.usedFront, o.usedSide, o.usedRear }.Select(s => s == null ? "" : AssetDatabase.GetAssetPath(s)))));
+        signature += "\n"+string.Join("\n",companions.Select(c=>c.name+":"+string.Join(",",CompanionPaintings(c).Select(AssetDatabase.GetAssetPath))));
         if (last == signature || File.Exists(Report + "DerivedSignature.txt") && File.ReadAllText(Report + "DerivedSignature.txt") == signature) { last = signature; return; }
         try
         {
@@ -54,10 +60,17 @@ internal static class ExplorationArtPreparation
                 var sprites = new[] { data.front, data.side, data.rear, data.usedFront, data.usedSide, data.usedRear }.Where(s => s != null).Distinct();
                 data.SetDerivedGeometry(sprites.Select(Geometry).ToArray()); EditorUtility.SetDirty(data);
             }
+            foreach(var companion in companions)
+            {
+                var paintings=CompanionPaintings(companion).ToArray();
+                companion.SetDerivedGeometry(paintings.Select(Geometry).ToArray());EditorUtility.SetDirty(companion);
+                log.AppendLine(companion.name+" geometry follows "+paintings.Length+" actual PNG paintings");
+            }
             foreach (var floor in floors)
             {
                 floor.openingContours = floor.openings.Select((s, i) => Contour(s, floor.openingPlacement != null && i < floor.openingPlacement.Length ? floor.openingPlacement[i] : default, floor.walls)).ToArray();
                 floor.objectIllumination = Illumination(floor.walls); EditorUtility.SetDirty(floor);
+                floor.SetDerivedExposures(RoomPaintings(floor).Select(Exposure).ToArray());
                 log.AppendLine(floor.name + " illumination=" + floor.objectIllumination);
                 foreach (var c in floor.openingContours) log.AppendLine("  aperture: " + c.bounds + "; canvas=" + c.canvasScale + "/" + c.canvasOffset + "; exposure=" + c.exposure);
             }
@@ -65,6 +78,71 @@ internal static class ExplorationArtPreparation
             File.WriteAllText(Report + "DerivedSignature.txt", signature); last = signature;
         }
         catch (Exception e) { last = signature; File.WriteAllText(Report + "DerivedError.txt", e.ToString()); Debug.LogException(e); }
+    }
+    static void PrepareApertureShadows()
+    {
+        var backdrop=UnityEngine.Object.FindObjectsByType<StageBackdropView>(FindObjectsInactive.Include,FindObjectsSortMode.None).FirstOrDefault(b=>b.gameObject.scene.path=="Assets/Scenes/MainGameScene.unity");
+        if(backdrop==null||backdrop.doorLayers==null)return;
+        var scene=backdrop.gameObject.scene;
+        if(scene.path!="Assets/Scenes/MainGameScene.unity")return;
+        var shadows=new RoomApertureShadow[backdrop.doorLayers.Length];var changed=!File.Exists(Report+"ApertureShadowsInstalled.txt");
+        for(var i=0;i<shadows.Length;i++)
+        {
+            var layer=backdrop.doorLayers[i];if(layer==null)continue;
+            var name=layer.name+" Aperture shadow";var existing=layer.transform.parent.Find(name);
+            if(existing!=null&&existing.GetComponent<CanvasRenderer>()==null){existing.gameObject.AddComponent<CanvasRenderer>();changed=true;}
+            var shadow=existing!=null?existing.GetComponent<RoomApertureShadow>():null;
+            if(shadow==null)
+            {
+                var go=new GameObject(name,typeof(RectTransform),typeof(CanvasRenderer),typeof(RoomApertureShadow));
+                go.transform.SetParent(layer.transform.parent,false);go.transform.SetSiblingIndex(layer.transform.GetSiblingIndex());
+                var rect=(RectTransform)go.transform;rect.anchorMin=Vector2.zero;rect.anchorMax=Vector2.one;rect.offsetMin=rect.offsetMax=Vector2.zero;
+                shadow=go.GetComponent<RoomApertureShadow>();shadow.raycastTarget=false;shadow.color=Color.black;changed=true;
+            }
+            shadows[i]=shadow;
+        }
+        if(!changed&&backdrop.apertureShadows!=null&&backdrop.apertureShadows.SequenceEqual(shadows))return;
+        backdrop.apertureShadows=shadows;EditorUtility.SetDirty(backdrop);
+        UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(scene);
+        UnityEditor.SceneManagement.EditorSceneManager.SaveScene(scene);
+        File.WriteAllText(Report+"ApertureShadowsInstalled.txt",DateTime.UtcNow.ToString("O")+" saved image-derived aperture shadows with CanvasRenderers in MainGameScene");
+    }
+    static IEnumerable<Sprite> CompanionPaintings(CompanionData companion) =>
+        new[]{companion.combatAnimation,companion.forwardAnimation,companion.oppositeAnimation}.Where(a=>a!=null).Distinct()
+            .SelectMany(a=>new[]{a.idle,a.ready,a.attack,a.guard,a.dead,a.stunned,a.readyLeftToRight,a.attackLeftToRight})
+            .Append(companion.combatSprite).Where(s=>s!=null).Distinct();
+    static IEnumerable<Sprite> RoomPaintings(FloorArtwork floor) =>
+        new[] { floor.walls, floor.campInterior, floor.campUsedInterior, floor.bossInterior }
+            .Concat(AssetDatabase.FindAssets("t:RoomThemeData").Select(guid => AssetDatabase.LoadAssetAtPath<RoomThemeData>(AssetDatabase.GUIDToAssetPath(guid))).Where(theme => theme != null)
+                .SelectMany(theme => (theme.acts ?? Array.Empty<RoomThemeData.ActPainting>()).Where(act => act != null)
+                    .SelectMany(act => (act.directionalWalls ?? Array.Empty<Sprite>()).Append(act.walls))))
+            .Concat(AssetDatabase.FindAssets("t:RandomEventData").Select(guid => AssetDatabase.LoadAssetAtPath<RandomEventData>(AssetDatabase.GUIDToAssetPath(guid))).Where(story => story != null)
+                .SelectMany(story => story.roomInteriors ?? Array.Empty<Sprite>()))
+            .Where(sprite => sprite != null).Distinct();
+    static FloorArtwork.PaintingExposure Exposure(Sprite sprite)
+    {
+        var texture = Read(sprite);
+        try
+        {
+            var pixels = texture.GetPixels32();
+            float Sample(float horizontal)
+            {
+                var values = new List<float>();
+                for (var y = (int)(texture.height * .32f); y < texture.height * .76f; y += 5)
+                    for (var x = (int)(texture.width * (horizontal - .09f)); x < texture.width * (horizontal + .09f); x += 5)
+                    {
+                        Color pixel = pixels[y * texture.width + x];
+                        var high = Mathf.Max(pixel.r, pixel.g, pixel.b); var low = Mathf.Min(pixel.r, pixel.g, pixel.b);
+                        if (high < .10f || high > .60f || high - low > .16f) continue;
+                        values.Add(.2126f * pixel.r + .7152f * pixel.g + .0722f * pixel.b);
+                    }
+                values.Sort();
+                var midtone = values.Count > 0 ? values[values.Count / 2] : .15f;
+                return Mathf.Clamp(midtone * 1.6f + .33f, .50f, .90f);
+            }
+            return new FloorArtwork.PaintingExposure { painting = sprite, left = Sample(.2f), center = Sample(.5f), right = Sample(.8f) };
+        }
+        finally { UnityEngine.Object.DestroyImmediate(texture); }
     }
     static Texture2D Read(Sprite sprite)
     {
@@ -111,8 +189,11 @@ internal static class ExplorationArtPreparation
                 }
             var mean = sum / Mathf.Max(1, count); var maximum = Mathf.Max(mean.x, mean.y, mean.z);
             var exposure = Mathf.Clamp(maximum * 1.6f + .33f, .62f, .90f);
-            var chroma = Vector3.Lerp(Vector3.one, mean / Mathf.Max(.01f, maximum), .85f) * exposure;
-            return new Color(chroma.x, chroma.y, chroma.z, 1);
+            // The sampled masonry includes its own material hue and torch light.
+            // A strong RGB multiplication painted that yellow/brown material onto
+            // every other object again. Keep only a restrained ambient cast;
+            // exposure still follows the actual authored background automatically.
+            return new Color(exposure, exposure, exposure, 1);
         }
         finally { UnityEngine.Object.DestroyImmediate(t); }
     }
@@ -150,9 +231,32 @@ internal static class ExplorationArtPreparation
                 finally { UnityEngine.Object.DestroyImmediate(wall); }
             }
             var integral = new int[(w + 1) * (h + 1)];
+            // Accept an authored transparent opening as well as opaque black.
+            // Flood only exterior alpha padding; never repaint the source PNG.
+            var exterior = new bool[w * h]; var outside = new Queue<int>();
+            void Outside(int x, int y)
+            {
+                if(x<0||x>=w||y<0||y>=h)return;
+                var at=y*w+x;if(exterior[at]||p[at].a>=180)return;
+                exterior[at]=true;outside.Enqueue(at);
+            }
+            for(var x=0;x<w;x++){Outside(x,0);Outside(x,h-1);}
+            for(var y=0;y<h;y++){Outside(0,y);Outside(w-1,y);}
+            while(outside.Count>0)
+            {
+                var at=outside.Dequeue();var x=at%w;var y=at/w;
+                Outside(x-1,y);Outside(x+1,y);Outside(x,y-1);Outside(x,y+1);
+            }
+
+            // Read the opening's actual ink floor. A fixed38 threshold absorbed
+            // dark charcoal jambs into the traversable black opening after the
+            // palette correction. Follow each painting's darkest opaque mode;
+            // do not brighten the art to satisfy an old extraction threshold.
+            var opaqueValues = p.Where(c=>c.a>240).Select(c=>(int)Math.Max(c.r,Math.Max(c.g,c.b))).OrderBy(v=>v).ToArray();
+            var inkLimit = opaqueValues.Length>0 ? Mathf.Clamp(opaqueValues[opaqueValues.Length/10]+6,8,20) : 8;
             for (var y = 0; y < h; y++) for (var x = 0; x < w; x++)
             {
-                var c = p[y * w + x]; var ink = c.a > 240 && Math.Max(c.r, Math.Max(c.g, c.b)) < 38 ? 1 : 0;
+                var c = p[y * w + x]; var ink = (c.a > 0 && Math.Max(c.r, Math.Max(c.g, c.b)) < inkLimit || c.a < 180 && !exterior[y*w+x]) ? 1 : 0;
                 integral[(y + 1) * stride + x + 1] = ink + integral[y * stride + x + 1] + integral[(y + 1) * stride + x] - integral[y * stride + x];
             }
             const int r = 4; var mask = new bool[w * h]; var seen = new bool[w * h];

@@ -1,0 +1,38 @@
+[
+  {
+    "key": "DoorForwardNeutral",
+    "direction": "Forward",
+    "target": "Assets/Art/World/Angular/Backdrops/B3-Forward.png",
+    "args": {
+      "prompt": "Use case: precise-object-edit / COLOR ONLY. Image1 is the existing Behemoth doorway frame, already correctly drawn and fitted. Preserve this EXACT drawing, all silhouette/frame/jamb/lintel/threshold geometry, original aspect ratio and all original ink marks. One very narrow existing frame only; no added stone bands, pedestal, wall or background. DO NOT ADD ANY NEW RED BANDS, cracks, texture, chips, strokes or facets. Change ONLY the warm brown/gold stone surfaces: remove ALL orange/yellow/ochre/tan/brown light and reflections from the stone and threshold, leaving QUIET LOW-CHROMA NEUTRAL CHARCOAL GREY. This frame must sit inside both torch-lit and UNLIT rooms without looking self-illuminated. Neutralgrey highlights have equal R/G/B visually, not coolblue and not gold. Keep original broad planes distinguishable using restrained neutralgrey value differences, dark overall. Existing nearblack recesses/door aperture stay opaque black. This frame has NO red bands: keep every stone and its base entirely neutralgrey, no red/rust/pink anywhere.No scene/style redesign, no softglow, no vignette, no extra wear/texture. Exact original full object and perspective, no crop of foot or apex. True transparent outside; opaqueblack inner doorway. One edited painting.",
+      "referenced_image_paths": [
+        "E:/Github/Proj_Behemoth/Docs/Production/AppliedColorDirection-2026-11-01/B3/CropInputs/B3-Forward-FittedNeutralTarget.png"
+      ],
+      "transparent_background": true
+    }
+  },
+  {
+    "key": "DoorLeftNeutral",
+    "direction": "Left",
+    "target": "Assets/Art/World/Angular/Backdrops/B3-Left.png",
+    "args": {
+      "prompt": "Use case: precise-object-edit / COLOR ONLY. Image1 is the existing Behemoth doorway frame, already correctly drawn and fitted. Preserve this EXACT drawing, all silhouette/frame/jamb/lintel/threshold geometry, original aspect ratio and all original ink marks. One very narrow existing frame only; no added stone bands, pedestal, wall or background. DO NOT ADD ANY NEW RED BANDS, cracks, texture, chips, strokes or facets. Change ONLY the warm brown/gold stone surfaces: remove ALL orange/yellow/ochre/tan/brown light and reflections from the stone and threshold, leaving QUIET LOW-CHROMA NEUTRAL CHARCOAL GREY. This frame must sit inside both torch-lit and UNLIT rooms without looking self-illuminated. Neutralgrey highlights have equal R/G/B visually, not coolblue and not gold. Keep original broad planes distinguishable using restrained neutralgrey value differences, dark overall. Existing nearblack recesses/door aperture stay opaque black. Keep ONLY the ALREADY EXISTING red trim material as very deep muted oxblood; do not add trim or move bands. No scene/style redesign, no softglow, no vignette, no extra wear/texture. Exact original full object and perspective, no crop of foot or apex. True transparent outside; opaqueblack inner doorway. One edited painting.",
+      "referenced_image_paths": [
+        "E:/Github/Proj_Behemoth/Docs/Production/AppliedColorDirection-2026-11-01/B3/CropInputs/B3-Left-FittedNeutralTarget.png"
+      ],
+      "transparent_background": true
+    }
+  },
+  {
+    "key": "DoorRightNeutral",
+    "direction": "Right",
+    "target": "Assets/Art/World/Angular/Backdrops/B3-Right.png",
+    "args": {
+      "prompt": "Use case: precise-object-edit / COLOR ONLY. Image1 is the existing Behemoth doorway frame, already correctly drawn and fitted. Preserve this EXACT drawing, all silhouette/frame/jamb/lintel/threshold geometry, original aspect ratio and all original ink marks. One very narrow existing frame only; no added stone bands, pedestal, wall or background. DO NOT ADD ANY NEW RED BANDS, cracks, texture, chips, strokes or facets. Change ONLY the warm brown/gold stone surfaces: remove ALL orange/yellow/ochre/tan/brown light and reflections from the stone and threshold, leaving QUIET LOW-CHROMA NEUTRAL CHARCOAL GREY. This frame must sit inside both torch-lit and UNLIT rooms without looking self-illuminated. Neutralgrey highlights have equal R/G/B visually, not coolblue and not gold. Keep original broad planes distinguishable using restrained neutralgrey value differences, dark overall. Existing nearblack recesses/door aperture stay opaque black. Keep ONLY the ALREADY EXISTING red trim material as very deep muted oxblood; do not add trim or move bands. No scene/style redesign, no softglow, no vignette, no extra wear/texture. Exact original full object and perspective, no crop of foot or apex. True transparent outside; opaqueblack inner doorway. One edited painting.",
+      "referenced_image_paths": [
+        "E:/Github/Proj_Behemoth/Docs/Production/AppliedColorDirection-2026-11-01/B3/CropInputs/B3-Right-FittedNeutralTarget.png"
+      ],
+      "transparent_background": true
+    }
+  }
+]

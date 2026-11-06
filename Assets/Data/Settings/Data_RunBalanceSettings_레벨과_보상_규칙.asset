@@ -14,8 +14,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   startingGold: 38
   initialExperienceRequirement: 45
-  experienceRequirementGrowth: 25
-  goddessExperience: 35
+  experienceRequirementGrowth: 18
+  experienceRequirements: 1900000020000000270000002e000000350000003c000000430000004a0000004e00000052000000560000005a0000005e00000062000000740000008600000098000000aa000000bc000000ce000000e0000000f20000000401000016010000280100003a0100004c0100005e0100007001000082010000
+  combatPerkDropChance: 0
+  combatRelicDropChance: 0.075
+  actCombatRelicDropChances:
+  - 0.025
+  - 0
+  - 0
+  goddessExperience: 0
+  goddessPerkChoices: 1
   fountainHeal: 35
   toxicFountainHeal: 24
   poisonTravelDamage: 6

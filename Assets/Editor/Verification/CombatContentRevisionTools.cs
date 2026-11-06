@@ -18,7 +18,7 @@ internal static class CombatContentRevisionTools
         public float scale; public string json; public FrameRow[] frames; public string[] attacks;
     }
     [Serializable] class FrameRow { public string state, sprite, texture; public Rect rect; public Vector2 pivot; public float ppu; }
-    [Serializable] class SpellRow { public string path, name, id; public int tier; public SpellShape shape; }
+    [Serializable] class SpellRow { public string path, name, id; public int tier; public int indicatorCount; }
     static CombatContentRevisionTools() => EditorApplication.update += Poll;
     static void Poll()
     {
@@ -72,7 +72,7 @@ internal static class CombatContentRevisionTools
                         var sprite=animation.For(state);return new FrameRow{state=state.ToString(),sprite=AssetDatabase.GetAssetPath(sprite),texture=sprite!=null?AssetDatabase.GetAssetPath(sprite.texture):"",rect=sprite!=null?sprite.rect:new Rect(),pivot=sprite!=null?sprite.pivot:Vector2.zero,ppu=sprite!=null?sprite.pixelsPerUnit:0};}).ToArray() };
             }).ToArray(),
             spells=AssetDatabase.FindAssets("t:SpellData",new[]{"Assets/Data"}).Select(g=>{
-                var path=AssetDatabase.GUIDToAssetPath(g);var s=AssetDatabase.LoadAssetAtPath<SpellData>(path);return new SpellRow{path=path,name=s.displayName,id=s.id,tier=s.tier,shape=s.shape};}).ToArray()
+                var path=AssetDatabase.GUIDToAssetPath(g);var s=AssetDatabase.LoadAssetAtPath<SpellData>(path);return new SpellRow{path=path,name=s.displayName,id=s.id,tier=s.tier,indicatorCount=s.indicators.Count};}).ToArray()
         };
         File.WriteAllText(Folder+"Export.json",JsonUtility.ToJson(export,true));
     }

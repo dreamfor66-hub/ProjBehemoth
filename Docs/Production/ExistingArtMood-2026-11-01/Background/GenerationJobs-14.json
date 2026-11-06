@@ -1,0 +1,27 @@
+[
+  {
+    "id": "B1-Forward-v5",
+    "path": "Assets/Art/World/Angular/Restoration01/B1-Forward.png",
+    "act": 1,
+    "type": "door",
+    "prompt": "Edit this existing image with exactly the same composition, crop, transparent canvas and doorway placement. Make the drawn stone material more shadowed: charcoal-grey broad faces, black inside crown/underside, small dull olive-amber reflections only. Remove uniform pale silver shine. Do not move, resize, redraw or enlarge the arch. Match every existing alpha silhouette pixel location and all existing stone block boundaries. The arch occupies just its current small shape, width289 pixels and height374 pixels on the1672x941 wide transparent canvas. Its bottom remains at y584, apexy210, leftx692 and right981. Most of the canvas is transparent empty space and MUST remain so. Zero other changes. No fine texture/noise, no extra cracks or chips. Keep the original transparent background.",
+    "referenced_image_paths": [
+      "C:\\Users\\user\\.codex\\generated_images\\01a1951d-4267-7de2-b699-6aa4f07064ed\\exec-8bd339bf-8da0-4340-af58-2df200b8438f.png"
+    ],
+    "transparent_background": true,
+    "output": "C:\\Users\\user\\.codex\\generated_images\\01a1951d-4267-7de2-b699-6aa4f07064ed\\exec-9de40ae3-3b1f-4a87-8fc9-353f4b519964.png",
+    "status": "Installed after direct generated visual and source-composite review; actual Unity final composition pending root.",
+    "sourceCanvas": [
+      1671,
+      941
+    ],
+    "productionCanvas": [
+      1672,
+      941
+    ],
+    "mechanicalFraming": "One transparent rightmost canvas column appended. Every generated pixel unchanged, no scaling.",
+    "decision": "Fixed camera/source doorway retained with broad dark ink, limited light and restrained worn planes. No rectangular copied wall backing retained for left B2/B3; see transform-refresh caveat.",
+    "installedSHA256": "1774b23b7608284eaa2b7b7b394b3095e30296ea31845d8b521ef86a6e928624",
+    "metaUnchanged": true
+  }
+]

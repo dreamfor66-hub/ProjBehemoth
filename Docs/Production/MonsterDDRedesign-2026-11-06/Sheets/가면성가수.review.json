@@ -1,0 +1,21 @@
+{
+  "species": "가면성가수",
+  "status": "installed and locally reviewed in actual Unity; not user approval",
+  "builtinImageGen": true,
+  "promptFile": "Prompts/가면성가수-AlphaFix.txt",
+  "references": [
+    "References/Web/dd-ascendedwitch.png",
+    "References/Web/dd-pelagicshaman.png"
+  ],
+  "sourceSha256": "0bd8e83e3e6d844c23cea7a6bec3c172e397211f665d70fc0722a15df0ee912f",
+  "design": "Use case: background-extraction. EDIT TARGET: first input is our five-pose masked chanter sheet. Preserve exactly all five figure paintings, palette, heavy clean ink, individual poses, physical proportions and 3x2 placement. Remove EVERY bit of white/gray background, backdrop gradients, floor/drop shadows, halos and fog from between and around the figures. Output a true transparent alpha0 background everywhere outside the five opaque figures, including inside the brass ring holes, between fingers and under raised arms. Do not paint white or black background and do not redesign or reduce opaque black ink parts of the creature. Keep all five entire silhouettes and the empty bottom-right cell. The second input is actual DD Ascended Witch for ink comparison only; don't copy her silhouette.",
+  "runtime": "All45-States.txt",
+  "review": {
+    "drawing": "Whole authored result compared with actual DD inputs: connected heavy blacks, selective tapered structure lines and quiet large surfaces. Rejected fragmented Goblin V1 is excluded.",
+    "character": "Front-facing player confrontation; DD-based grotesque proportions and threatening/mournful design. No old silhouette lock or side-view transfer.",
+    "palette": "Actual neutral-alpha sheet and genuine act backdrop compared for matte material color, substantial ink blacks and limited light planes.",
+    "geometry": "Five distinct authored states viewed; cropped tips, opaque backgrounds and neighboring-frame fragments corrected. Fixed species scale/ground; existing approximate designer body circles retained.",
+    "runtime": "All five actual Unity state captures visually reviewed; Ready weakpoints reviewed separately.",
+    "userApproval": false
+  }
+}

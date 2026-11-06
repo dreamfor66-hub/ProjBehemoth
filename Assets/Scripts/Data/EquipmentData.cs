@@ -1,3 +1,4 @@
+using Sirenix.OdinInspector;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -17,7 +18,7 @@ namespace DungeonSlash
         [UnityEngine.Serialization.FormerlySerializedAs("grantedSpell"), SerializeField, HideInInspector] private SpellData legacyGrantedSpell;
         public SpellData grantedSpell { get { foreach (var ability in abilities) foreach (var node in ability.effects) if (node.effectType == EffectType.LearnSpell) return node.spell; return legacyGrantedSpell; } set => legacyGrantedSpell = value; }
         [HideInInspector] public List<StatModifier> additionalModifiers = new();
-        public List<EquipmentAbility> abilities = new();
+        [TableList(AlwaysExpanded = true, DrawScrollView = true, MinScrollViewHeight = 0, MaxScrollViewHeight = 200, ShowIndexLabels = true)] public List<EquipmentAbility> abilities = new();
         public ShopItemKind itemKind = ShopItemKind.Relic;
         [Min(0)] public int price = 20;
         [Min(1)] public int maxPurchaseCount = 1;

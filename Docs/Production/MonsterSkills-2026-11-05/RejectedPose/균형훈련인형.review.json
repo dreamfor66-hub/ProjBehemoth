@@ -1,0 +1,63 @@
+{
+  "species": "균형훈련인형",
+  "file": "Sheets/균형훈련인형.png",
+  "generationMode": "built-in image_gen; transparent_background=true",
+  "prompt": "Use case: style-transfer. Asset type: 2D GAME ENEMY five-pose production sprite sheet, landscape 1536x1024 exactly, TRUE transparent alpha.\nFirst input is current game identity/view only; second input actual Darkest Dungeon RELATED creature art controls drawn design language, ink, material simplification and severity; third input actual DD1 combat controls palette/value hierarchy.\nRedraw same identity so context-free it belongs in a Darkest Dungeon sequel. Selective broad hand-ink outlines and large connected interior black masses, only two or three broad muted material planes. Mature menace/weight, NO smooth clean vector facets, NO 3D modeling, no micro cracks, tiny scratches, surface noise or many teeth in contours. Lit face/equipment edges local, most unlit surfaces almost black.\nLAYOUT STRICT: Three columns x two rows, equal 512x512 cells. Top row: Idle / Ready / Attack. Bottom row: Stunned / Dead / EMPTY. Exactly FIVE distinct individually drawn WHOLE BODY poses. Standing scale/camera/body proportions same in all poses; painted anticipation and painted impact rather than rotating/squashing one image. Body entirely within own cell including weapons, plenty transparent gutters, no drawing across 512/1024px divisions or horizontal512 line. No grid lines, captions, UI, no border, no ground shadows, no smoke/aura/glow/dust. All unpainted background pixels genuinely alpha0, not an opaque checkerboard. Lower-right cell wholly empty transparent.\nSubject: BALANCED practice training automaton: current human-proportioned segmented iron mannequin with blank vertical-slit oval head, metal torso, short straight sword in right hand and oval buckler in left, grey iron and restrained faded red joint straps. Practice prop, no flesh/skeleton/face. Preserve medium balanced body size. Redesign drawing only into severe workmanlike DD iron/leather, no shiny toy. IDLE sword angled up beside torso and shield forward; READY crouches slightly with sword wound back beside shoulder and shield near chest; ATTACK short strong forward sword thrust with rear elbow straightening; STUNNED torso lists aside, knee bent, head drops; DEAD slumps sitting then lies with head resting on metal chest and sword on ground, whole mannequin visible. Exactly two arms/two legs; sword blade and grip collinear and hands genuinely hold.",
+  "references": [
+    "E:/Github/Proj_Behemoth/Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_균형훈련인형_Idle.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-BoneSoldier.png",
+    "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "review": {
+    "drawing": "Hand irregular ink and large dark joint cavities, subdued broad imperfect iron planes rather than old crisp polished facet ribbons; related DD Bone Soldier or Swinetaur fed to generation.",
+    "design": "Blank oval practice head, sword and oval shield, two arms/two legs retained. Poses distinct with raised sword ready and drawn cut/thrust; training prop remains faceless.",
+    "palette": "Muted cold-grey/ivory iron with faded red straps, deep black unlit planes. Local highlights rather than uniformly lit old silver toy.",
+    "geometry": "Hand-grip/blade axis, limb count, shield shape and whole-body silhouettes inspected.",
+    "sourceVisualReview": "source review pass; installed/runtime review pending root",
+    "alpha": "Inspect exact alpha in pipeline; RGB background preview includes concealed color.",
+    "finalScope": "Source artwork reviewed for ink, mature design, palette hierarchy and coherent geometry. Installed size/composition remains root verification."
+  },
+  "crops": [],
+  "alphaAnalysis": {
+    "size": [
+      1536,
+      1024
+    ],
+    "zeroFraction": 0.756951649983724,
+    "emptyCellVisiblePixelCount_gt16": 0,
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "sourceReady": false,
+  "originalPoseReview": {
+    "passed": false,
+    "notes": "Rejected after direct original-vs-candidate five-state camera/gaze/pose comparison. Latest rule: DD is drawing style ONLY.",
+    "failedStates": {
+      "Ready": "Original front-facing raised right sword elbow; candidate compressed crouched changed torso yaw.",
+      "Attack": "Original foreshortened diagonal toward viewer-left; candidate pure lateral right thrust.",
+      "Dead": "Original broken mannequin pieces; candidate sitting intact."
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "species": "가면성가수",
+  "generationMode": "built-in image_gen",
+  "source": "C:/Users/user/.codex/generated_images/01a1a7ac-acf5-7472-ad38-882419eee974/exec-c4c4b8f8-6fa2-4a7a-93f5-687a8b5181c8.png",
+  "prompt": "Actual Darkest Dungeon creature references FIRST: 1 Collector ink/cloth/shadow design; 2 Esquire ink on organic cloth/feathers and mature mask menace. Last image is game identity guide only; REPLACE its clean triangular vector planes. Paint a game monster that could actually inhabit Darkest Dungeon: a floating masked chanter, narrow elongated ivory bone ritual bird mask, black eye slits with tiny pale light, heavy slate-blue feather mantle, two desaturated teal cloth ties, legless shrouded body. Mature sinister solemn ritual figure, not cartoon plague-doctor toy. The last image's same identity but drawing structure must be rebuilt from organic tactile hand brush/ink, uneven selective thick-to-thin strokes, flowing curving natural feather groups and heavy creased cloth, huge connected solid black shapes hiding the torso. Ivory face only selectively lit, deepest parts vanish into black. Broad quiet surfaces without repeated scratch texture. NO flat triangles, paper-cut polygon planes, low-poly edges, vector cutouts, all-over jagged feather teeth or uniform mechanical outlines. Far fewer feather tips than last reference. Do not copy Collector's cage/skull anatomy or Esquire weapons. Five separately painted whole-body poses, 3 columns x2 rows transparent sheet: top Idle, Ready inhaling head back with both mantle arms raised, Attack shouting forward with arms projected; bottom Stunned head drooping/cloth slack, Dead inert collapsed cloth with mask at ground. Sixth empty. Equal cells and generous transparent gutter around every pose, no edge clipping. No backdrop, fog, glow, floor, shadow, labels, lines. True zero-alpha outside character, opaque ink blacks inside. Keep original mask/teal-tie/slate-mantle identity and physical mass through all poses. Authentic severe hand-ink character design.",
+  "references": [
+    {
+      "path": "References/dd-collector.png",
+      "source": "https://bogleech.com/halloween/hall17-darkestdungeon",
+      "role": "Actual DD creature, opened and supplied as input"
+    },
+    {
+      "path": "References/DD-Esquire.png",
+      "source": "https://bogleech.com/halloween/hall17-darkestdungeon2",
+      "role": "Actual DD creature, opened and supplied as input"
+    }
+  ],
+  "sourceReady": true,
+  "review": {
+    "drawing": "Organic hand ink and connected interior black; clean triangular planes replaced. Visible brush grain must remain quiet at actual game scale.",
+    "design": "Solemn legless ritual wraith; ivory bird mask, slate mantle and two teal ties. Five distinct anticipation/attack/stun/death paintings.",
+    "palette": "Muted slate and bone, deepest underside black with restricted local light.",
+    "geometry": "Whole silhouettes visibly separated; no obvious disconnected limbs or warped mask/wing planes. Final Unity pose/pivot/body-circle review pending.",
+    "runtime": "pending"
+  },
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ]
+  }
+}

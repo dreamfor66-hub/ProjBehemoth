@@ -1,0 +1,55 @@
+{
+  "reviewedAt": "2026-11-05T23:06:36.382611+09:00",
+  "reviewer": "caption_review",
+  "scope": "Independent actual six-screen UI position/legibility review only. No art changed or new art-style acceptance issued. No Unity operation by reviewer.",
+  "runtimeLog": "Runtime.txt",
+  "runtimeResult": "COMPLETE failures=0",
+  "sourceBuildEvidence": "Parent confirmed DungeonSlash.dll 22:59:19 is newer than MonsterView.cs 22:56:59 before final capture at 23:02:19–21 KST.",
+  "cases": [
+    {
+      "screen": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterCaptionFix-2026-11-05\\Screens\\01-Spider-Normal.png",
+      "modifiedLocal": "2026-11-05T23:02:19.911996",
+      "sha256": "0d0fbce1c5494d18cc33f1bfaaf38ef8f2bade832a86cfa7569e5b2d5d41cff4",
+      "positionAndLegibility": "pass",
+      "observation": "독니 물기 and 0.8초 are beside the spider on the right at body height; no top-menu association, body/name/HP remain clear."
+    },
+    {
+      "screen": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterCaptionFix-2026-11-05\\Screens\\02-Spider-Moved.png",
+      "modifiedLocal": "2026-11-05T23:02:20.129495",
+      "sha256": "84b935462a4c7227138ddd02a1278f31fd54a451373d27672db2079f1de3436b",
+      "positionAndLegibility": "pass",
+      "observation": "The spider and its right-side name/time block both move right together; same relative gap and no clipping or overlap."
+    },
+    {
+      "screen": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterCaptionFix-2026-11-05\\Screens\\03-Spider-Charge.png",
+      "modifiedLocal": "2026-11-05T23:02:20.354053",
+      "sha256": "bf2726353c5c9f9d86f8d27701b2516154369477dfe9c5933d86dedc0079a3bd",
+      "positionAndLegibility": "pass",
+      "observation": "도약 급습 and 6.0초 use the same nearby block as the normal attack, with clear two-row text and no body coverage."
+    },
+    {
+      "screen": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterCaptionFix-2026-11-05\\Screens\\04-Three-Charges.png",
+      "modifiedLocal": "2026-11-05T23:02:20.901017",
+      "sha256": "f379f414eb5f040b0bf93a1778811f68a2704e27a11254316ed3815b721e0ccb",
+      "positionAndLegibility": "pass",
+      "observation": "Three action/time blocks are spatially distinct and close to their own actors: skeleton above its name/HP, goblin beside its raised spear/upper-right space, spider immediately to its right. All text/timers fit, and no panel covers a painted actor or another panel."
+    },
+    {
+      "screen": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterCaptionFix-2026-11-05\\Screens\\05-Bell-Supports.png",
+      "modifiedLocal": "2026-11-05T23:02:21.423317",
+      "sha256": "cf8487f8f4ce306b5d77687f89a279603d5e56e040397739a2ba5feeb93ff792",
+      "positionAndLegibility": "pass",
+      "observation": "Large bell keeps its status at its upper-right side, above the right puppet rather than on its head. Name, HP, clapper and both supports remain exposed; text/time legible below HUD."
+    },
+    {
+      "screen": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterCaptionFix-2026-11-05\\Screens\\06-Guard-Crab.png",
+      "modifiedLocal": "2026-11-05T23:02:21.903328",
+      "sha256": "0f48d019627863fcd4c4c16afbb35c12f6ba1c8891ff09104e14ad90f13298c3",
+      "positionAndLegibility": "pass",
+      "observation": "Action, countdown and directional-guard label/bar form one nearby block to the crab right. Long attack name fits; face, shell, claws, HP/name and each UI row remain clear."
+    }
+  ],
+  "result": "six_scoped_actual_screens_pass",
+  "openIssues": [],
+  "limits": "Static screenshot UI composition review plus parent runtime assertions. No whole-roster, balance, FPS or physical touch-device regression."
+}

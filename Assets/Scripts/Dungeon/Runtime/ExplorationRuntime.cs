@@ -11,6 +11,15 @@ namespace DungeonSlash
         public bool Discovered { get; private set; }
         public bool Locked { get; private set; }
         public int SearchProgress { get; private set; }
+        public float SearchReadyAt { get; private set; }
+        public bool TrySearch(int requiredTouches, float now, float interval, out bool opened)
+        {
+            opened = Discovered;
+            if (Discovered || now < SearchReadyAt) return false;
+            opened = Search(requiredTouches);
+            SearchReadyAt = now + System.Math.Max(1, interval);
+            return true;
+        }
         public int KeyToken => Annex.RoomId;
         public int ClueVariant { get; }
         public DungeonPassage(DungeonRoom origin, DungeonRoom annex, bool concealed, bool locked, int clueVariant = 0)

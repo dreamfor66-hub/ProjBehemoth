@@ -1,0 +1,38 @@
+{
+  "species": "철갑사마귀",
+  "file": "Sheets/철갑사마귀.png",
+  "generationMode": "built-in image_gen; transparent_background=true",
+  "prompt": "Use case: stylized-concept. Production hand-painted 2D game enemy animation contact sheet, Darkest Dungeon sequel art direction. First input is current game identity and view reference, not style to keep. Remaining actual Darkest Dungeon art is drawing/design/value authority. Redraw the same species in selective strong hand ink, connected near-black interior masses, matte broad material color planes, very limited warm/cold light, mature sinister appealing design, no smooth vector facets or photoreal modeling. No microtexture/noise/scattered cracks/excess contour teeth. This is a THREE COLUMNS by TWO ROWS sheet, 1536x1024, equal 512x512 cells, no lines or text. Top-left IDLE, top-middle READY anticipation, top-right ATTACK impact instant. Bottom-left STUNNED recoil still alive, bottom-middle DEAD collapsed body, bottom-right completely EMPTY TRANSPARENT. Exactly five individually drawn distinct whole-body poses of one consistent creature. No tween/squash/stretch variation. Keep same camera orientation and body mass; keep each pose entirely inside its own cell with generous transparent gutters, consistent standing/hanging baseline at y=450 within cells. All body parts fit, no adjacent-cell overlap. Genuine transparent background everywhere except the creature itself: no painted backdrop, no ground shadow, no smoke, no aura, no glow halo, no dust. Empty lower-right cell contains zero visible objects. Do not add effects; poses themselves catch anticipation/impact.  The PNG alpha must be 0 in every background pixel and all gutters. Do not paint gray atmospheric gradients, cell separators or vignette. Fully opaque creature interior; ordinary clean anti-aliasing only at contour. Subject identity: the same tall biped armored mantis monster as first input. Gray-olive chitin carapace, triangular insect head, two thin antennae, small pale yellow eyes, paired mandibles, TWO main huge crescent scythe forelimbs, TWO small middle hooked claws at waist, TWO long bent armored hind legs. Exactly six attached limbs, never human hands. Keep large simple chitin plates and powerful scythe volume, no dense spikes/ornaments/facets. DD Esquire is ink/anatomical economy authority only, no wig/clothes/blood/red accents. Mature ominous insect predator. IDLE scythes lowered around body; READY both main scythes lifted/withdrawn around head, ATTACK scythes crossed in forceful forward cutting instant with hips braced, STUNNED thorax twisted sideways one scythe drops, DEAD folded collapsed insect on side with recognizable head and all limbs curled under. Antennae and every blade tip fully within each cell. No slash trails/effects/background.",
+  "references": [
+    "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철갑사마귀_Idle.png",
+    "Docs/Production/MonsterSkills-2026-11-05/References/DD-Esquire.png",
+    "Assets/Art/References/DarkestDungeonVisual/Images/02-FungalWarmCombat.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "review": {
+    "drawing": "Heavier selective ink and connected interior black areas; broad quiet material surfaces compared against actual DD03/Esquire/Swine Prince.",
+    "design": "Six-limbed biped mantis retains two scythes, two middle claws, two hind legs and antennae.",
+    "palette": "Muted gray/olive/brown, connected black shadows, ivory/iron highlights localized; no broad yellow wash.",
+    "geometry": "All major limbs and weapon/scythes complete; no detached parts; five poses isolated from neighbors.",
+    "sourceVisualReview": "pass source inspection; final installed-size/runtime composition pending",
+    "alpha": "Numeric background/empty-cell analysis pending crop selection; hidden RGB atmospheric colors are not themselves visible alpha."
+  },
+  "crops": []
+}

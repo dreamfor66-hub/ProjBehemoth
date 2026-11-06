@@ -3,7 +3,14 @@ using UnityEngine;
 namespace DungeonSlash
 {
     public enum CombatVisualState { Idle, Attack, Guard, Ready, Dead, Stunned }
-    public enum SwordSwingDirection { RightToLeft, LeftToRight }
+    public enum SwordSwingDirection { RightToLeft, LeftToRight, TopToBottom, BottomToTop }
+
+    public static class SwordSwingDirectionUtility
+    {
+        public static SwordSwingDirection FromVector(Vector2 direction) => Mathf.Abs(direction.y) > Mathf.Abs(direction.x)
+            ? direction.y > 0 ? SwordSwingDirection.BottomToTop : SwordSwingDirection.TopToBottom
+            : direction.x > 0 ? SwordSwingDirection.LeftToRight : SwordSwingDirection.RightToLeft;
+    }
 
     [CreateAssetMenu(menuName="Dungeon Slash/Presentation/Combat State Images")]
     public sealed class CombatSpriteAnimation : ScriptableObject
@@ -16,6 +23,9 @@ namespace DungeonSlash
         [Header("Optional left-to-right sword swing")]
         public Sprite readyLeftToRight, attackLeftToRight;
         public bool HasAlternateSwing=>readyLeftToRight!=null&&attackLeftToRight!=null;
+        [Header("Optional vertical sword poses")]
+        public Sprite readyTopToBottom, attackTopToBottom;
+        public Sprite readyBottomToTop, attackBottomToTop;
         [Min(1f), Tooltip("Transparent canvas expansion shared by every pose. Drawing compensates this padding without changing gameplay bounds.")]
         public float canvasScale = 1f;
         [Tooltip("Added transparent PNG pixels: left, bottom, right, top. Fixed rendering compensation retains the original artwork size and position.")]
@@ -41,10 +51,17 @@ namespace DungeonSlash
         {CombatVisualState.Attack=>attack,CombatVisualState.Guard=>guard,CombatVisualState.Ready=>ready,CombatVisualState.Dead=>dead,CombatVisualState.Stunned=>stunned!=null?stunned:idle,_=>idle};
         public Sprite For(CombatVisualState state, SwordSwingDirection direction)
         {
-            if(direction==SwordSwingDirection.LeftToRight&&HasAlternateSwing)
+            if (state is CombatVisualState.Ready or CombatVisualState.Attack)
             {
-                var alternate=state==CombatVisualState.Ready?readyLeftToRight:state==CombatVisualState.Attack?attackLeftToRight:null;
-                if(alternate!=null)return alternate;
+                var isReady = state == CombatVisualState.Ready;
+                var alternate = direction switch
+                {
+                    SwordSwingDirection.LeftToRight => isReady ? readyLeftToRight : attackLeftToRight,
+                    SwordSwingDirection.TopToBottom => isReady ? readyTopToBottom : attackTopToBottom,
+                    SwordSwingDirection.BottomToTop => isReady ? readyBottomToTop : attackBottomToTop,
+                    _ => null
+                };
+                if (alternate != null) return alternate;
             }
             return For(state);
         }

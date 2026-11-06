@@ -14,6 +14,7 @@ namespace DungeonSlash
         public TextMeshProUGUI caption;
         private Action<string> hover;
         private string label;
+        private float readyAt;
         [SerializeField] private RoomContactShadow contact;
         [SerializeField] private RoomOpeningPainting inlay;
         public float Depth { get; private set; }
@@ -24,17 +25,22 @@ namespace DungeonSlash
         {
             BoundData = data;
             BoundView = view;
+            readyAt = 0;
+            button.interactable = true;
             label = data == null ? "" : GameText.Get(used && !string.IsNullOrEmpty(data.usedLabelKey) ? data.usedLabelKey : data.labelKey); hover = onHover;
             if (used && data != null && data.usedForm != null && data.usedForm != data)
             { height *= data.usedForm.displayHeight / Mathf.Max(1, data.displayHeight); data = data.usedForm; used = false; }
-            var sprite = data != null ? data.Painting(view, used) : null;
+            var sprite = data != null ? data.UsesInsetDoor ? data.front : data.Painting(view, used) : null;
+            var mirrored = data != null && data.facePlayerOnFirstEncounter
+                ? (anchor.x > .5f) != data.GazeFacesLeft(view)
+                : (view == 3) != (data != null && data.wallMounted && view != 0 && data.sidePaintedForRightWall);
             gameObject.SetActive(sprite != null);
             if (sprite == null) return;
             var rect = (RectTransform)transform;
             rect.anchorMin = rect.anchorMax = anchor; rect.pivot = new Vector2(.5f, 0);
             rect.anchoredPosition = Vector2.zero;
             Depth = data.fitsDoorway ? 1 : anchor.y;
-            var normal = data.Painting(view, false);
+            var normal = data.UsesInsetDoor ? data.front : data.Painting(view, false);
             var reference = data.Geometry(normal); var current = data.Geometry(sprite);
             var pixelsPerUnit = height / Mathf.Max(1, normal.rect.height * reference.bounds.height);
             // Aligned state paintings share their original support and pixel scale.
@@ -48,24 +54,25 @@ namespace DungeonSlash
             var fullSize = sprite.rect.size * pixelsPerUnit;
             rect.sizeDelta = Vector2.Scale(fullSize, current.bounds.size);
             var supportX = (support.center.x - current.bounds.xMin) / current.bounds.width;
-            rect.pivot = new Vector2(view == 3 ? 1 - supportX : supportX, (support.yMin - current.bounds.yMin) / current.bounds.height);
+            rect.pivot = new Vector2(mirrored ? 1 - supportX : supportX, (support.yMin - current.bounds.yMin) / current.bounds.height);
             var paintRect = painting.rectTransform;
             paintRect.anchorMin = paintRect.anchorMax = new Vector2(0, 0); paintRect.pivot = Vector2.zero;
             paintRect.sizeDelta = fullSize;
             paintRect.anchoredPosition = -Vector2.Scale(fullSize, current.bounds.position);
             painting.sprite = sprite; painting.preserveAspect = false;
-            painting.rectTransform.localScale = new Vector3(view == 3 ? -1 : 1, 1, 1);
+            painting.rectTransform.localScale = new Vector3(mirrored ? -1 : 1, 1, 1);
             // Mirroring is around the physical painting center, independent of transparent margins.
-            if (view == 3) paintRect.anchoredPosition = new Vector2(rect.rect.width + fullSize.x * current.bounds.xMin, paintRect.anchoredPosition.y);
+            if (mirrored) paintRect.anchoredPosition = new Vector2(rect.rect.width + fullSize.x * current.bounds.xMin, paintRect.anchoredPosition.y);
             painting.color = illumination;
             var contactGeometry = current; contactGeometry.footprint = support;
             ConfigureContact(data, contactGeometry, fullSize);
-            painting.enabled = !data.fitsDoorway || aperture == null;
-            if (data.fitsDoorway && aperture != null)
+            painting.enabled = !data.fitsDoorway || aperture == null || data.HasSideFacade(view);
+            if (data.fitsDoorway && aperture != null && !data.HasSideFacade(view))
             {
                 var widthFactor = Mathf.Max(1.68f, sprite.rect.width * current.bounds.width / (sprite.rect.height * current.bounds.height) / Mathf.Max(.1f,frontDoorAspect) * frontFrameHeightFactor);
                 if(view!=0)widthFactor*=Mathf.Max(aperture.bounds.width,referenceSideWidth)/aperture.bounds.width;
-                var display=data.includesDoorframe?RoomOpeningPainting.FrameBounds(aperture,view!=0,widthFactor,anchor):aperture.bounds;
+                var replacesFrame = data.includesDoorframe && !data.UsesInsetDoor;
+                var display=replacesFrame?RoomOpeningPainting.FrameBounds(aperture,view!=0,widthFactor,anchor):aperture.bounds;
                 rect.anchorMin = rect.anchorMax = display.center;
                 rect.pivot = new Vector2(.5f, .5f);
                 var parent = (RectTransform)rect.parent;
@@ -73,21 +80,33 @@ namespace DungeonSlash
                 PreparePresentation();
                 inlay.transform.SetParent(transform, false);
                 var surface = inlay.rectTransform; surface.anchorMin = Vector2.zero; surface.anchorMax = Vector2.one; surface.offsetMin = surface.offsetMax = Vector2.zero;
-                inlay.gameObject.SetActive(true); inlay.color = illumination; inlay.Set(sprite, current.bounds, aperture, view == 3, view != 0,data.includesDoorframe,widthFactor,anchor);
+                inlay.gameObject.SetActive(true); inlay.color = illumination; inlay.Set(sprite, data.UsesInsetDoor ? data.doorLeafRegion : current.bounds, aperture, view == 3, view != 0,replacesFrame,widthFactor,anchor);
+            }
+            else if (data.wallRelief)
+            {
+                var parent = (RectTransform)rect.parent;
+                var points = RoomOpeningPainting.ReliefCorners(anchor, new Vector2(rect.rect.width / parent.rect.width, rect.rect.height / parent.rect.height), view != 0);
+                var display = RoomOpeningPainting.BoundsOf(points);
+                rect.anchorMin = rect.anchorMax = display.center; rect.pivot = new Vector2(.5f, .5f);
+                rect.sizeDelta = Vector2.Scale(parent.rect.size, display.size);
+                PreparePresentation();
+                var surface = inlay.rectTransform; surface.anchorMin = Vector2.zero; surface.anchorMax = Vector2.one; surface.offsetMin = surface.offsetMax = Vector2.zero;
+                painting.enabled = false; inlay.gameObject.SetActive(true); inlay.color = illumination;
+                inlay.SetRelief(sprite, current.bounds, points, view != 0);
             }
             else if (inlay != null) inlay.gameObject.SetActive(false);
             hitArea.gameObject.SetActive(true);
             SyncHitArea();
-            button.onClick.RemoveAllListeners(); button.onClick.AddListener(() => { hover?.Invoke(null); clicked?.Invoke(); });
+            button.onClick.RemoveAllListeners(); button.onClick.AddListener(() => { if (Time.unscaledTime < readyAt) return; hover?.Invoke(null); clicked?.Invoke(); });
             if (caption != null) caption.gameObject.SetActive(false);
         }
-        public void OnPointerEnter(PointerEventData data) => hover?.Invoke(label);
+        public void OnPointerEnter(PointerEventData data) => hover?.Invoke(Time.unscaledTime < readyAt ? GameText.Get("ui.explore.wall.wait") : label);
         public void OnPointerExit(PointerEventData data) => hover?.Invoke(null);
         public void OnPointerDown(PointerEventData data) { }
         public void OnPointerUp(PointerEventData data) { }
         private void ConfigureContact(RoomObjectData data, RoomObjectData.PaintingGeometry geometry, Vector2 fullSize)
         {
-            if (data.fitsDoorway || data.wallSuspended) { if (contact != null) contact.gameObject.SetActive(false); return; }
+            if (data.fitsDoorway || data.wallSuspended || data.wallRelief) { if (contact != null) contact.gameObject.SetActive(false); return; }
             PreparePresentation();
             contact.transform.SetParent(transform, false); contact.transform.SetAsFirstSibling();
             contact.gameObject.SetActive(true); contact.raycastTarget = false; contact.color = new Color(.025f, .025f, .022f, .58f);
@@ -111,7 +130,8 @@ namespace DungeonSlash
         }
         // Paintings sit behind actors. Pointer targets live above them and follow the
         // actual painting rectangle across different parent coordinate systems.
-        private void LateUpdate() => SyncHitArea();
+        public void SetSearchCooldown(float value) { readyAt = value; button.interactable = Time.unscaledTime >= readyAt; }
+        private void LateUpdate() { button.interactable = Time.unscaledTime >= readyAt; SyncHitArea(); }
         private void SyncHitArea()
         {
             if (hitArea == null || BoundData == null) return;

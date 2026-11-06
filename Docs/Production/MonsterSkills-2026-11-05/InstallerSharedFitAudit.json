@@ -1,0 +1,4565 @@
+[
+  {
+    "species": "납골당의종",
+    "preferredWorldScale": 0.010728802925364229,
+    "sharedWorldScale": 0.009110688385796817,
+    "retained": 0.8491803278684533,
+    "preferredAnchor": [
+      -0.03053311783349558,
+      -2.0869143423039924
+    ],
+    "sharedAnchor": [
+      -1.0622613899613498e-12,
+      -2.0869143423039924
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          944,
+          1035
+        ],
+        "pixelPosition": [
+          148,
+          4
+        ],
+        "worldAnchor": [
+          0.0,
+          -2.0869143423039924
+        ],
+        "anchorRoundingError": [
+          1.0622613899613498e-12,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          992,
+          1015
+        ],
+        "pixelPosition": [
+          124,
+          4
+        ],
+        "worldAnchor": [
+          0.0,
+          -2.0869141767347434
+        ],
+        "anchorRoundingError": [
+          1.0622613899613498e-12,
+          1.6556924897770386e-07
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          1056,
+          969
+        ],
+        "pixelPosition": [
+          92,
+          4
+        ],
+        "worldAnchor": [
+          0.0,
+          -2.086914345095592
+        ],
+        "anchorRoundingError": [
+          1.0622613899613498e-12,
+          -2.791599396090305e-09
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          1035,
+          979
+        ],
+        "pixelPosition": [
+          1,
+          4
+        ],
+        "worldAnchor": [
+          -0.002180936988106827,
+          -2.0869144007531037
+        ],
+        "anchorRoundingError": [
+          -0.0021809369870445655,
+          -5.8449111328684467e-08
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          1113,
+          649
+        ],
+        "pixelPosition": [
+          63,
+          4
+        ],
+        "worldAnchor": [
+          -0.002180936988106827,
+          -2.0869144118322636
+        ],
+        "anchorRoundingError": [
+          -0.0021809369870445655,
+          -6.952827114048432e-08
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "미궁스핑크스",
+    "preferredWorldScale": 0.011345564275650876,
+    "sharedWorldScale": 0.009254347397570438,
+    "retained": 0.8156797822239239,
+    "preferredAnchor": [
+      -0.0024017378206313985,
+      -2.500000116244111
+    ],
+    "sharedAnchor": [
+      -0.0024017378206313985,
+      -2.5
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          938,
+          830
+        ],
+        "pixelPosition": [
+          547,
+          0
+        ],
+        "worldAnchor": [
+          -0.0024017378206313985,
+          -2.500000116244111
+        ],
+        "anchorRoundingError": [
+          0.0,
+          -1.1624411078159369e-07
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          879,
+          809
+        ],
+        "pixelPosition": [
+          560,
+          0
+        ],
+        "worldAnchor": [
+          -0.00244140625,
+          -2.5
+        ],
+        "anchorRoundingError": [
+          -3.966842936860152e-05,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          957,
+          927
+        ],
+        "pixelPosition": [
+          540,
+          1
+        ],
+        "worldAnchor": [
+          -0.0023958396723258,
+          -2.5000003191258444
+        ],
+        "anchorRoundingError": [
+          5.898148305598545e-06,
+          -3.1912584441684544e-07
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          796,
+          730
+        ],
+        "pixelPosition": [
+          431,
+          28
+        ],
+        "worldAnchor": [
+          0.0,
+          -2.500274531091688
+        ],
+        "anchorRoundingError": [
+          0.0024017378206313985,
+          -0.00027453109168806833
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          990,
+          595
+        ],
+        "pixelPosition": [
+          521,
+          0
+        ],
+        "worldAnchor": [
+          -0.0024017378206313985,
+          -2.500000116244111
+        ],
+        "anchorRoundingError": [
+          0.0,
+          -1.1624411078159369e-07
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "실인형",
+    "preferredWorldScale": 0.002372997512410804,
+    "sharedWorldScale": 0.002057555038574042,
+    "retained": 0.8670700360253248,
+    "preferredAnchor": [
+      0.00986981906055509,
+      -0.3578706743001163
+    ],
+    "sharedAnchor": [
+      3.763100941966968e-13,
+      -0.3578706743001163
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          498,
+          1067
+        ],
+        "pixelPosition": [
+          369,
+          3
+        ],
+        "worldAnchor": [
+          0.0,
+          -0.3578706743001163
+        ],
+        "anchorRoundingError": [
+          -3.763100941966968e-13,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          965,
+          1036
+        ],
+        "pixelPosition": [
+          136,
+          3
+        ],
+        "worldAnchor": [
+          0.0004934910017344235,
+          -0.3578706903948984
+        ],
+        "anchorRoundingError": [
+          0.0004934910013581134,
+          -1.6094782062658908e-08
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          998,
+          1021
+        ],
+        "pixelPosition": [
+          119,
+          3
+        ],
+        "worldAnchor": [
+          0.0,
+          -0.3578706910857858
+        ],
+        "anchorRoundingError": [
+          -3.763100941966968e-13,
+          -1.6785669465502195e-08
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          845,
+          1008
+        ],
+        "pixelPosition": [
+          2,
+          3
+        ],
+        "worldAnchor": [
+          0.0005204690050298125,
+          -0.3577627889643916
+        ],
+        "anchorRoundingError": [
+          0.0005204690046535024,
+          0.00010788533572470005
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          1094,
+          546
+        ],
+        "pixelPosition": [
+          71,
+          3
+        ],
+        "worldAnchor": [
+          0.0,
+          -0.35787068217333834
+        ],
+        "anchorRoundingError": [
+          -3.763100941966968e-13,
+          -7.873222018783821e-09
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "실짜는공작부인",
+    "preferredWorldScale": 0.011464680943404552,
+    "sharedWorldScale": 0.010118024501986157,
+    "retained": 0.8825386900807646,
+    "preferredAnchor": [
+      0.012180015167529288,
+      -1.5353838931284547
+    ],
+    "sharedAnchor": [
+      0.012180015167529288,
+      -1.5499998945183084
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          907,
+          1046
+        ],
+        "pixelPosition": [
+          164,
+          1
+        ],
+        "worldAnchor": [
+          0.012180015167529288,
+          -1.5499999113294898
+        ],
+        "anchorRoundingError": [
+          0.0,
+          -1.6811181335896208e-08
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          1057,
+          1046
+        ],
+        "pixelPosition": [
+          89,
+          1
+        ],
+        "worldAnchor": [
+          0.012180015167529288,
+          -1.5499999183451785
+        ],
+        "anchorRoundingError": [
+          0.0,
+          -2.3826870032550573e-08
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          1040,
+          951
+        ],
+        "pixelPosition": [
+          97,
+          1
+        ],
+        "worldAnchor": [
+          0.009744013083481247,
+          -1.5499998945210585
+        ],
+        "anchorRoundingError": [
+          -0.0024360020840480407,
+          -2.7500224319965128e-12
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          1007,
+          1027
+        ],
+        "pixelPosition": [
+          63,
+          1
+        ],
+        "worldAnchor": [
+          0.012180015167529288,
+          -1.5500000029232037
+        ],
+        "anchorRoundingError": [
+          0.0,
+          -1.084048952826322e-07
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          1061,
+          704
+        ],
+        "pixelPosition": [
+          87,
+          1
+        ],
+        "worldAnchor": [
+          0.012180016354351559,
+          -1.5500000233856313
+        ],
+        "anchorRoundingError": [
+          1.186822270668464e-09,
+          -1.28867322812809e-07
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "쌍두문지기",
+    "preferredWorldScale": 0.010605824922547809,
+    "sharedWorldScale": 0.009145608151020525,
+    "retained": 0.8623193592020469,
+    "preferredAnchor": [
+      -0.04351329474748408,
+      -1.9564867998939321
+    ],
+    "sharedAnchor": [
+      -0.04351329474748408,
+      -1.9999998172427467
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          1008,
+          1057
+        ],
+        "pixelPosition": [
+          108,
+          1
+        ],
+        "worldAnchor": [
+          -0.04133763001010988,
+          -2.000000094641416
+        ],
+        "anchorRoundingError": [
+          0.002175664737374204,
+          -2.773986693682673e-07
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          968,
+          1065
+        ],
+        "pixelPosition": [
+          128,
+          1
+        ],
+        "worldAnchor": [
+          -0.04133763001010988,
+          -1.9999998172441622
+        ],
+        "anchorRoundingError": [
+          0.002175664737374204,
+          -1.4155343563970746e-12
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          1013,
+          918
+        ],
+        "pixelPosition": [
+          105,
+          1
+        ],
+        "worldAnchor": [
+          -0.04351329474748408,
+          -1.9999999222852558
+        ],
+        "anchorRoundingError": [
+          0.0,
+          -1.0504250913534463e-07
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          1055,
+          1052
+        ],
+        "pixelPosition": [
+          80,
+          1
+        ],
+        "worldAnchor": [
+          -0.04351329474748408,
+          -2.0000000704915375
+        ],
+        "anchorRoundingError": [
+          0.0,
+          -2.5324879082688767e-07
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          1139,
+          716
+        ],
+        "pixelPosition": [
+          42,
+          1
+        ],
+        "worldAnchor": [
+          -0.04351329474748408,
+          -1.9999999282030638
+        ],
+        "anchorRoundingError": [
+          0.0,
+          -1.109603171567386e-07
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "움직이는갑옷",
+    "preferredWorldScale": 0.009492605156108565,
+    "sharedWorldScale": 0.006492146545091734,
+    "retained": 0.683916210389725,
+    "preferredAnchor": [
+      0.0,
+      -1.6918368585172947
+    ],
+    "sharedAnchor": [
+      0.0,
+      -1.7000000032630171
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          346,
+          803
+        ],
+        "pixelPosition": [
+          392,
+          1
+        ],
+        "worldAnchor": [
+          0.002040816493127877,
+          -1.7000001244898062
+        ],
+        "anchorRoundingError": [
+          0.002040816493127877,
+          -1.2122678905157613e-07
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          607,
+          804
+        ],
+        "pixelPosition": [
+          261,
+          1
+        ],
+        "worldAnchor": [
+          0.0,
+          -1.7000000032653066
+        ],
+        "anchorRoundingError": [
+          0.0,
+          -2.289501921381998e-12
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          650,
+          691
+        ],
+        "pixelPosition": [
+          240,
+          1
+        ],
+        "worldAnchor": [
+          0.002040816493127877,
+          -1.7000000848979662
+        ],
+        "anchorRoundingError": [
+          0.002040816493127877,
+          -8.16349490229129e-08
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          810,
+          1163
+        ],
+        "pixelPosition": [
+          62,
+          1
+        ],
+        "worldAnchor": [
+          -0.0013776290673120583,
+          -1.7000000786901723
+        ],
+        "anchorRoundingError": [
+          -0.0013776290673120583,
+          -7.542715518837895e-08
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          788,
+          357
+        ],
+        "pixelPosition": [
+          170,
+          1
+        ],
+        "worldAnchor": [
+          -0.002040816493127877,
+          -1.7000000933061301
+        ],
+        "anchorRoundingError": [
+          -0.002040816493127877,
+          -9.004311296578749e-08
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "철갑사마귀",
+    "preferredWorldScale": 0.010698387053534281,
+    "sharedWorldScale": 0.009141806788141518,
+    "retained": 0.8545032762785922,
+    "preferredAnchor": [
+      0.03424878919827437,
+      -1.302908047566431
+    ],
+    "sharedAnchor": [
+      0.03424878919827437,
+      -1.3500000453756034
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          824,
+          1048
+        ],
+        "pixelPosition": [
+          218,
+          1
+        ],
+        "worldAnchor": [
+          0.032108239873382224,
+          -1.3500001327140583
+        ],
+        "anchorRoundingError": [
+          -0.0021405493248921464,
+          -8.733845491271097e-08
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          1012,
+          1063
+        ],
+        "pixelPosition": [
+          124,
+          1
+        ],
+        "worldAnchor": [
+          0.032108239873382224,
+          -1.3500000728642987
+        ],
+        "anchorRoundingError": [
+          -0.0021405493248921464,
+          -2.748869531998821e-08
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          1042,
+          926
+        ],
+        "pixelPosition": [
+          110,
+          1
+        ],
+        "worldAnchor": [
+          0.036389338523166524,
+          -1.350000075304525
+        ],
+        "anchorRoundingError": [
+          0.0021405493248921534,
+          -2.992892156328253e-08
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          1084,
+          1125
+        ],
+        "pixelPosition": [
+          61,
+          1
+        ],
+        "worldAnchor": [
+          0.03367692246494787,
+          -1.350000061648578
+        ],
+        "anchorRoundingError": [
+          -0.000571866733326501,
+          -1.6272974745490387e-08
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          1095,
+          548
+        ],
+        "pixelPosition": [
+          83,
+          1
+        ],
+        "worldAnchor": [
+          0.03424878919827437,
+          -1.3500000453796455
+        ],
+        "anchorRoundingError": [
+          0.0,
+          -4.04209998805527e-12
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "거미",
+    "preferredWorldScale": 0.00478807062952954,
+    "sharedWorldScale": 0.003216262647636919,
+    "retained": 0.6717241445439869,
+    "preferredAnchor": [
+      0.0,
+      -0.47666066707942817
+    ],
+    "sharedAnchor": [
+      0.0,
+      -0.48310288099410614
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          759,
+          534
+        ],
+        "pixelPosition": [
+          222,
+          1
+        ],
+        "worldAnchor": [
+          0.001073706793179677,
+          -0.48310290783850623
+        ],
+        "anchorRoundingError": [
+          0.001073706793179677,
+          -2.6844400091707854e-08
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          691,
+          647
+        ],
+        "pixelPosition": [
+          256,
+          1
+        ],
+        "worldAnchor": [
+          0.001073706793179677,
+          -0.4831028809958364
+        ],
+        "anchorRoundingError": [
+          0.001073706793179677,
+          -1.7302825838783065e-12
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          748,
+          699
+        ],
+        "pixelPosition": [
+          227,
+          1
+        ],
+        "worldAnchor": [
+          0.0,
+          -0.4831028992488519
+        ],
+        "anchorRoundingError": [
+          0.0,
+          -1.825474577055175e-08
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          873,
+          753
+        ],
+        "pixelPosition": [
+          272,
+          1
+        ],
+        "worldAnchor": [
+          -0.0008765809136778179,
+          -0.4831029506414819
+        ],
+        "anchorRoundingError": [
+          -0.0008765809136778179,
+          -6.96473757555438e-08
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          696,
+          542
+        ],
+        "pixelPosition": [
+          253,
+          1
+        ],
+        "worldAnchor": [
+          0.0,
+          -0.4831029404791927
+        ],
+        "anchorRoundingError": [
+          0.0,
+          -5.948508657871443e-08
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "경종사냥개",
+    "preferredWorldScale": 0.00765432028110168,
+    "sharedWorldScale": 0.006338971446780641,
+    "retained": 0.8281560235245706,
+    "preferredAnchor": [
+      -0.012307691171597739,
+      -0.8038460396449809
+    ],
+    "sharedAnchor": [
+      -0.012307691171597739,
+      -0.8499998815375935
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          1001,
+          867
+        ],
+        "pixelPosition": [
+          119,
+          1
+        ],
+        "worldAnchor": [
+          -0.012307691171597739,
+          -0.8499998815384725
+        ],
+        "anchorRoundingError": [
+          0.0,
+          -8.789635685957364e-13
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          1054,
+          807
+        ],
+        "pixelPosition": [
+          93,
+          1
+        ],
+        "worldAnchor": [
+          -0.010769230769230769,
+          -0.8499999195076923
+        ],
+        "anchorRoundingError": [
+          0.0015384604023669698,
+          -3.797009873185431e-08
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          1032,
+          980
+        ],
+        "pixelPosition": [
+          104,
+          1
+        ],
+        "worldAnchor": [
+          -0.010769229775148022,
+          -0.8499999439384669
+        ],
+        "anchorRoundingError": [
+          0.0015384613964497165,
+          -6.240087335740441e-08
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          980,
+          992
+        ],
+        "pixelPosition": [
+          119,
+          1
+        ],
+        "worldAnchor": [
+          -0.012307691171597739,
+          -0.8499999775384637
+        ],
+        "anchorRoundingError": [
+          0.0,
+          -9.600087014227654e-08
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          1166,
+          438
+        ],
+        "pixelPosition": [
+          37,
+          1
+        ],
+        "worldAnchor": [
+          -0.010769230769230769,
+          -0.8499999867692307
+        ],
+        "anchorRoundingError": [
+          0.0015384604023669698,
+          -1.0523163718190176e-07
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "고블린사냥꾼",
+    "preferredWorldScale": 0.007141329742132813,
+    "sharedWorldScale": 0.005871653484539805,
+    "retained": 0.8222073054403157,
+    "preferredAnchor": [
+      0.005768440825632321,
+      -1.1281574468234843
+    ],
+    "sharedAnchor": [
+      1.1324274851176597e-13,
+      -1.1281574468234843
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          559,
+          1017
+        ],
+        "pixelPosition": [
+          348,
+          4
+        ],
+        "worldAnchor": [
+          0.0014421102064080802,
+          -1.1281574468234843
+        ],
+        "anchorRoundingError": [
+          0.0014421102062948375,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          1028,
+          942
+        ],
+        "pixelPosition": [
+          113,
+          4
+        ],
+        "worldAnchor": [
+          0.0,
+          -1.128157433094595
+        ],
+        "anchorRoundingError": [
+          -1.1324274851176597e-13,
+          1.3728889358688434e-08
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          1030,
+          798
+        ],
+        "pixelPosition": [
+          112,
+          4
+        ],
+        "worldAnchor": [
+          0.0,
+          -1.1281574426125223
+        ],
+        "anchorRoundingError": [
+          -1.1324274851176597e-13,
+          4.210962023520892e-09
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          1023,
+          948
+        ],
+        "pixelPosition": [
+          2,
+          4
+        ],
+        "worldAnchor": [
+          0.0014421102064080802,
+          -1.1281575571737572
+        ],
+        "anchorRoundingError": [
+          0.0014421102062948375,
+          -1.1035027291939059e-07
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          1087,
+          447
+        ],
+        "pixelPosition": [
+          84,
+          4
+        ],
+        "worldAnchor": [
+          0.0014421102064080802,
+          -1.1281574114052575
+        ],
+        "anchorRoundingError": [
+          0.0014421102062948375,
+          3.5418226795869145e-08
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "해골전사",
+    "preferredWorldScale": 0.007630778386856662,
+    "sharedWorldScale": 0.006029493547045569,
+    "retained": 0.7901544562519122,
+    "preferredAnchor": [
+      0.15488720407032747,
+      -1.29097740743061
+    ],
+    "sharedAnchor": [
+      0.11259457767171255,
+      -1.1798143398663754
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          753,
+          922
+        ],
+        "pixelPosition": [
+          260,
+          41
+        ],
+        "worldAnchor": [
+          0.11127818544858478,
+          -1.179699221982025
+        ],
+        "anchorRoundingError": [
+          -0.0013163922231277658,
+          0.00011511788435036863
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          1062,
+          924
+        ],
+        "pixelPosition": [
+          106,
+          41
+        ],
+        "worldAnchor": [
+          0.11278194471140349,
+          -1.179699136869251
+        ],
+        "anchorRoundingError": [
+          0.00018736703969093882,
+          0.00011520299712430848
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          1090,
+          731
+        ],
+        "pixelPosition": [
+          92,
+          41
+        ],
+        "worldAnchor": [
+          0.11278194471140349,
+          -1.179699279425629
+        ],
+        "anchorRoundingError": [
+          0.00018736703969093882,
+          0.00011506044074649502
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          886,
+          763
+        ],
+        "pixelPosition": [
+          76,
+          1
+        ],
+        "worldAnchor": [
+          0.11278194471140349,
+          -1.1798143398663754
+        ],
+        "anchorRoundingError": [
+          0.00018736703969093882,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          1000,
+          433
+        ],
+        "pixelPosition": [
+          137,
+          41
+        ],
+        "worldAnchor": [
+          0.11278194471140349,
+          -1.1796992553053303
+        ],
+        "anchorRoundingError": [
+          0.00018736703969093882,
+          0.00011508456104514231
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "흡혈박쥐",
+    "preferredWorldScale": 0.0030133479172814513,
+    "sharedWorldScale": 0.0018150453371603775,
+    "retained": 0.602335139182287,
+    "preferredAnchor": [
+      0.008189930485508026,
+      -0.40538059749776456
+    ],
+    "sharedAnchor": [
+      2.531308496145357e-14,
+      -0.40538059749776456
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          718,
+          717
+        ],
+        "pixelPosition": [
+          258,
+          3
+        ],
+        "worldAnchor": [
+          0.0006299946527313866,
+          -0.40538059749776456
+        ],
+        "anchorRoundingError": [
+          0.0006299946527060735,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          576,
+          674
+        ],
+        "pixelPosition": [
+          329,
+          3
+        ],
+        "worldAnchor": [
+          0.0006299946527313866,
+          -0.405380533717106
+        ],
+        "anchorRoundingError": [
+          0.0006299946527060735,
+          6.37806585879197e-08
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          726,
+          690
+        ],
+        "pixelPosition": [
+          254,
+          3
+        ],
+        "worldAnchor": [
+          0.0006299946527313866,
+          -0.40538059966494616
+        ],
+        "anchorRoundingError": [
+          0.0006299946527060735,
+          -2.167181600842838e-09
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          933,
+          848
+        ],
+        "pixelPosition": [
+          2,
+          4
+        ],
+        "worldAnchor": [
+          0.00047999592963451665,
+          -0.40502063341222866
+        ],
+        "anchorRoundingError": [
+          0.00047999592960920357,
+          0.0003599640855359021
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          715,
+          371
+        ],
+        "pixelPosition": [
+          259,
+          3
+        ],
+        "worldAnchor": [
+          0.0,
+          -0.4053806277879075
+        ],
+        "anchorRoundingError": [
+          -2.531308496145357e-14,
+          -3.029014294941845e-08
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "겨울의일각수",
+    "preferredWorldScale": 0.009001383999512839,
+    "sharedWorldScale": 0.006580252128385087,
+    "retained": 0.7310267097527686,
+    "preferredAnchor": [
+      0.004184704136395912,
+      0.02510822219875069
+    ],
+    "sharedAnchor": [
+      2.7569058147491887e-12,
+      0.02510822219875069
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          385,
+          392
+        ],
+        "pixelPosition": [
+          82,
+          11
+        ],
+        "worldAnchor": [
+          0.004184704136395912,
+          0.02510822219875069
+        ],
+        "anchorRoundingError": [
+          0.004184704133639006,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          402,
+          291
+        ],
+        "pixelPosition": [
+          113,
+          11
+        ],
+        "worldAnchor": [
+          0.0,
+          0.025108223529486596
+        ],
+        "anchorRoundingError": [
+          -2.7569058147491887e-12,
+          1.3307359068848168e-09
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          399,
+          349
+        ],
+        "pixelPosition": [
+          85,
+          11
+        ],
+        "worldAnchor": [
+          0.004184704136395912,
+          0.025108225805965646
+        ],
+        "anchorRoundingError": [
+          0.004184704133639006,
+          3.607214957290772e-09
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          332,
+          316
+        ],
+        "pixelPosition": [
+          118,
+          11
+        ],
+        "worldAnchor": [
+          0.0,
+          0.025108221345071034
+        ],
+        "anchorRoundingError": [
+          -2.7569058147491887e-12,
+          -8.536796547442549e-10
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          547,
+          165
+        ],
+        "pixelPosition": [
+          1,
+          11
+        ],
+        "worldAnchor": [
+          0.004184704136395912,
+          0.02510822219875069
+        ],
+        "anchorRoundingError": [
+          0.004184704133639006,
+          0.0
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "수정등딱지",
+    "preferredWorldScale": 0.005929347826086957,
+    "sharedWorldScale": 0.005929347826086957,
+    "retained": 1.0,
+    "preferredAnchor": [
+      0.00375,
+      -0.9499999745
+    ],
+    "sharedAnchor": [
+      0.00375,
+      -0.9499999745
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          1145,
+          1091
+        ],
+        "pixelPosition": [
+          56,
+          79
+        ],
+        "worldAnchor": [
+          0.00375,
+          -0.9499999745
+        ],
+        "anchorRoundingError": [
+          0.0,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          1081,
+          1067
+        ],
+        "pixelPosition": [
+          88,
+          79
+        ],
+        "worldAnchor": [
+          0.00375,
+          -0.9499999745
+        ],
+        "anchorRoundingError": [
+          0.0,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          1109,
+          1164
+        ],
+        "pixelPosition": [
+          74,
+          79
+        ],
+        "worldAnchor": [
+          0.00375,
+          -0.9499999745
+        ],
+        "anchorRoundingError": [
+          0.0,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          1105,
+          1057
+        ],
+        "pixelPosition": [
+          76,
+          79
+        ],
+        "worldAnchor": [
+          0.00375,
+          -0.9499999745
+        ],
+        "anchorRoundingError": [
+          0.0,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          1178,
+          927
+        ],
+        "pixelPosition": [
+          40,
+          79
+        ],
+        "worldAnchor": [
+          0.005,
+          -0.9499999745
+        ],
+        "anchorRoundingError": [
+          0.0012500000000000002,
+          0.0
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "폭풍의대붕",
+    "preferredWorldScale": 0.011338454197803568,
+    "sharedWorldScale": 0.009885819420558085,
+    "retained": 0.8718842311391194,
+    "preferredAnchor": [
+      0.0,
+      0.018066562859214055
+    ],
+    "sharedAnchor": [
+      0.0,
+      0.018066562859214055
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          527,
+          523
+        ],
+        "pixelPosition": [
+          49,
+          10
+        ],
+        "worldAnchor": [
+          0.0,
+          0.018066562859214055
+        ],
+        "anchorRoundingError": [
+          0.0,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          560,
+          497
+        ],
+        "pixelPosition": [
+          32,
+          10
+        ],
+        "worldAnchor": [
+          0.0,
+          0.01806656001373059
+        ],
+        "anchorRoundingError": [
+          0.0,
+          -2.8454834669067175e-09
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          547,
+          513
+        ],
+        "pixelPosition": [
+          78,
+          10
+        ],
+        "worldAnchor": [
+          0.0,
+          0.018066562344317052
+        ],
+        "anchorRoundingError": [
+          0.0,
+          -5.14897003506265e-10
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          544,
+          467
+        ],
+        "pixelPosition": [
+          0,
+          10
+        ],
+        "worldAnchor": [
+          -0.004516640432513487,
+          0.01806656238045017
+        ],
+        "anchorRoundingError": [
+          -0.004516640432513487,
+          -4.787638861747379e-10
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          560,
+          296
+        ],
+        "pixelPosition": [
+          32,
+          10
+        ],
+        "worldAnchor": [
+          -0.004516640432513487,
+          0.018066562859214055
+        ],
+        "anchorRoundingError": [
+          -0.004516640432513487,
+          0.0
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "폭풍해파리",
+    "preferredWorldScale": 0.005947420634920635,
+    "sharedWorldScale": 0.005947420634920635,
+    "retained": 1.0,
+    "preferredAnchor": [
+      0.02375,
+      -0.9525000401999999
+    ],
+    "sharedAnchor": [
+      0.02375,
+      -0.9525000401999999
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          932,
+          1199
+        ],
+        "pixelPosition": [
+          170,
+          24
+        ],
+        "worldAnchor": [
+          0.0225,
+          -0.9525000401999999
+        ],
+        "anchorRoundingError": [
+          -0.0012500000000000011,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          925,
+          1063
+        ],
+        "pixelPosition": [
+          174,
+          24
+        ],
+        "worldAnchor": [
+          0.02375,
+          -0.9525000401999999
+        ],
+        "anchorRoundingError": [
+          0.0,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          1179,
+          1120
+        ],
+        "pixelPosition": [
+          47,
+          24
+        ],
+        "worldAnchor": [
+          0.02375,
+          -0.9525000401999999
+        ],
+        "anchorRoundingError": [
+          0.0,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          1149,
+          1165
+        ],
+        "pixelPosition": [
+          62,
+          24
+        ],
+        "worldAnchor": [
+          0.02375,
+          -0.9525000401999999
+        ],
+        "anchorRoundingError": [
+          0.0,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          1194,
+          766
+        ],
+        "pixelPosition": [
+          40,
+          24
+        ],
+        "worldAnchor": [
+          0.025,
+          -0.9525000401999999
+        ],
+        "anchorRoundingError": [
+          0.0012500000000000011,
+          0.0
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "가면성가수",
+    "preferredWorldScale": 0.006174948240165632,
+    "sharedWorldScale": 0.006123046874999295,
+    "retained": 0.9915948501675305,
+    "preferredAnchor": [
+      0.015,
+      -0.9499999633999999
+    ],
+    "sharedAnchor": [
+      1.8030021919912542e-13,
+      -0.9499999633999999
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          1116,
+          1182
+        ],
+        "pixelPosition": [
+          69,
+          28
+        ],
+        "worldAnchor": [
+          0.0,
+          -0.9499999633999999
+        ],
+        "anchorRoundingError": [
+          -1.8030021919912542e-13,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          1253,
+          1173
+        ],
+        "pixelPosition": [
+          1,
+          28
+        ],
+        "worldAnchor": [
+          0.00125,
+          -0.9499999633999999
+        ],
+        "anchorRoundingError": [
+          0.0012499999998196998,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          1231,
+          1001
+        ],
+        "pixelPosition": [
+          12,
+          28
+        ],
+        "worldAnchor": [
+          0.00125,
+          -0.9499999633999999
+        ],
+        "anchorRoundingError": [
+          0.0012499999998196998,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          693,
+          1138
+        ],
+        "pixelPosition": [
+          281,
+          28
+        ],
+        "worldAnchor": [
+          0.00125,
+          -0.9499999633999999
+        ],
+        "anchorRoundingError": [
+          0.0012499999998196998,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          1251,
+          656
+        ],
+        "pixelPosition": [
+          2,
+          28
+        ],
+        "worldAnchor": [
+          0.00125,
+          -0.9499999633999999
+        ],
+        "anchorRoundingError": [
+          0.0012499999998196998,
+          0.0
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "거울나방",
+    "preferredWorldScale": 0.005991035856573706,
+    "sharedWorldScale": 0.005991035856573706,
+    "retained": 1.0,
+    "preferredAnchor": [
+      0.02125,
+      -0.9500000594999999
+    ],
+    "sharedAnchor": [
+      0.02125,
+      -0.9500000594999999
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          1203,
+          1179
+        ],
+        "pixelPosition": [
+          34,
+          12
+        ],
+        "worldAnchor": [
+          0.02125,
+          -0.9500000594999999
+        ],
+        "anchorRoundingError": [
+          0.0,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          1226,
+          1030
+        ],
+        "pixelPosition": [
+          22,
+          12
+        ],
+        "worldAnchor": [
+          0.02,
+          -0.9500000594999999
+        ],
+        "anchorRoundingError": [
+          -0.0012500000000000011,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          1210,
+          1186
+        ],
+        "pixelPosition": [
+          30,
+          12
+        ],
+        "worldAnchor": [
+          0.02,
+          -0.9500000594999999
+        ],
+        "anchorRoundingError": [
+          -0.0012500000000000011,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          1203,
+          958
+        ],
+        "pixelPosition": [
+          34,
+          12
+        ],
+        "worldAnchor": [
+          0.02125,
+          -0.9500000594999999
+        ],
+        "anchorRoundingError": [
+          0.0,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          1226,
+          498
+        ],
+        "pixelPosition": [
+          22,
+          12
+        ],
+        "worldAnchor": [
+          0.02,
+          -0.9500000594999999
+        ],
+        "anchorRoundingError": [
+          -0.0012500000000000011,
+          0.0
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "쌍각파수꾼",
+    "preferredWorldScale": 0.005144927536231883,
+    "sharedWorldScale": 0.004478571428570553,
+    "retained": 0.8704828973841358,
+    "preferredAnchor": [
+      0.025,
+      -1.08249996875
+    ],
+    "sharedAnchor": [
+      3.064215547965432e-13,
+      -1.08249996875
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          865,
+          870
+        ],
+        "pixelPosition": [
+          195,
+          25
+        ],
+        "worldAnchor": [
+          0.00125,
+          -1.08249996875
+        ],
+        "anchorRoundingError": [
+          0.0012499999996935785,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          917,
+          634
+        ],
+        "pixelPosition": [
+          169,
+          25
+        ],
+        "worldAnchor": [
+          0.00125,
+          -1.08249996875
+        ],
+        "anchorRoundingError": [
+          0.0012499999996935785,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          910,
+          625
+        ],
+        "pixelPosition": [
+          172,
+          25
+        ],
+        "worldAnchor": [
+          0.0,
+          -1.08249996875
+        ],
+        "anchorRoundingError": [
+          -3.064215547965432e-13,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          745,
+          696
+        ],
+        "pixelPosition": [
+          255,
+          25
+        ],
+        "worldAnchor": [
+          0.00125,
+          -1.08249996875
+        ],
+        "anchorRoundingError": [
+          0.0012499999996935785,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          1253,
+          503
+        ],
+        "pixelPosition": [
+          1,
+          25
+        ],
+        "worldAnchor": [
+          0.00125,
+          -1.08249996875
+        ],
+        "anchorRoundingError": [
+          0.0012499999996935785,
+          0.0
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "결정성게",
+    "preferredWorldScale": 0.006504237288135594,
+    "sharedWorldScale": 0.006359026369167511,
+    "retained": 0.9776744124583273,
+    "preferredAnchor": [
+      0.01625,
+      -0.9500000453999999
+    ],
+    "sharedAnchor": [
+      0.01625,
+      -0.9875000453995826
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          992,
+          1200
+        ],
+        "pixelPosition": [
+          138,
+          0
+        ],
+        "worldAnchor": [
+          0.0175,
+          -0.9875000453999999
+        ],
+        "anchorRoundingError": [
+          0.0012500000000000011,
+          -4.1733283495659634e-13
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          941,
+          1119
+        ],
+        "pixelPosition": [
+          163,
+          0
+        ],
+        "worldAnchor": [
+          0.01625,
+          -0.9875000453999999
+        ],
+        "anchorRoundingError": [
+          0.0,
+          -4.1733283495659634e-13
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          1226,
+          1253
+        ],
+        "pixelPosition": [
+          20,
+          0
+        ],
+        "worldAnchor": [
+          0.015,
+          -0.9875000453999999
+        ],
+        "anchorRoundingError": [
+          -0.0012500000000000011,
+          -4.1733283495659634e-13
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          930,
+          1078
+        ],
+        "pixelPosition": [
+          168,
+          0
+        ],
+        "worldAnchor": [
+          0.015,
+          -0.9875000453999999
+        ],
+        "anchorRoundingError": [
+          -0.0012500000000000011,
+          -4.1733283495659634e-13
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          1175,
+          803
+        ],
+        "pixelPosition": [
+          46,
+          0
+        ],
+        "worldAnchor": [
+          0.01625,
+          -0.9875000453999999
+        ],
+        "anchorRoundingError": [
+          0.0,
+          -4.1733283495659634e-13
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "깃바늘정령",
+    "preferredWorldScale": 0.006525695931477516,
+    "sharedWorldScale": 0.006123046874995531,
+    "retained": 0.9382979132478795,
+    "preferredAnchor": [
+      -0.00125,
+      -1.0724999796999999
+    ],
+    "sharedAnchor": [
+      -1.1439738045737613e-12,
+      -1.0724999796999999
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          1143,
+          942
+        ],
+        "pixelPosition": [
+          55,
+          20
+        ],
+        "worldAnchor": [
+          -0.00125,
+          -1.0724999796999999
+        ],
+        "anchorRoundingError": [
+          -0.0012499999988560262,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          1138,
+          1173
+        ],
+        "pixelPosition": [
+          58,
+          20
+        ],
+        "worldAnchor": [
+          0.0,
+          -1.0724999796999999
+        ],
+        "anchorRoundingError": [
+          1.1439738045737613e-12,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          1170,
+          989
+        ],
+        "pixelPosition": [
+          42,
+          20
+        ],
+        "worldAnchor": [
+          0.0,
+          -1.0724999796999999
+        ],
+        "anchorRoundingError": [
+          1.1439738045737613e-12,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          1058,
+          1050
+        ],
+        "pixelPosition": [
+          98,
+          20
+        ],
+        "worldAnchor": [
+          0.0,
+          -1.0724999796999999
+        ],
+        "anchorRoundingError": [
+          1.1439738045737613e-12,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          1253,
+          582
+        ],
+        "pixelPosition": [
+          0,
+          20
+        ],
+        "worldAnchor": [
+          -0.00125,
+          -1.0724999796999999
+        ],
+        "anchorRoundingError": [
+          -0.0012499999988560262,
+          0.0
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "엄니순례자",
+    "preferredWorldScale": 0.0064033264033264035,
+    "sharedWorldScale": 0.006111111111109539,
+    "retained": 0.9543650793648338,
+    "preferredAnchor": [
+      0.005,
+      -1.08250005075
+    ],
+    "sharedAnchor": [
+      4.0323300254385686e-13,
+      -1.088055606304755
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          985,
+          1175
+        ],
+        "pixelPosition": [
+          135,
+          10
+        ],
+        "worldAnchor": [
+          0.00125,
+          -1.0875000507500001
+        ],
+        "anchorRoundingError": [
+          0.001249999999596767,
+          0.0005555555547549496
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          997,
+          1244
+        ],
+        "pixelPosition": [
+          129,
+          10
+        ],
+        "worldAnchor": [
+          0.00125,
+          -1.0875000507500001
+        ],
+        "anchorRoundingError": [
+          0.001249999999596767,
+          0.0005555555547549496
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          1173,
+          1002
+        ],
+        "pixelPosition": [
+          41,
+          10
+        ],
+        "worldAnchor": [
+          0.00125,
+          -1.0875000507500001
+        ],
+        "anchorRoundingError": [
+          0.001249999999596767,
+          0.0005555555547549496
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          1048,
+          1112
+        ],
+        "pixelPosition": [
+          103,
+          10
+        ],
+        "worldAnchor": [
+          0.0,
+          -1.0875000507500001
+        ],
+        "anchorRoundingError": [
+          -4.0323300254385686e-13,
+          0.0005555555547549496
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          1253,
+          762
+        ],
+        "pixelPosition": [
+          1,
+          10
+        ],
+        "worldAnchor": [
+          0.00125,
+          -1.0875000507500001
+        ],
+        "anchorRoundingError": [
+          0.001249999999596767,
+          0.0005555555547549496
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "장막예언자",
+    "preferredWorldScale": 0.0060416666666666665,
+    "sharedWorldScale": 0.0060416666666666665,
+    "retained": 1.0,
+    "preferredAnchor": [
+      0.04,
+      -1.07749997395
+    ],
+    "sharedAnchor": [
+      0.038958333333333206,
+      -1.07749997395
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          853,
+          1218
+        ],
+        "pixelPosition": [
+          216,
+          17
+        ],
+        "worldAnchor": [
+          0.03875,
+          -1.07749997395
+        ],
+        "anchorRoundingError": [
+          -0.0002083333333332063,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          850,
+          1210
+        ],
+        "pixelPosition": [
+          218,
+          17
+        ],
+        "worldAnchor": [
+          0.04,
+          -1.07749997395
+        ],
+        "anchorRoundingError": [
+          0.0010416666666667948,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          971,
+          1205
+        ],
+        "pixelPosition": [
+          157,
+          17
+        ],
+        "worldAnchor": [
+          0.03875,
+          -1.07749997395
+        ],
+        "anchorRoundingError": [
+          -0.0002083333333332063,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          667,
+          1169
+        ],
+        "pixelPosition": [
+          309,
+          17
+        ],
+        "worldAnchor": [
+          0.03875,
+          -1.07749997395
+        ],
+        "anchorRoundingError": [
+          -0.0002083333333332063,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          1222,
+          650
+        ],
+        "pixelPosition": [
+          32,
+          17
+        ],
+        "worldAnchor": [
+          0.04,
+          -1.07749997395
+        ],
+        "anchorRoundingError": [
+          0.0010416666666667948,
+          0.0
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "종토끼",
+    "preferredWorldScale": 0.0062,
+    "sharedWorldScale": 0.0062,
+    "retained": 1.0,
+    "preferredAnchor": [
+      0.1675,
+      -0.9525000109
+    ],
+    "sharedAnchor": [
+      0.05159999999999987,
+      -0.9525000109
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          882,
+          1240
+        ],
+        "pixelPosition": [
+          207,
+          8
+        ],
+        "worldAnchor": [
+          0.0525,
+          -0.9525000109
+        ],
+        "anchorRoundingError": [
+          0.0009000000000001299,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          845,
+          1242
+        ],
+        "pixelPosition": [
+          225,
+          8
+        ],
+        "worldAnchor": [
+          0.05125,
+          -0.9525000109
+        ],
+        "anchorRoundingError": [
+          -0.00034999999999987125,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          1202,
+          1086
+        ],
+        "pixelPosition": [
+          47,
+          8
+        ],
+        "worldAnchor": [
+          0.0525,
+          -0.9525000109
+        ],
+        "anchorRoundingError": [
+          0.0009000000000001299,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          912,
+          1123
+        ],
+        "pixelPosition": [
+          192,
+          8
+        ],
+        "worldAnchor": [
+          0.0525,
+          -0.9525000109
+        ],
+        "anchorRoundingError": [
+          0.0009000000000001299,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          1212,
+          540
+        ],
+        "pixelPosition": [
+          42,
+          8
+        ],
+        "worldAnchor": [
+          0.0525,
+          -0.9525000109
+        ],
+        "anchorRoundingError": [
+          0.0009000000000001299,
+          0.0
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "달우상",
+    "preferredWorldScale": 0.005763097949886105,
+    "sharedWorldScale": 0.005763097949886105,
+    "retained": 1.0,
+    "preferredAnchor": [
+      0.1725,
+      -0.65249999445
+    ],
+    "sharedAnchor": [
+      0.14977790432801807,
+      -0.65249999445
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          1011,
+          1152
+        ],
+        "pixelPosition": [
+          181,
+          27
+        ],
+        "worldAnchor": [
+          0.14875,
+          -0.65249999445
+        ],
+        "anchorRoundingError": [
+          -0.001027904328018081,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          1134,
+          1148
+        ],
+        "pixelPosition": [
+          120,
+          27
+        ],
+        "worldAnchor": [
+          0.15,
+          -0.65249999445
+        ],
+        "anchorRoundingError": [
+          0.00022209567198192004,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          1092,
+          1154
+        ],
+        "pixelPosition": [
+          141,
+          27
+        ],
+        "worldAnchor": [
+          0.15,
+          -0.65249999445
+        ],
+        "anchorRoundingError": [
+          0.00022209567198192004,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          1115,
+          1145
+        ],
+        "pixelPosition": [
+          129,
+          27
+        ],
+        "worldAnchor": [
+          0.14875,
+          -0.65249999445
+        ],
+        "anchorRoundingError": [
+          -0.001027904328018081,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          1094,
+          1131
+        ],
+        "pixelPosition": [
+          140,
+          27
+        ],
+        "worldAnchor": [
+          0.15,
+          -0.65249999445
+        ],
+        "anchorRoundingError": [
+          0.00022209567198192004,
+          0.0
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "잿불왕",
+    "preferredWorldScale": 0.006370143149284253,
+    "sharedWorldScale": 0.0062202380952373374,
+    "retained": 0.9764675533133413,
+    "preferredAnchor": [
+      0.05125,
+      -0.9499999508000001
+    ],
+    "sharedAnchor": [
+      1.9095836023552692e-13,
+      -0.9499999508000001
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          816,
+          1216
+        ],
+        "pixelPosition": [
+          219,
+          4
+        ],
+        "worldAnchor": [
+          0.0,
+          -0.9499999508000001
+        ],
+        "anchorRoundingError": [
+          -1.9095836023552692e-13,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          1189,
+          1214
+        ],
+        "pixelPosition": [
+          33,
+          4
+        ],
+        "worldAnchor": [
+          0.00125,
+          -0.9499999508000001
+        ],
+        "anchorRoundingError": [
+          0.0012499999998090417,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          1253,
+          1104
+        ],
+        "pixelPosition": [
+          1,
+          4
+        ],
+        "worldAnchor": [
+          0.00125,
+          -0.9499999508000001
+        ],
+        "anchorRoundingError": [
+          0.0012499999998090417,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          1156,
+          1156
+        ],
+        "pixelPosition": [
+          49,
+          4
+        ],
+        "worldAnchor": [
+          0.0,
+          -0.9499999508000001
+        ],
+        "anchorRoundingError": [
+          -1.9095836023552692e-13,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          1241,
+          714
+        ],
+        "pixelPosition": [
+          7,
+          4
+        ],
+        "worldAnchor": [
+          0.00125,
+          -0.9499999508000001
+        ],
+        "anchorRoundingError": [
+          0.0012499999998090417,
+          0.0
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "잿불의용",
+    "preferredWorldScale": 0.012151231552213758,
+    "sharedWorldScale": 0.01013964077838601,
+    "retained": 0.834453753499474,
+    "preferredAnchor": [
+      0.004677419430280958,
+      0.018709676673381876
+    ],
+    "sharedAnchor": [
+      2.468247828346648e-12,
+      0.018709676673381876
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          494,
+          504
+        ],
+        "pixelPosition": [
+          76,
+          10
+        ],
+        "worldAnchor": [
+          0.0,
+          0.018709676673381876
+        ],
+        "anchorRoundingError": [
+          -2.468247828346648e-12,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          559,
+          475
+        ],
+        "pixelPosition": [
+          30,
+          10
+        ],
+        "worldAnchor": [
+          0.0,
+          0.01870967526080121
+        ],
+        "anchorRoundingError": [
+          -2.468247828346648e-12,
+          -1.4125806670206575e-09
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          1165,
+          913
+        ],
+        "pixelPosition": [
+          47,
+          12
+        ],
+        "worldAnchor": [
+          0.0023311896956193586,
+          0.01864951853472978
+        ],
+        "anchorRoundingError": [
+          0.0023311896931511107,
+          -6.0158138652094406e-05
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          513,
+          422
+        ],
+        "pixelPosition": [
+          30,
+          10
+        ],
+        "worldAnchor": [
+          0.004677419430280958,
+          0.018709678142091582
+        ],
+        "anchorRoundingError": [
+          0.00467741942781271,
+          1.4687097059373766e-09
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          645,
+          357
+        ],
+        "pixelPosition": [
+          1,
+          10
+        ],
+        "worldAnchor": [
+          0.004677419430280958,
+          0.018709676673381876
+        ],
+        "anchorRoundingError": [
+          0.00467741942781271,
+          0.0
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "해우상",
+    "preferredWorldScale": 0.005774291497975708,
+    "sharedWorldScale": 0.005774291497975708,
+    "retained": 1.0,
+    "preferredAnchor": [
+      0.00875,
+      -0.649999985
+    ],
+    "sharedAnchor": [
+      0.00875,
+      -0.649999985
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          1141,
+          1182
+        ],
+        "pixelPosition": [
+          60,
+          10
+        ],
+        "worldAnchor": [
+          0.00875,
+          -0.649999985
+        ],
+        "anchorRoundingError": [
+          0.0,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          1182,
+          1180
+        ],
+        "pixelPosition": [
+          40,
+          10
+        ],
+        "worldAnchor": [
+          0.01,
+          -0.649999985
+        ],
+        "anchorRoundingError": [
+          0.0012499999999999994,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          1085,
+          1173
+        ],
+        "pixelPosition": [
+          88,
+          10
+        ],
+        "worldAnchor": [
+          0.00875,
+          -0.649999985
+        ],
+        "anchorRoundingError": [
+          0.0,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          1141,
+          1173
+        ],
+        "pixelPosition": [
+          60,
+          10
+        ],
+        "worldAnchor": [
+          0.00875,
+          -0.649999985
+        ],
+        "anchorRoundingError": [
+          0.0,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          1110,
+          1171
+        ],
+        "pixelPosition": [
+          76,
+          10
+        ],
+        "worldAnchor": [
+          0.01,
+          -0.649999985
+        ],
+        "anchorRoundingError": [
+          0.0012499999999999994,
+          0.0
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "재의대사제",
+    "preferredWorldScale": 0.006169678714859438,
+    "sharedWorldScale": 0.006123046874994603,
+    "retained": 0.9924417717647883,
+    "preferredAnchor": [
+      0.18625,
+      -0.9524999801
+    ],
+    "sharedAnchor": [
+      1.3815615318435448e-12,
+      -0.9524999801
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          732,
+          1219
+        ],
+        "pixelPosition": [
+          261,
+          19
+        ],
+        "worldAnchor": [
+          0.0,
+          -0.9524999801
+        ],
+        "anchorRoundingError": [
+          -1.3815615318435448e-12,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          810,
+          1219
+        ],
+        "pixelPosition": [
+          222,
+          19
+        ],
+        "worldAnchor": [
+          0.0,
+          -0.9524999801
+        ],
+        "anchorRoundingError": [
+          -1.3815615318435448e-12,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          1092,
+          1219
+        ],
+        "pixelPosition": [
+          81,
+          19
+        ],
+        "worldAnchor": [
+          0.0,
+          -0.9524999801
+        ],
+        "anchorRoundingError": [
+          -1.3815615318435448e-12,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          1040,
+          1195
+        ],
+        "pixelPosition": [
+          107,
+          19
+        ],
+        "worldAnchor": [
+          0.0,
+          -0.9524999801
+        ],
+        "anchorRoundingError": [
+          -1.3815615318435448e-12,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          1253,
+          688
+        ],
+        "pixelPosition": [
+          1,
+          19
+        ],
+        "worldAnchor": [
+          0.00125,
+          -0.9524999801
+        ],
+        "anchorRoundingError": [
+          0.0012499999986184385,
+          0.0
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "파계기마수",
+    "preferredWorldScale": 0.007530413625304136,
+    "sharedWorldScale": 0.006333333333329886,
+    "retained": 0.8410339256861336,
+    "preferredAnchor": [
+      0.0575,
+      -1.080000022
+    ],
+    "sharedAnchor": [
+      8.530953721219703e-13,
+      -1.080000022
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          830,
+          1041
+        ],
+        "pixelPosition": [
+          212,
+          8
+        ],
+        "worldAnchor": [
+          0.0,
+          -1.080000022
+        ],
+        "anchorRoundingError": [
+          -8.530953721219703e-13,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          967,
+          977
+        ],
+        "pixelPosition": [
+          144,
+          8
+        ],
+        "worldAnchor": [
+          0.00125,
+          -1.080000022
+        ],
+        "anchorRoundingError": [
+          0.0012499999991469047,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          1238,
+          863
+        ],
+        "pixelPosition": [
+          8,
+          8
+        ],
+        "worldAnchor": [
+          0.0,
+          -1.080000022
+        ],
+        "anchorRoundingError": [
+          -8.530953721219703e-13,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          1033,
+          972
+        ],
+        "pixelPosition": [
+          111,
+          8
+        ],
+        "worldAnchor": [
+          0.00125,
+          -1.080000022
+        ],
+        "anchorRoundingError": [
+          0.0012499999991469047,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          1253,
+          651
+        ],
+        "pixelPosition": [
+          1,
+          8
+        ],
+        "worldAnchor": [
+          0.00125,
+          -1.080000022
+        ],
+        "anchorRoundingError": [
+          0.0012499999991469047,
+          0.0
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "핏빛백작",
+    "preferredWorldScale": 0.006120689655172413,
+    "sharedWorldScale": 0.0052163061564023915,
+    "retained": 0.8522415692150387,
+    "preferredAnchor": [
+      0.045,
+      -0.9500000516999999
+    ],
+    "sharedAnchor": [
+      1.0813572259849025e-12,
+      -0.9500000516999999
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          529,
+          1028
+        ],
+        "pixelPosition": [
+          363,
+          27
+        ],
+        "worldAnchor": [
+          0.00125,
+          -0.9500000516999999
+        ],
+        "anchorRoundingError": [
+          0.0012499999989186428,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          692,
+          1009
+        ],
+        "pixelPosition": [
+          281,
+          27
+        ],
+        "worldAnchor": [
+          0.0,
+          -0.9500000516999999
+        ],
+        "anchorRoundingError": [
+          -1.0813572259849025e-12,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          890,
+          930
+        ],
+        "pixelPosition": [
+          182,
+          27
+        ],
+        "worldAnchor": [
+          0.0,
+          -0.9500000516999999
+        ],
+        "anchorRoundingError": [
+          -1.0813572259849025e-12,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          481,
+          1005
+        ],
+        "pixelPosition": [
+          387,
+          27
+        ],
+        "worldAnchor": [
+          0.00125,
+          -0.9500000516999999
+        ],
+        "anchorRoundingError": [
+          0.0012499999989186428,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          1253,
+          417
+        ],
+        "pixelPosition": [
+          1,
+          27
+        ],
+        "worldAnchor": [
+          0.00125,
+          -0.9500000516999999
+        ],
+        "anchorRoundingError": [
+          0.0012499999989186428,
+          0.0
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "가시등시련수",
+    "preferredWorldScale": 0.006486486486486487,
+    "sharedWorldScale": 0.006269999999994243,
+    "retained": 0.9666249999991123,
+    "preferredAnchor": [
+      0.06625,
+      -0.9500000276
+    ],
+    "sharedAnchor": [
+      1.439071084519128e-12,
+      -0.9500000276
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          1133,
+          1206
+        ],
+        "pixelPosition": [
+          61,
+          1
+        ],
+        "worldAnchor": [
+          0.00125,
+          -0.9500000276
+        ],
+        "anchorRoundingError": [
+          0.001249999998560929,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          1173,
+          1196
+        ],
+        "pixelPosition": [
+          41,
+          1
+        ],
+        "worldAnchor": [
+          0.00125,
+          -0.9500000276
+        ],
+        "anchorRoundingError": [
+          0.001249999998560929,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          1238,
+          1136
+        ],
+        "pixelPosition": [
+          8,
+          1
+        ],
+        "worldAnchor": [
+          0.0,
+          -0.9500000276
+        ],
+        "anchorRoundingError": [
+          -1.439071084519128e-12,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          1148,
+          1131
+        ],
+        "pixelPosition": [
+          53,
+          1
+        ],
+        "worldAnchor": [
+          0.0,
+          -0.9500000276
+        ],
+        "anchorRoundingError": [
+          -1.439071084519128e-12,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          1253,
+          867
+        ],
+        "pixelPosition": [
+          1,
+          1
+        ],
+        "worldAnchor": [
+          0.00125,
+          -0.9500000276
+        ],
+        "anchorRoundingError": [
+          0.001249999998560929,
+          0.0
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "경량훈련인형",
+    "preferredWorldScale": 0.005821722413800791,
+    "sharedWorldScale": 0.005821722413800791,
+    "retained": 1.0,
+    "preferredAnchor": [
+      0.014411148925965893,
+      -1.1528919140772713
+    ],
+    "sharedAnchor": [
+      0.014411148925965893,
+      -1.1528919140772713
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          126,
+          183
+        ],
+        "pixelPosition": [
+          66,
+          48
+        ],
+        "worldAnchor": [
+          0.014411148925965893,
+          -1.1528919140772713
+        ],
+        "anchorRoundingError": [
+          0.0,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          112,
+          194
+        ],
+        "pixelPosition": [
+          73,
+          48
+        ],
+        "worldAnchor": [
+          0.014411148925965893,
+          -1.1528919140772713
+        ],
+        "anchorRoundingError": [
+          0.0,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          162,
+          167
+        ],
+        "pixelPosition": [
+          48,
+          48
+        ],
+        "worldAnchor": [
+          0.014411148925965893,
+          -1.1528919140772713
+        ],
+        "anchorRoundingError": [
+          0.0,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          106,
+          166
+        ],
+        "pixelPosition": [
+          76,
+          48
+        ],
+        "worldAnchor": [
+          0.014411148925965893,
+          -1.1528919140772713
+        ],
+        "anchorRoundingError": [
+          0.0,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          197,
+          86
+        ],
+        "pixelPosition": [
+          30,
+          48
+        ],
+        "worldAnchor": [
+          0.007205574462982946,
+          -1.1528919140772713
+        ],
+        "anchorRoundingError": [
+          -0.007205574462982946,
+          0.0
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "균형훈련인형",
+    "preferredWorldScale": 0.00588669699431196,
+    "sharedWorldScale": 0.00588669699431196,
+    "retained": 1.0,
+    "preferredAnchor": [
+      0.014411148925965893,
+      -1.1528919140772713
+    ],
+    "sharedAnchor": [
+      0.014411148925965893,
+      -1.1528919140772713
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          122,
+          182
+        ],
+        "pixelPosition": [
+          68,
+          48
+        ],
+        "worldAnchor": [
+          0.014411148925965893,
+          -1.1528919140772713
+        ],
+        "anchorRoundingError": [
+          0.0,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          125,
+          177
+        ],
+        "pixelPosition": [
+          66,
+          48
+        ],
+        "worldAnchor": [
+          0.007205574462982946,
+          -1.1528919140772713
+        ],
+        "anchorRoundingError": [
+          -0.007205574462982946,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          202,
+          159
+        ],
+        "pixelPosition": [
+          28,
+          48
+        ],
+        "worldAnchor": [
+          0.014411148925965893,
+          -1.1528919140772713
+        ],
+        "anchorRoundingError": [
+          0.0,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          109,
+          160
+        ],
+        "pixelPosition": [
+          74,
+          48
+        ],
+        "worldAnchor": [
+          0.007205574462982946,
+          -1.1528919140772713
+        ],
+        "anchorRoundingError": [
+          -0.007205574462982946,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          185,
+          125
+        ],
+        "pixelPosition": [
+          36,
+          48
+        ],
+        "worldAnchor": [
+          0.007205574462982946,
+          -1.1528919140772713
+        ],
+        "anchorRoundingError": [
+          -0.007205574462982946,
+          0.0
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "금먹는두꺼비",
+    "preferredWorldScale": 0.004659631269585129,
+    "sharedWorldScale": 0.004659631269585129,
+    "retained": 1.0,
+    "preferredAnchor": [
+      0.0018638525078340515,
+      -1.4817627437280712
+    ],
+    "sharedAnchor": [
+      0.0018638525078340515,
+      -1.4817627437280712
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          566,
+          490
+        ],
+        "pixelPosition": [
+          138,
+          23
+        ],
+        "worldAnchor": [
+          0.0018638525078340515,
+          -1.4817627437280712
+        ],
+        "anchorRoundingError": [
+          0.0,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          559,
+          473
+        ],
+        "pixelPosition": [
+          124,
+          22
+        ],
+        "worldAnchor": [
+          0.0019447889962282761,
+          -1.4819292151259464
+        ],
+        "anchorRoundingError": [
+          8.093648839422457e-05,
+          -0.00016647139787528964
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          1150,
+          779
+        ],
+        "pixelPosition": [
+          204,
+          43
+        ],
+        "worldAnchor": [
+          0.00100674371303149,
+          -1.4809200018693216
+        ],
+        "anchorRoundingError": [
+          -0.0008571087948025615,
+          0.0008427418587495517
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          610,
+          496
+        ],
+        "pixelPosition": [
+          116,
+          23
+        ],
+        "worldAnchor": [
+          0.0018638525078340515,
+          -1.4817627437280712
+        ],
+        "anchorRoundingError": [
+          0.0,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          576,
+          339
+        ],
+        "pixelPosition": [
+          102,
+          21
+        ],
+        "worldAnchor": [
+          0.0,
+          -1.4830961404412464
+        ],
+        "anchorRoundingError": [
+          -0.0018638525078340515,
+          -0.0013333967131752278
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "왕관거신",
+    "preferredWorldScale": 0.0062629937629937625,
+    "sharedWorldScale": 0.006135029354202091,
+    "retained": 0.9795681724053795,
+    "preferredAnchor": [
+      0.03625,
+      -0.9499999571000001
+    ],
+    "sharedAnchor": [
+      1.3657963648938676e-12,
+      -0.9499999571000001
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          996,
+          1180
+        ],
+        "pixelPosition": [
+          129,
+          16
+        ],
+        "worldAnchor": [
+          0.0,
+          -0.9499999571000001
+        ],
+        "anchorRoundingError": [
+          -1.3657963648938676e-12,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          1121,
+          1128
+        ],
+        "pixelPosition": [
+          67,
+          16
+        ],
+        "worldAnchor": [
+          0.00125,
+          -0.9499999571000001
+        ],
+        "anchorRoundingError": [
+          0.0012499999986342037,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          1143,
+          1067
+        ],
+        "pixelPosition": [
+          56,
+          16
+        ],
+        "worldAnchor": [
+          0.00125,
+          -0.9499999571000001
+        ],
+        "anchorRoundingError": [
+          0.0012499999986342037,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          1153,
+          1018
+        ],
+        "pixelPosition": [
+          51,
+          16
+        ],
+        "worldAnchor": [
+          0.00125,
+          -0.9499999571000001
+        ],
+        "anchorRoundingError": [
+          0.0012499999986342037,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          1253,
+          665
+        ],
+        "pixelPosition": [
+          1,
+          16
+        ],
+        "worldAnchor": [
+          0.00125,
+          -0.9499999571000001
+        ],
+        "anchorRoundingError": [
+          0.0012499999986342037,
+          0.0
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "중량훈련인형",
+    "preferredWorldScale": 0.005808899236677882,
+    "sharedWorldScale": 0.005808899236677882,
+    "retained": 1.0,
+    "preferredAnchor": [
+      0.014411148925965893,
+      -1.1528919140772713
+    ],
+    "sharedAnchor": [
+      0.014411148925965893,
+      -1.1528919140772713
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          135,
+          183
+        ],
+        "pixelPosition": [
+          62,
+          48
+        ],
+        "worldAnchor": [
+          0.02161672338894884,
+          -1.1528919140772713
+        ],
+        "anchorRoundingError": [
+          0.007205574462982946,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          142,
+          195
+        ],
+        "pixelPosition": [
+          58,
+          48
+        ],
+        "worldAnchor": [
+          0.014411148925965893,
+          -1.1528919140772713
+        ],
+        "anchorRoundingError": [
+          0.0,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          171,
+          150
+        ],
+        "pixelPosition": [
+          44,
+          48
+        ],
+        "worldAnchor": [
+          0.02161672338894884,
+          -1.1528919140772713
+        ],
+        "anchorRoundingError": [
+          0.007205574462982946,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          142,
+          152
+        ],
+        "pixelPosition": [
+          58,
+          48
+        ],
+        "worldAnchor": [
+          0.014411148925965893,
+          -1.1528919140772713
+        ],
+        "anchorRoundingError": [
+          0.0,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          194,
+          102
+        ],
+        "pixelPosition": [
+          32,
+          48
+        ],
+        "worldAnchor": [
+          0.014411148925965893,
+          -1.1528919140772713
+        ],
+        "anchorRoundingError": [
+          0.0,
+          0.0
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "철니미믹",
+    "preferredWorldScale": 0.007137404580152672,
+    "sharedWorldScale": 0.006504149377590637,
+    "retained": 0.9112765438121639,
+    "preferredAnchor": [
+      0.0025,
+      -1.0800000038
+    ],
+    "sharedAnchor": [
+      6.565858967633176e-13,
+      -1.0800000038
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          1092,
+          1022
+        ],
+        "pixelPosition": [
+          81,
+          43
+        ],
+        "worldAnchor": [
+          0.0,
+          -1.0800000038
+        ],
+        "anchorRoundingError": [
+          -6.565858967633176e-13,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          923,
+          1181
+        ],
+        "pixelPosition": [
+          166,
+          43
+        ],
+        "worldAnchor": [
+          0.00125,
+          -1.0800000038
+        ],
+        "anchorRoundingError": [
+          0.0012499999993434141,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          1253,
+          1074
+        ],
+        "pixelPosition": [
+          1,
+          43
+        ],
+        "worldAnchor": [
+          0.00125,
+          -1.0800000038
+        ],
+        "anchorRoundingError": [
+          0.0012499999993434141,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          1118,
+          1014
+        ],
+        "pixelPosition": [
+          68,
+          43
+        ],
+        "worldAnchor": [
+          0.0,
+          -1.0800000038
+        ],
+        "anchorRoundingError": [
+          -6.565858967633176e-13,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          1152,
+          853
+        ],
+        "pixelPosition": [
+          51,
+          43
+        ],
+        "worldAnchor": [
+          0.0,
+          -1.0800000038
+        ],
+        "anchorRoundingError": [
+          -6.565858967633176e-13,
+          0.0
+        ],
+        "insideCapacity": true
+      }
+    ]
+  },
+  {
+    "species": "회수꾼도적",
+    "preferredWorldScale": 0.007118847821196034,
+    "sharedWorldScale": 0.007118847821196034,
+    "retained": 1.0,
+    "preferredAnchor": [
+      -0.006568144499178982,
+      -1.8489326765188834
+    ],
+    "sharedAnchor": [
+      -0.006568144499178982,
+      -1.8489326765188834
+    ],
+    "feasible": true,
+    "frames": [
+      {
+        "state": "idle",
+        "outputSize": [
+          273,
+          530
+        ],
+        "pixelPosition": [
+          167,
+          23
+        ],
+        "worldAnchor": [
+          -0.006568144499178982,
+          -1.8489326765188834
+        ],
+        "anchorRoundingError": [
+          0.0,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "ready",
+        "outputSize": [
+          339,
+          452
+        ],
+        "pixelPosition": [
+          98,
+          20
+        ],
+        "worldAnchor": [
+          -0.0074487895716946,
+          -1.851024208566108
+        ],
+        "anchorRoundingError": [
+          -0.0008806450725156179,
+          -0.0020915320472245646
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "attack",
+        "outputSize": [
+          426,
+          425
+        ],
+        "pixelPosition": [
+          52,
+          20
+        ],
+        "worldAnchor": [
+          -0.007518796992481203,
+          -1.849624060150376
+        ],
+        "anchorRoundingError": [
+          -0.0009506524933022209,
+          -0.0006913836314925703
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "stunned",
+        "outputSize": [
+          433,
+          472
+        ],
+        "pixelPosition": [
+          87,
+          23
+        ],
+        "worldAnchor": [
+          -0.006568144499178982,
+          -1.8489326765188834
+        ],
+        "anchorRoundingError": [
+          0.0,
+          0.0
+        ],
+        "insideCapacity": true
+      },
+      {
+        "state": "dead",
+        "outputSize": [
+          603,
+          230
+        ],
+        "pixelPosition": [
+          36,
+          26
+        ],
+        "worldAnchor": [
+          -0.005908419497784343,
+          -1.846381093057607
+        ],
+        "anchorRoundingError": [
+          0.0006597250013946386,
+          0.0025515834612763744
+        ],
+        "insideCapacity": true
+      }
+    ]
+  }
+]

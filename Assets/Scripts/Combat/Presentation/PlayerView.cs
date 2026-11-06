@@ -27,22 +27,36 @@ namespace DungeonSlash
         private CombatSpriteAnimator animator;
         private float attackUntil;
         private SwordSwingDirection attackSwing;
+        private CombatVisualState attackPose = CombatVisualState.Attack;
         public bool PreparingAttack { get; set; }
+        public SpellData PreparingSkill { get; set; }
         public bool ShowLegacyRecovery { get; set; } = true;
         public SwordSwingDirection PreparingSwing { get; set; }
         public void PlayAttack()=>PlayAttack(PreparingSwing);
         public void InterruptAttack() { attackUntil=0; PreparingAttack=false; }
         public void PlayAttack(SwordSwingDirection direction)
         {
+            PlayPose(CombatVisualState.Attack, direction);
+        }
+        public void PlaySkill(SpellData skill, SwordSwingDirection fallbackDirection)
+        {
+            if (skill == null) return;
+            skill.ResolveCastPose(fallbackDirection, out var pose, out var direction);
+            PlayPose(pose, direction);
+        }
+        private void PlayPose(CombatVisualState pose, SwordSwingDirection direction)
+        {
+            attackPose=pose;
             attackSwing=direction;
             var duration=animator!=null&&animator.library!=null?animator.library.attackPoseSeconds:.3f;
             attackUntil=Time.time+Mathf.Max(.01f,duration);
-            if(animator!=null)animator.Play(animator.library,CombatVisualState.Attack,true,attackSwing);
+            if(animator!=null)animator.Play(animator.library,attackPose,true,attackSwing);
         }
         public Vector2 GuardBodySize=>animator!=null&&animator.Available?new Vector2(520,360)*ImageSizeMultiplier:root.rect.size;
         public Vector2 GuardBodyOffset=>animator!=null&&animator.Available?new Vector2(0,-20)*ImageSizeMultiplier:Vector2.zero;
 
         public RectTransform Root => root;
+        public Image Painting => body;
         public float CameraFramingZoom => ImageSizeMultiplier;
         public Vector3 CameraFramingDisplacement => framingRoot!=null&&framingRoot.parent!=null
             ? framingRoot.parent.TransformVector(framingRoot.anchoredPosition-framingRestPosition) : Vector3.zero;
@@ -120,7 +134,11 @@ namespace DungeonSlash
                 {
                     animator=animator!=null?animator:body.GetComponent<CombatSpriteAnimator>()??body.gameObject.AddComponent<CombatSpriteAnimator>();
                     animator.presentation=presentation;
-                    animator.Play(runtime.Data.combatAnimation,Time.time<attackUntil?CombatVisualState.Attack:runtime.IsGuarding?CombatVisualState.Guard:PreparingAttack&&runtime.CanStartCharge()?CombatVisualState.Ready:CombatVisualState.Idle,false,Time.time<attackUntil?attackSwing:PreparingSwing);
+                    var preparing = PreparingSkill != null || PreparingAttack && runtime.CanStartCharge();
+                    var readyState = CombatVisualState.Ready;
+                    var readyDirection = PreparingSwing;
+                    if (PreparingSkill != null) PreparingSkill.ResolveReadyPose(out readyState, out readyDirection);
+                    animator.Play(runtime.Data.combatAnimation,Time.time<attackUntil?attackPose:runtime.IsGuarding?CombatVisualState.Guard:preparing?readyState:CombatVisualState.Idle,false,Time.time<attackUntil?attackSwing:readyDirection);
                 }
                 if (head != null) head.enabled = false;
             }

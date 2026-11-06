@@ -1,0 +1,43 @@
+{
+  "species": "거울나방",
+  "generationMode": "built-in image_gen",
+  "source": "C:\\Users\\user\\.codex\\generated_images\\01a1a7ac-acf5-7472-ad38-882419eee974\\exec-dc9eaa08-18ff-4372-a8e9-26df9c44994b.png",
+  "prompt": "Use case: style-transfer. First input is exact original game poses. Repaint each existing pose/camera/foreshortening/silhouette/action/gaze faithfully, keeping heads/fronts toward the player/viewer. Actual Darkest Dungeon images after first govern DRAWING STYLE ONLY, never DD SIDE-VIEW composition. Replace vector/low-poly triangles with selective thick-to-thin hand ink, huge connected interior black shapes, a few restrained matte lit planes and mature ominous expression. Keep original equipment/body identity/local colors without adding details or jagged clutter. Output 3x2 equal cells, top Idle Ready Attack, bottom Stunned Dead EMPTY. Every pose fits whole in own cell with generous margin. Original Stunned blank: MUST add fifth figure in BOTTOM LEFT, same frontal camera, minimal sagging/drooping posture. Never leave that cell empty. True transparent outside, opaque black inside art. No floor/shadow/glow/halo/haze/checkerboard/text. Slate/ivory furred moth monster. Preserve original broad four wings and four cream eye spots, two antennae, two arms/two legs and front-facing masklike head. Idle arms low; Ready arms cocked, wing positions exact; Attack HUGE image-left claw reaching forward to viewer, close claw on right, original near/far occlusion not an arms-wide rear-up. Dead original frontal slump with head bowed and legs folded low, wings tipped as shown; do not replace with side-lying moth. Simplify fur into a few organic clumps, not countless thin hair lines. Ink insect references only, do not mutate game body or replace identity.",
+  "sourceReady": true,
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/거울나방/OriginalStates.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-courtesan2.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-countessbloodlust.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ]
+  },
+  "crops": [],
+  "originalPoseReview": {
+    "passed": true,
+    "notes": "Original frontal four wings/eye spots, low arms Idle, cocked claws Ready, huge image-left claw toward viewer Attack and frontal folded down Dead preserved. New Stunned bows in same camera, no original Stunned."
+  },
+  "review": {
+    "drawing": "Selective organic ink and connected substantial internal blacks, broad matte lit color with quiet material surfaces, compared against actual related DD creatures.",
+    "design": "Original per-state camera/gaze/action restored; original species identity retained.",
+    "palette": "Slate/ivory/cool muted cloth preserved with broad black occlusion, focal face.",
+    "geometry": "Complete unwarped connected wing/claw/cloth anatomy and broad original silhouette. Runtime pending.",
+    "runtime": "pending"
+  },
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/거울나방-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  }
+}

@@ -420,9 +420,12 @@ namespace DungeonSlash
             Action afterReward = room.Type switch
             {
                 RoomEncounterType.Boss => () => ShowRelicChoice(room.RoomId, true),
+                RoomEncounterType.Elite => () => ShowRelicChoice(room.RoomId, false),
+                RoomEncounterType.Chest => () => ShowRelicChoice(room.RoomId, false),
+                RoomEncounterType.Combat => () => ShowCombatLoot(room.RoomId),
                 _ => null
             };
-            GrantAndShowReward(runController.GetCombatReward(result.Monsters, room.Type == RoomEncounterType.Elite), afterReward);
+            GrantAndShowReward(runController.GetCombatReward(result.Monsters, room.Type), afterReward);
         }
 
         private IEnumerator CompleteCheatBattle(bool won)
@@ -477,8 +480,10 @@ namespace DungeonSlash
 
         private void ShowRelicChoice(int roomId, bool bossRoom)
         {
-            if (bossRoom && dungeonController.Floor >= 3) { ShowResult(true); return; }
             var choices = bossRoom ? runController.GetExclusiveChoices(dungeonController.State.Seed + roomId + dungeonController.Floor * 1000) : runController.GetRelicChoices(dungeonController.State.Seed, roomId + dungeonController.Floor * 1000);
+            if (bossRoom && choices.Count == 0) choices = runController.GetRelicChoices(dungeonController.State.Seed, roomId + dungeonController.Floor * 1000);
+            var rewardTitle = bossRoom && choices.All(relic => relic.scope == RelicScope.Exclusive)
+                ? "ui.gameflowcontroller.803375ba" : "ui.gameflowcontroller.f79abb6d";
             if (choices.Count == 0)
             {
                 if (bossRoom) ResolveBossFloor();
@@ -488,7 +493,7 @@ namespace DungeonSlash
             State = GameFlowState.PerkChoice;
             if (expansionView != null)
             {
-                expansionView.ShowModal(bossRoom ? GameText.Get("ui.gameflowcontroller.803375ba") : GameText.Get("ui.gameflowcontroller.f79abb6d"),
+                expansionView.ShowModal(GameText.Get(rewardTitle),
                     bossRoom ? GameText.Get("ui.gameflowcontroller.18c9beaf") : GameText.Get("ui.gameflowcontroller.74aabc17"),
                     choices.Select(relic => new PresentationChoice {
                         Title = relic.displayName, Description = relic.description, Icon = relic.icon, PreviewItem = relic,
@@ -507,7 +512,7 @@ namespace DungeonSlash
                 if (bossRoom) ResolveBossFloor();
                 else AfterRoomResolution();
             });
-            perkChoiceView.SetTitle(bossRoom ? GameText.Get("ui.gameflowcontroller.803375ba") : GameText.Get("ui.gameflowcontroller.f79abb6d"));
+            perkChoiceView.SetTitle(GameText.Get(rewardTitle));
         }
 
         private void ResolveBossFloor()
@@ -547,7 +552,7 @@ namespace DungeonSlash
                     GetRoomMemory(room).MarkMerchantPurchase(); return true;
                 }
                 var spell = offer.Item != null ? offer.Item.grantedSpell : null;
-                if (spell != null && runController.State.Slot(spell.defaultSlot) != null)
+                if (spell != null && !runController.State.HasEmptySkillSlot)
                     expansionView.OfferSpell(spell, accepted =>
                     {
                         expansionView.ResolvePendingSpells(() => { ShowShop(room); RefreshHud(); });

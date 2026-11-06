@@ -1,0 +1,38 @@
+{
+  "species": "해골전사",
+  "generationMode": "built-in image_gen",
+  "sourceReady": true,
+  "prompt": "Use case stylized-concept. FIRST input is actual Darkest Dungeon Bone Soldier: study the mature gaunt skull and irregular organic skeletal anatomy, selective hand-ink contour, connected solid black rib/limb cavities and quiet bone/material planes. LAST input is project skeleton warrior identity only; do NOT keep its toy face, vector triangles or uniformly bright armor. Repaint the same original enemy wearing a rounded iron kettle helmet, straight iron sword in right hand, round wood shield in left, dark olive short shoulder cloth and muted plum waist cloth, iron shin/shoulder plates. Lean adult dead soldier, no cute angry eyebrows or huge grinning skull; coherent gaunt anatomical skull, hollow eyes and narrow jaw, ribcage partly swallowed by deep black. Helmet/shield use coherent curved perspective and handink, selective desaturated iron highlights; bone warm parchment only near light. Few broad organic cloth folds/wood planes, no scattered scratches or texture noise. Do not copy DD Soldier bandana or omit original shield/helmet. Real weapon hand grips, straight sword blade-guard-handle axis and attached fingers, shield firmly held same size in all poses.\nFive entirely separately drawn static whole-body poses on exact 3x2 invisible equal grid: top Idle raised diagonal sword in guarded stance, Ready draws sword backward and braces shield, Attack committed forward sword thrust/cut with torso involved; bottom Stunned drooped head with bent knees/shield hanging, Dead fully inert collapsed skeleton with sword/shield beside body. Sixth empty. Adult proportions and body volume identical, all limbs connect. Every silhouette has generous margin inside cell, no clipping or crossing. Actual alpha transparent outside characters, opaque black inside, no fog/halo/castshadow/ground/backdrop/checkerboard/text/borders. An authentic Darkest Dungeon sequel soldier, severe hand-ink painting, not clean polygon art.",
+  "references": [
+    "References/DD-BoneSoldier.png",
+    "Before/Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해골전사_Idle.png"
+  ],
+  "source": "C:\\Users\\user\\.codex\\generated_images\\01a1a7ac-acf5-7472-ad38-882419eee974\\exec-60e7ed58-e0bd-4a6d-b10d-ad35ae355270.png",
+  "crops": [
+    {
+      "state": "Idle",
+      "x": 0,
+      "y": 0,
+      "width": 449,
+      "height": 512
+    },
+    {
+      "state": "Ready",
+      "x": 449,
+      "y": 0,
+      "width": 530,
+      "height": 512
+    },
+    {
+      "state": "Attack",
+      "x": 979,
+      "y": 0,
+      "width": 557,
+      "height": 512
+    }
+  ],
+  "review": {
+    "fourAxis": "Actual isolated DD BoneSoldier first input, gaunt adult organic skull/ribs and selective black cavities. Project kettle helmet/round wood shield/straight sword/olive-plum cloth retained. Five distinct poses with joined arm/hand/grip axes and undistorted shield. Need custom source crops due extended sword, not clipped. Matte bone/iron/wood quiet planes and localized light. Actual Unity composition pending.",
+    "runtime": "pending"
+  }
+}

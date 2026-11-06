@@ -1,0 +1,9 @@
+# Clothes-only correction v4
+
+User rejected v3 for changing/distorting sword length, shield shape and helmet when only clothing was requested. V4 returns to v2 as the edit target; v3 supplies only tabard clothing reference. Preserve v2 head, sword silhouette/length/angle, small polygon wooden shield, round boss, hands, pose and framing. Replace olive torso/waist cloth and ochre scarf with a violet sleeveless tabard, narrow ivory vertical panel and mail neckline. Existing leather gloves, arm pose and original equipment remain rather than imposing v3 gauntlets.
+
+Visual check against v2: rear helmet facing and outline return to v2; original shorter broad blade, crossguard and right hand arrangement return; original small polygon shield/rim/boss return. This is visual agreement, not a pixel-identical preservation guarantee. Generated canvas differs slightly: v2 is 1868x842, v4 is 1862x845. Uniform framing/padding restoration is required before production installation. No production bindings or production PNGs replaced; no runtime installation claimed.
+
+Built-in image_gen, transparent background. Source exec-f15fbd62-a4d6-42c4-ba9b-7f9bf74f017b.png. Output Assets/Art/Trials/WarriorKnight/T_Sprite_Character_Warrior_Idle_v4.png.
+
+Prompt: Precise local clothing edit of v2. V3 is violet tabard reference only, its head/weapons/shield/pose are rejected. Preserve v2 compact symmetrical rear helmet, crest/flare/orientation; exact shorter broad sword and tip/angle/crossguard/grip/pommel; small angular wood shield/rim/panels/boss; arms, gloves, belt, body, proportions, framing. Only remove olive mantle/waist cloth and ochre scarf; replace with dark mail neckline and sleeveless muted violet vertical tabard with faded ivory narrow center panel continuing under belt. Existing hand-ink style, no whole-character redesign, no new accessories/text/environment. True transparent original landscape framing.

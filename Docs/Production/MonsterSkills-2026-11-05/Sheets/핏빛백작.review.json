@@ -1,0 +1,82 @@
+{
+  "species": "핏빛백작",
+  "sourceReady": true,
+  "status": "original_pose_source_and_scoped_runtime_visual_pass",
+  "date": "2026-11-05",
+  "mode": "built-in image_gen",
+  "sheet": "Sheets/핏빛백작.png",
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  "references": [
+    {
+      "path": "PoseOriginals/핏빛백작/OriginalStates.png",
+      "role": "immutable original pose/camera/gaze/proportions authority"
+    },
+    {
+      "path": "References/dd-esquire.png",
+      "url": "https://bogleech.com/vgmonsters/dd-esquire.png",
+      "search": "darkestDungeon esquire vampire sprite",
+      "role": "actual related DD aristocratic vampire DRAWING STYLE ONLY, opened"
+    }
+  ],
+  "prompts": [
+    "STRICT POSE-LOCKED DRAWING-STYLE REPAINT of image1 ORIGINAL Blood Count contact sheet. Image1 is absolute camera/pose/gaze/proportions/costume/framing authority, all4 existing poses must remain. Top Idle (one claw low, goblet held), Ready (original claw drawn up beside shoulder, goblet at chest), Attack (ORIGINAL HUGE OPEN CLAW FORESHORTENED TOWARD PLAYER/CAMERA while body holds goblet; not new profile swiping/running pose), bottom-middle Dead (original seated/slumped forward body with closed eyes, hand and goblet lowered; do NOT invent sideways fallen corpse). Preserve exact original head yaw/pitch and eye line toward player, front3quarter torso, leg/coat arrangement, swept black hair/pale fanged face/high collar/claret vest/black coat/ivory cravat/brass clasps. Do not copy DD reference's sideways body, wig, pistol or insect anatomy. Bottom-left missing originalStunned: separately author only minimal originalIdle head/shoulder droop, same camera/body geometry. Image2 ACTUAL DD Esquire vampire is RELATED CREATURE DRAWING STYLE ONLY. Repaint source into selective irregular weight-variable pen contours, substantial joined opaque black clothing/face shadows, quiet broad matte cloth planes and pale skin focus; let much of costume disappear into ink. No uniform vector outlines/triangular facets, semi-realistic rendering, stipple noise, extra jewelry or tattered clutter. Keep identity, camera and geometry exact; all5 complete authored paintings1536x1024 in same3x2 layout, full claw/goblet/feet inside cells. Actual alpha ZERO background beyond opaque subjects, no smoke/fog/aura/halo/ground/drop shadows/paper/text/grid."
+  ],
+  "originalPoseReview": {
+    "passed": true,
+    "notes": "All4 original PNG states reopened individually and compared. Original3quarter head yaw/eye line and torso/cape/feet preserved. Idle claw low/goblet; Ready original claw beside shoulder; Attack original enlarged open claw foreshortened to camera, not profile/running swipe. Dead matches original seated/slumped closed-eye pose with lowered hand/goblet, not the previous invented side corpse. New minimal Stunned head/shoulder droop keeps same camera.",
+    "states": {
+      "Idle": true,
+      "Ready": true,
+      "Attack": true,
+      "Dead": true,
+      "Stunned": "new minimal originalIdle head/shoulder droop, same camera"
+    }
+  },
+  "review": {
+    "drawing": "DD selective hand ink, large connected black costume shadow and limited irregular matte cloth fields replace even original polygon lighting. Whole result compared with actual Esquire.",
+    "design": "Original vampire facial/gear silhouette retained as requested; DD costume/wig/insect body never copied.",
+    "palette": "Charcoal/black/claret with restrained brass and dirty pale cravat/skin; skin/hand focal light remains local.",
+    "geometry": "Original claw shoulder-elbow-hand support and goblet grip, same proportions and source seated dead arrangement; full frames intact.",
+    "alpha": {
+      "zeroFraction": 0.6488304138,
+      "cornerAlpha": 0,
+      "emptyRegionMax": 1
+    },
+    "limits": "Scoped actual Unity visual capture review passed; physical input/hit dispatch and DPS/balance are not claimed by this art inspection."
+  },
+  "history": "Rejected pose-redesign sheet archived in History/B3PriorPose/핏빛백작.*",
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/핏빛백작-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  },
+  "runtimeReview": {
+    "passed": true,
+    "report": "B3-RuntimeVisualReview.json",
+    "scope": "Actual existing Unity capture Idle/Ready/Attack/Stunned/Dead and all authored weak/body-circle screenshots compared with immutable original states and related actual DD references at gameplay size. Visual geometry review, not input-hit resolution or DPS/balance testing.",
+    "notes": "Original three-quarter head/gaze retained rather than copying DD side view. Cocked claw Ready, original huge camera-reaching open claw Attack, seated slumped closed-eye Dead with goblet retained. Quiet claret/black cape and hand-ink face/claw. Three weak centers overlay coat/waist areas. Cyan circle covers coat/lower body core, head/claw outside authored area.",
+    "captureFiles": [
+      "Screens/핏빛백작-Ready.png",
+      "Screens/핏빛백작-Attack.png",
+      "Screens/핏빛백작-Dead.png",
+      "Screens/핏빛백작-Idle.png",
+      "Screens/핏빛백작-Stunned.png"
+    ],
+    "followUp": null
+  }
+}

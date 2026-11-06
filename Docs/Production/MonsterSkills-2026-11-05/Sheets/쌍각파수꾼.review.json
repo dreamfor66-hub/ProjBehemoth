@@ -1,0 +1,43 @@
+{
+  "species": "쌍각파수꾼",
+  "generationMode": "built-in image_gen",
+  "source": "C:\\Users\\user\\.codex\\generated_images\\01a1a7ac-acf5-7472-ad38-882419eee974\\exec-10a40e01-fbbe-455f-ac9f-82c33d3cecb4.png",
+  "prompt": "Use case: style-transfer. FIRST INPUT is the original game's pose reference sheet. Strict one-to-one faithful repaint of each cell: keep original camera, player/viewer-facing gaze, original yaw/pitch of head/torso, same limb and weapon positions, foreshortening, silhouette landmarks and attack direction. DO NOT adopt DD's SIDE VIEW camera. DD images after first are DRAWING STYLE ONLY: expressive organic selective thick/thin hand ink, substantial connected interior solid-black occlusion, subdued matte broad lit planes, ominous mature character. Replace the original clean polygon/vector bevels but never change its pose. Quiet broad forms, no tiny scratches, excessive contour teeth, triangle facets or added objects. Output exact 3x2: Idle/Ready/Attack; Stunned/Dead/EMPTY. Each entire pose within own equal cell and generous transparent gutters. Where original Stunned cell is empty, you MUST paint an additional fifth figure in BOTTOM LEFT: same frontal camera, a minimal sagging/drooping stagger with same body. Keep the other FOUR original poses exactly; never leave Stunned blank. TRUE transparent backdrop, opaque interior blacks, no halo/fog/floor/shadow/text. Massive brown/charcoal stag with ivory branching antlers and ankle fur. Preserve original 3/4 frontal chest, face looking straight at viewer. Idle four-leg planted; Ready frontal antlers lowered braced wide; Attack original REARING BOTH forelegs toward camera, bent front knees, not sideways running. Dead original folded forward on ground, head down centered/left antlers exact, not side-lying. New Stunned bottom-left minimal bowed head while original ground posture and frontal chest remain. Same brown/ivory/near-black palette, 4legs/2antlers. DD is ink only, not creature mutations.",
+  "sourceReady": true,
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/쌍각파수꾼/OriginalStates.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-fleshhound.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-uncleangiant.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ]
+  },
+  "crops": [],
+  "originalPoseReview": {
+    "passed": true,
+    "notes": "Original viewer-facing 3/4 body/head, four planted legs Idle, lower frontal antlers Ready, both forelegs rearing toward player Attack, frontal folded low Dead preserved. New Stunned minimal head bow in same camera."
+  },
+  "review": {
+    "drawing": "Actual named DD creature opened and supplied, selective organic ink/interior broad blacks, broad matte colors; no polygon bevel reconstruction.",
+    "design": "Original species identity/costume/material and per-state composition preserved; all state comparison before installation.",
+    "palette": "Original color families with connected low-value shadows, restrained focal illumination.",
+    "geometry": "Connected limbs/claws/wings, complete silhouettes and equipment; no gross warping. Final original-bound fitting and collision review pending.",
+    "runtime": "pending"
+  },
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/쌍각파수꾼-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  }
+}

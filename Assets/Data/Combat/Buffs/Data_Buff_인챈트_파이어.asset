@@ -29,7 +29,7 @@ MonoBehaviour:
   - mergeConditionTrigger: 0
     conditions: []
     trigger:
-      triggerType: 1
+      triggerType: 32
       triggerAttackTypeFilter: 7
       triggerAttackWayFilter: 7
       triggerCount: 1
@@ -43,7 +43,21 @@ MonoBehaviour:
     target: 1
     effects:
     - effectType: 35
-      effectMagnitude: 4
+      hit:
+        hitId: 0
+        damage:
+          basis: 2
+          amount: 4
+          variables: []
+          count: 1
+          maximum: 0
+          multiplyByBuffStacks: 0
+          scale: 0
+          scaleRatio: 0
+          guardAmount: -1
+        hitFxType: 0
+        hitApplyBuff: []
+      effectMagnitude: 0
       effectCount: 1
       effectAngle: 0
       effectTime: 0
@@ -71,7 +85,7 @@ MonoBehaviour:
   - mergeConditionTrigger: 0
     conditions: []
     trigger:
-      triggerType: 1
+      triggerType: 32
       triggerAttackTypeFilter: 7
       triggerAttackWayFilter: 7
       triggerCount: 1

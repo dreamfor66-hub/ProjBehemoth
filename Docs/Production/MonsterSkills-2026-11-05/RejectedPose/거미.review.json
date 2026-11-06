@@ -1,0 +1,44 @@
+{
+  "species": "거미",
+  "file": "Sheets/거미.png",
+  "sourceReady": false,
+  "generationMode": "built-in image_gen; transparent_background=true",
+  "prompt": "Create NEW original production paintings from the subject description below, using the FIRST actual Darkest Dungeon sprite as the PRIMARY pictorial authority for BOTH hand drawing technique and mature character design. This must look as if Chris Bourassa's Darkest Dungeon production team painted a new sequel enemy, not a clean angular cartoon repainted darker. Draw irregular selective brush-ink contours, broad connected black shadow shapes swallowing parts of the anatomy, simple organically curving local-color silhouettes, quiet broad flat matte hand-painted middle tones and scarce sharp warm highlights; NO speckles, corrosion mottling, film grain or dry-brush noise. Bold expressive anatomy and credible sinister gravity; never a toy, chibi mascot, vector icon, cel-shaded 3D or geometric low-poly monster. Absolutely NO patchwork triangle/quadrilateral bevel facets, no little polygon highlights tiled over every limb. Vary line thickness naturally, use rounded anatomical masses where anatomy is round; don't keep the old polygon contour. Keep the same species identity described, NOT the old drawing style. The LAST input is existing project identity only; thoroughly redesign its illustration. No tracing/copying any DD enemy; create new poses of the project's creature. Draw FIVE distinct entire-body paintings on a 1536x1024 sheet with 3 columns,2 rows: top Idle/Ready/Attack, bottom Stunned/Dead/EMPTY. 512x512 equal cells, each full creature contained with transparent gutters, no labels/grid lines. Static, individually authored anticipation, exact striking instant, real hurt posture and collapsed death. All body parts stay anatomically connected; preserve same body mass/view across poses. Background is truly alpha=0 everywhere outside creature; NO gradient/halo/fog/shadow/ground/effect/panel/background paint. Characters opaque, clean anti-aliased contour. Empty bottom-right contains NOTHING. Subject: Tomb Spider, squat broad desaturated gray-olive armored spider with exactly EIGHT naturally articulated legs, large rounded abdomen behind a smaller thorax, small triangular head with six pale yellow eyes and paired large inward-curved fangs. Original near frontal three-quarter slightly above view, not side-on. Actual DD Webber controls hand ink, creature horror, articulated leg silhouette and selective chitin light; preserve project's gray armor identity and no red stripe. Mature unsettling arthropod, not robot spider or symmetrical smiling toy. Jointed leg tubes feel rounded/chitinous with broad ink undersides instead of tessellated geometric boxes, simplify quiet shell into 2-3 broad convex areas. IDLE eight legs spread in heavy low stance; READY front two legs lift/hind six tense and abdomen rises; ATTACK low forward fangs-first pounce with jaws apart at impact; STUNNED body tips to one side with legs spread unevenly; DEAD on its back with eight curled legs. All eight legs attach to thorax, complete legs within each cell and distinct pose anatomy.",
+  "references": [
+    "Docs/Production/MonsterSkills-2026-11-05/References/DD-Spider.png",
+    "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거미_Idle.png"
+  ],
+  "subjectReference": "Actual DD Webber isolated sprite; rounded chitin and leg articulation/brush ink authority.",
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "review": {
+    "drawing": "Organic hand-ink contour, large connected blacks and quiet broad material values replace clean vector facets; compared directly with actual subject source again after generation at 512px cells.",
+    "design": "Broader rounded arthropod abdomen and frightening fangs; 6-eye gray olive identity retained; no mechanical box legs.",
+    "palette": "Muted gray/olive/brown, parchment/ivory accents and large black shadows; sparse local light without global yellow tint.",
+    "geometry": "Eight legs attach to thorax; paired fangs, uplifted anticipation and overturned curled death checked.",
+    "result": "Source ready for installation. Final in-game composition pending root.",
+    "history": "V1 preserved under History/B1-v1; rejected for toy/vector anatomy."
+  },
+  "crops": [],
+  "provenanceFile": "References/B1-SubjectReferences.json",
+  "originalPoseReview": {
+    "passed": false,
+    "notes": "Rejected after latest explicit user correction: all original state composition, pose and player-facing gaze must remain. Prior creative redraw is not accepted."
+  }
+}

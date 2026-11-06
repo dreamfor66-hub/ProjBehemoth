@@ -1,0 +1,872 @@
+[
+  {
+    "asset": "Base",
+    "material": "foregroundFloor",
+    "box": [
+      720,
+      685,
+      1010,
+      735
+    ],
+    "before": {
+      "medianRGB": [
+        70.0,
+        64.0,
+        53.0
+      ],
+      "linearRelativeY": 0.05225924269273409,
+      "RminusB": 17.0
+    },
+    "after": {
+      "medianRGB": [
+        42.0,
+        43.0,
+        44.0
+      ],
+      "linearRelativeY": 0.024018435641732384,
+      "RminusB": -2.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  },
+  {
+    "asset": "Base",
+    "material": "unlitBackWall",
+    "box": [
+      740,
+      270,
+      900,
+      340
+    ],
+    "before": {
+      "medianRGB": [
+        32.0,
+        30.0,
+        26.0
+      ],
+      "linearRelativeY": 0.013102039102390477,
+      "RminusB": 6.0
+    },
+    "after": {
+      "medianRGB": [
+        25.0,
+        25.0,
+        25.0
+      ],
+      "linearRelativeY": 0.00972121732023785,
+      "RminusB": 0.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  },
+  {
+    "asset": "Base",
+    "material": "nearLeftColumn",
+    "box": [
+      115,
+      200,
+      185,
+      290
+    ],
+    "before": {
+      "medianRGB": [
+        30.0,
+        30.0,
+        29.0
+      ],
+      "linearRelativeY": 0.012932741866437445,
+      "RminusB": 1.0
+    },
+    "after": {
+      "medianRGB": [
+        24.0,
+        24.0,
+        26.0
+      ],
+      "linearRelativeY": 0.00922039288665951,
+      "RminusB": -2.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  },
+  {
+    "asset": "Guardroom",
+    "material": "foregroundFloor",
+    "box": [
+      720,
+      685,
+      1010,
+      735
+    ],
+    "before": {
+      "medianRGB": [
+        68.0,
+        62.0,
+        53.0
+      ],
+      "linearRelativeY": 0.04931233807966867,
+      "RminusB": 15.0
+    },
+    "after": {
+      "medianRGB": [
+        47.0,
+        48.0,
+        49.0
+      ],
+      "linearRelativeY": 0.029399934626082855,
+      "RminusB": -2.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  },
+  {
+    "asset": "Guardroom",
+    "material": "unlitBackWall",
+    "box": [
+      740,
+      270,
+      900,
+      340
+    ],
+    "before": {
+      "medianRGB": [
+        33.0,
+        31.0,
+        27.0
+      ],
+      "linearRelativeY": 0.013824378749001276,
+      "RminusB": 6.0
+    },
+    "after": {
+      "medianRGB": [
+        25.0,
+        25.0,
+        24.0
+      ],
+      "linearRelativeY": 0.009678824468017018,
+      "RminusB": 1.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  },
+  {
+    "asset": "Guardroom",
+    "material": "nearLeftColumn",
+    "box": [
+      115,
+      200,
+      185,
+      290
+    ],
+    "before": {
+      "medianRGB": [
+        33.0,
+        33.0,
+        33.0
+      ],
+      "linearRelativeY": 0.015208514422912708,
+      "RminusB": 0.0
+    },
+    "after": {
+      "medianRGB": [
+        27.0,
+        28.0,
+        31.0
+      ],
+      "linearRelativeY": 0.011624484134346543,
+      "RminusB": -4.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  },
+  {
+    "asset": "Storage",
+    "material": "foregroundFloor",
+    "box": [
+      720,
+      685,
+      1010,
+      735
+    ],
+    "before": {
+      "medianRGB": [
+        59.0,
+        46.0,
+        44.0
+      ],
+      "linearRelativeY": 0.030656460185394432,
+      "RminusB": 15.0
+    },
+    "after": {
+      "medianRGB": [
+        43.0,
+        43.0,
+        43.0
+      ],
+      "linearRelativeY": 0.024157632448504756,
+      "RminusB": 0.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  },
+  {
+    "asset": "Storage",
+    "material": "unlitBackWall",
+    "box": [
+      740,
+      270,
+      900,
+      340
+    ],
+    "before": {
+      "medianRGB": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "linearRelativeY": 0.0,
+      "RminusB": 0.0
+    },
+    "after": {
+      "medianRGB": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "linearRelativeY": 0.0,
+      "RminusB": 0.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  },
+  {
+    "asset": "Storage",
+    "material": "nearLeftColumn",
+    "box": [
+      115,
+      200,
+      185,
+      290
+    ],
+    "before": {
+      "medianRGB": [
+        25.0,
+        23.0,
+        24.0
+      ],
+      "linearRelativeY": 0.008854133282626077,
+      "RminusB": 1.0
+    },
+    "after": {
+      "medianRGB": [
+        24.0,
+        25.0,
+        25.0
+      ],
+      "linearRelativeY": 0.009596387398047421,
+      "RminusB": -1.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  },
+  {
+    "asset": "Payroom",
+    "material": "foregroundFloor",
+    "box": [
+      720,
+      685,
+      1010,
+      735
+    ],
+    "before": {
+      "medianRGB": [
+        66.0,
+        41.0,
+        37.0
+      ],
+      "linearRelativeY": 0.028776985069162916,
+      "RminusB": 29.0
+    },
+    "after": {
+      "medianRGB": [
+        51.0,
+        50.0,
+        50.0
+      ],
+      "linearRelativeY": 0.03215300981465945,
+      "RminusB": 1.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  },
+  {
+    "asset": "Payroom",
+    "material": "unlitBackWall",
+    "box": [
+      740,
+      270,
+      900,
+      340
+    ],
+    "before": {
+      "medianRGB": [
+        50.0,
+        26.0,
+        23.0
+      ],
+      "linearRelativeY": 0.01478760473173604,
+      "RminusB": 27.0
+    },
+    "after": {
+      "medianRGB": [
+        34.0,
+        33.0,
+        33.0
+      ],
+      "linearRelativeY": 0.015375996226108813,
+      "RminusB": 1.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  },
+  {
+    "asset": "Payroom",
+    "material": "nearLeftColumn",
+    "box": [
+      115,
+      200,
+      185,
+      290
+    ],
+    "before": {
+      "medianRGB": [
+        33.0,
+        28.0,
+        28.0
+      ],
+      "linearRelativeY": 0.012376812020841578,
+      "RminusB": 5.0
+    },
+    "after": {
+      "medianRGB": [
+        31.0,
+        32.0,
+        34.0
+      ],
+      "linearRelativeY": 0.014398232176768971,
+      "RminusB": -3.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  },
+  {
+    "asset": "Roots",
+    "material": "foregroundFloor",
+    "box": [
+      720,
+      685,
+      1010,
+      735
+    ],
+    "before": {
+      "medianRGB": [
+        60.0,
+        43.0,
+        41.0
+      ],
+      "linearRelativeY": 0.02848508026164779,
+      "RminusB": 19.0
+    },
+    "after": {
+      "medianRGB": [
+        44.0,
+        44.0,
+        44.0
+      ],
+      "linearRelativeY": 0.02518685962736163,
+      "RminusB": 0.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  },
+  {
+    "asset": "Roots",
+    "material": "unlitBackWall",
+    "box": [
+      740,
+      270,
+      900,
+      340
+    ],
+    "before": {
+      "medianRGB": [
+        33.0,
+        25.0,
+        24.0
+      ],
+      "linearRelativeY": 0.010845423832045693,
+      "RminusB": 9.0
+    },
+    "after": {
+      "medianRGB": [
+        26.0,
+        27.0,
+        28.0
+      ],
+      "linearRelativeY": 0.010873183711516589,
+      "RminusB": -2.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  },
+  {
+    "asset": "Roots",
+    "material": "nearLeftColumn",
+    "box": [
+      115,
+      200,
+      185,
+      290
+    ],
+    "before": {
+      "medianRGB": [
+        31.0,
+        29.0,
+        29.0
+      ],
+      "linearRelativeY": 0.012587443788089342,
+      "RminusB": 2.0
+    },
+    "after": {
+      "medianRGB": [
+        25.0,
+        27.0,
+        30.0
+      ],
+      "linearRelativeY": 0.01084276497082785,
+      "RminusB": -5.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  },
+  {
+    "asset": "Oath",
+    "material": "foregroundFloor",
+    "box": [
+      720,
+      685,
+      1010,
+      735
+    ],
+    "before": {
+      "medianRGB": [
+        77.0,
+        72.0,
+        60.0
+      ],
+      "linearRelativeY": 0.0653875449330318,
+      "RminusB": 17.0
+    },
+    "after": {
+      "medianRGB": [
+        54.0,
+        55.0,
+        57.0
+      ],
+      "linearRelativeY": 0.03812054093694049,
+      "RminusB": -3.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  },
+  {
+    "asset": "Oath",
+    "material": "unlitBackWall",
+    "box": [
+      740,
+      270,
+      900,
+      340
+    ],
+    "before": {
+      "medianRGB": [
+        36.0,
+        35.0,
+        31.0
+      ],
+      "linearRelativeY": 0.016760605058709827,
+      "RminusB": 5.0
+    },
+    "after": {
+      "medianRGB": [
+        28.0,
+        28.0,
+        29.0
+      ],
+      "linearRelativeY": 0.011660925537135701,
+      "RminusB": -1.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  },
+  {
+    "asset": "Oath",
+    "material": "nearLeftColumn",
+    "box": [
+      115,
+      200,
+      185,
+      290
+    ],
+    "before": {
+      "medianRGB": [
+        43.0,
+        42.0,
+        38.0
+      ],
+      "linearRelativeY": 0.023094606610227435,
+      "RminusB": 5.0
+    },
+    "after": {
+      "medianRGB": [
+        32.0,
+        32.0,
+        34.0
+      ],
+      "linearRelativeY": 0.014555930469444457,
+      "RminusB": -2.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  },
+  {
+    "asset": "Camp",
+    "material": "foregroundFloor",
+    "box": [
+      720,
+      685,
+      1010,
+      735
+    ],
+    "before": {
+      "medianRGB": [
+        97.0,
+        74.0,
+        52.0
+      ],
+      "linearRelativeY": 0.07686879091462412,
+      "RminusB": 45.0
+    },
+    "after": {
+      "medianRGB": [
+        49.0,
+        46.0,
+        43.0
+      ],
+      "linearRelativeY": 0.027813760900682855,
+      "RminusB": 6.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  },
+  {
+    "asset": "Camp",
+    "material": "unlitBackWall",
+    "box": [
+      740,
+      270,
+      900,
+      340
+    ],
+    "before": {
+      "medianRGB": [
+        34.0,
+        32.0,
+        28.0
+      ],
+      "linearRelativeY": 0.014569453011410244,
+      "RminusB": 6.0
+    },
+    "after": {
+      "medianRGB": [
+        27.0,
+        28.0,
+        29.0
+      ],
+      "linearRelativeY": 0.011522278197701553,
+      "RminusB": -2.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  },
+  {
+    "asset": "Camp",
+    "material": "nearLeftColumn",
+    "box": [
+      115,
+      200,
+      185,
+      290
+    ],
+    "before": {
+      "medianRGB": [
+        35.0,
+        34.0,
+        34.0
+      ],
+      "linearRelativeY": 0.01616872948106614,
+      "RminusB": 1.0
+    },
+    "after": {
+      "medianRGB": [
+        26.0,
+        28.0,
+        31.0
+      ],
+      "linearRelativeY": 0.011490488524665828,
+      "RminusB": -5.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  },
+  {
+    "asset": "Archive",
+    "material": "foregroundFloor",
+    "box": [
+      720,
+      685,
+      1010,
+      735
+    ],
+    "before": {
+      "medianRGB": [
+        71.0,
+        64.0,
+        53.0
+      ],
+      "linearRelativeY": 0.05263426131615563,
+      "RminusB": 18.0
+    },
+    "after": {
+      "medianRGB": [
+        49.0,
+        49.0,
+        50.0
+      ],
+      "linearRelativeY": 0.030798826683342925,
+      "RminusB": -1.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  },
+  {
+    "asset": "Archive",
+    "material": "unlitBackWall",
+    "box": [
+      740,
+      270,
+      900,
+      340
+    ],
+    "before": {
+      "medianRGB": [
+        33.0,
+        31.0,
+        28.0
+      ],
+      "linearRelativeY": 0.013871464063710334,
+      "RminusB": 5.0
+    },
+    "after": {
+      "medianRGB": [
+        28.0,
+        29.0,
+        29.0
+      ],
+      "linearRelativeY": 0.012143144257449107,
+      "RminusB": -1.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  },
+  {
+    "asset": "Archive",
+    "material": "nearLeftColumn",
+    "box": [
+      115,
+      200,
+      185,
+      290
+    ],
+    "before": {
+      "medianRGB": [
+        32.0,
+        31.0,
+        31.0
+      ],
+      "linearRelativeY": 0.013859781339965174,
+      "RminusB": 1.0
+    },
+    "after": {
+      "medianRGB": [
+        27.0,
+        28.0,
+        31.0
+      ],
+      "linearRelativeY": 0.011624484134346543,
+      "RminusB": -4.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  },
+  {
+    "asset": "Boss",
+    "material": "foregroundFloor",
+    "box": [
+      720,
+      685,
+      1010,
+      735
+    ],
+    "before": {
+      "medianRGB": [
+        71.0,
+        65.0,
+        55.0
+      ],
+      "linearRelativeY": 0.05396022013322597,
+      "RminusB": 16.0
+    },
+    "after": {
+      "medianRGB": [
+        45.0,
+        48.0,
+        48.0
+      ],
+      "linearRelativeY": 0.028851935211175732,
+      "RminusB": -3.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  },
+  {
+    "asset": "Boss",
+    "material": "unlitBackWall",
+    "box": [
+      740,
+      270,
+      900,
+      340
+    ],
+    "before": {
+      "medianRGB": [
+        11.0,
+        11.0,
+        10.0
+      ],
+      "linearRelativeY": 0.003324062363867902,
+      "RminusB": 1.0
+    },
+    "after": {
+      "medianRGB": [
+        7.0,
+        7.0,
+        8.0
+      ],
+      "linearRelativeY": 0.0021466035330540887,
+      "RminusB": -1.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  },
+  {
+    "asset": "Boss",
+    "material": "nearLeftColumn",
+    "box": [
+      115,
+      200,
+      185,
+      290
+    ],
+    "before": {
+      "medianRGB": [
+        34.0,
+        34.0,
+        33.0
+      ],
+      "linearRelativeY": 0.015939415725854132,
+      "RminusB": 1.0
+    },
+    "after": {
+      "medianRGB": [
+        28.0,
+        31.0,
+        33.0
+      ],
+      "linearRelativeY": 0.01336654786196943,
+      "RminusB": -5.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  },
+  {
+    "asset": "Training",
+    "material": "foregroundFloor",
+    "box": [
+      720,
+      685,
+      1010,
+      735
+    ],
+    "before": {
+      "medianRGB": [
+        69.0,
+        63.0,
+        52.0
+      ],
+      "linearRelativeY": 0.050681559276884454,
+      "RminusB": 17.0
+    },
+    "after": {
+      "medianRGB": [
+        49.0,
+        50.0,
+        51.0
+      ],
+      "linearRelativeY": 0.031731885137870196,
+      "RminusB": -2.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  },
+  {
+    "asset": "Training",
+    "material": "unlitBackWall",
+    "box": [
+      740,
+      270,
+      900,
+      340
+    ],
+    "before": {
+      "medianRGB": [
+        31.0,
+        13.0,
+        11.0
+      ],
+      "linearRelativeY": 0.0060331603496358655,
+      "RminusB": 20.0
+    },
+    "after": {
+      "medianRGB": [
+        31.0,
+        6.0,
+        8.0
+      ],
+      "linearRelativeY": 0.004390875033356367,
+      "RminusB": 23.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  },
+  {
+    "asset": "Training",
+    "material": "nearLeftColumn",
+    "box": [
+      115,
+      200,
+      185,
+      290
+    ],
+    "before": {
+      "medianRGB": [
+        30.0,
+        30.0,
+        30.0
+      ],
+      "linearRelativeY": 0.01298303234217301,
+      "RminusB": 0.0
+    },
+    "after": {
+      "medianRGB": [
+        27.0,
+        29.0,
+        31.0
+      ],
+      "linearRelativeY": 0.012106702854659947,
+      "RminusB": -4.0
+    },
+    "limit": "Same screen coordinates only; a room may have a different depicted material/occlusion. No universal pass threshold."
+  }
+]

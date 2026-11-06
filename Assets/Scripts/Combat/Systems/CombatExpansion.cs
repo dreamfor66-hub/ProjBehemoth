@@ -67,6 +67,7 @@ namespace DungeonSlash
         }
         private void TickExpandedCombat(float dt)
         {
+            foreach (var buffs in companionBuffs.Values.ToArray()) buffs.Tick(dt);
             foreach (var monster in activeMonsters)
             {
                 var runtime = monster.Runtime;
@@ -94,7 +95,7 @@ namespace DungeonSlash
                 if (runtime.CounterAt > 0 && Player.CombatTime >= runtime.CounterAt)
                 {
                     runtime.CounterAt = -1;
-                    if (!runtime.IsStunned) { var result = Player.ReceiveDamage(new DamageRequest(DamageType.MonsterAttack, 9f, 10f, true, runtime)); ShowPlayerDamage(result); ResolveDamageTriggers(result, monster); }
+                    if (!runtime.IsStunned) { var result = HitPipeline.Attack(new HitRequest(runtime.Data.counterHit, run.Buffs, runtime.Data.counterHit.damage.amount, HitResolution.Incoming, run, runtime.Buffs)).Player; ShowPlayerDamage(result); ResolveDamageTriggers(result, monster); }
                 }
             }
             ResolveQueuedAbilities(0); RefreshCompanions();
@@ -103,122 +104,36 @@ namespace DungeonSlash
         }
         public bool TryCastSpell(SwipeDirection slot, float castingSeconds, AttackSegment? aim = null)
         {
-            if (!IsActive || InputPaused || resolvingAttackSequence || !Player.CanNormalAttack()) return false;
-            var spell = run.Slot(slot);
-            if (spell == null) { ShowDamage(sceneView.PlayerPosition, GameText.Get("ui.combatexpansion.4520ed9e"), new Color(.7f, .75f, .8f)); return false; }
-            var runtime = run.RuntimeFor(spell);
-            if (runtime.Cooldown > 0) { ShowDamage(sceneView.PlayerPosition, GameText.Format("ui.combatexpansion.98b418ae", runtime.Cooldown), Color.gray); return false; }
-            if (castingSeconds + .015f < spell.castingSeconds * Player.SpellCastingFor(spell)) { ShowDamage(sceneView.PlayerPosition, GameText.Get("ui.combatexpansion.411a9b44"), new Color(1f, .7f, .35f)); return false; }
-            if (!activeMonsters.Any(monster => monster.Runtime.IsAlive)) return false;
-            if (!Player.TrySpendMp(spell.mpCost)) { ShowDamage(sceneView.PlayerPosition, GameText.Get("ui.mana.insufficient"), new Color(.5f, .65f, 1)); return false; }
-            runtime.Use(Player); run.SpellCasts++;
-            var target = aim.HasValue&&spell.targeting!=SpellTargeting.Automatic?ChooseAimedTarget(spell,aim.Value):ChooseSpellTarget(spell);
-            var context = new EquipmentTriggerContext(aim ?? default, TriggerAttackType.None, TriggerAttackWay.None, false, target?.Runtime.IsStunned ?? false, target?.Runtime, spell: spell, enemyCount: activeMonsters.Count(item => item.Runtime.IsAlive));
-            run.StartAction(context); Player.StartAttackCooldown();playerView?.PlayAttack(); FireSpell(spell, 1, target, aim);
-            run.EmitEvent(TriggerType.OnSpellCast, context); ResolveQueuedAbilities(0); run.CompleteAction(TriggerType.OnSpellCast, context);
-            input?.ResetCasting();
-            if (activeMonsters.All(monster => !monster.Runtime.IsAlive)) Finish(true);
-            return true;
+            return aim.HasValue && TryUseSkill(run?.SelectedSkill, aim.Value);
         }
-        private IEnumerator EchoSpell(SpellData spell, float ratio, float delay, AttackSegment? aim=null) { yield return new WaitForSeconds(delay); if (IsActive) FireSpell(spell, ratio,null,aim); }
-        private ActiveMonster ChooseSpellTarget(SpellData spell)
+        private IEnumerator EchoSpell(SpellData spell, float ratio, float delay, Vector2 origin, BuffManager recipient=null)
         {
-            var living = activeMonsters.Where(monster => monster.Runtime.IsAlive).ToArray();
-            if (living.Length == 0) return null;
-            if (spell.element == SpellElement.Fire) return living.OrderBy(monster => monster.Runtime.CurrentHp / monster.Runtime.MaxHp).ThenBy(monster => monster.Runtime.CurrentHp).First();
-            if (spell.element == SpellElement.Ice)
-            {
-                if (lastStaffTarget != null && lastStaffTarget.Runtime.IsAlive) return lastStaffTarget;
-                var highest = living.Max(monster => monster.Runtime.CurrentHp); living = living.Where(monster => Mathf.Approximately(monster.Runtime.CurrentHp, highest)).ToArray();
-            }
-            else { var rods = living.Where(monster => monster.Runtime.LightningRodUntil > Player.CombatTime).ToArray(); if (rods.Length > 0) living = rods; }
-            return living[spellRandom.Next(living.Length)];
+            var serial = encounterSerial;
+            var elapsed = 0f;
+            while (elapsed < delay && IsActive && serial == encounterSerial) { yield return null; if (!InputPaused) elapsed += Time.deltaTime; }
+            if (!IsActive || serial != encounterSerial) yield break;
+            ApplySkillHit(spell, origin, ratio, recipient);
         }
-        private void FireSpell(SpellData spell, float multiplier, ActiveMonster primary = null, AttackSegment? aim = null)
+        private void HitSpell(ActiveMonster target, SpellData spell, float damage, AttackSegment segment, HitData hit, Vector2 origin)
         {
-            if(aim.HasValue && spell.targeting!=SpellTargeting.Automatic){FireAimedSpell(spell,multiplier,aim.Value);return;}
-            var target = primary ?? ChooseSpellTarget(spell); if (target == null) return;
-            var damage = spell.damage * multiplier * Player.AllDamageMultiplier * Player.ElementMultiplier(spell.element);
-            damage *= 1 + Player.Rule(AbilityRule.SpellDamageBonus, new EquipmentTriggerContext(default, TriggerAttackType.None, TriggerAttackWay.None, false, false, target.Runtime, spell: spell));
-            var origin = sceneView.PlayerPosition + Vector2.up * 65f;
-            ShowDamage(origin + Vector2.up * 65f, spell.displayName, spell.Color);
-            if (spell.shape == SpellShape.Utility) { ApplySpellAbilities(spell, target); return; }
-            if (spell.shape is SpellShape.PersistentArea or SpellShape.Rain) { StartCoroutine(SustainSpell(spell, target.Position, multiplier)); return; }
-            if (spell.shape == SpellShape.Chain)
-            {
-                var visited = new System.Collections.Generic.HashSet<ActiveMonster>(); var current = target;
-                var count = spell.chainTargets + Mathf.RoundToInt(Player.Rule(AbilityRule.SpellChainTargets));
-                for (var i = 0; i < count && current != null; i++)
-                {
-                    ShowSpellPath(origin, current.Position, spell); visited.Add(current); HitSpell(current, spell, damage); origin = current.Position;
-                    current = activeMonsters.Where(monster => monster.Runtime.IsAlive && !visited.Contains(monster) && Vector2.Distance(origin, monster.Position) <= spell.radius).OrderBy(monster => Vector2.Distance(origin, monster.Position)).FirstOrDefault();
-                }
-            }
-            else if (spell.shape == SpellShape.Burst)
-            {
-                ShowSpellPath(origin, target.Position, spell);
-                attackLine?.ShowSpellArea(target.Position, spell.radius, spell.Color);
-                foreach (var monster in activeMonsters.Where(monster => monster.Runtime.IsAlive && monster.Runtime.Data.OverlapsArea(target.Position, spell.radius, monster.Position, monster.VisualScale)).ToArray()) HitSpell(monster, spell, damage);
-            }
-            else
-            {
-                var direction = (target.Position - origin).normalized; var end = target.Position + direction * 650f;
-                var segment = new AttackSegment(origin, end, spell.width); ShowSpellPath(origin, end, spell);
-                foreach (var monster in activeMonsters.Where(monster => monster.Runtime.IsAlive).ToArray())
-                    if (monster == target || monster.Runtime.Data.IntersectsBody(segment, monster.Position, monster.VisualScale)) HitSpell(monster, spell, damage);
-            }
-        }
-        private ActiveMonster ChooseAimedTarget(SpellData spell,AttackSegment aim)
-        {
-            var direction=(aim.End-aim.Start).normalized;var ray=new AttackSegment(aim.Start,aim.Start+direction*1800,spell.width);
-            return activeMonsters.Where(m=>m.Runtime.IsAlive&&(spell.targeting==SpellTargeting.SwipeRay?m.Runtime.Data.IntersectsBody(ray,m.Position,m.VisualScale):m.Runtime.Data.OverlapsArea(aim.End,spell.radius,m.Position,m.VisualScale))).OrderBy(m=>Vector2.Distance(m.Position,spell.targeting==SpellTargeting.SwipeRay?aim.Start:aim.End)).FirstOrDefault();
-        }
-        private void FireAimedSpell(SpellData spell,float multiplier,AttackSegment aim)
-        {
-            var damage=spell.damage*multiplier*Player.AllDamageMultiplier*Player.ElementMultiplier(spell.element);
-            var target=ChooseAimedTarget(spell,aim);
-            damage*=1+Player.Rule(AbilityRule.SpellDamageBonus,new EquipmentTriggerContext(aim,TriggerAttackType.None,TriggerAttackWay.None,false,target?.Runtime.IsStunned??false,target?.Runtime,spell:spell));
-            ShowDamage(aim.Start,spell.displayName,spell.Color);
-            if(spell.targeting==SpellTargeting.SwipeRay)
-            {
-                var direction=(aim.End-aim.Start).normalized;
-                var ray=new AttackSegment(aim.Start,aim.Start+direction*1800,spell.width);
-                ShowSpellPath(ray.Start,ray.End,spell);
-                foreach(var monster in activeMonsters.Where(m=>m.Runtime.IsAlive).ToArray())
-                    if(monster.Runtime.Data.IntersectsBody(ray,monster.Position,monster.VisualScale))HitSpell(monster,spell,damage);
-                return;
-            }
-            var point=aim.End;
-            ShowSpellPath(point+Vector2.up*1200,point,spell);
-            attackLine?.ShowSpellArea(point,spell.radius,spell.Color);
-            var first=activeMonsters.Where(m=>m.Runtime.IsAlive&&m.Runtime.Data.OverlapsArea(point,spell.radius,m.Position,m.VisualScale)).OrderBy(m=>Vector2.Distance(m.Position,point)).FirstOrDefault();
-            if(first==null)return;
-            if(spell.shape!=SpellShape.Chain){foreach(var m in activeMonsters.Where(m=>m.Runtime.IsAlive&&m.Runtime.Data.OverlapsArea(point,spell.radius,m.Position,m.VisualScale)).ToArray())HitSpell(m,spell,damage);return;}
-            var visited=new System.Collections.Generic.HashSet<ActiveMonster>();var current=first;
-            var count=spell.chainTargets+Mathf.RoundToInt(Player.Rule(AbilityRule.SpellChainTargets));
-            for(var i=0;i<count&&current!=null;i++)
-            {
-                visited.Add(current);HitSpell(current,spell,damage);var origin=current.Position;
-                current=activeMonsters.Where(m=>m.Runtime.IsAlive&&!visited.Contains(m)&&Vector2.Distance(m.Position,origin)<=spell.radius).OrderBy(m=>Vector2.Distance(m.Position,origin)).FirstOrDefault();
-                if(current!=null)ShowSpellPath(origin,current.Position,spell);
-            }
-        }
-        private void HitSpell(ActiveMonster target, SpellData spell, float damage)
-        {
-            if (damage > 0 || spell.slowSeconds > 0) target.Runtime.NotifyAttacked();
-            DealMagic(target, damage, spell.Color);
-            if (spell.slowSeconds > 0) target.Runtime.Slow(spell.slowSeconds + Player.Rule(AbilityRule.SlowDurationBonus));
-            ApplySpellAbilities(spell, target);
+            var context = new EquipmentTriggerContext(segment, TriggerAttackType.None, TriggerAttackWay.None, false, target.Runtime.IsStunned, target.Runtime, spell: spell, damage: damage, actor: run.Buffs, recipient: target.Runtime.Buffs, castOrigin: origin);
+            var effects = run.BeginHit(TriggerType.OnHit, context);
+            if (damage > 0 || hit.hitApplyBuff.Any(buff => buff.harmful)) target.Runtime.NotifyAttacked();
+            var dealt = DealMagic(target, hit, damage, spell.Color, context, false);
+            run.FinishHit(effects, dealt);
+            if (dealt > 0) run.Buffs.Dispatch(TriggerType.OnDealtHit, context.WithDamage(dealt).WithActor(run.Buffs, target.Runtime.Buffs));
+            ResolveQueuedAbilities(0);
+            ApplyHitBuffs(hit, target.Runtime.Buffs, context.WithDamage(dealt));
             // No weak-point resolution: spells cannot replace weapon/staff charge attacks.
         }
-        private void ShowSpellPath(Vector2 from, Vector2 to, SpellData spell) => attackLine?.ShowSpell(new AttackSegment(from, to, spell.width), spell.Color);
-        private void DealMagic(ActiveMonster target, float damage, Color color)
+        private float DealMagic(ActiveMonster target, HitData hit, float damage, Color color, EquipmentTriggerContext context = default, bool applyBuffs = true)
         {
-            if (target == null || !target.Runtime.IsAlive) return;
-            var result=damageResolver.ApplyToMonster(target.Runtime,damage,Player,criticalRandom,!InfiniteBattleEnabled);
+            if (target == null || !target.Runtime.IsAlive) return 0;
+            var result=HitPipeline.Attack(new HitRequest(hit, target.Runtime.Buffs, damage, run: run, actor: context.Actor ?? run.Buffs, context: context, random: criticalRandom, apply: !InfiniteBattleEnabled, applyBuffs: applyBuffs)).Monster;
             target.View.Bind(target.Runtime);if(result.Damage>0)ShowHitDamage(target.Position,result.Damage,result.IsCritical);
             if (!target.Runtime.IsAlive && Player.MonsterKillHeal > 0) Player.Heal(Player.MonsterKillHeal);
             ReportKill(target.Runtime, new EquipmentTriggerContext(default, TriggerAttackType.None, TriggerAttackWay.None, false, false, target.Runtime, spell: run.ActionContext.Spell, damage: result.Damage));
+            return result.Damage;
         }
     }
 }

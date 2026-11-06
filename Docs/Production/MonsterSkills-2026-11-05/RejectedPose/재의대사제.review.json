@@ -1,0 +1,56 @@
+{
+  "species": "재의대사제",
+  "status": "rejected_latest_user_camera_pose_preservation",
+  "date": "2026-11-05",
+  "mode": "built-in image_gen",
+  "sheet": "Sheets/재의대사제.png",
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  "references": [
+    {
+      "path": "References/dd-necromancer.png",
+      "url": "https://image.pngaaa.com/53/3896053-middle.png",
+      "search": "darkestDungeon necromancer sprite png",
+      "role": "related actual DD ritual undead creature, PRIMARY input, opened"
+    },
+    {
+      "path": "References/dd-collector.png",
+      "url": "https://bogleech.com/vgmonsters/dd-collector.png",
+      "role": "actual DD robed undead, PRIMARY style input opened"
+    },
+    {
+      "path": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재의대사제_Idle.png",
+      "role": "identity cues only last input, opened"
+    }
+  ],
+  "prompts": [
+    "Create an ORIGINAL Darkest Dungeon II sequel combat monster painted in the exact first two ACTUAL DD monster images' visual language. Input1 Necromancer and input2 Collector are the primary style/design/emotional authorities. Input3 is ONLY a list of identity cues, NOT drawing style: this project's Ash High Priest is a hooded undead hierophant with a long bird-skull mask, narrow pale eye holes, muted claret priest stoles bearing ONE simple faded sun sigil, dark robe, tarnished brass small sun-halo ring behind hood, one hand holds a cage lantern with a restrained solid violet flame; other hand is bony. Reimagine those cues as a frightening ritual adult figure in the actual DD world, materially grim and anatomically mature. The old project's smooth geometric cartoon treatment must disappear. Do NOT retain triangular/polygon cloth planes, vector-clean edges, mascot head, shiny flat gold, repetitive contour teeth, huge unbroken bright mask, or lots of tiny distress/speckles. Use lively uneven pen contours with purposeful breaks, large irregular black brush-shadow shapes swallowing cloth/body, a few broad muted material colors and spare asymmetric light strokes. Cloth hangs with weight in simple broad folds, lantern has coherent cage perspective/real handle grip; occult ring is a physical metal object, no aura. Mature DD-specific decay of character and tension, not generic Halloween wizard. Compose 5 DISTINCT full-body paintings on one exact 3x2 transparent sprite sheet: top Idle (quietly ominous hood bowed, lantern hangs), Ready (bony ritual claw lifted and lantern drawn inward), Attack (throws ritual hand forward and lantern thrust out, fully drawn new anatomy), bottom Stunned (buckled posture, skull and lantern drooping), Dead (slack fallen robe and skull with lantern laid down), sixth empty. Each equal square cell separated by ample margins, all complete lantern/halo/hands/feet inside, 1536x1024. Opaque art only; everything outside is alpha ZERO. No paper, no checkerboard, smoke, fog, aura, soft halo, glow cloud, ground or cast shadow. No text/grid.",
+    "Edit target image1 Ash High Priest sheet. Images2-3 are ACTUAL DD Necromancer and Collector for required drawing character. Keep this mature ominous character, exact skull-mask/halo/lantern identity, five authored poses and large connected black shadow masses. Remove ONLY small stippling, speckled mottling and many small torn cloth teeth: turn robe/stole material interiors into quiet broad matte planes with only a few broad purposeful ink folds, and reduce shredding to 2-3 substantial worn hem breaks. Do not smooth the meaningful variable hand-ink, do not turn shading into straight triangular polygon facets, do not brighten or flatten the blacks. Stoles keep muted burgundy and small faded sun icon; lantern remains structurally coherent with solid violet fire and no bloom. Keep every full figure intact in 3x2 cell locations (top Idle Ready Attack; bottom Stunned Dead Empty), preserve transparency with all non-character pixels alpha ZERO, no fog/ground/halo or drop shadow. Maintain bleak character and restrained light exactly."
+  ],
+  "review": {
+    "drawing": "Rebuilt from DD Necromancer/Collector primary inputs rather than target style. Uneven pen contours, broad hanging folds and irregular black brush masses; initial excessive robe shreds removed. Small material grain remains, limited rather than facet construction.",
+    "design": "Skull-beaked ritual hierophant with mature bony articulated hands; retains physical sun-ring and held cage lantern; threatening DD ritual character.",
+    "palette": "Deep black/brown robe with muted claret stoles, restrained dull brass and pale mask only partly exposed. Solid violet flame stays within lantern.",
+    "geometry": "Five authored positions, coherent shoulder/elbow/wrist and lantern handle grip, whole mask/ring/feet retained; dead fully slack. Ready and attack gestures differ. 3x2 fit.",
+    "limits": "Root must compare actual combat-size composite to DD and run states before final acceptance.",
+    "alpha": {
+      "cornerAlpha": 0,
+      "zeroFraction": 0.63218053182,
+      "sixthEmptyAreaMax": 1
+    }
+  },
+  "sourceReady": false,
+  "latestUserCorrection": "DD is drawing style only; preserve original front-facing camera, gaze and authored per-state pose. Prior generation invented poses / side views and cannot be installed."
+}

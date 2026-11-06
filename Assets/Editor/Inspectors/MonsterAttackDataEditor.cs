@@ -13,8 +13,7 @@ namespace DungeonSlash.EditorTools
 
             Draw("type");
             Draw("displayName");
-            Draw("damage");
-            Draw("shieldDamage");
+            Draw("hit", includeChildren: true);
             Draw("windupDuration");
             Draw("recoveryDuration");
             Draw("guardable");

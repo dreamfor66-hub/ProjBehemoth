@@ -1,0 +1,58 @@
+{
+  "species": "일식의키메라",
+  "generationMode": "built-in image_gen",
+  "source": "C:\\Users\\user\\.codex\\generated_images\\01a1a7ac-acf5-7472-ad38-882419eee974\\exec-9bf161d9-7dfc-4fa2-872c-13b44bb75b53.png",
+  "prompt": "Use case: style-transfer. FIRST INPUT is original game sprite states. Repaint existing cell-by-cell ORIGINAL POSES, exact camera/composition, forward gaze at player/viewer, head/body direction, limb/weapon positions, foreshortening and action direction. NO DD side-view transfer, no new poses for existing states. Actual DD images after first give ONLY drawing: selective variable-width hand ink, huge connected internal black shadows, broad quiet subdued matte light/color. Replace vector/polygon/toy rendering with mature ominous illustrated material, without changing proportions/equipment or adding clutter/noise/shards. OUTPUT true-transparent 1536x1024 3x2 sheet: Idle/Ready/Attack, Stunned/Dead/EMPTY. Entire figures/tail/weapon in own cell with safe margin. If original Stunned empty, add a FIFTH frontal minimally sagging stagger in bottom-left, not a new camera. Keep all four existing original states. No fog/halo/shadow/floor/checkerboard/text, opaque ink inside body. Winged horned chimera as original upright powerful humanoid lion body with ochre mane, TWO curled oxblood ram horns, TWO batlike wings, gray-bone skin, dark wrist bracers and curving tail. Camera exactly original frontal chest/head with player gaze. Idle original arms low, open jaws roaring; Ready original one fist cocked image-left while other claw forward-right; Attack original HUGE near open claw projects toward viewer on image-left, other arm extended right, not side swipe. Dead original frontal kneeling/crouched low head and arms at floor, wings lowered, never side-lying. New Stunned bottom-left minimal slumped frontal stagger. Keep mature severe beast face, two arms/two legs/2wings/2horns; no pig/swine anatomy transfer.",
+  "sourceReady": true,
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/일식의키메라/OriginalStates.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-gargoyle.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-SwinePrince.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ]
+  },
+  "crops": [
+    {
+      "state": "Stunned",
+      "x": 0,
+      "y": 512,
+      "width": 490,
+      "height": 512
+    },
+    {
+      "state": "Dead",
+      "x": 490,
+      "y": 512,
+      "width": 570,
+      "height": 512
+    }
+  ],
+  "originalPoseReview": {
+    "passed": true,
+    "notes": "Original player-facing lion head/chest, two horns/wings, low arms Idle, cocked image-left fist Ready, near image-left open claw projecting at player Attack and frontal low folded Dead retained. New Stunned frontal head/arms droop. Numeric connected-component audit finds exactly five separated figures; crop split x490 retains whole Dead wing extending8px left of standardcell."
+  },
+  "review": {
+    "drawing": "Actual DD named related creature compared; expressive organic broad selective ink with connected interior blacks and limited material planes. Fine matte source grain evaluated at installed size.",
+    "design": "Original identity and state-specific camera, gaze, direction, equipment arrangement retained.",
+    "palette": "Original color families under restrained light and substantial occluding blacks.",
+    "geometry": "Original linked limb/weapon action preserved, whole figures; corners alpha0–1, no opaque backdrop. Final Unity composition pending.",
+    "runtime": "pending"
+  },
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/일식의키메라-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  }
+}

@@ -1,0 +1,4865 @@
+{
+  "note": "Eligible random pool from RandomEventSystem.cs filter; current content count matches 18 eligible events. Data/Debug serialized references alone are not active gameplay proof. Root actual core14 and companion screenshots give additional runtime evidence. Excluded events were not followed into new production without a known call path.",
+  "counts": {
+    "no-scene-root-path": 10,
+    "eligible-gameplay-path": 110,
+    "serialized-reference-only": 26,
+    "active-content-hidden-in-navigation": 6
+  },
+  "eligibleEvents": [
+    "Assets/Data/Dungeon/Events/Data_Event_귀환로의_측량사.asset",
+    "Assets/Data/Dungeon/Events/Data_Event_그_돌에_적힌_이름.asset",
+    "Assets/Data/Dungeon/Events/Data_Event_금니패를_파는_중개인.asset",
+    "Assets/Data/Dungeon/Events/Data_Event_깃발을_지키는_짐승.asset",
+    "Assets/Data/Dungeon/Events/Data_Event_꺼진_기도.asset",
+    "Assets/Data/Dungeon/Events/Data_Event_끊어진_호위.asset",
+    "Assets/Data/Dungeon/Events/Data_Event_돌틈의_핏덩이.asset",
+    "Assets/Data/Dungeon/Events/Data_Event_번개를_파는_행상.asset",
+    "Assets/Data/Dungeon/Events/Data_Event_봉인된_교범.asset",
+    "Assets/Data/Dungeon/Events/Data_Event_성장한_제자.asset",
+    "Assets/Data/Dungeon/Events/Data_Event_어디까지_풀_것인가.asset",
+    "Assets/Data/Dungeon/Events/Data_Event_예약자의_표식.asset",
+    "Assets/Data/Dungeon/Events/Data_Event_운반틀의_저당.asset",
+    "Assets/Data/Dungeon/Events/Data_Event_이름_없는_회수표.asset",
+    "Assets/Data/Dungeon/Events/Data_Event_지팡이_끝의_수업.asset",
+    "Assets/Data/Dungeon/Events/Data_Event_짐_하나만_부탁하네.asset",
+    "Assets/Data/Dungeon/Events/Data_Event_침하하는_급료고.asset",
+    "Assets/Data/Dungeon/Events/Data_Event_회수표를_단_개.asset"
+  ],
+  "excludedEvents": [
+    "Assets/Data/Dungeon/Events/Data_Event_거울이_먼저_벤다.asset",
+    "Assets/Data/Dungeon/Events/Data_Event_끊어진_회수선.asset",
+    "Assets/Data/Dungeon/Events/Data_Event_날이_아니라_버릇을_간다.asset",
+    "Assets/Data/Dungeon/Events/Data_Event_내일의_한숨.asset",
+    "Assets/Data/Dungeon/Events/Data_Event_두_번째_맥박.asset",
+    "Assets/Data/Dungeon/Events/Data_Event_문이_이름을_틀리게_부른다.asset",
+    "Assets/Data/Dungeon/Events/Data_Event_소리_나는_쪽을_받쳐라.asset",
+    "Assets/Data/Dungeon/Events/Data_Event_지워지지_않는_서약.asset"
+  ],
+  "activeRoomObjectCount": 33,
+  "roomObjectActivity": [
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_거울.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_거울이_먼저_벤다.asset",
+          "line": 177,
+          "field": "worldObject: {fileID: 11400000, guid: 785239072a25c4f4cbeebeaf994be1d9, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Mirror_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Mirror_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Mirror_Side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Mirror_Side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Mirror_Rear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Mirror_Rear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": null,
+          "pngs": []
+        }
+      ],
+      "displayHeight": "390",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": false,
+      "eligibleGameplayConsumers": []
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_금니의도박꾼.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_금니패를_파는_중개인.asset",
+          "line": 145,
+          "field": "worldObject: {fileID: 11400000, guid: 03e2e6c9efd7d1342a12e6662aca6e76, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51501,
+          "field": "- {fileID: 11400000, guid: 03e2e6c9efd7d1342a12e6662aca6e76, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/Trials/Angular01_Main.unity",
+          "line": 57710,
+          "field": "- {fileID: 11400000, guid: 03e2e6c9efd7d1342a12e6662aca6e76, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_금니의도박꾼_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_금니의도박꾼_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_금니의도박꾼_Side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_금니의도박꾼_Side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_금니의도박꾼_Rear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_금니의도박꾼_Rear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": null,
+          "pngs": []
+        }
+      ],
+      "displayHeight": "350",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Dungeon/Events/Data_Event_금니패를_파는_중개인.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_급료고의빈배수구.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_침하하는_급료고.asset",
+          "line": 169,
+          "field": "resultingWorldObject: {fileID: 11400000, guid: 222e8bc3fe82fc841b802697b166b38a, type: 2}"
+        },
+        {
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_침하하는_급료고.asset",
+          "line": 203,
+          "field": "resultingWorldObject: {fileID: 11400000, guid: 222e8bc3fe82fc841b802697b166b38a, type: 2}"
+        },
+        {
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_침하하는_급료고.asset",
+          "line": 244,
+          "field": "resultingWorldObject: {fileID: 11400000, guid: 222e8bc3fe82fc841b802697b166b38a, type: 2}"
+        },
+        {
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_침하하는_급료고.asset",
+          "line": 278,
+          "field": "resultingWorldObject: {fileID: 11400000, guid: 222e8bc3fe82fc841b802697b166b38a, type: 2}"
+        },
+        {
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_저주받은금고.asset",
+          "line": 25,
+          "field": "usedForm: {fileID: 11400000, guid: 222e8bc3fe82fc841b802697b166b38a, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51502,
+          "field": "- {fileID: 11400000, guid: 222e8bc3fe82fc841b802697b166b38a, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_급료고의빈배수구_front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_급료고의빈배수구_front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_급료고의빈배수구_side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_급료고의빈배수구_side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_급료고의빈배수구_rear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_급료고의빈배수구_rear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": null,
+          "pngs": []
+        }
+      ],
+      "displayHeight": "130.41618",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Dungeon/Events/Data_Event_침하하는_급료고.asset",
+        "Assets/Data/Presentation/Exploration/Data_RoomObject_저주받은금고.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_길위의노마법사.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_귀환로의_측량사.asset",
+          "line": 197,
+          "field": "worldObject: {fileID: 11400000, guid: e63e4a7dade2c9e49b4aa1081867716b, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51503,
+          "field": "- {fileID: 11400000, guid: e63e4a7dade2c9e49b4aa1081867716b, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/Trials/Angular01_Main.unity",
+          "line": 57711,
+          "field": "- {fileID: 11400000, guid: e63e4a7dade2c9e49b4aa1081867716b, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_길위의노마법사_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_길위의노마법사_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_길위의노마법사_Side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_길위의노마법사_Side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_길위의노마법사_Rear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_길위의노마법사_Rear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": null,
+          "pngs": []
+        }
+      ],
+      "displayHeight": "400",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Dungeon/Events/Data_Event_귀환로의_측량사.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_깃발곁의가시등짐승.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_깃발을_지키는_짐승.asset",
+          "line": 87,
+          "field": "worldObject: {fileID: 11400000, guid: 297f092a5c2f1734a888b6661fb477b3, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51504,
+          "field": "- {fileID: 11400000, guid: 297f092a5c2f1734a888b6661fb477b3, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/Trials/Angular01_Main.unity",
+          "line": 57712,
+          "field": "- {fileID: 11400000, guid: 297f092a5c2f1734a888b6661fb477b3, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Monster_깃발곁의가시등짐승_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Monster_깃발곁의가시등짐승_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Monster_깃발곁의가시등짐승_Side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Monster_깃발곁의가시등짐승_Side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Monster_깃발곁의가시등짐승_Rear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Monster_깃발곁의가시등짐승_Rear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Monster_깃발곁의가시등짐승_UsedFront.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Monster_깃발곁의가시등짐승_UsedFront.png"
+          ]
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Monster_깃발곁의가시등짐승_UsedFront.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Monster_깃발곁의가시등짐승_UsedFront.png"
+          ]
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Monster_깃발곁의가시등짐승_UsedFront.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Monster_깃발곁의가시등짐승_UsedFront.png"
+          ]
+        }
+      ],
+      "displayHeight": "350",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Dungeon/Events/Data_Event_깃발을_지키는_짐승.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_나무상자.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Presentation/Data_Exploration_탐험.asset",
+          "line": 40,
+          "field": "fallbackStory: {fileID: 11400000, guid: e9a7042ed43f96c43a2daaa00dc799f3, type: 2}"
+        },
+        {
+          "asset": "Assets/Data/Presentation/Data_Exploration_탐험.asset",
+          "line": 46,
+          "field": "- {fileID: 11400000, guid: e9a7042ed43f96c43a2daaa00dc799f3, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51505,
+          "field": "- {fileID: 11400000, guid: e9a7042ed43f96c43a2daaa00dc799f3, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Crate_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Crate_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Crate_Side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Crate_Side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Crate_Rear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Crate_Rear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": null,
+          "pngs": []
+        }
+      ],
+      "displayHeight": "185",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Presentation/Data_Exploration_탐험.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_남겨진짐.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_상인.asset",
+          "line": 25,
+          "field": "usedForm: {fileID: 11400000, guid: 8af8a3590dc84241839c61343f511f3f, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51506,
+          "field": "- {fileID: 11400000, guid: 8af8a3590dc84241839c61343f511f3f, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_행상_SeatedUsedFront.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_행상_SeatedUsedFront.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_행상_SeatedUsedSide.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_행상_SeatedUsedSide.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_행상_SeatedUsedRear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_행상_SeatedUsedRear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": null,
+          "pngs": []
+        }
+      ],
+      "displayHeight": "160",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Presentation/Exploration/Data_RoomObject_상인.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_노마법사의수정지팡이.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_지팡이_끝의_수업.asset",
+          "line": 237,
+          "field": "worldObject: {fileID: 11400000, guid: 95a5b5e8471ff7d4793635988e37cba7, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51507,
+          "field": "- {fileID: 11400000, guid: 95a5b5e8471ff7d4793635988e37cba7, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/Trials/Angular01_Main.unity",
+          "line": 57713,
+          "field": "- {fileID: 11400000, guid: 95a5b5e8471ff7d4793635988e37cba7, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_노마법사의수정지팡이_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_노마법사의수정지팡이_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_노마법사의수정지팡이_Side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_노마법사의수정지팡이_Side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_노마법사의수정지팡이_Rear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_노마법사의수정지팡이_Rear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": null,
+          "pngs": []
+        }
+      ],
+      "displayHeight": "400",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Dungeon/Events/Data_Event_지팡이_끝의_수업.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_노마법사의펼친책.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_성장한_제자.asset",
+          "line": 500,
+          "field": "worldObject: {fileID: 11400000, guid: bba5492502f4bd84e8f01322952fdde9, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51508,
+          "field": "- {fileID: 11400000, guid: bba5492502f4bd84e8f01322952fdde9, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/Trials/Angular01_Main.unity",
+          "line": 57714,
+          "field": "- {fileID: 11400000, guid: bba5492502f4bd84e8f01322952fdde9, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_노마법사의펼친책_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_노마법사의펼친책_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_노마법사의펼친책_Side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_노마법사의펼친책_Side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_노마법사의펼친책_Rear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_노마법사의펼친책_Rear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": null,
+          "pngs": []
+        }
+      ],
+      "displayHeight": "400",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Dungeon/Events/Data_Event_성장한_제자.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_다친강아지.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_회수표를_단_개.asset",
+          "line": 133,
+          "field": "worldObject: {fileID: 11400000, guid: c9d93faa4f0cf8f4586b938836e0f291, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51509,
+          "field": "- {fileID: 11400000, guid: c9d93faa4f0cf8f4586b938836e0f291, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/Trials/Angular01_Main.unity",
+          "line": 57715,
+          "field": "- {fileID: 11400000, guid: c9d93faa4f0cf8f4586b938836e0f291, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_다친강아지_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_다친강아지_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_다친강아지_Side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_다친강아지_Side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_다친강아지_Rear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_다친강아지_Rear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": null,
+          "pngs": []
+        }
+      ],
+      "displayHeight": "185",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Dungeon/Events/Data_Event_회수표를_단_개.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_떠있는책.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_봉인된_교범.asset",
+          "line": 135,
+          "field": "worldObject: {fileID: 11400000, guid: af81332f4cd2de748a5e99cd1612d10e, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51510,
+          "field": "- {fileID: 11400000, guid: af81332f4cd2de748a5e99cd1612d10e, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/Trials/Angular01_Main.unity",
+          "line": 57716,
+          "field": "- {fileID: 11400000, guid: af81332f4cd2de748a5e99cd1612d10e, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Book_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Book_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Book_Side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Book_Side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Book_Rear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Book_Rear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Book_UsedFront.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Book_UsedFront.png"
+          ]
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Book_UsedSide.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Book_UsedSide.png"
+          ]
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Book_UsedRear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Book_UsedRear.png"
+          ]
+        }
+      ],
+      "displayHeight": "300",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Dungeon/Events/Data_Event_봉인된_교범.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_모래시계.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_내일의_한숨.asset",
+          "line": 135,
+          "field": "worldObject: {fileID: 11400000, guid: 0a180e87baa409d4992fd97a8b856449, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Hourglass_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Hourglass_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Hourglass_Side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Hourglass_Side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Hourglass_Rear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Hourglass_Rear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Hourglass_UsedFront.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Hourglass_UsedFront.png"
+          ]
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Hourglass_UsedSide.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Hourglass_UsedSide.png"
+          ]
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Hourglass_UsedRear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Hourglass_UsedRear.png"
+          ]
+        }
+      ],
+      "displayHeight": "230",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": false,
+      "eligibleGameplayConsumers": []
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_묶인훈련인형.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_어디까지_풀_것인가.asset",
+          "line": 153,
+          "field": "worldObject: {fileID: 11400000, guid: d620f8d08e1f7d74eaa2e0075a5c0d6c, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51511,
+          "field": "- {fileID: 11400000, guid: d620f8d08e1f7d74eaa2e0075a5c0d6c, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/Trials/Angular01_Main.unity",
+          "line": 57717,
+          "field": "- {fileID: 11400000, guid: d620f8d08e1f7d74eaa2e0075a5c0d6c, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_묶인훈련인형_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_묶인훈련인형_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_묶인훈련인형_Side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_묶인훈련인형_Side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_묶인훈련인형_Rear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_묶인훈련인형_Rear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_묶인훈련인형_UsedFront.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_묶인훈련인형_UsedFront.png"
+          ]
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_묶인훈련인형_UsedSide.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_묶인훈련인형_UsedSide.png"
+          ]
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_묶인훈련인형_UsedRear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_묶인훈련인형_UsedRear.png"
+          ]
+        }
+      ],
+      "displayHeight": "350",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Dungeon/Events/Data_Event_어디까지_풀_것인가.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_묶인훈련인형_소진.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_묶인훈련인형.asset",
+          "line": 25,
+          "field": "usedForm: {fileID: 11400000, guid: f44a8f2a47b17cd4f82efaba354de447, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51512,
+          "field": "- {fileID: 11400000, guid: f44a8f2a47b17cd4f82efaba354de447, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_묶인훈련인형_UsedFront.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_묶인훈련인형_UsedFront.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_묶인훈련인형_UsedSide.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_묶인훈련인형_UsedSide.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_묶인훈련인형_UsedRear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_묶인훈련인형_UsedRear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": null,
+          "pngs": []
+        }
+      ],
+      "displayHeight": "330",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Presentation/Exploration/Data_RoomObject_묶인훈련인형.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_버려진호위용병.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_끊어진_호위.asset",
+          "line": 161,
+          "field": "worldObject: {fileID: 11400000, guid: c0efd6cf0fb18ae4395788bc5284c680, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51513,
+          "field": "- {fileID: 11400000, guid: c0efd6cf0fb18ae4395788bc5284c680, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/Trials/Angular01_Main.unity",
+          "line": 57718,
+          "field": "- {fileID: 11400000, guid: c0efd6cf0fb18ae4395788bc5284c680, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_버려진호위용병_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_버려진호위용병_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_버려진호위용병_Side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_버려진호위용병_Side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_버려진호위용병_Rear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_버려진호위용병_Rear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": null,
+          "pngs": []
+        }
+      ],
+      "displayHeight": "340",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Dungeon/Events/Data_Event_끊어진_호위.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_번개병장수.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_번개를_파는_행상.asset",
+          "line": 151,
+          "field": "worldObject: {fileID: 11400000, guid: b047fd5d05bd19e4f89d057a0b9a0e97, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51514,
+          "field": "- {fileID: 11400000, guid: b047fd5d05bd19e4f89d057a0b9a0e97, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/Trials/Angular01_Main.unity",
+          "line": 57719,
+          "field": "- {fileID: 11400000, guid: b047fd5d05bd19e4f89d057a0b9a0e97, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_번개병장수_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_번개병장수_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_번개병장수_Side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_번개병장수_Side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_번개병장수_Rear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_번개병장수_Rear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": null,
+          "pngs": []
+        }
+      ],
+      "displayHeight": "400",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Dungeon/Events/Data_Event_번개를_파는_행상.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_벽장치.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Presentation/Data_Exploration_탐험.asset",
+          "line": 38,
+          "field": "mechanism: {fileID: 11400000, guid: df86867bd4141c1448ca57a8748bd963, type: 2}"
+        },
+        {
+          "asset": "Assets/Data/Presentation/Data_Exploration_탐험.asset",
+          "line": 45,
+          "field": "- {fileID: 11400000, guid: df86867bd4141c1448ca57a8748bd963, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51515,
+          "field": "- {fileID: 11400000, guid: df86867bd4141c1448ca57a8748bd963, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Mechanism_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Mechanism_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Mechanism_Side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Mechanism_Side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": null,
+          "pngs": []
+        }
+      ],
+      "displayHeight": "220",
+      "wallMounted": "1",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "1",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Presentation/Data_Exploration_탐험.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_보스입구.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Presentation/Data_Exploration_탐험.asset",
+          "line": 43,
+          "field": "bossEntrance: {fileID: 11400000, guid: c76f42b393399ad4e8bcc38198625c8f, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51516,
+          "field": "- {fileID: 11400000, guid: c76f42b393399ad4e8bcc38198625c8f, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/Trials/Angular01_Main.unity",
+          "line": 57720,
+          "field": "- {fileID: 11400000, guid: c76f42b393399ad4e8bcc38198625c8f, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_보스입구.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_보스입구.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_보스입구.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_보스입구.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_보스입구.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_보스입구.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": null,
+          "pngs": []
+        }
+      ],
+      "displayHeight": "400",
+      "wallMounted": "1",
+      "fitsDoorway": "1",
+      "includesDoorframe": "1",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Presentation/Data_Exploration_탐험.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_분수.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Presentation/Data_Exploration_탐험.asset",
+          "line": 30,
+          "field": "artwork: {fileID: 11400000, guid: 11d5c268c7219e649a2f9e14464dba74, type: 2}"
+        },
+        {
+          "asset": "Assets/Data/Presentation/Data_Exploration_탐험.asset",
+          "line": 32,
+          "field": "artwork: {fileID: 11400000, guid: 11d5c268c7219e649a2f9e14464dba74, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51517,
+          "field": "- {fileID: 11400000, guid: 11d5c268c7219e649a2f9e14464dba74, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/Trials/Angular01_Main.unity",
+          "line": 57721,
+          "field": "- {fileID: 11400000, guid: 11d5c268c7219e649a2f9e14464dba74, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Fountain_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Fountain_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Fountain_Side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Fountain_Side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_분수_rear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_분수_rear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Fountain_UsedFront.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Fountain_UsedFront.png"
+          ]
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Fountain_UsedSide.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Fountain_UsedSide.png"
+          ]
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_분수_usedRear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_분수_usedRear.png"
+          ]
+        }
+      ],
+      "displayHeight": "260",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Presentation/Data_Exploration_탐험.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_붉은계약서.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_지워지지_않는_서약.asset",
+          "line": 109,
+          "field": "worldObject: {fileID: 11400000, guid: c9a221aba6a89f94e8c5402049c7fef0, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/Trials/Angular01_Main.unity",
+          "line": 57722,
+          "field": "- {fileID: 11400000, guid: c9a221aba6a89f94e8c5402049c7fef0, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_붉은계약서_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_붉은계약서_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_붉은계약서_Side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_붉은계약서_Side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_붉은계약서_Rear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_붉은계약서_Rear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": null,
+          "pngs": []
+        }
+      ],
+      "displayHeight": "260",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": false,
+      "eligibleGameplayConsumers": []
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_비밀벽.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Presentation/Data_Exploration_탐험.asset",
+          "line": 41,
+          "field": "hiddenWall: {fileID: 11400000, guid: b3c9aa5278c2335448cf1ebb494a0019, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51518,
+          "field": "- {fileID: 11400000, guid: b3c9aa5278c2335448cf1ebb494a0019, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/Trials/Angular01_Main.unity",
+          "line": 57723,
+          "field": "- {fileID: 11400000, guid: b3c9aa5278c2335448cf1ebb494a0019, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Angular/Restoration01/B1-Walls.png",
+          "pngs": [
+            "Assets/Art/World/Angular/Restoration01/B1-Walls.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Angular/Restoration01/B1-Walls.png",
+          "pngs": [
+            "Assets/Art/World/Angular/Restoration01/B1-Walls.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Angular/Restoration01/B1-Walls.png",
+          "pngs": [
+            "Assets/Art/World/Angular/Restoration01/B1-Walls.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": null,
+          "pngs": []
+        }
+      ],
+      "displayHeight": "270",
+      "wallMounted": "1",
+      "fitsDoorway": "1",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Presentation/Data_Exploration_탐험.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_상인.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Dungeon/NpcApproaches/Data_Event_끊어진_거래.asset",
+          "line": 41,
+          "field": "worldObject: {fileID: 11400000, guid: d34079448194271409a4cda660b098a0, type: 2}"
+        },
+        {
+          "asset": "Assets/Data/Presentation/Data_Exploration_탐험.asset",
+          "line": 34,
+          "field": "artwork: {fileID: 11400000, guid: d34079448194271409a4cda660b098a0, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51519,
+          "field": "- {fileID: 11400000, guid: d34079448194271409a4cda660b098a0, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/Trials/Angular01_Main.unity",
+          "line": 57724,
+          "field": "- {fileID: 11400000, guid: d34079448194271409a4cda660b098a0, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_행상_SeatedFront.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_행상_SeatedFront.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_행상_SeatedSide.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_행상_SeatedSide.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_행상_SeatedRear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_행상_SeatedRear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": null,
+          "pngs": []
+        }
+      ],
+      "displayHeight": "340",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Presentation/Data_Exploration_탐험.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_상자.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Presentation/Data_Exploration_탐험.asset",
+          "line": 24,
+          "field": "artwork: {fileID: 11400000, guid: 70bd897543c8ce640bcb879214ffc2a9, type: 2}"
+        },
+        {
+          "asset": "Assets/Data/Presentation/Data_Exploration_탐험.asset",
+          "line": 26,
+          "field": "artwork: {fileID: 11400000, guid: 70bd897543c8ce640bcb879214ffc2a9, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51520,
+          "field": "- {fileID: 11400000, guid: 70bd897543c8ce640bcb879214ffc2a9, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/Trials/Angular01_Main.unity",
+          "line": 57725,
+          "field": "- {fileID: 11400000, guid: 70bd897543c8ce640bcb879214ffc2a9, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Chest_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Chest_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Chest_Side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Chest_Side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Chest_Rear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Chest_Rear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Chest_UsedFront.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Chest_UsedFront.png"
+          ]
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Chest_UsedSide.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Chest_UsedSide.png"
+          ]
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Chest_UsedRear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Chest_UsedRear.png"
+          ]
+        }
+      ],
+      "displayHeight": "250",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Presentation/Data_Exploration_탐험.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_성직자.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_꺼진_기도.asset",
+          "line": 117,
+          "field": "worldObject: {fileID: 11400000, guid: 9ebd92c677e7e4b4e9474917a29c5abe, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51521,
+          "field": "- {fileID: 11400000, guid: 9ebd92c677e7e4b4e9474917a29c5abe, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/Trials/Angular01_Main.unity",
+          "line": 57726,
+          "field": "- {fileID: 11400000, guid: 9ebd92c677e7e4b4e9474917a29c5abe, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_절망한성직자_SeatedFront.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_절망한성직자_SeatedFront.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_절망한성직자_SeatedSide.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_절망한성직자_SeatedSide.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_절망한성직자_SeatedRear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_절망한성직자_SeatedRear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": null,
+          "pngs": []
+        }
+      ],
+      "displayHeight": "280",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Dungeon/Events/Data_Event_꺼진_기도.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_씨앗.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_두_번째_맥박.asset",
+          "line": 114,
+          "field": "worldObject: {fileID: 11400000, guid: 0424b6309cfb140409586fe5ef0056f4, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Seed_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Seed_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Seed_Side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Seed_Side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Seed_Rear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Seed_Rear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Seed_UsedFront.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Seed_UsedFront.png"
+          ]
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Seed_UsedSide.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Seed_UsedSide.png"
+          ]
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Seed_UsedRear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Seed_UsedRear.png"
+          ]
+        }
+      ],
+      "displayHeight": "210",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": false,
+      "eligibleGameplayConsumers": []
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_야영지.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Presentation/Data_Exploration_탐험.asset",
+          "line": 36,
+          "field": "artwork: {fileID: 11400000, guid: ed9a285abf66bb94c8ea260acf4f5557, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51522,
+          "field": "- {fileID: 11400000, guid: ed9a285abf66bb94c8ea260acf4f5557, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/Trials/Angular01_Main.unity",
+          "line": 57727,
+          "field": "- {fileID: 11400000, guid: ed9a285abf66bb94c8ea260acf4f5557, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Camp_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Camp_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Camp_Side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Camp_Side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Camp_Rear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Camp_Rear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Camp_UsedFront.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Camp_UsedFront.png"
+          ]
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Camp_UsedSide.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Camp_UsedSide.png"
+          ]
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Camp_UsedRear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Camp_UsedRear.png"
+          ]
+        }
+      ],
+      "displayHeight": "190",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "1",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Presentation/Data_Exploration_탐험.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_엘리트입구.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Presentation/Data_Exploration_탐험.asset",
+          "line": 42,
+          "field": "eliteEntrance: {fileID: 11400000, guid: 8c16c0b41ddab5945b961fe7393cfe09, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51523,
+          "field": "- {fileID: 11400000, guid: 8c16c0b41ddab5945b961fe7393cfe09, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/Trials/Angular01_Main.unity",
+          "line": 57728,
+          "field": "- {fileID: 11400000, guid: 8c16c0b41ddab5945b961fe7393cfe09, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_엘리트입구.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_엘리트입구.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_엘리트입구.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_엘리트입구.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_엘리트입구.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_엘리트입구.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": null,
+          "pngs": []
+        }
+      ],
+      "displayHeight": "400",
+      "wallMounted": "1",
+      "fitsDoorway": "1",
+      "includesDoorframe": "1",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Presentation/Data_Exploration_탐험.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_여신상.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Presentation/Data_Exploration_탐험.asset",
+          "line": 28,
+          "field": "artwork: {fileID: 11400000, guid: 9e8f811c3bfaab14e8285837d1cd66ad, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51524,
+          "field": "- {fileID: 11400000, guid: 9e8f811c3bfaab14e8285837d1cd66ad, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/Trials/Angular01_Main.unity",
+          "line": 57729,
+          "field": "- {fileID: 11400000, guid: 9e8f811c3bfaab14e8285837d1cd66ad, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Goddess_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Goddess_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Goddess_Side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Goddess_Side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": null,
+          "pngs": []
+        }
+      ],
+      "displayHeight": "550",
+      "wallMounted": "1",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Presentation/Data_Exploration_탐험.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_열쇠.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Presentation/Data_Exploration_탐험.asset",
+          "line": 37,
+          "field": "key: {fileID: 11400000, guid: 96f00b552294ebe439170bdfd67768cd, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51525,
+          "field": "- {fileID: 11400000, guid: 96f00b552294ebe439170bdfd67768cd, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/Trials/Angular01_Main.unity",
+          "line": 57730,
+          "field": "- {fileID: 11400000, guid: 96f00b552294ebe439170bdfd67768cd, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Key_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Key_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "rear",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": null,
+          "pngs": []
+        }
+      ],
+      "displayHeight": "40",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Presentation/Data_Exploration_탐험.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_예약받는짐꾼.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_운반틀의_저당.asset",
+          "line": 121,
+          "field": "worldObject: {fileID: 11400000, guid: 4a44692d76b58b14bb0ca1036bac1b0d, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51526,
+          "field": "- {fileID: 11400000, guid: 4a44692d76b58b14bb0ca1036bac1b0d, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/Trials/Angular01_Main.unity",
+          "line": 57731,
+          "field": "- {fileID: 11400000, guid: 4a44692d76b58b14bb0ca1036bac1b0d, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_예약받는짐꾼_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_예약받는짐꾼_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_예약받는짐꾼_Side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_예약받는짐꾼_Side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_예약받는짐꾼_Rear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_예약받는짐꾼_Rear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": null,
+          "pngs": []
+        }
+      ],
+      "displayHeight": "400",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Dungeon/Events/Data_Event_운반틀의_저당.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_유리덮개.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_돌틈의_핏덩이.asset",
+          "line": 129,
+          "field": "worldObject: {fileID: 11400000, guid: e97041d23bb8abd4c8a9bf6500b5c13d, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51527,
+          "field": "- {fileID: 11400000, guid: e97041d23bb8abd4c8a9bf6500b5c13d, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/Trials/Angular01_Main.unity",
+          "line": 57732,
+          "field": "- {fileID: 11400000, guid: e97041d23bb8abd4c8a9bf6500b5c13d, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Fruit_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Fruit_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Fruit_Side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Fruit_Side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Fruit_Rear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Fruit_Rear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Fruit_UsedFront.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Fruit_UsedFront.png"
+          ]
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Fruit_UsedSide.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Fruit_UsedSide.png"
+          ]
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Fruit_UsedRear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Fruit_UsedRear.png"
+          ]
+        }
+      ],
+      "displayHeight": "400",
+      "wallMounted": "1",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Dungeon/Events/Data_Event_돌틈의_핏덩이.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_유품을찾는소년.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_그_돌에_적힌_이름.asset",
+          "line": 225,
+          "field": "worldObject: {fileID: 11400000, guid: d36f85516c50509478c22de12d7ae539, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51528,
+          "field": "- {fileID: 11400000, guid: d36f85516c50509478c22de12d7ae539, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/Trials/Angular01_Main.unity",
+          "line": 57733,
+          "field": "- {fileID: 11400000, guid: d36f85516c50509478c22de12d7ae539, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_유품을찾는소년_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_유품을찾는소년_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_유품을찾는소년_Side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_유품을찾는소년_Side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_유품을찾는소년_Rear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_유품을찾는소년_Rear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": null,
+          "pngs": []
+        }
+      ],
+      "displayHeight": "300",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Dungeon/Events/Data_Event_그_돌에_적힌_이름.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_이름돌의순례자.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_짐_하나만_부탁하네.asset",
+          "line": 153,
+          "field": "worldObject: {fileID: 11400000, guid: f79b1422a01ac4d46a8d92821be61945, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51529,
+          "field": "- {fileID: 11400000, guid: f79b1422a01ac4d46a8d92821be61945, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/Trials/Angular01_Main.unity",
+          "line": 57734,
+          "field": "- {fileID: 11400000, guid: f79b1422a01ac4d46a8d92821be61945, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_이름돌의순례자_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_이름돌의순례자_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_이름돌의순례자_Side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_이름돌의순례자_Side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_이름돌의순례자_Rear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_이름돌의순례자_Rear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": null,
+          "pngs": []
+        }
+      ],
+      "displayHeight": "400",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Dungeon/Events/Data_Event_짐_하나만_부탁하네.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_잠긴문.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Presentation/Data_Exploration_탐험.asset",
+          "line": 39,
+          "field": "lockedDoor: {fileID: 11400000, guid: c26637f094dc8d745a43b163fd0b851d, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51530,
+          "field": "- {fileID: 11400000, guid: c26637f094dc8d745a43b163fd0b851d, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/Trials/Angular01_Main.unity",
+          "line": 57735,
+          "field": "- {fileID: 11400000, guid: c26637f094dc8d745a43b163fd0b851d, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_Door_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_Door_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "rear",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": null,
+          "pngs": []
+        }
+      ],
+      "displayHeight": "580",
+      "wallMounted": "1",
+      "fitsDoorway": "1",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Presentation/Data_Exploration_탐험.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_저주받은금고.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_침하하는_급료고.asset",
+          "line": 101,
+          "field": "worldObject: {fileID: 11400000, guid: 9edb47771d177ec48a413ee6f6c008c7, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51531,
+          "field": "- {fileID: 11400000, guid: 9edb47771d177ec48a413ee6f6c008c7, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/Trials/Angular01_Main.unity",
+          "line": 57736,
+          "field": "- {fileID: 11400000, guid: 9edb47771d177ec48a413ee6f6c008c7, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_저주받은금고_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_저주받은금고_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_저주받은금고_Side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_저주받은금고_Side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_저주받은금고_Rear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_저주받은금고_Rear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": null,
+          "pngs": []
+        }
+      ],
+      "displayHeight": "290",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Dungeon/Events/Data_Event_침하하는_급료고.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_졸고있는경비병.asset",
+      "reachableFromSceneRoots": false,
+      "consumers": [],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_졸고있는경비병_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_졸고있는경비병_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_졸고있는경비병_Side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_졸고있는경비병_Side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_졸고있는경비병_Rear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_졸고있는경비병_Rear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": null,
+          "pngs": []
+        }
+      ],
+      "displayHeight": "350",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": false,
+      "eligibleGameplayConsumers": []
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_표식붙은두꾸러미.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_예약자의_표식.asset",
+          "line": 73,
+          "field": "worldObject: {fileID: 11400000, guid: 0f8ce9a71a332a24d9981e26a5247b1d, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51532,
+          "field": "- {fileID: 11400000, guid: 0f8ce9a71a332a24d9981e26a5247b1d, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/Trials/Angular01_Main.unity",
+          "line": 57737,
+          "field": "- {fileID: 11400000, guid: 0f8ce9a71a332a24d9981e26a5247b1d, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_표식붙은두꾸러미_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_표식붙은두꾸러미_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_표식붙은두꾸러미_Side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_표식붙은두꾸러미_Side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_표식붙은두꾸러미_Rear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_표식붙은두꾸러미_Rear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_표식붙은두꾸러미_UsedFront.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_표식붙은두꾸러미_UsedFront.png"
+          ]
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_표식붙은두꾸러미_UsedSide.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_표식붙은두꾸러미_UsedSide.png"
+          ]
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_표식붙은두꾸러미_UsedRear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_표식붙은두꾸러미_UsedRear.png"
+          ]
+        }
+      ],
+      "displayHeight": "180",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Dungeon/Events/Data_Event_예약자의_표식.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_학자.asset",
+      "reachableFromSceneRoots": false,
+      "consumers": [],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_노학자_SeatedFront.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_노학자_SeatedFront.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_노학자_SeatedSide.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_노학자_SeatedSide.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Character_노학자_SeatedRear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Character_노학자_SeatedRear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": null,
+          "pngs": []
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": null,
+          "pngs": []
+        }
+      ],
+      "displayHeight": "300",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": false,
+      "eligibleGameplayConsumers": []
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_회수꾼도적.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_이름_없는_회수표.asset",
+          "line": 121,
+          "field": "worldObject: {fileID: 11400000, guid: 2cda420d80f0ba94c9316c4ce96318e2, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "line": 51533,
+          "field": "- {fileID: 11400000, guid: 2cda420d80f0ba94c9316c4ce96318e2, type: 2}"
+        },
+        {
+          "asset": "Assets/Scenes/Trials/Angular01_Main.unity",
+          "line": 57738,
+          "field": "- {fileID: 11400000, guid: 2cda420d80f0ba94c9316c4ce96318e2, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Monster_회수꾼도적_Front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Monster_회수꾼도적_Front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Monster_회수꾼도적_Side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Monster_회수꾼도적_Side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Monster_회수꾼도적_Rear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Monster_회수꾼도적_Rear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Monster_회수꾼도적_Dead.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Monster_회수꾼도적_Dead.png"
+          ]
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Monster_회수꾼도적_Dead.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Monster_회수꾼도적_Dead.png"
+          ]
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_Sprite_Monster_회수꾼도적_Dead.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_Sprite_Monster_회수꾼도적_Dead.png"
+          ]
+        }
+      ],
+      "displayHeight": "400",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": true,
+      "eligibleGameplayConsumers": [
+        "Assets/Data/Dungeon/Events/Data_Event_이름_없는_회수표.asset"
+      ]
+    },
+    {
+      "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_회수대의쇠덫.asset",
+      "reachableFromSceneRoots": true,
+      "consumers": [
+        {
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_끊어진_회수선.asset",
+          "line": 169,
+          "field": "worldObject: {fileID: 11400000, guid: b9b44196f0993ca42b12396ca5985500, type: 2}"
+        }
+      ],
+      "images": [
+        {
+          "role": "front",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_회수대의쇠덫_front.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_회수대의쇠덫_front.png"
+          ]
+        },
+        {
+          "role": "side",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_회수대의쇠덫_side.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_회수대의쇠덫_side.png"
+          ]
+        },
+        {
+          "role": "rear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_회수대의쇠덫_rear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_회수대의쇠덫_rear.png"
+          ]
+        },
+        {
+          "role": "usedFront",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_회수대의쇠덫_usedFront.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_회수대의쇠덫_usedFront.png"
+          ]
+        },
+        {
+          "role": "usedSide",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_회수대의쇠덫_usedSide.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_회수대의쇠덫_usedSide.png"
+          ]
+        },
+        {
+          "role": "usedRear",
+          "spriteAsset": "Assets/Art/World/Exploration/T_UI_World_회수대의쇠덫_usedRear.png",
+          "pngs": [
+            "Assets/Art/World/Exploration/T_UI_World_회수대의쇠덫_usedRear.png"
+          ]
+        }
+      ],
+      "displayHeight": "115",
+      "wallMounted": "0",
+      "fitsDoorway": "0",
+      "includesDoorframe": "0",
+      "roomInterior": "0",
+      "wallSuspended": "0",
+      "eligibleGameplayPath": false,
+      "eligibleGameplayConsumers": []
+    }
+  ],
+  "entries": [
+    {
+      "index": 1,
+      "png": "Assets/Art/Characters/Companions/T_Sprite_Character_TrailDog_Portrait.png",
+      "status": "no-scene-root-path",
+      "paths": [],
+      "sceneRootReferenced": false
+    },
+    {
+      "index": 2,
+      "png": "Assets/Art/Combat/Lore01/T_Sprite_Character_길동무_Attack.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "root-runtime-confirmed-companion",
+          "asset": "Assets/Data/Characters/Companions/Data_Companion_회수견.asset"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 3,
+      "png": "Assets/Art/Combat/Lore01/T_Sprite_Character_길동무_Idle.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "root-runtime-confirmed-companion",
+          "asset": "Assets/Data/Characters/Companions/Data_Companion_회수견.asset"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 4,
+      "png": "Assets/Art/Combat/Lore01/T_Sprite_Character_회수견_좌향_Attack.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "root-runtime-confirmed-companion",
+          "asset": "Assets/Data/Characters/Companions/Data_Companion_회수견.asset"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 5,
+      "png": "Assets/Art/Combat/Lore01/T_Sprite_Character_회수견_좌향_Idle.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "root-runtime-confirmed-companion",
+          "asset": "Assets/Data/Characters/Companions/Data_Companion_회수견.asset"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 6,
+      "png": "Assets/Art/Combat/Lore01/T_Sprite_Monster_후드행상변이_Attack.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-merchant-approach-combat",
+          "asset": "Assets/Data/Dungeon/NpcApproaches/Data_NpcApproach_행상.asset"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 7,
+      "png": "Assets/Art/Combat/Lore01/T_Sprite_Monster_후드행상변이_Dead.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-merchant-approach-combat",
+          "asset": "Assets/Data/Dungeon/NpcApproaches/Data_NpcApproach_행상.asset"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 8,
+      "png": "Assets/Art/Combat/Lore01/T_Sprite_Monster_후드행상변이_Idle.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-merchant-approach-combat",
+          "asset": "Assets/Data/Dungeon/NpcApproaches/Data_NpcApproach_행상.asset"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 9,
+      "png": "Assets/Art/Combat/Lore01/T_Sprite_Monster_후드행상변이_Ready.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-merchant-approach-combat",
+          "asset": "Assets/Data/Dungeon/NpcApproaches/Data_NpcApproach_행상.asset"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 10,
+      "png": "Assets/Art/Environments/AdventurerCamp.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-scene-popup-field",
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "role": "campIllustration"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 11,
+      "png": "Assets/Art/UI/Events/T_UI_Event_Mirror.png",
+      "status": "serialized-reference-only",
+      "paths": [],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 12,
+      "png": "Assets/Art/UI/Events/T_UI_Event_Pilgrim.png",
+      "status": "serialized-reference-only",
+      "paths": [],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 13,
+      "png": "Assets/Art/UI/Icons/T_UI_Icon_회수견.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "root-runtime-confirmed-companion",
+          "asset": "Assets/Data/Characters/Companions/Data_Companion_회수견.asset"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 14,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_금니의도박꾼_Front.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_금니의도박꾼.asset",
+          "role": "front"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_금니패를_파는_중개인.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_금니패를_파는_중개인.asset"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 15,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_금니의도박꾼_Rear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_금니의도박꾼.asset",
+          "role": "rear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 16,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_금니의도박꾼_Side.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_금니의도박꾼.asset",
+          "role": "side"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 17,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_길위의노마법사_Front.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_길위의노마법사.asset",
+          "role": "front"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_귀환로의_측량사.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_귀환로의_측량사.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_귀환로의_측량사.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_귀환로의_측량사.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_귀환로의_측량사.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_귀환로의_측량사.asset"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 18,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_길위의노마법사_Rear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_길위의노마법사.asset",
+          "role": "rear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 19,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_길위의노마법사_Side.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_길위의노마법사.asset",
+          "role": "side"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 20,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_노마법사의수정지팡이_Front.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_노마법사의수정지팡이.asset",
+          "role": "front"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_지팡이_끝의_수업.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_지팡이_끝의_수업.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_지팡이_끝의_수업.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_지팡이_끝의_수업.asset"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 21,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_노마법사의수정지팡이_Rear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_노마법사의수정지팡이.asset",
+          "role": "rear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 22,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_노마법사의수정지팡이_Side.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_노마법사의수정지팡이.asset",
+          "role": "side"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 23,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_노마법사의펼친책_Front.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_노마법사의펼친책.asset",
+          "role": "front"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_성장한_제자.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_성장한_제자.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_성장한_제자.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_성장한_제자.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_성장한_제자.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_성장한_제자.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_성장한_제자.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_성장한_제자.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_성장한_제자.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_성장한_제자.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_성장한_제자.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_성장한_제자.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_성장한_제자.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_성장한_제자.asset"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 24,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_노마법사의펼친책_Rear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_노마법사의펼친책.asset",
+          "role": "rear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 25,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_노마법사의펼친책_Side.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_노마법사의펼친책.asset",
+          "role": "side"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 26,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_노학자_SeatedFront.png",
+      "status": "no-scene-root-path",
+      "paths": [],
+      "sceneRootReferenced": false
+    },
+    {
+      "index": 27,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_노학자_SeatedRear.png",
+      "status": "no-scene-root-path",
+      "paths": [],
+      "sceneRootReferenced": false
+    },
+    {
+      "index": 28,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_노학자_SeatedSide.png",
+      "status": "no-scene-root-path",
+      "paths": [],
+      "sceneRootReferenced": false
+    },
+    {
+      "index": 29,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_다친강아지_Front.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_다친강아지.asset",
+          "role": "front"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_회수표를_단_개.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_회수표를_단_개.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_회수표를_단_개.asset"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 30,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_다친강아지_Rear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_다친강아지.asset",
+          "role": "rear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 31,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_다친강아지_Side.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_다친강아지.asset",
+          "role": "side"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 32,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_버려진호위용병_Front.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_버려진호위용병.asset",
+          "role": "front"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_끊어진_호위.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_끊어진_호위.asset"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 33,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_버려진호위용병_Rear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_버려진호위용병.asset",
+          "role": "rear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 34,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_버려진호위용병_Side.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_버려진호위용병.asset",
+          "role": "side"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 35,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_번개병장수_Front.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_번개병장수.asset",
+          "role": "front"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_번개를_파는_행상.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_번개를_파는_행상.asset"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 36,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_번개병장수_Rear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_번개병장수.asset",
+          "role": "rear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 37,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_번개병장수_Side.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_번개병장수.asset",
+          "role": "side"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 38,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_예약받는짐꾼_Front.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_예약받는짐꾼.asset",
+          "role": "front"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_운반틀의_저당.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_운반틀의_저당.asset"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 39,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_예약받는짐꾼_Rear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_예약받는짐꾼.asset",
+          "role": "rear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 40,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_예약받는짐꾼_Side.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_예약받는짐꾼.asset",
+          "role": "side"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 41,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_유품을찾는소년_Front.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_유품을찾는소년.asset",
+          "role": "front"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_그_돌에_적힌_이름.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_그_돌에_적힌_이름.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_그_돌에_적힌_이름.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_그_돌에_적힌_이름.asset"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 42,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_유품을찾는소년_Rear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_유품을찾는소년.asset",
+          "role": "rear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 43,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_유품을찾는소년_Side.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_유품을찾는소년.asset",
+          "role": "side"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 44,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_이름돌의순례자_Front.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_이름돌의순례자.asset",
+          "role": "front"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_짐_하나만_부탁하네.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_짐_하나만_부탁하네.asset"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 45,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_이름돌의순례자_Rear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_이름돌의순례자.asset",
+          "role": "rear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 46,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_이름돌의순례자_Side.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_이름돌의순례자.asset",
+          "role": "side"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 47,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_절망한성직자_SeatedFront.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_성직자.asset",
+          "role": "front"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_꺼진_기도.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_꺼진_기도.asset"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 48,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_절망한성직자_SeatedRear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_성직자.asset",
+          "role": "rear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 49,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_절망한성직자_SeatedSide.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_성직자.asset",
+          "role": "side"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 50,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_졸고있는경비병_Front.png",
+      "status": "no-scene-root-path",
+      "paths": [],
+      "sceneRootReferenced": false
+    },
+    {
+      "index": 51,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_졸고있는경비병_Rear.png",
+      "status": "no-scene-root-path",
+      "paths": [],
+      "sceneRootReferenced": false
+    },
+    {
+      "index": 52,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_졸고있는경비병_Side.png",
+      "status": "no-scene-root-path",
+      "paths": [],
+      "sceneRootReferenced": false
+    },
+    {
+      "index": 53,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_행상_SeatedFront.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_상인.asset",
+          "role": "front"
+        },
+        {
+          "kind": "active-npc-approach-popup",
+          "asset": "Assets/Data/Dungeon/NpcApproaches/Data_Event_끊어진_거래.asset"
+        },
+        {
+          "kind": "active-scene-popup-field",
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "role": "merchantEventSprite"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 54,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_행상_SeatedRear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_상인.asset",
+          "role": "rear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 55,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_행상_SeatedSide.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_상인.asset",
+          "role": "side"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 56,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_행상_SeatedUsedFront.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_남겨진짐.asset",
+          "role": "front"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 57,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_행상_SeatedUsedRear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_남겨진짐.asset",
+          "role": "rear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 58,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Character_행상_SeatedUsedSide.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_남겨진짐.asset",
+          "role": "side"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 59,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Monster_깃발곁의가시등짐승_Front.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_깃발곁의가시등짐승.asset",
+          "role": "front"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_깃발을_지키는_짐승.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_깃발을_지키는_짐승.asset"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 60,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Monster_깃발곁의가시등짐승_Rear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_깃발곁의가시등짐승.asset",
+          "role": "rear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 61,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Monster_깃발곁의가시등짐승_Side.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_깃발곁의가시등짐승.asset",
+          "role": "side"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 62,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Monster_깃발곁의가시등짐승_UsedFront.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_깃발곁의가시등짐승.asset",
+          "role": "usedFront"
+        },
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_깃발곁의가시등짐승.asset",
+          "role": "usedSide"
+        },
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_깃발곁의가시등짐승.asset",
+          "role": "usedRear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 63,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Monster_회수꾼도적_Dead.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_회수꾼도적.asset",
+          "role": "usedFront"
+        },
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_회수꾼도적.asset",
+          "role": "usedSide"
+        },
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_회수꾼도적.asset",
+          "role": "usedRear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 64,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Monster_회수꾼도적_Front.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_회수꾼도적.asset",
+          "role": "front"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_이름_없는_회수표.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_이름_없는_회수표.asset"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 65,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Monster_회수꾼도적_Rear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_회수꾼도적.asset",
+          "role": "rear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 66,
+      "png": "Assets/Art/World/Exploration/T_Sprite_Monster_회수꾼도적_Side.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_회수꾼도적.asset",
+          "role": "side"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 67,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Book_Front.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_떠있는책.asset",
+          "role": "front"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_봉인된_교범.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_봉인된_교범.asset"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 68,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Book_Rear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_떠있는책.asset",
+          "role": "rear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 69,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Book_Side.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_떠있는책.asset",
+          "role": "side"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 70,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Book_UsedFront.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_떠있는책.asset",
+          "role": "usedFront"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 71,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Book_UsedRear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_떠있는책.asset",
+          "role": "usedRear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 72,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Book_UsedSide.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_떠있는책.asset",
+          "role": "usedSide"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 73,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Camp_Front.png",
+      "status": "active-content-hidden-in-navigation",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_야영지.asset",
+          "role": "front"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 74,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Camp_Rear.png",
+      "status": "active-content-hidden-in-navigation",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_야영지.asset",
+          "role": "rear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 75,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Camp_Side.png",
+      "status": "active-content-hidden-in-navigation",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_야영지.asset",
+          "role": "side"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 76,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Camp_UsedFront.png",
+      "status": "active-content-hidden-in-navigation",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_야영지.asset",
+          "role": "usedFront"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 77,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Camp_UsedRear.png",
+      "status": "active-content-hidden-in-navigation",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_야영지.asset",
+          "role": "usedRear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 78,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Camp_UsedSide.png",
+      "status": "active-content-hidden-in-navigation",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_야영지.asset",
+          "role": "usedSide"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 79,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Chest_Front.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_상자.asset",
+          "role": "front"
+        },
+        {
+          "kind": "active-scene-popup-field",
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "role": "goldEventSprite"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 80,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Chest_Rear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_상자.asset",
+          "role": "rear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 81,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Chest_Side.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_상자.asset",
+          "role": "side"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 82,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Chest_UsedFront.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_상자.asset",
+          "role": "usedFront"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 83,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Chest_UsedRear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_상자.asset",
+          "role": "usedRear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 84,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Chest_UsedSide.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_상자.asset",
+          "role": "usedSide"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 85,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Crate_Front.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_나무상자.asset",
+          "role": "front"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 86,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Crate_Rear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_나무상자.asset",
+          "role": "rear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 87,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Crate_Side.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_나무상자.asset",
+          "role": "side"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 88,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Door_Front.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_잠긴문.asset",
+          "role": "front"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 89,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Fountain_Front.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_분수.asset",
+          "role": "front"
+        },
+        {
+          "kind": "active-scene-popup-field",
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "role": "fountainEventSprite"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 90,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Fountain_Side.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_분수.asset",
+          "role": "side"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 91,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Fountain_UsedFront.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_분수.asset",
+          "role": "usedFront"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 92,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Fountain_UsedSide.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_분수.asset",
+          "role": "usedSide"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 93,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Fruit_Front.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_유리덮개.asset",
+          "role": "front"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_돌틈의_핏덩이.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_돌틈의_핏덩이.asset"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 94,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Fruit_Rear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_유리덮개.asset",
+          "role": "rear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 95,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Fruit_Side.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_유리덮개.asset",
+          "role": "side"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 96,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Fruit_UsedFront.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_유리덮개.asset",
+          "role": "usedFront"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 97,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Fruit_UsedRear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_유리덮개.asset",
+          "role": "usedRear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 98,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Fruit_UsedSide.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_유리덮개.asset",
+          "role": "usedSide"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 99,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Goddess_Front.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_여신상.asset",
+          "role": "front"
+        },
+        {
+          "kind": "active-scene-popup-field",
+          "asset": "Assets/Scenes/MainGameScene.unity",
+          "role": "goddessEventSprite"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 100,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Goddess_Side.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_여신상.asset",
+          "role": "side"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 101,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Hourglass_Front.png",
+      "status": "serialized-reference-only",
+      "paths": [],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 102,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Hourglass_Rear.png",
+      "status": "serialized-reference-only",
+      "paths": [],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 103,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Hourglass_Side.png",
+      "status": "serialized-reference-only",
+      "paths": [],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 104,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Hourglass_UsedFront.png",
+      "status": "serialized-reference-only",
+      "paths": [],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 105,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Hourglass_UsedRear.png",
+      "status": "serialized-reference-only",
+      "paths": [],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 106,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Hourglass_UsedSide.png",
+      "status": "serialized-reference-only",
+      "paths": [],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 107,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Key_Front.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_열쇠.asset",
+          "role": "front"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 108,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Mechanism_Front.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_벽장치.asset",
+          "role": "front"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 109,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Mechanism_Side.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_벽장치.asset",
+          "role": "side"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 110,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Mirror_Front.png",
+      "status": "serialized-reference-only",
+      "paths": [],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 111,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Mirror_Rear.png",
+      "status": "serialized-reference-only",
+      "paths": [],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 112,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Mirror_Side.png",
+      "status": "serialized-reference-only",
+      "paths": [],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 113,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Seed_Front.png",
+      "status": "serialized-reference-only",
+      "paths": [],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 114,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Seed_Rear.png",
+      "status": "serialized-reference-only",
+      "paths": [],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 115,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Seed_Side.png",
+      "status": "serialized-reference-only",
+      "paths": [],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 116,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Seed_UsedFront.png",
+      "status": "serialized-reference-only",
+      "paths": [],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 117,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Seed_UsedRear.png",
+      "status": "serialized-reference-only",
+      "paths": [],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 118,
+      "png": "Assets/Art/World/Exploration/T_UI_World_Seed_UsedSide.png",
+      "status": "serialized-reference-only",
+      "paths": [],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 119,
+      "png": "Assets/Art/World/Exploration/T_UI_World_급료고의빈배수구_front.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_급료고의빈배수구.asset",
+          "role": "front"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 120,
+      "png": "Assets/Art/World/Exploration/T_UI_World_급료고의빈배수구_rear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_급료고의빈배수구.asset",
+          "role": "rear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 121,
+      "png": "Assets/Art/World/Exploration/T_UI_World_급료고의빈배수구_side.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_급료고의빈배수구.asset",
+          "role": "side"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 122,
+      "png": "Assets/Art/World/Exploration/T_UI_World_묶인훈련인형_Front.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_묶인훈련인형.asset",
+          "role": "front"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_어디까지_풀_것인가.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_어디까지_풀_것인가.asset"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 123,
+      "png": "Assets/Art/World/Exploration/T_UI_World_묶인훈련인형_Rear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_묶인훈련인형.asset",
+          "role": "rear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 124,
+      "png": "Assets/Art/World/Exploration/T_UI_World_묶인훈련인형_Side.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_묶인훈련인형.asset",
+          "role": "side"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 125,
+      "png": "Assets/Art/World/Exploration/T_UI_World_묶인훈련인형_UsedFront.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_묶인훈련인형.asset",
+          "role": "usedFront"
+        },
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_묶인훈련인형_소진.asset",
+          "role": "front"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 126,
+      "png": "Assets/Art/World/Exploration/T_UI_World_묶인훈련인형_UsedRear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_묶인훈련인형.asset",
+          "role": "usedRear"
+        },
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_묶인훈련인형_소진.asset",
+          "role": "rear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 127,
+      "png": "Assets/Art/World/Exploration/T_UI_World_묶인훈련인형_UsedSide.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_묶인훈련인형.asset",
+          "role": "usedSide"
+        },
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_묶인훈련인형_소진.asset",
+          "role": "side"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 128,
+      "png": "Assets/Art/World/Exploration/T_UI_World_보스입구.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_보스입구.asset",
+          "role": "front"
+        },
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_보스입구.asset",
+          "role": "side"
+        },
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_보스입구.asset",
+          "role": "rear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 129,
+      "png": "Assets/Art/World/Exploration/T_UI_World_분수_rear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_분수.asset",
+          "role": "rear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 130,
+      "png": "Assets/Art/World/Exploration/T_UI_World_분수_usedRear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_분수.asset",
+          "role": "usedRear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 131,
+      "png": "Assets/Art/World/Exploration/T_UI_World_붉은계약서_Front.png",
+      "status": "serialized-reference-only",
+      "paths": [],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 132,
+      "png": "Assets/Art/World/Exploration/T_UI_World_붉은계약서_Rear.png",
+      "status": "serialized-reference-only",
+      "paths": [],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 133,
+      "png": "Assets/Art/World/Exploration/T_UI_World_붉은계약서_Side.png",
+      "status": "serialized-reference-only",
+      "paths": [],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 134,
+      "png": "Assets/Art/World/Exploration/T_UI_World_엘리트입구.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_엘리트입구.asset",
+          "role": "front"
+        },
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_엘리트입구.asset",
+          "role": "side"
+        },
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_엘리트입구.asset",
+          "role": "rear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 135,
+      "png": "Assets/Art/World/Exploration/T_UI_World_저주받은금고_Front.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_저주받은금고.asset",
+          "role": "front"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_침하하는_급료고.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_침하하는_급료고.asset"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 136,
+      "png": "Assets/Art/World/Exploration/T_UI_World_저주받은금고_Rear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_저주받은금고.asset",
+          "role": "rear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 137,
+      "png": "Assets/Art/World/Exploration/T_UI_World_저주받은금고_Side.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_저주받은금고.asset",
+          "role": "side"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 138,
+      "png": "Assets/Art/World/Exploration/T_UI_World_저주받은금고_UsedFront.png",
+      "status": "no-scene-root-path",
+      "paths": [],
+      "sceneRootReferenced": false
+    },
+    {
+      "index": 139,
+      "png": "Assets/Art/World/Exploration/T_UI_World_저주받은금고_UsedRear.png",
+      "status": "no-scene-root-path",
+      "paths": [],
+      "sceneRootReferenced": false
+    },
+    {
+      "index": 140,
+      "png": "Assets/Art/World/Exploration/T_UI_World_저주받은금고_UsedSide.png",
+      "status": "no-scene-root-path",
+      "paths": [],
+      "sceneRootReferenced": false
+    },
+    {
+      "index": 141,
+      "png": "Assets/Art/World/Exploration/T_UI_World_표식붙은두꾸러미_Front.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_표식붙은두꾸러미.asset",
+          "role": "front"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_예약자의_표식.asset"
+        },
+        {
+          "kind": "eligible-event-popup",
+          "asset": "Assets/Data/Dungeon/Events/Data_Event_예약자의_표식.asset"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 142,
+      "png": "Assets/Art/World/Exploration/T_UI_World_표식붙은두꾸러미_Rear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_표식붙은두꾸러미.asset",
+          "role": "rear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 143,
+      "png": "Assets/Art/World/Exploration/T_UI_World_표식붙은두꾸러미_Side.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_표식붙은두꾸러미.asset",
+          "role": "side"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 144,
+      "png": "Assets/Art/World/Exploration/T_UI_World_표식붙은두꾸러미_UsedFront.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_표식붙은두꾸러미.asset",
+          "role": "usedFront"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 145,
+      "png": "Assets/Art/World/Exploration/T_UI_World_표식붙은두꾸러미_UsedRear.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_표식붙은두꾸러미.asset",
+          "role": "usedRear"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 146,
+      "png": "Assets/Art/World/Exploration/T_UI_World_표식붙은두꾸러미_UsedSide.png",
+      "status": "eligible-gameplay-path",
+      "paths": [
+        {
+          "kind": "active-room-object",
+          "asset": "Assets/Data/Presentation/Exploration/Data_RoomObject_표식붙은두꾸러미.asset",
+          "role": "usedSide"
+        }
+      ],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 147,
+      "png": "Assets/Art/World/Exploration/T_UI_World_회수대의쇠덫_front.png",
+      "status": "serialized-reference-only",
+      "paths": [],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 148,
+      "png": "Assets/Art/World/Exploration/T_UI_World_회수대의쇠덫_rear.png",
+      "status": "serialized-reference-only",
+      "paths": [],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 149,
+      "png": "Assets/Art/World/Exploration/T_UI_World_회수대의쇠덫_side.png",
+      "status": "serialized-reference-only",
+      "paths": [],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 150,
+      "png": "Assets/Art/World/Exploration/T_UI_World_회수대의쇠덫_usedFront.png",
+      "status": "serialized-reference-only",
+      "paths": [],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 151,
+      "png": "Assets/Art/World/Exploration/T_UI_World_회수대의쇠덫_usedRear.png",
+      "status": "serialized-reference-only",
+      "paths": [],
+      "sceneRootReferenced": true
+    },
+    {
+      "index": 152,
+      "png": "Assets/Art/World/Exploration/T_UI_World_회수대의쇠덫_usedSide.png",
+      "status": "serialized-reference-only",
+      "paths": [],
+      "sceneRootReferenced": true
+    }
+  ],
+  "campProof": {
+    "active": true,
+    "sceneField": "Assets/Scenes/MainGameScene.unity:71486",
+    "painting": "Assets/Art/Environments/AdventurerCamp.png",
+    "presentation": "Assets/Data/Presentation/Angular/WorldArtwork.asset arcade:1",
+    "callPaths": [
+      "Assets/Scripts/UI/GameFlowController.cs:160 Camp room calls ShowCamp",
+      "Assets/Scripts/UI/ExplorationPresentation.cs:123 clicking camp calls ShowCamp",
+      "Assets/Scripts/UI/CampPresentation.cs:7 CampArt returns campIllustration when arcade presentation is active",
+      "Assets/Scripts/UI/CampPresentation.cs:21 active camp choice modal passes CampArt"
+    ],
+    "excludedEventSystem": "Not a RandomEventData; excludedFromRandomPool does not gate this facility."
+  }
+}

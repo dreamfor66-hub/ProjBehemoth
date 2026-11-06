@@ -11,8 +11,9 @@ namespace DungeonSlash
         public MonsterAttackType type = MonsterAttackType.Normal;
         [Tooltip("Leave empty when this attack should not announce a name.")]
         public string displayName = "";
-        [Min(0f)] public float damage = 12f;
-        [Min(0f)] public float shieldDamage = 24f;
+        public HitData hit = new() { damage = new HitDamage { amount = 12, guardAmount = 24 }, hitFxType = HitFxType.None };
+        public float damage { get => hit.damage.amount; set => hit.damage.amount = value; }
+        public float shieldDamage { get => hit.damage.guardAmount < 0 ? hit.damage.amount : hit.damage.guardAmount; set => hit.damage.guardAmount = value; }
         [Tooltip("Normal attacks only: telegraph time. A Charge attack's telegraph is chargeTimeLimit.")]
         [Min(.01f)] public float windupDuration = .75f;
         [Min(.01f)] public float recoveryDuration = .5f;

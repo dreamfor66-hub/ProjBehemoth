@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-05",
+  "reason": "Actual runtime Stunned hand is empty and original halberd disappears; preserve existing four states and restore held weapon in new Stunned only.",
+  "records": [
+    {
+      "role": "prior source",
+      "path": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\파계기마수.png",
+      "history": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\History\\CentaurStunnedWeapon-2026-11-05\\파계기마수.png",
+      "sha256": "28a88811ecb45650a8e5ae769e8822e963073a339fa1ea4a27cc10e4c5903f5b"
+    },
+    {
+      "role": "prior source",
+      "path": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\파계기마수.review.json",
+      "history": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\History\\CentaurStunnedWeapon-2026-11-05\\파계기마수.review.json",
+      "sha256": "8cbdf0df5d05c4ea4741d19569a47060271396059e8cda466a8a0c84d6e255e6"
+    },
+    {
+      "role": "installed idle png",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_파계기마수_Idle.png",
+      "history": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\History\\CentaurStunnedWeapon-2026-11-05\\Installed\\T_Sprite_Monster_파계기마수_Idle.png",
+      "sha256": "a175ea1e1a90b86356459584a1c797552967154bd8875588966047ff0ca7fbdc"
+    },
+    {
+      "role": "installed idle sprite",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_파계기마수_Idle.asset",
+      "history": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\History\\CentaurStunnedWeapon-2026-11-05\\Installed\\T_Sprite_Monster_파계기마수_Idle.asset",
+      "sha256": "7249b776adac97e98c1c3498e366e2d3f8ee188b8ddabf298dfffa35964fccfa"
+    },
+    {
+      "role": "installed ready png",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_파계기마수_Ready.png",
+      "history": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\History\\CentaurStunnedWeapon-2026-11-05\\Installed\\T_Sprite_Monster_파계기마수_Ready.png",
+      "sha256": "f6e451c8f7296c2180fc6216bb0dbbaef8ffc27419cd3dec0b1e22c5a4b41efb"
+    },
+    {
+      "role": "installed ready sprite",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_파계기마수_Ready.asset",
+      "history": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\History\\CentaurStunnedWeapon-2026-11-05\\Installed\\T_Sprite_Monster_파계기마수_Ready.asset",
+      "sha256": "c5d710a0ef0e662ddcd435132f6631fa93d65e6b9ff4ef965e4b6ed0252b76b9"
+    },
+    {
+      "role": "installed attack png",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_파계기마수_Attack.png",
+      "history": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\History\\CentaurStunnedWeapon-2026-11-05\\Installed\\T_Sprite_Monster_파계기마수_Attack.png",
+      "sha256": "ef4b6be118a9f828038d3f423d0364bcc230758a897110a5e1088f6fe0e908fe"
+    },
+    {
+      "role": "installed attack sprite",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_파계기마수_Attack.asset",
+      "history": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\History\\CentaurStunnedWeapon-2026-11-05\\Installed\\T_Sprite_Monster_파계기마수_Attack.asset",
+      "sha256": "1ac49cb079d8b92ecbf529465f627a08b731f3b6b3523e353e669daea27c5c02"
+    },
+    {
+      "role": "installed dead png",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_파계기마수_Dead.png",
+      "history": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\History\\CentaurStunnedWeapon-2026-11-05\\Installed\\T_Sprite_Monster_파계기마수_Dead.png",
+      "sha256": "cb10fa11892080043582073c5bbd9df33f8af5c1815aa56a5e9a929b94cad25f"
+    },
+    {
+      "role": "installed dead sprite",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_파계기마수_Dead.asset",
+      "history": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\History\\CentaurStunnedWeapon-2026-11-05\\Installed\\T_Sprite_Monster_파계기마수_Dead.asset",
+      "sha256": "a787a455ead540d6c5786c77afe96e4849c57c3ed5001660741d020d7a98cf0a"
+    }
+  ],
+  "archiveScopeCorrection": "Initial Inventory did not list newly created Stunned for this species. This archive contains four original production state PNG/native wrapper hashes plus the full prior5state source sheet/review. Prior installed Stunned PNG bytes were not independently archived; old Stunned painting remains in archived prior sheet and old runtime QA contact."
+}

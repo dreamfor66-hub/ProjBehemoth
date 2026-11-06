@@ -1,0 +1,77 @@
+Revision 11
+Existing Editor; production input Begin/Move/End across live frames. Practice clones only. No DPS/balance suite.
+PASS five distinct authored lines preview together before release
+PASS showing five indicators does not hit before release
+PASS step 1 hits only its own line using HitId 51 rather than hit-list index
+PASS step 1 applies only its referenced buff to the struck recipient
+PASS paused indicator sequence cannot advance
+PASS step 2 resolves its own fixed line in authored list order
+PASS step 3 resolves its own fixed line in authored list order
+PASS step 4 resolves its own fixed line in authored list order
+PASS step 5 resolves its own fixed line in authored list order
+PASS five-path sequence pays MP and starts cooldown only once
+PASS reused HitIds apply once per matching indicator without duplicating body-part hits
+PASS circle offset and radius define both visible and colliding area
+PASS line Radius is full thickness, not a second half-width
+PASS one damage payload supports weapon scaling without separate SpellData damage fields
+PASS all hits selecting one HitFx type use the same shared table entry
+PASS duplicate HitFx types fail table validation
+PASS missing HitId is rejected before MP or cooldown payment
+PASS duplicate HitData IDs cannot silently resolve to a different hit
+PASS saved five-path example is editable without changing the production reward pool
+PASS slow duration and action-speed amount are authored in BuffData
+PASS HitApplyBuff can apply a saved burn buff only to the hurt target
+PASS burn periodic damage is executed by the buff system
+PASS serialized 열참 is a fixed vertical line
+PASS hold displays the live serialized aim indicator
+PASS pointer movement and traversal while held neither attack nor spend resources
+PASS authored long vertical indicator covers the arena across vertical origin movement
+PASS moving the aim origin preserves the authored Ready/Attack painting pair
+PASS release attacks only the final fixed path and charges MP once
+PASS duplicate release cannot cast twice
+PASS canceled contact is free
+PASS release outside combat cancels
+PASS releasing a skill over a UI button cancels without payment
+PASS cancel clears preview and prevents a later release cast
+PASS release preserves five authored hits with one MP payment
+PASS bolt circle shares its radius and two-axis origin with collision
+PASS meteor previews and resolves its authored column width
+PASS paused falling-area skill cannot apply queued hits
+PASS falling-area skill resumes all authored pulses at the confirmed coordinate with one cast
+PASS persistent area applies each authored pulse once at the fixed confirmed coordinate
+PASS enchant's authored ten-second duration and cooldown are preserved
+PASS valid hovered enemy has a recipient and visible outline
+PASS targeted enchant applies only to the selected enemy
+PASS enchanted enemy's outgoing hit gains enchant damage against the player
+SELF (43.99, -360.29) target=Self
+PASS self is a selectable enchant recipient
+PASS self enchant augments an ordinary attack through the shared outgoing-hit event
+PASS companion painting remains selectable through its navigation button
+PASS companion has an independent enchant instance
+PASS companion's own attack receives its enchant damage
+PASS targeted cleanse clears only the selected enemy's harmful effects
+PASS self cleanse leaves a companion's harmful effects intact
+ACTOR RELEASE Cleanse kind=Companions companion=회수견 ready=True harmful=1 point=(430.25, -408.86)
+ACTOR RESULT casts=1 harmful=0
+PASS companion cleanse resolves on the selected companion
+PASS companion buff time advances once per combat frame
+PASS coordinate offense cannot affect allies even when its area covers everyone
+PASS coordinate support cannot affect enemies even when its area covers everyone
+PASS support line width hits an ally when its centerline is outside the body
+PASS support line does not hit beyond its displayed width
+PASS finite authored attacks translate on both axes without resizing or rotating
+PASS circular coordinate spells retain the shared spell-echo effect at the chosen origin
+PASS actor cast with no eligible target spends no MP or cooldown
+PASS insufficient MP does not consume cooldown
+PASS cooldown rejection does not cast or spend MP
+PASS guard overrides and cancels an aimed skill
+PASS ordinary left-button swipe still attacks
+PASS sustained second contact survives aim lift/repress cycle 1
+PASS sustained second contact survives aim lift/repress cycle 2
+PASS sustained second contact survives aim lift/repress cycle 3
+PASS held normal contact continues charging through independent skill contacts
+PASS held charge releases its original charged attack
+PASS all production skills have saved aim configuration
+PASS actor-target eligibility rejects a faction excluded by authored data
+PASS dead actors cannot remain valid targets or receive a cast
+COMPLETE failures=0

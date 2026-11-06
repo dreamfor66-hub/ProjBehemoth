@@ -1,0 +1,88 @@
+{
+  "species": "해우상",
+  "sourceReady": true,
+  "status": "original_pose_source_and_scoped_runtime_visual_pass",
+  "date": "2026-11-05",
+  "mode": "built-in image_gen",
+  "sheet": "Sheets/해우상.png",
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  "references": [
+    {
+      "path": "PoseOriginals/해우상/OriginalStates.png",
+      "role": "Immutable original each-state pose/camera/gaze/geometry authority; all four individual originals opened and compared."
+    },
+    {
+      "path": "References/dd-gardenguardian.png",
+      "url": "https://bogleech.com/vgmonsters/dd-gardenguardian.png",
+      "search": "darkestDungeon cultist herald altar idol deacon monster art",
+      "creature": "Darkest Dungeon Garden Guardian",
+      "role": "Actual related animate ritual statue opened and supplied as DRAWING STYLE ONLY. Pose and identity are original project source."
+    }
+  ],
+  "history": "Prior pose redesign/corpse redesign candidate archived in History/B3PriorPose before replacement. Current sheet is made from immutable original states, not prior rejected pose sheets.",
+  "prompts": [
+    "Use case: style-transfer. Repaint image1 ORIGINAL SUN IDOL five-state contact sheet into the DRAWING MEDIUM of image2 actual Darkest Dungeon Garden Guardian statue. Image1 is absolute authority for IDENTITY, CAMERA, silhouette, head angle, eye gaze, expression, cloth positions and EACH EXISTING POSE. This is not redesign. Preserve the original ROUND fanged sun face, broad severe half-lidded eye shapes looking at PLAYER, short triangular nose, black round open maw with original large irregular teeth, THREE large rays top/left/right and broad ivory bindings with two cloth ends. Do NOT replace the face with a long human funerary mask. Top-left Idle and top-middle Ready source are the same pose: repaint separately but keep that original upright front-threequarter angle and hanging cloth. Top-right Attack follows its exact original forward-tilted face, open eyes and wide cloth ends flung sideways, all rays same locations. Bottom-middle Dead is the exact ORIGINAL intact idol tilted clockwise and low with eyes CLOSED, cloth resting low across front. Do not invent a shattered corpse or change ray count, pose, attack direction or camera. Bottom-left Stunned was absent: author only a subtle same-camera Idle droop with heavy closed/low eyelids and slack cloth, intact same rigid plaque. Bottom-right EMPTY. Apply DD style only: raw selective varying pen contours, large connected black recesses and underplanes, broad quiet matte tarnished bronze and worn ivory, restricted dim light on brow/rim/teeth, mature ominous ritual material. No clean bevel polygons/vector outline or uniform triangular facet shading. No added moss, cracks, scratches, pockmarks, tiny chips, noisy surface grunge or shredded edges. Keep source's physical carved geometry and curved ring coherent, never warp/squash. Full rays and cloth inside each 512square cell of 1536x1024 3x2 sheet,30px margins. Actual transparent alpha ZERO beyond art; no backdrop/paper/smoke/fog/glow/aura/halo/ground/drop shadow/text/grid."
+  ],
+  "originalPoseReview": {
+    "passed": true,
+    "notes": "Opened individual Idle/Ready/Attack/Dead originals and compared final with contact sheet. Original broad round fanged face, short nose, severe half-lidded eyes directed at camera and three rays retained; not the rejected long funerary-human redesign. Idle/Ready original same upright front-threequarter pose preserved in separate paintings. Attack original forward tilt with side-flung ivory cloth retained. Dead original intact clockwise-tilted low plaque, closed eyes and low laid bindings retained; no invented shattering.",
+    "states": {
+      "Idle": true,
+      "Ready": true,
+      "Attack": true,
+      "Dead": true,
+      "Stunned": "Original absent; separate subtle same-camera Idle eyelid/head droop and slack cloth, same rigid round plaque."
+    }
+  },
+  "review": {
+    "drawing": "Actual DD Garden Guardian compared with full final sheet and 340px QA. Selective hand-ink connected mouth/ray undersides, restrained matte fields, broad irregular shadow accents. No added tiny cracks/holes or fine contour clutter; visible grain at native sheet scale stays quiet at340px.",
+    "design": "Source severe round ritual mask and teeth preserved, with ominous material and black recesses rather than prior rejected face redesign.",
+    "palette": "Quiet dark tarnished bronze and muted ivory bindings, limited rim/brow/teeth light against large opaque black cavity and ray shadows; no bright toy gold.",
+    "geometry": "Original state-specific camera/ray/cloth orientation retained. Intact complete five forms and all3 rays fit standard512square cells.",
+    "alpha": {
+      "zeroFraction": 0.7002875010172526,
+      "corner": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "emptyCellMaxAlpha": 1
+    },
+    "limits": "Scoped actual Unity visual capture review passed; physical input/hit dispatch and DPS/balance are not claimed by this art inspection."
+  },
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/해우상-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  },
+  "runtimeReview": {
+    "passed": true,
+    "report": "B3-RuntimeVisualReview.json",
+    "scope": "Actual existing Unity capture Idle/Ready/Attack/Stunned/Dead and all authored weak/body-circle screenshots compared with immutable original states and related actual DD references at gameplay size. Visual geometry review, not input-hit resolution or DPS/balance testing.",
+    "notes": "Actual final21:03 capture compared with immutable original state sheet and related actual DD art. Original player-directed face/central eye, state-specific pose/camera, broad quiet material and connected ink values retained. Two authored circles now cover main face/central eye core and lower bindings/cloth. Original on-screen framing restored; artwork no longer shifts down over player. Rays/outer horn extremities remain outside central-core circles by intentional authored coverage. No opaque fog/alpha rectangle or clipping.",
+    "captureFiles": [
+      "Screens/해우상-Ready.png",
+      "Screens/해우상-Attack.png",
+      "Screens/해우상-Dead.png",
+      "Screens/해우상-Idle.png",
+      "Screens/해우상-Stunned.png"
+    ],
+    "followUp": "Screens/해우상-BodyCircles.png"
+  }
+}

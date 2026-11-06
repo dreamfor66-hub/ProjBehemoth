@@ -1,0 +1,87 @@
+{
+  "species": "핏빛백작",
+  "sourceReady": false,
+  "status": "rejected_latest_user_camera_pose_preservation",
+  "date": "2026-11-05",
+  "mode": "built-in image_gen",
+  "sheet": "Sheets/핏빛백작.png",
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  "references": [
+    {
+      "path": "References/dd-esquire.png",
+      "url": "https://bogleech.com/vgmonsters/dd-esquire.png",
+      "search": "darkestDungeon countess viscount courtiers esquire vampire sprite",
+      "role": "actual DD related vampire aristocrat, FIRST primary design/drawing reference, opened"
+    },
+    {
+      "path": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_핏빛백작_Idle.png",
+      "role": "identity checklist only last input, opened"
+    }
+  ],
+  "prompts": [
+    "DRAWING MEDIUM AND CHARACTER AUTHORITY: image1 is ACTUAL Darkest Dungeon Esquire. Make a new original vampire noble that convincingly belongs in that same grim illustrated world. Do not restyle the old vector character. Invent the character's drawn structure from the Esquire's adult, wasted aristocratic anatomy, cruel human expression, selective unpredictable pen outlines, light only partially revealing the face/clothing and irregular black brush masses. Image2 gives ONLY identity checklist: male vampire with swept black hair (no powdered wig), long pale face, two fangs and narrow red eyes, charcoal high-collar frock coat/cape with muted claret waistcoat/lining, dirty ivory small cravat, dark old brass fastenings, goblet held in one hand, a long bony claw hand. No gun/sword or insect anatomy. Change the old pointed mascot face and polygon cloth language into a gaunt, disturbing adult revenant with anatomy suggested through large shadows. Quiet broad material planes, spare broad fold marks, no hundreds of tattered contour teeth, no evenly spaced facets, no random stipple/paper noise. Repressive dignified personality and tangible heavy cloth, not anime Dracula. FIVE distinct authored FULL BODY paintings on transparent 3x2 landscape1536x1024 sheet, six equal invisible cells. Top row Idle (upright dispassionate, goblet raised), Ready (body gathers behind claw with threatening half turn), Attack (forward claw tearing strike, goblet hand drawn close). Bottom row Stunned (dazed bowed head and slack shoulders), Dead (unmoving full body fallen on side, goblet beside hand), sixth blank. Whole bodies and clothes safely within own cells, ample35px margins. Each pose drawn anew with coherent shoulder-elbow-wrist and gripping fingers. True transparent alpha0 background only, no white paper, no smoke/fog/aura/halo, no ground/cast shadow, no text/grid."
+  ],
+  "review": {
+    "drawing": "Second generation used actual Esquire FIRST. Cloth now irregular hanging broad folds and hand ink, connected black with selective pale revealed planes. Compared against actual Esquire; no old uniform triangular surface facets.",
+    "design": "Gaunt adult noble, wasted elongated face, disdainful stance and predatory claw anatomy. Blood Count goblet/high collar/claret/black hair preserved without cute mascot head.",
+    "palette": "Deep charcoal with muted oxblood and dirty ivory cravat/gaunt skin; small dark gold only. Matte fine grain present like DD, no reliance on all-over scratches.",
+    "geometry": "Five distinct body poses, coherent goblet closed-hand grip and claw joints; slack dead body drawn anew. Dead extends outside nominal cell but separate crop safely captures it.",
+    "alpha": {
+      "cornerAlpha": 0,
+      "zeroFraction": 0.71365292867,
+      "sixthEmptyAreaMax": 1
+    },
+    "limits": "Source reviewed, root actual in-game size and runtime state changes pending."
+  },
+  "crops": [
+    {
+      "state": "Idle",
+      "x": 0,
+      "y": 0,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "state": "Ready",
+      "x": 512,
+      "y": 0,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "state": "Attack",
+      "x": 1024,
+      "y": 0,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "state": "Stunned",
+      "x": 0,
+      "y": 512,
+      "width": 420,
+      "height": 512
+    },
+    {
+      "state": "Dead",
+      "x": 430,
+      "y": 512,
+      "width": 700,
+      "height": 512
+    }
+  ],
+  "latestUserCorrection": "DD is drawing style only; preserve original front-facing camera, gaze and authored per-state pose. Prior generation invented poses / side views and cannot be installed."
+}

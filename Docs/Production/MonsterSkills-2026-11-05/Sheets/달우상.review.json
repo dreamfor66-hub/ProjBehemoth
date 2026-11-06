@@ -1,0 +1,98 @@
+{
+  "species": "달우상",
+  "sourceReady": true,
+  "status": "original_pose_source_and_scoped_runtime_visual_pass",
+  "date": "2026-11-05",
+  "mode": "built-in image_gen",
+  "sheet": "Sheets/달우상.png",
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  "references": [
+    {
+      "path": "PoseOriginals/달우상/OriginalStates.png",
+      "role": "Immutable original each-state pose/camera/gaze/geometry authority; all four individual originals opened and compared."
+    },
+    {
+      "path": "References/dd-gardenguardian.png",
+      "url": "https://bogleech.com/vgmonsters/dd-gardenguardian.png",
+      "search": "darkestDungeon cultist herald altar idol deacon monster art",
+      "creature": "Darkest Dungeon Garden Guardian",
+      "role": "Actual related animate ritual statue opened and supplied as DRAWING STYLE ONLY. Pose and identity are original project source."
+    },
+    {
+      "path": "References/dd-mammothcyst.png",
+      "url": "https://bogleech.com/vgmonsters/dd-mammothcyst.png",
+      "search": "darkestDungeon mammoth cyst monster sprite",
+      "creature": "Darkest Dungeon Mammoth Cyst",
+      "role": "Actual related living eye, opened and supplied for eye/socket drawing only; no anatomy or pose copied."
+    }
+  ],
+  "history": "Prior pose redesign/corpse redesign candidate archived in History/B3PriorPose before replacement. Current sheet is made from immutable original states, not prior rejected pose sheets.",
+  "prompts": [
+    "Use case: style-transfer. Repaint image1 ORIGINAL MOON IDOL per-state contact sheet into the DRAWING STYLE of image2 actual Darkest Dungeon Garden Guardian animated statue (stone/metal ink) and image3 actual DD Mammoth Cyst (eye shadows only). Original image1 is absolute IDENTITY, CAMERA, proportions, silhouette, gaze and PER-STATE POSE authority. Keep the exact original crescent plaque: two thick upturned curved stone horns, raised narrow central diamond/leaf eye setting, ONE pale vertical-slit eye aimed directly out at PLAYER, two old-brass hanging rings and original broad claret bindings. No body/arms/legs. Top-left Idle and top-middle Ready originals are same upright front pose: paint separately but preserve same horns, eye and hanging central ribbon. Top-right Attack MUST preserve original left horn low/large and foreshortened toward viewer, right horn upturned behind, central eye directly at player, two long broad ribbons sweeping down-right. Bottom-middle Dead is the ORIGINAL intact low fallen crescent, both tips curving down/sideways, eye tightly CLOSED, claret cloth lying across front. No shattered pieces or redesigned symbol. Bottom-left original Stunned absent: only minimal same-front Idle droop with half-closed eye and slack ribbon, maintain rigid coherent horns. Bottom-right EMPTY. DD is rendering ONLY, do not borrow creature anatomy, side view, moss/blood or spikes. Selective irregular pen line and large connected opaque black horn undersides and deep eye socket; broad quiet dull pale-gray rim light against almost-black stone, muted claret cloth, matte old brass rings. Mature ominous haunted object; no shiny fantasy UI badge, clean regular vector bevel facets, little cracks/holes/scratches/grunge, shredded cloth or dense noise. Keep original horn/ring/cloth geometry and local occlusion, no melting/warping/scaling copies. Five full authored painted frames in3x2 equal512square cells1536x1024, ample intact tip/ribbon margins. Actual alpha ZERO non-art pixels: no fog/smoke/halo/glow/aura/ground/drop shadow/backdrop/paper/text/grid.",
+    "Edit image1 Moon Idol sheet ONLY to remove excessive surface noise. Image3 immutable originals remain absolute per-state pose, silhouette, camera, player-facing eye, horn size and ribbon placement authority; do not redesign/repose. Current image1 correctly follows original upright Idle/Ready, original left-horn-forward Attack, original intact low fallen closed-eye Dead, newly authored half-shut same-camera Stunned. PRESERVE THESE. Remove the MANY little dark pockmarks, holes, slits, mottled color islands and narrow chipped teeth inside stone and cloth. These details are rejected. Make each horn ONE broad quiet matte-gray light field over ONE connected black underside; allow only1-2 major structural shadow cuts in whole horn, no peppering of small flecks. Keep broad cloth wraps and hanging ends clean in shape, one big shadow fold each, no scratch marks or tiny shredded tips. Keep hand-drawn variable pen outlines and original substantial black mass/eye shadows; do not produce smooth vector bevel facets. Actual DD Garden Guardian image2 gives selective hand-ink and ominous ritual material only, NOT its moss, detail density, pose or silhouette. Original image3 front-facing eye and per-state geometry stay exact. Preserve muted gray/claret/brass, dim value structure, bright small slit eye. Full5frames3x2samecomposition1536x1024 true alphaZERO backdrop, sixthcell EMPTY; no fog/halo/aura/glow/drop shadow/ground.",
+    "Edit image1 Moon Idol final sheet with one precise drawing-medium correction. Keep EVERY current original-matching pose, camera/player-facing eye, silhouette, crescent horns/rings/ribbons, closed-eye intact fallen Dead and quiet broad surfaces. Image3 originals remain strict pose authority; no redesign. Compared to actual DD Garden Guardian image2, current perimeter is too uniformly thick and factory-clean like a vector icon. Replace uniform perimeter strokes with selectively varying hand-ink contours: some dim edges lost in the same connected black underside, other lit edges very thin and slightly raw; a FEW broad freehand shadow strokes crossing material, no all-around clean black sticker border. Preserve large quiet gray and claret material fields and same dark values. Soft restrained matte brush grain is okay, but absolutely no pits, scratches, tiny black flecks, dense thin hatching, jagged teeth or extra details. Do not change the original crescent geometry, any figure placement or proportions, the fore-shortened left horn of Attack or the original fallen pose. Same5authoredframes3x2 1536x1024, alphaZEROoutsidephysicalart, empty sixthcell. No aura/fog/smoke/glow/halo/ground/drop shadow/background."
+  ],
+  "originalPoseReview": {
+    "passed": true,
+    "notes": "Opened individual Idle/Ready/Attack/Dead originals and compared final with original contact. Original frontal eye/gaze, twin crescent horns and central eye housing retained. Source Idle==Ready original upright pose kept as two paintings. Attack original low enlarged left horn projecting forward, right horn behind/up, direct player-facing slit eye and two long down-right ribbons preserved. Dead original intact low fallen crescent, closed eye and front-resting cloth retained; no invented shattered chunks.",
+    "states": {
+      "Idle": true,
+      "Ready": true,
+      "Attack": true,
+      "Dead": true,
+      "Stunned": "Original absent; separate same-frontal Idle drawing with half-closed eye and slack ribbon, same camera and rigid horns."
+    }
+  },
+  "review": {
+    "drawing": "Initial repaint had too many surface pits and was rejected. First cleanup was too uniformly outlined and was revised. Final compared with actual DD Garden Guardian, Mammoth Cyst and340px QA: selective variable raw pen edges, connected black undersides/socket, broad matte curved horn light fields and quiet cloth. No peppered pockmarks or fine line/noise substitute for ink.",
+    "design": "Original ominous bound lunar object and living eye retained, no new body or silhouette; rendering uses mature ritual statuary rather than glossy icon material.",
+    "palette": "Muted gray, claret, dull brass and almost-black recesses with restricted pale eye focus; broad quiet surfaces.",
+    "geometry": "Original each-state camera and crescent/ring/cloth occlusion preserved. Complete frames fit standard512square cells, including low fallen closed-eye original Dead. Center eye remains aimed at player.",
+    "alpha": {
+      "zeroFraction": 0.6843732198079427,
+      "corner": [
+        23,
+        19,
+        16,
+        0
+      ],
+      "emptyCellMaxAlpha": 1,
+      "notes": "Dark visible RGB haze is alpha0; no actual fog/shadow background."
+    },
+    "limits": "Scoped actual Unity visual capture review passed; physical input/hit dispatch and DPS/balance are not claimed by this art inspection."
+  },
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/달우상-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  },
+  "runtimeReview": {
+    "passed": true,
+    "report": "B3-RuntimeVisualReview.json",
+    "scope": "Actual existing Unity capture Idle/Ready/Attack/Stunned/Dead and all authored weak/body-circle screenshots compared with immutable original states and related actual DD references at gameplay size. Visual geometry review, not input-hit resolution or DPS/balance testing.",
+    "notes": "Actual final21:03 capture compared with immutable original state sheet and related actual DD art. Original player-directed face/central eye, state-specific pose/camera, broad quiet material and connected ink values retained. Two authored circles now cover main face/central eye core and lower bindings/cloth. Original on-screen framing restored; artwork no longer shifts down over player. Rays/outer horn extremities remain outside central-core circles by intentional authored coverage. No opaque fog/alpha rectangle or clipping.",
+    "captureFiles": [
+      "Screens/달우상-Ready.png",
+      "Screens/달우상-Attack.png",
+      "Screens/달우상-Dead.png",
+      "Screens/달우상-Idle.png",
+      "Screens/달우상-Stunned.png"
+    ],
+    "followUp": "Screens/달우상-BodyCircles.png"
+  }
+}

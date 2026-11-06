@@ -51,10 +51,10 @@ public sealed class SpellbookPoolLiveProbe:MonoBehaviour
         Check(sample.SequenceEqual(run.GetShopInventory(sampleSeed,1)),"purchase does not refill or reroll merchant stock");shop.Hide();combat.InputPaused=false;
         // Find another naturally drawn enchantment to exercise occupied-direction storage through the real acquisition UI.
         chest=Enumerable.Range(0,1024).Select(seed=>run.GetChestRelic(seed,37)).First(b=>b!=null&&additions.Take(3).Contains(b)&&b!=purchase);
-        var slot=run.State.Slot(chest.grantedSpell.defaultSlot);Check(run.TryGrantRelic(chest),"naturally drawn chest book is granted through normal relic acquisition");
+        var slot=run.State.Slot(SwipeDirection.Left);Check(run.TryGrantRelic(chest),"naturally drawn chest book is granted through normal relic acquisition");
         var resolved=false;expansion.ResolvePendingSpells(()=>resolved=true);yield return null;
         if(!resolved)expansion.choices[1].button.onClick.Invoke();yield return null;
-        Check(resolved&&run.State.RuntimeFor(chest.grantedSpell)!=null&&run.State.Slot(chest.grantedSpell.defaultSlot)==slot,"chest enchantment can be stored without replacing the prepared spell");
+        Check(resolved&&run.State.RuntimeFor(chest.grantedSpell)!=null&&run.State.Slot(SwipeDirection.Left)==slot,"chest enchantment can be stored without replacing the prepared spell");
         File.AppendAllText(Log,"COMPLETE\n");
     }
 }

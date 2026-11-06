@@ -9,6 +9,8 @@ namespace DungeonSlash
     {
         public BuffData Data { get; internal set; }
         public BuffManager Manager { get; internal set; }
+        public BuffManager Owner => Manager;
+        public BuffManager RootActor { get; internal set; }
         public RunState Root { get; internal set; }
         public EquipmentData Source { get; internal set; }
         public float StackCount { get; internal set; } = 1;
@@ -41,19 +43,25 @@ namespace DungeonSlash
         private readonly HashSet<ModifierKind> evaluatingStats=new();
         public RunState Run { get; internal set; }
         public MonsterRuntime Monster { get; }
+        public CompanionData Companion { get; }
         public IReadOnlyList<BuffInstance> Active => buffs.Where(b => !b.IsEnd).ToArray();
-        public BuffManager(RunState run = null, MonsterRuntime monster = null) { Run = run; Monster = monster; }
+        public BuffManager(RunState run = null, MonsterRuntime monster = null, CompanionData companion = null) { Run = run; Monster = monster; Companion = companion; }
+        public IEnumerable<BuffInstance> FromRoot(BuffManager rootActor, BuffData data = null, BuffTagData tag = null) => Active
+            .Where(buff => buff.RootActor == rootActor && (data == null || SameData(buff.Data, data)) && (tag == null || buff.Data.Tags.Contains(tag)));
         public bool Has(BuffData data, BuffTagData tag = null) => Find(data, tag) != null;
         public static bool SameData(BuffData a,BuffData b)=>a!=null && b!=null && string.Equals(a.name,b.name,StringComparison.Ordinal);
         public BuffInstance Find(BuffData data, BuffTagData tag = null) => buffs.FirstOrDefault(b => !b.IsEnd && (SameData(b.Data,data) || tag != null && b.Data.Tags.Contains(tag)));
-        public void Add(BuffData data, float stacks = 1, RunState root = null, EquipmentData source = null, float potency = 1, EquipmentTriggerContext context = default, float initialValue = 0, float duration = -1, int maximumStacks = 0)
+        public void Add(BuffData data, float stacks = 1, RunState root = null, EquipmentData source = null, float potency = 1, EquipmentTriggerContext context = default, float initialValue = 0, float duration = -1, int maximumStacks = 0, BuffManager rootActor = null)
         {
             if (data == null || stacks <= 0) return;
-            commands.Enqueue(() => AddCore(data, stacks, root ?? Run, source, potency, context, initialValue,duration,maximumStacks));
+            var origin = rootActor ?? context.RootActor ?? context.Buff?.RootActor ?? context.Actor ?? root?.Buffs ?? Run?.Buffs ?? this;
+            commands.Enqueue(() => AddCore(data, stacks, root ?? Run, source, potency, context, initialValue,duration,maximumStacks,origin));
         }
-        private void AddCore(BuffData data, float stacks, RunState root, EquipmentData source, float potency, EquipmentTriggerContext context, float initialValue,float duration,int maximumStacks)
+        private void AddCore(BuffData data, float stacks, RunState root, EquipmentData source, float potency, EquipmentTriggerContext context, float initialValue,float duration,int maximumStacks,BuffManager rootActor = null)
         {
-            var previous = Find(data, data.DuplicationData.ConsiderTagIsDuplicate);
+            rootActor ??= context.RootActor ?? context.Buff?.RootActor ?? context.Actor ?? root?.Buffs ?? Run?.Buffs ?? this;
+            root?.TrackBuffOwner(this);
+            var previous = Active.FirstOrDefault(buff => buff.RootActor == rootActor && (SameData(buff.Data,data) || data.DuplicationData.ConsiderTagIsDuplicate != null && buff.Data.Tags.Contains(data.DuplicationData.ConsiderTagIsDuplicate)));
             if (previous != null)
             {
                 switch (data.DuplicationData.Type)
@@ -68,7 +76,7 @@ namespace DungeonSlash
                     case BuffDuplicationType.UseNew: previous.IsEnd = true; break;
                 }
             }
-            var instance = new BuffInstance { Data = data, Manager = this, Root = root, Source = source, Potency = potency, Duration = duration>=0?duration:data.ReleaseData.Time, MaximumStacks=maximumStacks>0?maximumStacks:data.DuplicationData.MaxStackCount, InitialContext = context, Value = initialValue };
+            var instance = new BuffInstance { Data = data, Manager = this, Root = root, RootActor = rootActor, Source = source, Potency = potency, Duration = duration>=0?duration:data.ReleaseData.Time, MaximumStacks=maximumStacks>0?maximumStacks:data.DuplicationData.MaxStackCount, InitialContext = context, Value = initialValue };
             if (root != null) instance.Duration += root.Rule(AbilityRule.BuffDurationBonus, new EquipmentTriggerContext(default, TriggerAttackType.None, TriggerAttackWay.None, false, false, buff: instance));
             BuffInstance.Unit host = null;
             for (var i = 0; i < data.Units.Count; i++)
@@ -117,7 +125,7 @@ namespace DungeonSlash
             var count = commands.Count;
             while (count-- > 0) commands.Dequeue()();
         }
-        private EquipmentTriggerContext Context(BuffInstance buff) => new(default, TriggerAttackType.None, TriggerAttackWay.None, false, Monster?.IsStunned ?? false, target: Monster, attackBuff: buff.InitialContext.AttackBuff ?? (buff.Data.attackPattern.Length > 0 ? buff.Data : null), damage: buff.InitialContext.Damage, buff: buff);
+        private EquipmentTriggerContext Context(BuffInstance buff) => new(default, TriggerAttackType.None, TriggerAttackWay.None, false, Monster?.IsStunned ?? false, target: Monster, attackBuff: buff.InitialContext.AttackBuff ?? (buff.Data.attackPattern.Length > 0 ? buff.Data : null), damage: buff.InitialContext.Damage, buff: buff, actor: this, recipient: this, rootActor: buff.RootActor);
         public void Cast()
         {
             foreach (var buff in buffs.ToArray())
@@ -171,17 +179,27 @@ namespace DungeonSlash
             // A merged group shares the host's roll, cadence and conditions; targets remain ordered.
             foreach (var target in unit.Targets)
                 foreach (var effect in target.effects)
-                    ExecuteEffect(buff, target, effect, context);
+                    ExecuteEffect(buff, target, effect, context.WithRoot(buff.RootActor));
         }
         private void ExecuteEffect(BuffInstance buff, BuffUnitData unit, EquipmentEffect effect, EquipmentTriggerContext context)
         {
             var run = buff.Root ?? Run;
-            var value = run != null ? run.EffectValue(effect, context) : effect.effectMagnitude + (effect.valueVariables?.Sum(v => v.type == EffectScale.BuffStacks ? buff.StackCount * v.multiplier : 0) ?? 0);
+            var value = run != null ? run.EffectValue(effect, context) : effect.IsAttack ? effect.AttackHit.damage.FormulaValue(null, context) : effect.effectMagnitude + (effect.valueVariables?.Sum(v => v.type == EffectScale.BuffStacks ? buff.StackCount * v.multiplier : 0) ?? 0);
             if (unit.target == TargetType.ThisBuff)
             {
                 if (effect.effectType == EffectType.RemoveBuff) Remove(buff);
                 else if (effect.effectType is EffectType.ChangeBuffStack or EffectType.SetBuffStack) ChangeStack(buff, value, effect.effectType == EffectType.SetBuffStack);
                 else if (effect.effectType == EffectType.ChangeBuffValue) buff.Value = Mathf.Max(0,buff.Value+value);
+                return;
+            }
+            if (context.Actor == this && unit.target == TargetType.Enemy && context.Recipient != null)
+            {
+                run?.ExecuteActivation(new EquipmentActivation(buff.Source, new EquipmentAbility { target = TargetType.Recipient }, effect, context, "buff:" + buff.Data.GetInstanceID()), false);
+                return;
+            }
+            if (Companion != null && unit.target is TargetType.Owner or TargetType.OwnerStat)
+            {
+                run?.ExecuteActivation(new EquipmentActivation(buff.Source, new EquipmentAbility { target = TargetType.Recipient }, effect, context.WithActor(this, this), "buff:" + buff.Data.GetInstanceID()), false);
                 return;
             }
             if (Monster != null && unit.target is TargetType.Owner or TargetType.OwnerStat)
@@ -190,16 +208,19 @@ namespace DungeonSlash
                 {
                     case EffectType.Heal: Monster.Heal(value); break;
                     case EffectType.Damage:
-                        var damage = value * buff.Potency * StatusMultiplier(buff) * (buff.Root?.Fatigue.FinalDamageMultiplier??1); Monster.TakeDamage(damage); Monster.RecordStatusDamage(buff.Data, damage); break;
-                    case EffectType.AddBuff: Add(effect.buff, Mathf.Max(0, value), buff.Root, buff.Source, buff.Potency); break;
+                        var damage = value * buff.Potency * StatusMultiplier(buff) * (buff.Root?.Fatigue.FinalDamageMultiplier??1);
+                        var result = HitPipeline.Attack(new HitRequest(effect.AttackHit, this, damage, HitResolution.Raw, buff.Root ?? Run, this, context));
+                        Monster.RecordStatusDamage(buff.Data, result.Damage); break;
+                    case EffectType.AddBuff: Add(effect.buff, Mathf.Max(0, value), buff.Root, buff.Source, buff.Potency, context: context, rootActor: buff.RootActor); break;
                     case EffectType.RemoveBuff: Remove(effect.buff, effect.buffTag); break;
+                    case EffectType.Cleanse: Cleanse(); break;
                     case EffectType.ChangeBuffStack: ChangeStack(effect.buff ?? buff.Data, value); break;
                 }
                 return;
             }
             if (Monster == null && unit.target is TargetType.Owner or TargetType.OwnerStat && effect.effectType == EffectType.Damage)
             {
-                run?.Player.TakeEnvironmentalDamage(value * buff.Potency);
+                if (run != null) HitPipeline.Attack(new HitRequest(effect.AttackHit, this, value * buff.Potency, HitResolution.Environmental, run, this, context));
                 return;
             }
             run?.ExecuteActivation(new EquipmentActivation(buff.Source, unit, effect, context, "buff:" + buff.Data.GetInstanceID()), false);
@@ -248,7 +269,7 @@ namespace DungeonSlash
             buffs.RemoveAll(buff=>buff.Data.ReleaseData.Type is BuffReleaseType.Time or BuffReleaseType.TriggerCount or BuffReleaseType.Instant || buff.Data.ReleaseData.Type==BuffReleaseType.Stage && buff.Data.ReleaseData.Count<=1);
         }
         public void RemoveSource(EquipmentData source) { foreach (var buff in buffs.Where(b => b.Source == source)) buff.IsEnd = true; }
-        public float PeriodicDamage(BuffInstance buff)=>buff.Data.Units.Where(u=>u.trigger.triggerType==TriggerType.OnTimer).SelectMany(u=>u.effects).Where(e=>e.effectType==EffectType.Damage).Sum(effect=>(buff.Root!=null?buff.Root.EffectValue(effect,Context(buff)):effect.effectMagnitude+(effect.valueVariables?.Sum(v=>v.type==EffectScale.BuffStacks?buff.StackCount*v.multiplier:0)??0))*buff.Potency*StatusMultiplier(buff));
+        public float PeriodicDamage(BuffInstance buff)=>buff.Data.Units.Where(u=>u.trigger.triggerType==TriggerType.OnTimer).SelectMany(u=>u.effects).Where(e=>e.effectType==EffectType.Damage).Sum(effect=>(buff.Root!=null?buff.Root.EffectValue(effect,Context(buff)):effect.AttackHit.damage.FormulaValue(null, Context(buff)))*buff.Potency*StatusMultiplier(buff));
         public void Clear() { commands.Clear(); buffs.Clear(); }
         public int RemainingUses(BuffData data)
         {

@@ -140,12 +140,13 @@ namespace DungeonSlash
             ResetCharacter();
         }
 
-        public float NormalAttackDamage => (data.baseAttackDamage * NormalDamageMultiplier + BuffStat(ModifierKind.FlatNormalDamage)) * AllDamageMultiplier * (1+Rule(AbilityRule.WeaponBaseMultiplier));
-        public float ChargeAttackDamage => (data.baseChargeDamage * ChargeDamageMultiplier + BuffStat(ModifierKind.FlatChargeDamage)) * AllDamageMultiplier * (1+Rule(AbilityRule.WeaponBaseMultiplier));
+        public float NormalAttackDamage => (data.baseAttackDamage * NormalDamageMultiplier + BuffStat(ModifierKind.FlatNormalDamage)) * AllDamageMultiplier * (1 + BuffStat(ModifierKind.WeaponDamage)) * (1+Rule(AbilityRule.WeaponBaseMultiplier));
+        public float ChargeAttackDamage => (data.baseChargeDamage * ChargeDamageMultiplier + BuffStat(ModifierKind.FlatChargeDamage)) * AllDamageMultiplier * (1 + BuffStat(ModifierKind.WeaponDamage)) * (1+Rule(AbilityRule.WeaponBaseMultiplier));
         public float CriticalChance => Mathf.Clamp01(data.criticalChance+BuffStat(ModifierKind.CriticalChance));
         public float CriticalDamageMultiplier => Mathf.Max(1,data.criticalDamageMultiplier+BuffStat(ModifierKind.CriticalDamageMultiplier));
-        public float CurrentCooldown => Mathf.Max(data.minimumAttackCooldown, data.attackCooldown * AttackCooldownMultiplier * Mathf.Max(.2f, 1 + Rule(AbilityRule.CooldownMultiplier)) * Mathf.Max(.2f, 1 - Rule(AbilityRule.AttackCooldownReduction))) / (Owner?.Fatigue.AttackSpeedMultiplier??1);
-        public float CurrentChargeDuration => data.chargeDuration * ChargeDurationMultiplier * Mathf.Max(.2f, 1 - Rule(AbilityRule.ChargeTimeReduction));
+        public float ActionSpeed => Mathf.Max(.05f, 1 + Rule(AbilityRule.ActionSpeedBonus));
+        public float CurrentCooldown => Mathf.Max(data.minimumAttackCooldown, data.attackCooldown * AttackCooldownMultiplier * Mathf.Max(.2f, 1 + Rule(AbilityRule.CooldownMultiplier)) * Mathf.Max(.2f, 1 - Rule(AbilityRule.AttackCooldownReduction)) / Mathf.Max(.1f, 1 + BuffStat(ModifierKind.AttackSpeed))) / (Owner?.Fatigue.AttackSpeedMultiplier??1) / ActionSpeed;
+        public float CurrentChargeDuration => data.chargeDuration * ChargeDurationMultiplier * Mathf.Max(.2f, 1 - Rule(AbilityRule.ChargeTimeReduction)) / Mathf.Max(.1f, 1 + BuffStat(ModifierKind.ChargeSpeed)) / ActionSpeed;
         public float ChargeTolerance => data.inputMoveTolerance;
         public float SegmentWidth => data.attackSegmentWidth;
         public float GuardSwipeDistance => data.guardSwipeDistance;
@@ -230,7 +231,8 @@ namespace DungeonSlash
             CurrentHp = Mathf.Max(1f, MaxHp * Mathf.Clamp01(healthFraction));
             RestoreShieldForNavigation();
         }
-        public DamageResult TakeEnvironmentalDamage(float damage)
+        public DamageResult TakeEnvironmentalDamage(float damage) => Owner == null ? ApplyEnvironmentalDamage(damage) : HitPipeline.Attack(new HitRequest(HitData.Fixed(damage), Owner.Buffs, damage, HitResolution.Environmental, Owner)).Player;
+        internal DamageResult ApplyEnvironmentalDamage(float damage)
         {
             var appliedDamage = Mathf.Max(0f, damage);
             CurrentHp = Mathf.Max(0f, CurrentHp - appliedDamage);
@@ -301,26 +303,34 @@ namespace DungeonSlash
                 var mutable = new ActionEffectContext();
                 context = new EquipmentTriggerContext(default, TriggerAttackType.None, TriggerAttackWay.None, false, false, request.Source, guardDamage: request.ShieldDamage, mutable: mutable);
                 Owner?.EmitEvent(TriggerType.OnBeforeGuard, context);
-                var guardDamage = request.ShieldDamage * Mathf.Max(0, mutable.GuardCostMultiplier);
+                var guardDamage = request.ShieldDamage * Mathf.Max(0, mutable.GuardCostMultiplier) * Mathf.Max(.2f, 1 - BuffStat(ModifierKind.GuardEfficiency));
+                var guardBefore = ShieldCurrent;
+                var guardedFraction = guardDamage > 0f ? Mathf.Clamp01(guardBefore / guardDamage) : 1f;
                 ShieldCurrent = Mathf.Max(0f, ShieldCurrent - guardDamage);
                 if (ShieldCurrent <= 0f)
                     ShieldState = ShieldState.Broken;
-                const float chip = 0f;
-                ApplyCharacterDamage(chip);
                 GuardHitCount++;
                 Owner?.EmitEvent(TriggerType.OnGuard, new EquipmentTriggerContext(default, TriggerAttackType.None, TriggerAttackWay.None, false, false, request.Source, guardDamage: request.ShieldDamage));
-                return new DamageResult(chip, guardDamage, !IsAlive, true, mutable.GuardFeedback == GuardFeedback.Perfect, mutable.GuardFeedback == GuardFeedback.Parry);
+                // A full guard still prevents all HP damage. An insufficient gauge absorbs only
+                // its share of this hit, so a single remaining point cannot erase a boss attack.
+                var overflow = ReceiveHpDamage(request, request.RawDamage * (1f - guardedFraction));
+                return new DamageResult(overflow, Mathf.Min(guardBefore, guardDamage), !IsAlive, true, mutable.GuardFeedback == GuardFeedback.Perfect, mutable.GuardFeedback == GuardFeedback.Parry);
             }
-
+            var reducedDamage = ReceiveHpDamage(request, request.RawDamage);
+            return new DamageResult(reducedDamage, 0f, !IsAlive, false);
+        }
+        private float ReceiveHpDamage(DamageRequest request, float rawDamage)
+        {
+            if (rawDamage <= 0f) return 0f;
             var hitPacket=new ActionEffectContext();
-            var incoming=new EquipmentTriggerContext(default,TriggerAttackType.None,TriggerAttackWay.None,false,false,request.Source,damage:request.RawDamage,mutable:hitPacket);
+            var incoming=new EquipmentTriggerContext(default,TriggerAttackType.None,TriggerAttackWay.None,false,false,request.Source,damage:rawDamage,mutable:hitPacket);
             var hitEffects=Owner?.BeginHit(TriggerType.OnHurt,incoming);
-            var reducedDamage = request.RawDamage * Mathf.Max(0,1+hitPacket.DamageBonus) * (1f - EffectiveDamageReduction);
+            var reducedDamage = rawDamage * Mathf.Max(0,1+hitPacket.DamageBonus) * (1f - EffectiveDamageReduction);
             ApplyCharacterDamage(reducedDamage);
             var hurt = new EquipmentTriggerContext(default, TriggerAttackType.None, TriggerAttackWay.None, false, false, request.Source, damage: reducedDamage);
             Owner?.CompleteAction(TriggerType.OnHurt, hurt);
             if(hitEffects!=null)Owner.FinishHit(hitEffects,reducedDamage);
-            return new DamageResult(reducedDamage, 0f, !IsAlive, false);
+            return reducedDamage;
         }
     }
 
@@ -445,7 +455,7 @@ namespace DungeonSlash
             if (!IsAlive) return;
             TickStatus(deltaTime);
             if (IsUnaware) return;
-            deltaTime *= SlowRemaining > 0 ? .65f : 1f;
+            deltaTime *= Mathf.Max(.05f, 1 + Buffs.Rule(AbilityRule.ActionSpeedBonus, default));
             StateTimer = Mathf.Max(0f, StateTimer - deltaTime);
             TickDirectionalGuard(deltaTime);
             switch (State)
@@ -636,9 +646,11 @@ namespace DungeonSlash
 
     public sealed class DamageResolver
     {
-        public DamageResult ApplyToPlayer(PlayerCombatRuntime player, DamageRequest request) => player.ReceiveDamage(request);
-        public void ApplyToMonster(MonsterRuntime monster, float damage, float stunMultiplier) => monster.TakeDamage(monster.IsStunned ? damage * stunMultiplier : damage);
+        public DamageResult ApplyToPlayer(PlayerCombatRuntime player, DamageRequest request) => player.Owner == null ? player.ReceiveDamage(request) : HitPipeline.Attack(new HitRequest(HitData.Fixed(request.RawDamage), player.Owner.Buffs, request.RawDamage, HitResolution.Incoming, player.Owner, request.Source?.Buffs, guardDamage: request.ShieldDamage, guardable: request.IsGuardable)).Player;
+        public void ApplyToMonster(MonsterRuntime monster, float damage, float stunMultiplier) => HitPipeline.Attack(new HitRequest(HitData.Fixed(damage), monster.Buffs, monster.IsStunned ? damage * stunMultiplier : damage, HitResolution.Raw));
         public MonsterDamageResult ApplyToMonster(MonsterRuntime monster,float damage,PlayerCombatRuntime player,System.Random random,bool apply=true)
+            => HitPipeline.Attack(new HitRequest(HitData.Fixed(damage), monster?.Buffs, damage, run: player.Owner, random: random, apply: apply)).Monster;
+        internal MonsterDamageResult ResolveMonster(MonsterRuntime monster,float damage,PlayerCombatRuntime player,System.Random random,bool apply=true)
         {
             if(monster==null||!monster.IsAlive||damage<=0)return default;
             var stunned=monster.IsStunned;

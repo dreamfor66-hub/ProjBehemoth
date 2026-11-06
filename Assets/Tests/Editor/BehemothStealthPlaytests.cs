@@ -47,7 +47,7 @@ namespace DungeonSlash.Tests
 
             input.CancelAll(); combat.PrepareFixedEncounter(combat.Run, Encounter("TwinHeart"), 1); combat.BeginPreparedCombat();
             var spell = Object.Instantiate(Content.spells.Single(item => item.id == "EnergyBolt"));
-            spell.castingSeconds = 3f; spell.openingCooldownSeconds = 0; spell.damage = 1;
+            spell.hits[0].damage.amount = 1;
             Assert.That(combat.Run.LearnSpell(spell), Is.True);
             var pack = Actors(combat); var timers = pack.Select(item => Runtime(item).NormalAttackTimer).ToArray();
             var body = Screen(scene, scene.PlayerPosition);
@@ -80,14 +80,14 @@ namespace DungeonSlash.Tests
             combat.PrepareFixedEncounter(combat.Run, Encounter("Trial"), 1); combat.BeginPreparedCombat(); yield return null;
             var enemy = Runtime(Actors(combat)[0]); var timer = enemy.NormalAttackTimer;
             var spell = Object.Instantiate(Content.spells.Single(item => item.id == "EnergyBolt"));
-            spell.damage = 0; spell.slowSeconds = 0; spell.openingCooldownSeconds = 0;
+            spell.hits[0].damage.amount = 0; spell.hits[0].hitApplyBuff.Clear();
             combat.Run.LearnSpell(spell);
-            Assert.That(combat.TryCastSpell(spell.defaultSlot, 0), Is.False);
+            Assert.That(combat.TryCastSpell(SwipeDirection.Up, 0), Is.False);
             Assert.That(combat.Run.Awareness.CompletedActions, Is.Zero);
-            NextDetectionMiss(); Assert.That(combat.TryCastSpell(spell.defaultSlot, 10), Is.True);
+            NextDetectionMiss(); Assert.That(combat.TryCastSpell(SwipeDirection.Up, 10), Is.True);
             Assert.That(combat.Run.Awareness.IsConcealed, Is.True); Assert.That(combat.Run.Awareness.CompletedActions, Is.EqualTo(1));
             Assert.That(combat.Run.Awareness.NextDetectionChance, Is.EqualTo(.5f));
-            Assert.That(combat.TryCastSpell(spell.defaultSlot, 10), Is.False);
+            Assert.That(combat.TryCastSpell(SwipeDirection.Up, 10), Is.False);
             Assert.That(combat.Run.Awareness.CompletedActions, Is.EqualTo(1));
             input.CancelAll(); Assert.That(combat.Run.Awareness.CompletedActions, Is.EqualTo(1));
             var body = Screen(scene, scene.PlayerPosition);

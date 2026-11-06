@@ -1,0 +1,2127 @@
+[
+  {
+    "path": "Data/Items/Spells/Data_Spell_독안개.asset",
+    "data": {
+      "m_ObjectHideFlags": 0,
+      "m_CorrespondingSourceObject": {
+        "fileID": 0
+      },
+      "m_PrefabInstance": {
+        "fileID": 0
+      },
+      "m_PrefabAsset": {
+        "fileID": 0
+      },
+      "m_GameObject": {
+        "fileID": 0
+      },
+      "m_Enabled": 1,
+      "m_EditorHideFlags": 0,
+      "m_Script": {
+        "fileID": 11500000,
+        "guid": "526f8821b35880c4995327257ee3bced",
+        "type": 3
+      },
+      "m_Name": "Data_Spell_독안개",
+      "m_EditorClassIdentifier": null,
+      "textKeys": [
+        {
+          "propertyPath": "displayName",
+          "key": "data.spelldata.poisonmist.displayname",
+          "lastText": "독안개"
+        },
+        {
+          "propertyPath": "description",
+          "key": "data.spelldata.poisonmist.description",
+          "lastText": "10초 동안 독안개를 펼친다. 2초마다 독을 1중첩 부여하고 적의 행동을 늦춘다."
+        }
+      ],
+      "textOwnerGuid": "11066b658199e244ba1d2b81c784a12b",
+      "id": "PoisonMist",
+      "displayName": "독안개",
+      "description": "10초 동안 독안개를 펼친다. 2초마다 독을 1중첩 부여하고 적의 행동을 늦춘다.",
+      "icon": {
+        "fileID": 21300000,
+        "guid": "e2fc12e66c6055fc99a74cae2c69b04b",
+        "type": 3
+      },
+      "mpCost": 10,
+      "tier": 0,
+      "abilities": [
+        {
+          "mergeConditionTrigger": 0,
+          "conditions": [],
+          "trigger": {
+            "triggerType": 12,
+            "triggerAttackTypeFilter": 7,
+            "triggerAttackWayFilter": 7,
+            "triggerCount": 1,
+            "triggerMaxCount": 0,
+            "intervalSeconds": 0,
+            "cooldownSeconds": 0,
+            "resetCountEachCombat": 1,
+            "includeAdditionalAttacks": 0,
+            "chancePercent": 100,
+            "signal": {
+              "fileID": 0
+            }
+          },
+          "target": 6,
+          "effects": [
+            {
+              "effectType": 18,
+              "effectMagnitude": 1,
+              "effectCount": 1,
+              "effectAngle": 0,
+              "effectTime": 0,
+              "effectStatType": 0,
+              "scale": 0,
+              "scaleRatio": 0,
+              "maximumMagnitude": 0,
+              "element": 0,
+              "targets": 0,
+              "status": 0,
+              "statusDamage": 0,
+              "statusCap": 0,
+              "rule": 0,
+              "spell": {
+                "fileID": 0
+              },
+              "buff": {
+                "fileID": 11400000,
+                "guid": "db6f1ff1855ee704da2fe90507ead119",
+                "type": 2
+              },
+              "buffTag": {
+                "fileID": 0
+              },
+              "valueVariables": [],
+              "guardFeedback": 0,
+              "multiplyByBuffStacks": 0,
+              "companion": {
+                "fileID": 0
+              },
+              "buffUses": 0,
+              "consumeOn": 0,
+              "consumeAttackTypes": 0,
+              "buffGroup": null
+            }
+          ]
+        }
+      ],
+      "duration": 10,
+      "pulseInterval": 2,
+      "pulses": 1,
+      "element": 1,
+      "shape": 4,
+      "aimMode": 0,
+      "aimShape": 1,
+      "allegiance": 0,
+      "actorTargets": 4,
+      "aimRevision": 1,
+      "fixedAngle": 90,
+      "spanArena": 1,
+      "attackLength": 800,
+      "targeting": 0,
+      "defaultSlot": 0,
+      "castingSeconds": 0,
+      "allowedCharacters": null,
+      "selfTarget": 0,
+      "weaponDamage": 0,
+      "weaponMultiplier": 1,
+      "hitCount": 1,
+      "hitInterval": 0.12,
+      "heavySlash": 0,
+      "slashWidthMultiplier": 1,
+      "impactShake": 0,
+      "impactDuration": 0.18,
+      "impactFlash": 0,
+      "cooldownSeconds": 12,
+      "openingCooldownSeconds": 0,
+      "damage": 0,
+      "width": 24,
+      "radius": 210,
+      "chainTargets": 3,
+      "slowSeconds": 2.2
+    }
+  },
+  {
+    "path": "Data/Items/Spells/Data_Spell_메테오.asset",
+    "data": {
+      "m_ObjectHideFlags": 0,
+      "m_CorrespondingSourceObject": {
+        "fileID": 0
+      },
+      "m_PrefabInstance": {
+        "fileID": 0
+      },
+      "m_PrefabAsset": {
+        "fileID": 0
+      },
+      "m_GameObject": {
+        "fileID": 0
+      },
+      "m_Enabled": 1,
+      "m_EditorHideFlags": 0,
+      "m_Script": {
+        "fileID": 11500000,
+        "guid": "526f8821b35880c4995327257ee3bced",
+        "type": 3
+      },
+      "m_Name": "Data_Spell_메테오",
+      "m_EditorClassIdentifier": null,
+      "textKeys": [
+        {
+          "propertyPath": "displayName",
+          "key": "data.spelldata.meteor.displayname",
+          "lastText": "메테오"
+        },
+        {
+          "propertyPath": "description",
+          "key": "data.spelldata.meteor.description",
+          "lastText": "지정한 세로 기둥 범위에 운석을 떨어뜨려 화염 피해 120을 줍니다."
+        }
+      ],
+      "textOwnerGuid": "15f8c15aaf0f0c14abb90ea37bf83535",
+      "id": "Meteor",
+      "displayName": "메테오",
+      "description": "지정한 세로 기둥 범위에 운석을 떨어뜨려 화염 피해 120을 줍니다.",
+      "icon": {
+        "fileID": 21300000,
+        "guid": "2baed48bf800538d9493505e83d85c54",
+        "type": 3
+      },
+      "mpCost": 18,
+      "tier": 2,
+      "abilities": [],
+      "duration": 0,
+      "pulseInterval": 1,
+      "pulses": 1,
+      "element": 0,
+      "shape": 1,
+      "aimMode": 0,
+      "aimShape": 2,
+      "allegiance": 0,
+      "actorTargets": 4,
+      "aimRevision": 1,
+      "fixedAngle": 90,
+      "spanArena": 1,
+      "attackLength": 800,
+      "targeting": 0,
+      "defaultSlot": 0,
+      "castingSeconds": 0,
+      "allowedCharacters": null,
+      "selfTarget": 0,
+      "weaponDamage": 0,
+      "weaponMultiplier": 1,
+      "hitCount": 1,
+      "hitInterval": 0.12,
+      "heavySlash": 0,
+      "slashWidthMultiplier": 1,
+      "impactShake": 0,
+      "impactDuration": 0.18,
+      "impactFlash": 0,
+      "cooldownSeconds": 20,
+      "openingCooldownSeconds": 0,
+      "damage": 120,
+      "width": 24,
+      "radius": 270,
+      "chainTargets": 3,
+      "slowSeconds": 0
+    }
+  },
+  {
+    "path": "Data/Items/Spells/Data_Spell_벼락표식.asset",
+    "data": {
+      "m_ObjectHideFlags": 0,
+      "m_CorrespondingSourceObject": {
+        "fileID": 0
+      },
+      "m_PrefabInstance": {
+        "fileID": 0
+      },
+      "m_PrefabAsset": {
+        "fileID": 0
+      },
+      "m_GameObject": {
+        "fileID": 0
+      },
+      "m_Enabled": 1,
+      "m_EditorHideFlags": 0,
+      "m_Script": {
+        "fileID": 11500000,
+        "guid": "526f8821b35880c4995327257ee3bced",
+        "type": 3
+      },
+      "m_Name": "Data_Spell_벼락표식",
+      "m_EditorClassIdentifier": null,
+      "textKeys": [
+        {
+          "propertyPath": "displayName",
+          "key": "data.spelldata.lightningmark.displayname",
+          "lastText": "벼락표식"
+        },
+        {
+          "propertyPath": "description",
+          "key": "data.spelldata.lightningmark.description",
+          "lastText": "7초 동안 적에게 표식을 남긴다. 다음 무기 공격 피해의 30%를 주변 적에게 번개로 전달한다."
+        }
+      ],
+      "textOwnerGuid": "ff9e3bbd8cd3ed04891c8b17b6464ca1",
+      "id": "LightningMark",
+      "displayName": "벼락표식",
+      "description": "7초 동안 적에게 표식을 남긴다. 다음 무기 공격 피해의 30%를 주변 적에게 번개로 전달한다.",
+      "icon": {
+        "fileID": 21300000,
+        "guid": "e5991cca41345bc1a0adb246490a7b8c",
+        "type": 3
+      },
+      "mpCost": 8,
+      "tier": 0,
+      "abilities": [
+        {
+          "mergeConditionTrigger": 0,
+          "conditions": [],
+          "trigger": {
+            "triggerType": 12,
+            "triggerAttackTypeFilter": 7,
+            "triggerAttackWayFilter": 7,
+            "triggerCount": 1,
+            "triggerMaxCount": 0,
+            "intervalSeconds": 0,
+            "cooldownSeconds": 0,
+            "resetCountEachCombat": 1,
+            "includeAdditionalAttacks": 0,
+            "chancePercent": 100,
+            "signal": {
+              "fileID": 0
+            }
+          },
+          "target": 6,
+          "effects": [
+            {
+              "effectType": 18,
+              "effectMagnitude": 1,
+              "effectCount": 1,
+              "effectAngle": 0,
+              "effectTime": 0,
+              "effectStatType": 0,
+              "scale": 0,
+              "scaleRatio": 0,
+              "maximumMagnitude": 0,
+              "element": 0,
+              "targets": 0,
+              "status": 0,
+              "statusDamage": 0,
+              "statusCap": 0,
+              "rule": 0,
+              "spell": {
+                "fileID": 0
+              },
+              "buff": {
+                "fileID": 11400000,
+                "guid": "15a7eac5f7ade39498af188657db353d",
+                "type": 2
+              },
+              "buffTag": {
+                "fileID": 0
+              },
+              "valueVariables": [],
+              "guardFeedback": 0,
+              "multiplyByBuffStacks": 0,
+              "companion": {
+                "fileID": 0
+              },
+              "buffUses": 0,
+              "consumeOn": 0,
+              "consumeAttackTypes": 0,
+              "buffGroup": null
+            }
+          ]
+        }
+      ],
+      "duration": 0,
+      "pulseInterval": 1,
+      "pulses": 1,
+      "element": 2,
+      "shape": 3,
+      "aimMode": 1,
+      "aimShape": 1,
+      "allegiance": 0,
+      "actorTargets": 4,
+      "aimRevision": 1,
+      "fixedAngle": 90,
+      "spanArena": 1,
+      "attackLength": 800,
+      "targeting": 0,
+      "defaultSlot": 0,
+      "castingSeconds": 0,
+      "allowedCharacters": null,
+      "selfTarget": 0,
+      "weaponDamage": 0,
+      "weaponMultiplier": 1,
+      "hitCount": 1,
+      "hitInterval": 0.12,
+      "heavySlash": 0,
+      "slashWidthMultiplier": 1,
+      "impactShake": 0,
+      "impactDuration": 0.18,
+      "impactFlash": 0,
+      "cooldownSeconds": 8,
+      "openingCooldownSeconds": 0,
+      "damage": 0,
+      "width": 24,
+      "radius": 130,
+      "chainTargets": 3,
+      "slowSeconds": 0
+    }
+  },
+  {
+    "path": "Data/Items/Spells/Data_Spell_볼텍스_라이트닝.asset",
+    "data": {
+      "m_ObjectHideFlags": 0,
+      "m_CorrespondingSourceObject": {
+        "fileID": 0
+      },
+      "m_PrefabInstance": {
+        "fileID": 0
+      },
+      "m_PrefabAsset": {
+        "fileID": 0
+      },
+      "m_GameObject": {
+        "fileID": 0
+      },
+      "m_Enabled": 1,
+      "m_EditorHideFlags": 0,
+      "m_Script": {
+        "fileID": 11500000,
+        "guid": "526f8821b35880c4995327257ee3bced",
+        "type": 3
+      },
+      "m_Name": "Data_Spell_볼텍스_라이트닝",
+      "m_EditorClassIdentifier": null,
+      "textKeys": [
+        {
+          "propertyPath": "displayName",
+          "key": "data.spelldata.vortexlightning.displayname",
+          "lastText": "볼텍스 라이트닝"
+        },
+        {
+          "propertyPath": "description",
+          "key": "data.spelldata.vortexlightning.description",
+          "lastText": "6초 동안 번개의 소용돌이를 펼친다. 0.75초마다 번개 피해 14를 준다."
+        }
+      ],
+      "textOwnerGuid": "61d828d623244f14db543868094d9bc8",
+      "id": "VortexLightning",
+      "displayName": "볼텍스 라이트닝",
+      "description": "6초 동안 번개의 소용돌이를 펼친다. 0.75초마다 번개 피해 14를 준다.",
+      "icon": {
+        "fileID": 21300000,
+        "guid": "cafe7d212cc766d499997a384f508479",
+        "type": 3
+      },
+      "mpCost": 18,
+      "tier": 2,
+      "abilities": [],
+      "duration": 6,
+      "pulseInterval": 0.75,
+      "pulses": 1,
+      "element": 2,
+      "shape": 4,
+      "aimMode": 0,
+      "aimShape": 1,
+      "allegiance": 0,
+      "actorTargets": 4,
+      "aimRevision": 1,
+      "fixedAngle": 90,
+      "spanArena": 1,
+      "attackLength": 800,
+      "targeting": 0,
+      "defaultSlot": 0,
+      "castingSeconds": 0,
+      "allowedCharacters": null,
+      "selfTarget": 0,
+      "weaponDamage": 0,
+      "weaponMultiplier": 1,
+      "hitCount": 1,
+      "hitInterval": 0.12,
+      "heavySlash": 0,
+      "slashWidthMultiplier": 1,
+      "impactShake": 0,
+      "impactDuration": 0.18,
+      "impactFlash": 0,
+      "cooldownSeconds": 20,
+      "openingCooldownSeconds": 0,
+      "damage": 14,
+      "width": 24,
+      "radius": 230,
+      "chainTargets": 3,
+      "slowSeconds": 0
+    }
+  },
+  {
+    "path": "Data/Items/Spells/Data_Spell_서리_파동.asset",
+    "data": {
+      "m_ObjectHideFlags": 0,
+      "m_CorrespondingSourceObject": {
+        "fileID": 0
+      },
+      "m_PrefabInstance": {
+        "fileID": 0
+      },
+      "m_PrefabAsset": {
+        "fileID": 0
+      },
+      "m_GameObject": {
+        "fileID": 0
+      },
+      "m_Enabled": 1,
+      "m_EditorHideFlags": 0,
+      "m_Script": {
+        "fileID": 11500000,
+        "guid": "526f8821b35880c4995327257ee3bced",
+        "type": 3
+      },
+      "m_Name": "Data_Spell_서리_파동",
+      "m_EditorClassIdentifier": null,
+      "textKeys": [
+        {
+          "propertyPath": "displayName",
+          "key": "data.spelldata.frostring.displayname",
+          "lastText": "서리 파동"
+        },
+        {
+          "propertyPath": "description",
+          "key": "data.spelldata.frostring.description",
+          "lastText": "지정한 원형 범위에 서리를 펼칩니다. 맞은 적의 행동이 3초간 느려집니다."
+        }
+      ],
+      "textOwnerGuid": "1d07d598250fbd84c901da05d71b43dc",
+      "id": "FrostRing",
+      "displayName": "서리 파동",
+      "description": "지정한 원형 범위에 서리를 펼칩니다. 맞은 적의 행동이 3초간 느려집니다.",
+      "icon": {
+        "fileID": 21300000,
+        "guid": "152be7a9047752fbbb8838518c5f6cd8",
+        "type": 3
+      },
+      "mpCost": 8,
+      "tier": 0,
+      "abilities": [],
+      "duration": 0,
+      "pulseInterval": 1,
+      "pulses": 1,
+      "element": 1,
+      "shape": 1,
+      "aimMode": 0,
+      "aimShape": 1,
+      "allegiance": 0,
+      "actorTargets": 4,
+      "aimRevision": 1,
+      "fixedAngle": 90,
+      "spanArena": 1,
+      "attackLength": 800,
+      "targeting": 0,
+      "defaultSlot": 0,
+      "castingSeconds": 0,
+      "allowedCharacters": null,
+      "selfTarget": 0,
+      "weaponDamage": 0,
+      "weaponMultiplier": 1,
+      "hitCount": 1,
+      "hitInterval": 0.12,
+      "heavySlash": 0,
+      "slashWidthMultiplier": 1,
+      "impactShake": 0,
+      "impactDuration": 0.18,
+      "impactFlash": 0,
+      "cooldownSeconds": 9,
+      "openingCooldownSeconds": 0,
+      "damage": 12,
+      "width": 25,
+      "radius": 180,
+      "chainTargets": 3,
+      "slowSeconds": 3
+    }
+  },
+  {
+    "path": "Data/Items/Spells/Data_Spell_스파크.asset",
+    "data": {
+      "m_ObjectHideFlags": 0,
+      "m_CorrespondingSourceObject": {
+        "fileID": 0
+      },
+      "m_PrefabInstance": {
+        "fileID": 0
+      },
+      "m_PrefabAsset": {
+        "fileID": 0
+      },
+      "m_GameObject": {
+        "fileID": 0
+      },
+      "m_Enabled": 1,
+      "m_EditorHideFlags": 0,
+      "m_Script": {
+        "fileID": 11500000,
+        "guid": "526f8821b35880c4995327257ee3bced",
+        "type": 3
+      },
+      "m_Name": "Data_Spell_스파크",
+      "m_EditorClassIdentifier": null,
+      "textKeys": [
+        {
+          "propertyPath": "displayName",
+          "key": "data.spelldata.spark.displayname",
+          "lastText": "스파크"
+        },
+        {
+          "propertyPath": "description",
+          "key": "data.spelldata.spark.description",
+          "lastText": "지정한 지점에 번개를 떨어뜨린다."
+        }
+      ],
+      "textOwnerGuid": "b5628e2176861b947869198ac7b4693b",
+      "id": "Spark",
+      "displayName": "스파크",
+      "description": "지정한 지점에 번개를 떨어뜨린다.",
+      "icon": {
+        "fileID": 21300000,
+        "guid": "95415e0a92995a8398202a473f3c0cd0",
+        "type": 3
+      },
+      "mpCost": 8,
+      "tier": 0,
+      "abilities": [],
+      "duration": 0,
+      "pulseInterval": 1,
+      "pulses": 1,
+      "element": 2,
+      "shape": 0,
+      "aimMode": 0,
+      "aimShape": 1,
+      "allegiance": 0,
+      "actorTargets": 4,
+      "aimRevision": 1,
+      "fixedAngle": 90,
+      "spanArena": 1,
+      "attackLength": 800,
+      "targeting": 2,
+      "defaultSlot": 3,
+      "castingSeconds": 0,
+      "allowedCharacters": null,
+      "selfTarget": 0,
+      "weaponDamage": 0,
+      "weaponMultiplier": 1,
+      "hitCount": 1,
+      "hitInterval": 0.12,
+      "heavySlash": 0,
+      "slashWidthMultiplier": 1,
+      "impactShake": 0,
+      "impactDuration": 0.18,
+      "impactFlash": 0,
+      "cooldownSeconds": 5.5,
+      "openingCooldownSeconds": 0,
+      "damage": 13,
+      "width": 25,
+      "radius": 145,
+      "chainTargets": 3,
+      "slowSeconds": 0
+    }
+  },
+  {
+    "path": "Data/Items/Spells/Data_Spell_아이시클_샤워.asset",
+    "data": {
+      "m_ObjectHideFlags": 0,
+      "m_CorrespondingSourceObject": {
+        "fileID": 0
+      },
+      "m_PrefabInstance": {
+        "fileID": 0
+      },
+      "m_PrefabAsset": {
+        "fileID": 0
+      },
+      "m_GameObject": {
+        "fileID": 0
+      },
+      "m_Enabled": 1,
+      "m_EditorHideFlags": 0,
+      "m_Script": {
+        "fileID": 11500000,
+        "guid": "526f8821b35880c4995327257ee3bced",
+        "type": 3
+      },
+      "m_Name": "Data_Spell_아이시클_샤워",
+      "m_EditorClassIdentifier": null,
+      "textKeys": [
+        {
+          "propertyPath": "displayName",
+          "key": "data.spelldata.icicleshower.displayname",
+          "lastText": "아이시클 샤워"
+        },
+        {
+          "propertyPath": "description",
+          "key": "data.spelldata.icicleshower.description",
+          "lastText": "고드름을 6차례 쏟아 각각 냉기 피해 16을 주고 적의 행동을 늦춘다."
+        }
+      ],
+      "textOwnerGuid": "7a7df806faccfc140927bc9ba5dbed82",
+      "id": "IcicleShower",
+      "displayName": "아이시클 샤워",
+      "description": "고드름을 6차례 쏟아 각각 냉기 피해 16을 주고 적의 행동을 늦춘다.",
+      "icon": {
+        "fileID": 21300000,
+        "guid": "291a4118da78562cb25c1120bc5ce212",
+        "type": 3
+      },
+      "mpCost": 16,
+      "tier": 2,
+      "abilities": [],
+      "duration": 0,
+      "pulseInterval": 0.5,
+      "pulses": 6,
+      "element": 1,
+      "shape": 5,
+      "aimMode": 0,
+      "aimShape": 1,
+      "allegiance": 0,
+      "actorTargets": 4,
+      "aimRevision": 1,
+      "fixedAngle": 90,
+      "spanArena": 1,
+      "attackLength": 800,
+      "targeting": 0,
+      "defaultSlot": 0,
+      "castingSeconds": 0,
+      "allowedCharacters": null,
+      "selfTarget": 0,
+      "weaponDamage": 0,
+      "weaponMultiplier": 1,
+      "hitCount": 1,
+      "hitInterval": 0.12,
+      "heavySlash": 0,
+      "slashWidthMultiplier": 1,
+      "impactShake": 0,
+      "impactDuration": 0.18,
+      "impactFlash": 0,
+      "cooldownSeconds": 18,
+      "openingCooldownSeconds": 0,
+      "damage": 16,
+      "width": 24,
+      "radius": 240,
+      "chainTargets": 3,
+      "slowSeconds": 1.5
+    }
+  },
+  {
+    "path": "Data/Items/Spells/Data_Spell_에너지_볼트.asset",
+    "data": {
+      "m_ObjectHideFlags": 0,
+      "m_CorrespondingSourceObject": {
+        "fileID": 0
+      },
+      "m_PrefabInstance": {
+        "fileID": 0
+      },
+      "m_PrefabAsset": {
+        "fileID": 0
+      },
+      "m_GameObject": {
+        "fileID": 0
+      },
+      "m_Enabled": 1,
+      "m_EditorHideFlags": 0,
+      "m_Script": {
+        "fileID": 11500000,
+        "guid": "526f8821b35880c4995327257ee3bced",
+        "type": 3
+      },
+      "m_Name": "Data_Spell_에너지_볼트",
+      "m_EditorClassIdentifier": null,
+      "textKeys": [
+        {
+          "propertyPath": "displayName",
+          "key": "data.spelldata.energybolt.displayname",
+          "lastText": "에너지 볼트"
+        },
+        {
+          "propertyPath": "description",
+          "key": "data.spelldata.energybolt.description",
+          "lastText": "지정한 원형 범위의 적에게 에너지 볼트를 날려 번개 피해 17을 줍니다."
+        }
+      ],
+      "textOwnerGuid": "0aa4718ef680d8e43a55a7c28993bb15",
+      "id": "EnergyBolt",
+      "displayName": "에너지 볼트",
+      "description": "지정한 원형 범위의 적에게 에너지 볼트를 날려 번개 피해 17을 줍니다.",
+      "icon": {
+        "fileID": 21300000,
+        "guid": "8c5ba2c8189b50b3977e91970470febc",
+        "type": 3
+      },
+      "mpCost": 8,
+      "tier": 0,
+      "abilities": [],
+      "duration": 0,
+      "pulseInterval": 1,
+      "pulses": 1,
+      "element": 1,
+      "shape": 0,
+      "aimMode": 0,
+      "aimShape": 1,
+      "allegiance": 0,
+      "actorTargets": 4,
+      "aimRevision": 1,
+      "fixedAngle": 90,
+      "spanArena": 1,
+      "attackLength": 800,
+      "targeting": 1,
+      "defaultSlot": 2,
+      "castingSeconds": 0,
+      "allowedCharacters": null,
+      "selfTarget": 0,
+      "weaponDamage": 0,
+      "weaponMultiplier": 1,
+      "hitCount": 1,
+      "hitInterval": 0.12,
+      "heavySlash": 0,
+      "slashWidthMultiplier": 1,
+      "impactShake": 0,
+      "impactDuration": 0.18,
+      "impactFlash": 0,
+      "cooldownSeconds": 6,
+      "openingCooldownSeconds": 0,
+      "damage": 17,
+      "width": 25,
+      "radius": 145,
+      "chainTargets": 3,
+      "slowSeconds": 0
+    }
+  },
+  {
+    "path": "Data/Items/Spells/Data_Spell_연쇄_번개.asset",
+    "data": {
+      "m_ObjectHideFlags": 0,
+      "m_CorrespondingSourceObject": {
+        "fileID": 0
+      },
+      "m_PrefabInstance": {
+        "fileID": 0
+      },
+      "m_PrefabAsset": {
+        "fileID": 0
+      },
+      "m_GameObject": {
+        "fileID": 0
+      },
+      "m_Enabled": 1,
+      "m_EditorHideFlags": 0,
+      "m_Script": {
+        "fileID": 11500000,
+        "guid": "526f8821b35880c4995327257ee3bced",
+        "type": 3
+      },
+      "m_Name": "Data_Spell_연쇄_번개",
+      "m_EditorClassIdentifier": null,
+      "textKeys": [
+        {
+          "propertyPath": "displayName",
+          "key": "data.spelldata.chainlightning.displayname",
+          "lastText": "연쇄 번개"
+        },
+        {
+          "propertyPath": "description",
+          "key": "data.spelldata.chainlightning.description",
+          "lastText": "지정한 지점에 번개를 떨어뜨리고 가까운 적으로 최대 3회 연결한다."
+        }
+      ],
+      "textOwnerGuid": "060a7c4da674b5442a38b2ac8f7b179e",
+      "id": "ChainLightning",
+      "displayName": "연쇄 번개",
+      "description": "지정한 지점에 번개를 떨어뜨리고 가까운 적으로 최대 3회 연결한다.",
+      "icon": {
+        "fileID": 21300000,
+        "guid": "e45866f768a887440b93a9ed4175c615",
+        "type": 3
+      },
+      "mpCost": 8,
+      "tier": 0,
+      "abilities": [],
+      "duration": 0,
+      "pulseInterval": 1,
+      "pulses": 1,
+      "element": 2,
+      "shape": 2,
+      "aimMode": 0,
+      "aimShape": 1,
+      "allegiance": 0,
+      "actorTargets": 4,
+      "aimRevision": 1,
+      "fixedAngle": 90,
+      "spanArena": 1,
+      "attackLength": 800,
+      "targeting": 2,
+      "defaultSlot": 1,
+      "castingSeconds": 0,
+      "allowedCharacters": null,
+      "selfTarget": 0,
+      "weaponDamage": 0,
+      "weaponMultiplier": 1,
+      "hitCount": 1,
+      "hitInterval": 0.12,
+      "heavySlash": 0,
+      "slashWidthMultiplier": 1,
+      "impactShake": 0,
+      "impactDuration": 0.18,
+      "impactFlash": 0,
+      "cooldownSeconds": 10,
+      "openingCooldownSeconds": 0,
+      "damage": 14,
+      "width": 25,
+      "radius": 280,
+      "chainTargets": 3,
+      "slowSeconds": 0
+    }
+  },
+  {
+    "path": "Data/Items/Spells/Data_Spell_인챈트_라이트닝.asset",
+    "data": {
+      "m_ObjectHideFlags": 0,
+      "m_CorrespondingSourceObject": {
+        "fileID": 0
+      },
+      "m_PrefabInstance": {
+        "fileID": 0
+      },
+      "m_PrefabAsset": {
+        "fileID": 0
+      },
+      "m_GameObject": {
+        "fileID": 0
+      },
+      "m_Enabled": 1,
+      "m_EditorHideFlags": 0,
+      "m_Script": {
+        "fileID": 11500000,
+        "guid": "526f8821b35880c4995327257ee3bced",
+        "type": 3
+      },
+      "m_Name": "Data_Spell_인챈트_라이트닝",
+      "m_EditorClassIdentifier": null,
+      "textKeys": [
+        {
+          "propertyPath": "displayName",
+          "key": "data.spelldata.enchantlightning.displayname",
+          "lastText": "인챈트 라이트닝"
+        },
+        {
+          "propertyPath": "description",
+          "key": "data.spelldata.enchantlightning.description",
+          "lastText": "10초 동안 무기 공격에 번개 피해 4를 추가하고 주변 적에게 번개 피해 2를 준다.\n유효한 대상을 조준한 뒤 우클릭을 놓아 적용합니다."
+        }
+      ],
+      "textOwnerGuid": "3dc9d92bf445b3141b8ab94ce6377751",
+      "id": "EnchantLightning",
+      "displayName": "인챈트 라이트닝",
+      "description": "10초 동안 무기 공격에 번개 피해 4를 추가하고 주변 적에게 번개 피해 2를 준다.\n유효한 대상을 조준한 뒤 우클릭을 놓아 적용합니다.",
+      "icon": {
+        "fileID": 21300000,
+        "guid": "80b2f1b9212859a48016024da57d641e",
+        "type": 3
+      },
+      "mpCost": 8,
+      "tier": 0,
+      "abilities": [
+        {
+          "mergeConditionTrigger": 0,
+          "conditions": [],
+          "trigger": {
+            "triggerType": 12,
+            "triggerAttackTypeFilter": 7,
+            "triggerAttackWayFilter": 7,
+            "triggerCount": 1,
+            "triggerMaxCount": 0,
+            "intervalSeconds": 0,
+            "cooldownSeconds": 0,
+            "resetCountEachCombat": 1,
+            "includeAdditionalAttacks": 0,
+            "chancePercent": 100,
+            "signal": {
+              "fileID": 0
+            }
+          },
+          "target": 6,
+          "effects": [
+            {
+              "effectType": 18,
+              "effectMagnitude": 1,
+              "effectCount": 1,
+              "effectAngle": 0,
+              "effectTime": 0,
+              "effectStatType": 0,
+              "scale": 0,
+              "scaleRatio": 0,
+              "maximumMagnitude": 0,
+              "element": 0,
+              "targets": 0,
+              "status": 0,
+              "statusDamage": 0,
+              "statusCap": 0,
+              "rule": 0,
+              "spell": {
+                "fileID": 0
+              },
+              "buff": {
+                "fileID": 11400000,
+                "guid": "95d331036426d694a91e4c41d3492829",
+                "type": 2
+              },
+              "buffTag": {
+                "fileID": 0
+              },
+              "valueVariables": [],
+              "guardFeedback": 0,
+              "multiplyByBuffStacks": 0,
+              "companion": {
+                "fileID": 0
+              },
+              "buffUses": 0,
+              "consumeOn": 0,
+              "consumeAttackTypes": 0,
+              "buffGroup": null
+            }
+          ]
+        }
+      ],
+      "duration": 10,
+      "pulseInterval": 1,
+      "pulses": 1,
+      "element": 2,
+      "shape": 3,
+      "aimMode": 1,
+      "aimShape": 1,
+      "allegiance": 1,
+      "actorTargets": 7,
+      "aimRevision": 1,
+      "fixedAngle": 90,
+      "spanArena": 1,
+      "attackLength": 800,
+      "targeting": 0,
+      "defaultSlot": 3,
+      "castingSeconds": 0,
+      "allowedCharacters": null,
+      "selfTarget": 1,
+      "weaponDamage": 0,
+      "weaponMultiplier": 1,
+      "hitCount": 1,
+      "hitInterval": 0.12,
+      "heavySlash": 0,
+      "slashWidthMultiplier": 1,
+      "impactShake": 0,
+      "impactDuration": 0.18,
+      "impactFlash": 0,
+      "cooldownSeconds": 10,
+      "openingCooldownSeconds": 0,
+      "damage": 0,
+      "width": 24,
+      "radius": 130,
+      "chainTargets": 3,
+      "slowSeconds": 0
+    }
+  },
+  {
+    "path": "Data/Items/Spells/Data_Spell_인챈트_아이스.asset",
+    "data": {
+      "m_ObjectHideFlags": 0,
+      "m_CorrespondingSourceObject": {
+        "fileID": 0
+      },
+      "m_PrefabInstance": {
+        "fileID": 0
+      },
+      "m_PrefabAsset": {
+        "fileID": 0
+      },
+      "m_GameObject": {
+        "fileID": 0
+      },
+      "m_Enabled": 1,
+      "m_EditorHideFlags": 0,
+      "m_Script": {
+        "fileID": 11500000,
+        "guid": "526f8821b35880c4995327257ee3bced",
+        "type": 3
+      },
+      "m_Name": "Data_Spell_인챈트_아이스",
+      "m_EditorClassIdentifier": null,
+      "textKeys": [
+        {
+          "propertyPath": "displayName",
+          "key": "data.spelldata.enchantice.displayname",
+          "lastText": "인챈트 아이스"
+        },
+        {
+          "propertyPath": "description",
+          "key": "data.spelldata.enchantice.description",
+          "lastText": "10초 동안 무기 공격에 냉기 피해 4와 둔화를 추가한다.\n유효한 대상을 조준한 뒤 우클릭을 놓아 적용합니다."
+        }
+      ],
+      "textOwnerGuid": "370b919bc356f724ea8fd202083d3011",
+      "id": "EnchantIce",
+      "displayName": "인챈트 아이스",
+      "description": "10초 동안 무기 공격에 냉기 피해 4와 둔화를 추가한다.\n유효한 대상을 조준한 뒤 우클릭을 놓아 적용합니다.",
+      "icon": {
+        "fileID": 21300000,
+        "guid": "f990c8d299fc541a960973d0c48e92df",
+        "type": 3
+      },
+      "mpCost": 8,
+      "tier": 0,
+      "abilities": [
+        {
+          "mergeConditionTrigger": 0,
+          "conditions": [],
+          "trigger": {
+            "triggerType": 12,
+            "triggerAttackTypeFilter": 7,
+            "triggerAttackWayFilter": 7,
+            "triggerCount": 1,
+            "triggerMaxCount": 0,
+            "intervalSeconds": 0,
+            "cooldownSeconds": 0,
+            "resetCountEachCombat": 1,
+            "includeAdditionalAttacks": 0,
+            "chancePercent": 100,
+            "signal": {
+              "fileID": 0
+            }
+          },
+          "target": 6,
+          "effects": [
+            {
+              "effectType": 18,
+              "effectMagnitude": 1,
+              "effectCount": 1,
+              "effectAngle": 0,
+              "effectTime": 0,
+              "effectStatType": 0,
+              "scale": 0,
+              "scaleRatio": 0,
+              "maximumMagnitude": 0,
+              "element": 0,
+              "targets": 0,
+              "status": 0,
+              "statusDamage": 0,
+              "statusCap": 0,
+              "rule": 0,
+              "spell": {
+                "fileID": 0
+              },
+              "buff": {
+                "fileID": 11400000,
+                "guid": "4e342cd8a9be3024989affde179af059",
+                "type": 2
+              },
+              "buffTag": {
+                "fileID": 0
+              },
+              "valueVariables": [],
+              "guardFeedback": 0,
+              "multiplyByBuffStacks": 0,
+              "companion": {
+                "fileID": 0
+              },
+              "buffUses": 0,
+              "consumeOn": 0,
+              "consumeAttackTypes": 0,
+              "buffGroup": null
+            }
+          ]
+        }
+      ],
+      "duration": 10,
+      "pulseInterval": 1,
+      "pulses": 1,
+      "element": 1,
+      "shape": 3,
+      "aimMode": 1,
+      "aimShape": 1,
+      "allegiance": 1,
+      "actorTargets": 7,
+      "aimRevision": 1,
+      "fixedAngle": 90,
+      "spanArena": 1,
+      "attackLength": 800,
+      "targeting": 0,
+      "defaultSlot": 3,
+      "castingSeconds": 0,
+      "allowedCharacters": null,
+      "selfTarget": 1,
+      "weaponDamage": 0,
+      "weaponMultiplier": 1,
+      "hitCount": 1,
+      "hitInterval": 0.12,
+      "heavySlash": 0,
+      "slashWidthMultiplier": 1,
+      "impactShake": 0,
+      "impactDuration": 0.18,
+      "impactFlash": 0,
+      "cooldownSeconds": 10,
+      "openingCooldownSeconds": 0,
+      "damage": 0,
+      "width": 24,
+      "radius": 130,
+      "chainTargets": 3,
+      "slowSeconds": 0
+    }
+  },
+  {
+    "path": "Data/Items/Spells/Data_Spell_인챈트_파이어.asset",
+    "data": {
+      "m_ObjectHideFlags": 0,
+      "m_CorrespondingSourceObject": {
+        "fileID": 0
+      },
+      "m_PrefabInstance": {
+        "fileID": 0
+      },
+      "m_PrefabAsset": {
+        "fileID": 0
+      },
+      "m_GameObject": {
+        "fileID": 0
+      },
+      "m_Enabled": 1,
+      "m_EditorHideFlags": 0,
+      "m_Script": {
+        "fileID": 11500000,
+        "guid": "526f8821b35880c4995327257ee3bced",
+        "type": 3
+      },
+      "m_Name": "Data_Spell_인챈트_파이어",
+      "m_EditorClassIdentifier": null,
+      "textKeys": [
+        {
+          "propertyPath": "displayName",
+          "key": "data.spelldata.enchantfire.displayname",
+          "lastText": "인챈트 파이어"
+        },
+        {
+          "propertyPath": "description",
+          "key": "data.spelldata.enchantfire.description",
+          "lastText": "10초 동안 무기 공격에 화염 피해 4와 화상을 추가한다.\n유효한 대상을 조준한 뒤 우클릭을 놓아 적용합니다."
+        }
+      ],
+      "textOwnerGuid": "87691c614180065428e9b353c83eee01",
+      "id": "EnchantFire",
+      "displayName": "인챈트 파이어",
+      "description": "10초 동안 무기 공격에 화염 피해 4와 화상을 추가한다.\n유효한 대상을 조준한 뒤 우클릭을 놓아 적용합니다.",
+      "icon": {
+        "fileID": 21300000,
+        "guid": "eb0c821400dc576085aad47ed42ccaf6",
+        "type": 3
+      },
+      "mpCost": 8,
+      "tier": 0,
+      "abilities": [
+        {
+          "mergeConditionTrigger": 0,
+          "conditions": [],
+          "trigger": {
+            "triggerType": 12,
+            "triggerAttackTypeFilter": 7,
+            "triggerAttackWayFilter": 7,
+            "triggerCount": 1,
+            "triggerMaxCount": 0,
+            "intervalSeconds": 0,
+            "cooldownSeconds": 0,
+            "resetCountEachCombat": 1,
+            "includeAdditionalAttacks": 0,
+            "chancePercent": 100,
+            "signal": {
+              "fileID": 0
+            }
+          },
+          "target": 6,
+          "effects": [
+            {
+              "effectType": 18,
+              "effectMagnitude": 1,
+              "effectCount": 1,
+              "effectAngle": 0,
+              "effectTime": 0,
+              "effectStatType": 0,
+              "scale": 0,
+              "scaleRatio": 0,
+              "maximumMagnitude": 0,
+              "element": 0,
+              "targets": 0,
+              "status": 0,
+              "statusDamage": 0,
+              "statusCap": 0,
+              "rule": 0,
+              "spell": {
+                "fileID": 0
+              },
+              "buff": {
+                "fileID": 11400000,
+                "guid": "4f837f6f390802845ba2167e97f0103c",
+                "type": 2
+              },
+              "buffTag": {
+                "fileID": 0
+              },
+              "valueVariables": [],
+              "guardFeedback": 0,
+              "multiplyByBuffStacks": 0,
+              "companion": {
+                "fileID": 0
+              },
+              "buffUses": 0,
+              "consumeOn": 0,
+              "consumeAttackTypes": 0,
+              "buffGroup": null
+            }
+          ]
+        }
+      ],
+      "duration": 10,
+      "pulseInterval": 1,
+      "pulses": 1,
+      "element": 0,
+      "shape": 3,
+      "aimMode": 1,
+      "aimShape": 1,
+      "allegiance": 1,
+      "actorTargets": 7,
+      "aimRevision": 1,
+      "fixedAngle": 90,
+      "spanArena": 1,
+      "attackLength": 800,
+      "targeting": 0,
+      "defaultSlot": 3,
+      "castingSeconds": 0,
+      "allowedCharacters": null,
+      "selfTarget": 1,
+      "weaponDamage": 0,
+      "weaponMultiplier": 1,
+      "hitCount": 1,
+      "hitInterval": 0.12,
+      "heavySlash": 0,
+      "slashWidthMultiplier": 1,
+      "impactShake": 0,
+      "impactDuration": 0.18,
+      "impactFlash": 0,
+      "cooldownSeconds": 10,
+      "openingCooldownSeconds": 0,
+      "damage": 0,
+      "width": 24,
+      "radius": 130,
+      "chainTargets": 3,
+      "slowSeconds": 0
+    }
+  },
+  {
+    "path": "Data/Items/Spells/Data_Spell_정화.asset",
+    "data": {
+      "m_ObjectHideFlags": 0,
+      "m_CorrespondingSourceObject": {
+        "fileID": 0
+      },
+      "m_PrefabInstance": {
+        "fileID": 0
+      },
+      "m_PrefabAsset": {
+        "fileID": 0
+      },
+      "m_GameObject": {
+        "fileID": 0
+      },
+      "m_Enabled": 1,
+      "m_EditorHideFlags": 0,
+      "m_Script": {
+        "fileID": 11500000,
+        "guid": "526f8821b35880c4995327257ee3bced",
+        "type": 3
+      },
+      "m_Name": "Data_Spell_정화",
+      "m_EditorClassIdentifier": null,
+      "textKeys": [
+        {
+          "propertyPath": "displayName",
+          "key": "data.spelldata.cleanse.displayname",
+          "lastText": "정화"
+        },
+        {
+          "propertyPath": "description",
+          "key": "data.spelldata.cleanse.description",
+          "lastText": "해로운 효과를 제거한다.\n유효한 대상을 조준한 뒤 우클릭을 놓아 적용합니다."
+        }
+      ],
+      "textOwnerGuid": "d0814cab2ae3f1a4a848bda2680492cb",
+      "id": "Cleanse",
+      "displayName": "정화",
+      "description": "해로운 효과를 제거한다.\n유효한 대상을 조준한 뒤 우클릭을 놓아 적용합니다.",
+      "icon": {
+        "fileID": 21300000,
+        "guid": "a57090282ae5e2f458a5a0c713c36767",
+        "type": 3
+      },
+      "mpCost": 8,
+      "tier": 0,
+      "abilities": [
+        {
+          "mergeConditionTrigger": 0,
+          "conditions": [],
+          "trigger": {
+            "triggerType": 12,
+            "triggerAttackTypeFilter": 7,
+            "triggerAttackWayFilter": 7,
+            "triggerCount": 1,
+            "triggerMaxCount": 0,
+            "intervalSeconds": 0,
+            "cooldownSeconds": 0,
+            "resetCountEachCombat": 1,
+            "includeAdditionalAttacks": 0,
+            "chancePercent": 100,
+            "signal": {
+              "fileID": 0
+            }
+          },
+          "target": 6,
+          "effects": [
+            {
+              "effectType": 36,
+              "effectMagnitude": 0,
+              "effectCount": 1,
+              "effectAngle": 0,
+              "effectTime": 0,
+              "effectStatType": 0,
+              "scale": 0,
+              "scaleRatio": 0,
+              "maximumMagnitude": 0,
+              "element": 0,
+              "targets": 0,
+              "status": 0,
+              "statusDamage": 0,
+              "statusCap": 0,
+              "rule": 0,
+              "spell": {
+                "fileID": 0
+              },
+              "buff": {
+                "fileID": 0
+              },
+              "buffTag": {
+                "fileID": 0
+              },
+              "valueVariables": [],
+              "guardFeedback": 0,
+              "multiplyByBuffStacks": 0,
+              "companion": {
+                "fileID": 0
+              },
+              "buffUses": 0,
+              "consumeOn": 0,
+              "consumeAttackTypes": 0,
+              "buffGroup": null
+            }
+          ]
+        }
+      ],
+      "duration": 0,
+      "pulseInterval": 1,
+      "pulses": 1,
+      "element": 1,
+      "shape": 3,
+      "aimMode": 1,
+      "aimShape": 1,
+      "allegiance": 1,
+      "actorTargets": 7,
+      "aimRevision": 1,
+      "fixedAngle": 90,
+      "spanArena": 1,
+      "attackLength": 800,
+      "targeting": 0,
+      "defaultSlot": 2,
+      "castingSeconds": 0,
+      "allowedCharacters": null,
+      "selfTarget": 1,
+      "weaponDamage": 0,
+      "weaponMultiplier": 1,
+      "hitCount": 1,
+      "hitInterval": 0.12,
+      "heavySlash": 0,
+      "slashWidthMultiplier": 1,
+      "impactShake": 0,
+      "impactDuration": 0.18,
+      "impactFlash": 0,
+      "cooldownSeconds": 10,
+      "openingCooldownSeconds": 0,
+      "damage": 0,
+      "width": 24,
+      "radius": 130,
+      "chainTargets": 3,
+      "slowSeconds": 0
+    }
+  },
+  {
+    "path": "Data/Items/Spells/Data_Spell_파이어볼트.asset",
+    "data": {
+      "m_ObjectHideFlags": 0,
+      "m_CorrespondingSourceObject": {
+        "fileID": 0
+      },
+      "m_PrefabInstance": {
+        "fileID": 0
+      },
+      "m_PrefabAsset": {
+        "fileID": 0
+      },
+      "m_GameObject": {
+        "fileID": 0
+      },
+      "m_Enabled": 1,
+      "m_EditorHideFlags": 0,
+      "m_Script": {
+        "fileID": 11500000,
+        "guid": "526f8821b35880c4995327257ee3bced",
+        "type": 3
+      },
+      "m_Name": "Data_Spell_파이어볼트",
+      "m_EditorClassIdentifier": null,
+      "textKeys": [
+        {
+          "propertyPath": "displayName",
+          "key": "data.spelldata.ember.displayname",
+          "lastText": "파이어볼트"
+        },
+        {
+          "propertyPath": "description",
+          "key": "data.spelldata.ember.description",
+          "lastText": "지정한 원형 범위의 적에게 화염탄을 날려 화염 피해 36을 줍니다."
+        }
+      ],
+      "textOwnerGuid": "fee773feed6f55743b7a6ebb9bb8e1aa",
+      "id": "Ember",
+      "displayName": "파이어볼트",
+      "description": "지정한 원형 범위의 적에게 화염탄을 날려 화염 피해 36을 줍니다.",
+      "icon": {
+        "fileID": 21300000,
+        "guid": "6aff5091f5f58794b9333cf065e3d993",
+        "type": 3
+      },
+      "mpCost": 8,
+      "tier": 0,
+      "abilities": [],
+      "duration": 0,
+      "pulseInterval": 1,
+      "pulses": 1,
+      "element": 0,
+      "shape": 0,
+      "aimMode": 0,
+      "aimShape": 1,
+      "allegiance": 0,
+      "actorTargets": 4,
+      "aimRevision": 1,
+      "fixedAngle": 90,
+      "spanArena": 1,
+      "attackLength": 800,
+      "targeting": 1,
+      "defaultSlot": 1,
+      "castingSeconds": 0,
+      "allowedCharacters": null,
+      "selfTarget": 0,
+      "weaponDamage": 0,
+      "weaponMultiplier": 1,
+      "hitCount": 1,
+      "hitInterval": 0.12,
+      "heavySlash": 0,
+      "slashWidthMultiplier": 1,
+      "impactShake": 0,
+      "impactDuration": 0.18,
+      "impactFlash": 0,
+      "cooldownSeconds": 4,
+      "openingCooldownSeconds": 0,
+      "damage": 36,
+      "width": 25,
+      "radius": 145,
+      "chainTargets": 3,
+      "slowSeconds": 0
+    }
+  },
+  {
+    "path": "Data/Items/Spells/Data_Spell_홍염.asset",
+    "data": {
+      "m_ObjectHideFlags": 0,
+      "m_CorrespondingSourceObject": {
+        "fileID": 0
+      },
+      "m_PrefabInstance": {
+        "fileID": 0
+      },
+      "m_PrefabAsset": {
+        "fileID": 0
+      },
+      "m_GameObject": {
+        "fileID": 0
+      },
+      "m_Enabled": 1,
+      "m_EditorHideFlags": 0,
+      "m_Script": {
+        "fileID": 11500000,
+        "guid": "526f8821b35880c4995327257ee3bced",
+        "type": 3
+      },
+      "m_Name": "Data_Spell_홍염",
+      "m_EditorClassIdentifier": null,
+      "textKeys": [
+        {
+          "propertyPath": "displayName",
+          "key": "data.spelldata.crimsoninferno.displayname",
+          "lastText": "홍염"
+        },
+        {
+          "propertyPath": "description",
+          "key": "data.spelldata.crimsoninferno.description",
+          "lastText": "8초 동안 홍염을 펼친다. 매초 화염 피해 12를 주고 화상을 남긴다."
+        }
+      ],
+      "textOwnerGuid": "66877fbce89f85a4e9fec3840874bbf1",
+      "id": "CrimsonInferno",
+      "displayName": "홍염",
+      "description": "8초 동안 홍염을 펼친다. 매초 화염 피해 12를 주고 화상을 남긴다.",
+      "icon": {
+        "fileID": 21300000,
+        "guid": "bf25ff4f71dbce348b4aaeaedd0ee969",
+        "type": 3
+      },
+      "mpCost": 18,
+      "tier": 2,
+      "abilities": [
+        {
+          "mergeConditionTrigger": 0,
+          "conditions": [],
+          "trigger": {
+            "triggerType": 12,
+            "triggerAttackTypeFilter": 7,
+            "triggerAttackWayFilter": 7,
+            "triggerCount": 1,
+            "triggerMaxCount": 0,
+            "intervalSeconds": 0,
+            "cooldownSeconds": 0,
+            "resetCountEachCombat": 1,
+            "includeAdditionalAttacks": 0,
+            "chancePercent": 100,
+            "signal": {
+              "fileID": 0
+            }
+          },
+          "target": 6,
+          "effects": [
+            {
+              "effectType": 18,
+              "effectMagnitude": 1,
+              "effectCount": 1,
+              "effectAngle": 0,
+              "effectTime": 0,
+              "effectStatType": 0,
+              "scale": 0,
+              "scaleRatio": 0,
+              "maximumMagnitude": 0,
+              "element": 0,
+              "targets": 0,
+              "status": 0,
+              "statusDamage": 0,
+              "statusCap": 0,
+              "rule": 0,
+              "spell": {
+                "fileID": 0
+              },
+              "buff": {
+                "fileID": 11400000,
+                "guid": "eec4c7304af3e2a4ca09a4fd82c53275",
+                "type": 2
+              },
+              "buffTag": {
+                "fileID": 0
+              },
+              "valueVariables": [],
+              "guardFeedback": 0,
+              "multiplyByBuffStacks": 0,
+              "companion": {
+                "fileID": 0
+              },
+              "buffUses": 0,
+              "consumeOn": 0,
+              "consumeAttackTypes": 0,
+              "buffGroup": null
+            }
+          ]
+        }
+      ],
+      "duration": 8,
+      "pulseInterval": 1,
+      "pulses": 1,
+      "element": 0,
+      "shape": 4,
+      "aimMode": 0,
+      "aimShape": 1,
+      "allegiance": 0,
+      "actorTargets": 4,
+      "aimRevision": 1,
+      "fixedAngle": 90,
+      "spanArena": 1,
+      "attackLength": 800,
+      "targeting": 0,
+      "defaultSlot": 0,
+      "castingSeconds": 0,
+      "allowedCharacters": null,
+      "selfTarget": 0,
+      "weaponDamage": 0,
+      "weaponMultiplier": 1,
+      "hitCount": 1,
+      "hitInterval": 0.12,
+      "heavySlash": 0,
+      "slashWidthMultiplier": 1,
+      "impactShake": 0,
+      "impactDuration": 0.18,
+      "impactFlash": 0,
+      "cooldownSeconds": 20,
+      "openingCooldownSeconds": 0,
+      "damage": 12,
+      "width": 24,
+      "radius": 240,
+      "chainTargets": 3,
+      "slowSeconds": 0
+    }
+  },
+  {
+    "path": "Data/Items/Spells/Data_Spell_화염폭발.asset",
+    "data": {
+      "m_ObjectHideFlags": 0,
+      "m_CorrespondingSourceObject": {
+        "fileID": 0
+      },
+      "m_PrefabInstance": {
+        "fileID": 0
+      },
+      "m_PrefabAsset": {
+        "fileID": 0
+      },
+      "m_GameObject": {
+        "fileID": 0
+      },
+      "m_Enabled": 1,
+      "m_EditorHideFlags": 0,
+      "m_Script": {
+        "fileID": 11500000,
+        "guid": "526f8821b35880c4995327257ee3bced",
+        "type": 3
+      },
+      "m_Name": "Data_Spell_화염폭발",
+      "m_EditorClassIdentifier": null,
+      "textKeys": [
+        {
+          "propertyPath": "displayName",
+          "key": "data.spelldata.firebloom.displayname",
+          "lastText": "화염폭발"
+        },
+        {
+          "propertyPath": "description",
+          "key": "data.spelldata.firebloom.description",
+          "lastText": "지정한 위치에 폭발을 일으켜 원형 범위 안의 적을 함께 공격합니다."
+        }
+      ],
+      "textOwnerGuid": "4ac44dd5af0d27e48bc766d668de9c77",
+      "id": "FireBloom",
+      "displayName": "화염폭발",
+      "description": "지정한 위치에 폭발을 일으켜 원형 범위 안의 적을 함께 공격합니다.",
+      "icon": {
+        "fileID": 21300000,
+        "guid": "f1bfef2cda655fe4b83239c2ec7bb29f",
+        "type": 3
+      },
+      "mpCost": 12,
+      "tier": 1,
+      "abilities": [],
+      "duration": 0,
+      "pulseInterval": 1,
+      "pulses": 1,
+      "element": 0,
+      "shape": 1,
+      "aimMode": 0,
+      "aimShape": 1,
+      "allegiance": 0,
+      "actorTargets": 4,
+      "aimRevision": 1,
+      "fixedAngle": 90,
+      "spanArena": 1,
+      "attackLength": 800,
+      "targeting": 0,
+      "defaultSlot": 0,
+      "castingSeconds": 0,
+      "allowedCharacters": null,
+      "selfTarget": 0,
+      "weaponDamage": 0,
+      "weaponMultiplier": 1,
+      "hitCount": 1,
+      "hitInterval": 0.12,
+      "heavySlash": 0,
+      "slashWidthMultiplier": 1,
+      "impactShake": 0,
+      "impactDuration": 0.18,
+      "impactFlash": 0,
+      "cooldownSeconds": 10,
+      "openingCooldownSeconds": 0,
+      "damage": 20,
+      "width": 25,
+      "radius": 180,
+      "chainTargets": 3,
+      "slowSeconds": 0
+    }
+  },
+  {
+    "path": "Data/Items/Skills/Data_Spell_내려찍기.asset",
+    "data": {
+      "m_ObjectHideFlags": 0,
+      "m_CorrespondingSourceObject": {
+        "fileID": 0
+      },
+      "m_PrefabInstance": {
+        "fileID": 0
+      },
+      "m_PrefabAsset": {
+        "fileID": 0
+      },
+      "m_GameObject": {
+        "fileID": 0
+      },
+      "m_Enabled": 1,
+      "m_EditorHideFlags": 0,
+      "m_Script": {
+        "fileID": 11500000,
+        "guid": "526f8821b35880c4995327257ee3bced",
+        "type": 3
+      },
+      "m_Name": "Data_Spell_내려찍기",
+      "m_EditorClassIdentifier": null,
+      "textKeys": [
+        {
+          "propertyPath": "displayName",
+          "key": "data.spelldata.data_skill_내려찍기.displayname",
+          "lastText": "내려찍기"
+        },
+        {
+          "propertyPath": "description",
+          "key": "data.spelldata.data_skill_내려찍기.description",
+          "lastText": "지정한 세로 경로의 모든 적에게 무기 피해 240%를 줍니다."
+        }
+      ],
+      "textOwnerGuid": "e8337f10b7dabc346a3c5f6eb9ab0da1",
+      "id": "Skill_내려찍기",
+      "displayName": "내려찍기",
+      "description": "지정한 세로 경로의 모든 적에게 무기 피해 240%를 줍니다.",
+      "icon": {
+        "fileID": 21300000,
+        "guid": "ff378e4a3c12a154baa59677f223e980",
+        "type": 3
+      },
+      "mpCost": 10,
+      "tier": 0,
+      "abilities": [],
+      "duration": 0,
+      "pulseInterval": 1,
+      "pulses": 1,
+      "element": 0,
+      "shape": 0,
+      "aimMode": 0,
+      "aimShape": 0,
+      "allegiance": 0,
+      "actorTargets": 4,
+      "aimRevision": 1,
+      "fixedAngle": 90,
+      "spanArena": 1,
+      "attackLength": 800,
+      "targeting": 0,
+      "defaultSlot": 0,
+      "castingSeconds": 0,
+      "allowedCharacters": 524288,
+      "selfTarget": 0,
+      "weaponDamage": 1,
+      "weaponMultiplier": 2.4,
+      "hitCount": 1,
+      "hitInterval": 0.12,
+      "heavySlash": 0,
+      "slashWidthMultiplier": 1,
+      "impactShake": 0,
+      "impactDuration": 0.18,
+      "impactFlash": 0,
+      "cooldownSeconds": 8,
+      "openingCooldownSeconds": 0,
+      "damage": 35,
+      "width": 24,
+      "radius": 130,
+      "chainTargets": 3,
+      "slowSeconds": 0
+    }
+  },
+  {
+    "path": "Data/Items/Skills/Data_Spell_연속베기.asset",
+    "data": {
+      "m_ObjectHideFlags": 0,
+      "m_CorrespondingSourceObject": {
+        "fileID": 0
+      },
+      "m_PrefabInstance": {
+        "fileID": 0
+      },
+      "m_PrefabAsset": {
+        "fileID": 0
+      },
+      "m_GameObject": {
+        "fileID": 0
+      },
+      "m_Enabled": 1,
+      "m_EditorHideFlags": 0,
+      "m_Script": {
+        "fileID": 11500000,
+        "guid": "526f8821b35880c4995327257ee3bced",
+        "type": 3
+      },
+      "m_Name": "Data_Spell_연속베기",
+      "m_EditorClassIdentifier": null,
+      "textKeys": [
+        {
+          "propertyPath": "displayName",
+          "key": "data.spelldata.data_skill_연속베기.displayname",
+          "lastText": "연속베기"
+        },
+        {
+          "propertyPath": "description",
+          "key": "data.spelldata.data_skill_연속베기.description",
+          "lastText": "지정한 세로 경로의 모든 적을 5회 벱니다. 1회당 무기 피해 50%, 총 250%."
+        }
+      ],
+      "textOwnerGuid": "6ee6552a03781c346a38420d905f24c0",
+      "id": "Skill_연속베기",
+      "displayName": "연속베기",
+      "description": "지정한 세로 경로의 모든 적을 5회 벱니다. 1회당 무기 피해 50%, 총 250%.",
+      "icon": {
+        "fileID": 21300000,
+        "guid": "ff378e4a3c12a154baa59677f223e980",
+        "type": 3
+      },
+      "mpCost": 12,
+      "tier": 0,
+      "abilities": [],
+      "duration": 0,
+      "pulseInterval": 1,
+      "pulses": 1,
+      "element": 0,
+      "shape": 0,
+      "aimMode": 0,
+      "aimShape": 0,
+      "allegiance": 0,
+      "actorTargets": 4,
+      "aimRevision": 1,
+      "fixedAngle": 90,
+      "spanArena": 1,
+      "attackLength": 800,
+      "targeting": 0,
+      "defaultSlot": 0,
+      "castingSeconds": 0,
+      "allowedCharacters": 4398047297536,
+      "selfTarget": 0,
+      "weaponDamage": 1,
+      "weaponMultiplier": 0.5,
+      "hitCount": 5,
+      "hitInterval": 0.12,
+      "heavySlash": 0,
+      "slashWidthMultiplier": 1,
+      "impactShake": 0,
+      "impactDuration": 0.18,
+      "impactFlash": 0,
+      "cooldownSeconds": 10,
+      "openingCooldownSeconds": 0,
+      "damage": 35,
+      "width": 24,
+      "radius": 130,
+      "chainTargets": 3,
+      "slowSeconds": 0
+    }
+  },
+  {
+    "path": "Data/Items/Skills/Data_Spell_연환타.asset",
+    "data": {
+      "m_ObjectHideFlags": 0,
+      "m_CorrespondingSourceObject": {
+        "fileID": 0
+      },
+      "m_PrefabInstance": {
+        "fileID": 0
+      },
+      "m_PrefabAsset": {
+        "fileID": 0
+      },
+      "m_GameObject": {
+        "fileID": 0
+      },
+      "m_Enabled": 1,
+      "m_EditorHideFlags": 0,
+      "m_Script": {
+        "fileID": 11500000,
+        "guid": "526f8821b35880c4995327257ee3bced",
+        "type": 3
+      },
+      "m_Name": "Data_Spell_연환타",
+      "m_EditorClassIdentifier": null,
+      "textKeys": [
+        {
+          "propertyPath": "displayName",
+          "key": "data.spelldata.data_skill_연환타.displayname",
+          "lastText": "연환타"
+        },
+        {
+          "propertyPath": "description",
+          "key": "data.spelldata.data_skill_연환타.description",
+          "lastText": "지정한 세로 경로의 모든 적을 5회 벱니다. 1회당 무기 피해 45%, 총 225%."
+        }
+      ],
+      "textOwnerGuid": "75b8c0381ea5d714e887f2a4e7377a96",
+      "id": "Skill_연환타",
+      "displayName": "연환타",
+      "description": "지정한 세로 경로의 모든 적을 5회 벱니다. 1회당 무기 피해 45%, 총 225%.",
+      "icon": {
+        "fileID": 21300000,
+        "guid": "ff378e4a3c12a154baa59677f223e980",
+        "type": 3
+      },
+      "mpCost": 10,
+      "tier": 0,
+      "abilities": [],
+      "duration": 0,
+      "pulseInterval": 1,
+      "pulses": 1,
+      "element": 0,
+      "shape": 0,
+      "aimMode": 0,
+      "aimShape": 0,
+      "allegiance": 0,
+      "actorTargets": 4,
+      "aimRevision": 1,
+      "fixedAngle": 90,
+      "spanArena": 1,
+      "attackLength": 800,
+      "targeting": 0,
+      "defaultSlot": 0,
+      "castingSeconds": 0,
+      "allowedCharacters": 1048576,
+      "selfTarget": 0,
+      "weaponDamage": 1,
+      "weaponMultiplier": 0.45,
+      "hitCount": 5,
+      "hitInterval": 0.12,
+      "heavySlash": 0,
+      "slashWidthMultiplier": 1,
+      "impactShake": 0,
+      "impactDuration": 0.18,
+      "impactFlash": 0,
+      "cooldownSeconds": 8,
+      "openingCooldownSeconds": 0,
+      "damage": 35,
+      "width": 24,
+      "radius": 130,
+      "chainTargets": 3,
+      "slowSeconds": 0
+    }
+  },
+  {
+    "path": "Data/Items/Skills/Data_Spell_열참.asset",
+    "data": {
+      "m_ObjectHideFlags": 0,
+      "m_CorrespondingSourceObject": {
+        "fileID": 0
+      },
+      "m_PrefabInstance": {
+        "fileID": 0
+      },
+      "m_PrefabAsset": {
+        "fileID": 0
+      },
+      "m_GameObject": {
+        "fileID": 0
+      },
+      "m_Enabled": 1,
+      "m_EditorHideFlags": 0,
+      "m_Script": {
+        "fileID": 11500000,
+        "guid": "526f8821b35880c4995327257ee3bced",
+        "type": 3
+      },
+      "m_Name": "Data_Spell_열참",
+      "m_EditorClassIdentifier": null,
+      "textKeys": [
+        {
+          "propertyPath": "displayName",
+          "key": "data.spelldata.data_skill_열참.displayname",
+          "lastText": "열참"
+        },
+        {
+          "propertyPath": "description",
+          "key": "data.spelldata.data_skill_열참.description",
+          "lastText": "지정한 세로 경로의 모든 적에게 무기 피해 200%를 줍니다."
+        }
+      ],
+      "textOwnerGuid": "9599d2789a148fe4692bc8d770fcfaab",
+      "id": "Skill_열참",
+      "displayName": "열참",
+      "description": "지정한 세로 경로의 모든 적에게 무기 피해 200%를 줍니다.",
+      "icon": {
+        "fileID": 21300000,
+        "guid": "22855ddae8699d64b92b99f6afcbddac",
+        "type": 3
+      },
+      "mpCost": 8,
+      "tier": 0,
+      "abilities": [],
+      "duration": 0,
+      "pulseInterval": 1,
+      "pulses": 1,
+      "element": 0,
+      "shape": 0,
+      "aimMode": 0,
+      "aimShape": 0,
+      "allegiance": 0,
+      "actorTargets": 4,
+      "aimRevision": 1,
+      "fixedAngle": 90,
+      "spanArena": 1,
+      "attackLength": 800,
+      "targeting": 0,
+      "defaultSlot": 0,
+      "castingSeconds": 0,
+      "allowedCharacters": 4398047297536,
+      "selfTarget": 0,
+      "weaponDamage": 1,
+      "weaponMultiplier": 2,
+      "hitCount": 1,
+      "hitInterval": 0.12,
+      "heavySlash": 1,
+      "slashWidthMultiplier": 2.4,
+      "impactShake": 14,
+      "impactDuration": 0.2,
+      "impactFlash": 0.09,
+      "cooldownSeconds": 6,
+      "openingCooldownSeconds": 0,
+      "damage": 35,
+      "width": 24,
+      "radius": 130,
+      "chainTargets": 3,
+      "slowSeconds": 0
+    }
+  }
+]

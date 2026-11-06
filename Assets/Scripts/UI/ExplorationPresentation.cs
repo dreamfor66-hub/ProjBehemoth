@@ -58,7 +58,7 @@ namespace DungeonSlash
                     // Entry direction is always an opening, so an intact attachment wall cannot be behind us.
                     if (relative != RelativeDirection.Back)
                     {
-                        anchor = explorationView.Wall(relative); view = relative == RelativeDirection.Forward ? 0 : relative == RelativeDirection.Left ? 1 : 3;
+                        anchor = art.wallSuspended ? explorationView.Switch(relative) : explorationView.Wall(relative); view = relative == RelativeDirection.Forward ? 0 : relative == RelativeDirection.Left ? 1 : 3;
                         perspective = relative == RelativeDirection.Forward ? .80f : .95f;
                     }
                 }
@@ -82,7 +82,7 @@ namespace DungeonSlash
                 if (relative == RelativeDirection.Back || passage.Discovered && !passage.Locked) continue;
                 var view = relative == RelativeDirection.Forward ? 0 : relative == RelativeDirection.Left ? 1 : 3;
                 if (!passage.Discovered)
-                    explorationView.AddHiddenWall(settings.hiddenWall ?? settings.lockedDoor, view, explorationView.Wall(relative), () => InvestigatePassage(passage));
+                    explorationView.AddHiddenWall(settings.hiddenWall ?? settings.lockedDoor, view, explorationView.Wall(relative), () => InvestigatePassage(passage), passage.SearchReadyAt);
                 else
                     explorationView.Add(settings.lockedDoor, view, false, explorationView.Wall(relative), relative == RelativeDirection.Forward ? .80f : .95f,
                         false, () => InvestigatePassage(passage));
@@ -98,6 +98,7 @@ namespace DungeonSlash
                 explorationView.Add(doorway, facingView, false, explorationView.Wall(relative), 1, false,
                     () => { if(State==GameFlowState.DungeonNavigation) dungeonController.TravelThrough(absolute); });
             }
+            dungeonController.AvoidWorldArtwork(explorationView.slots);
         }
 
         private void InvestigateRoomObject(DungeonRoom room, RoomObjectData art)
@@ -137,7 +138,9 @@ namespace DungeonSlash
         private IEnumerator UseGoddess(DungeonRoom room)
         {
             yield return ShowEventMessage(GameText.Get("ui.gameflowcontroller.79570a59"), goddessEventSprite);
-            room.IsCleared = true; GrantAndShowReward(runController.GetGoddessRoomReward());
+            room.IsCleared = true;
+            runController.State.GrantPerkChoices(runController.GoddessPerkChoices);
+            GrantAndShowReward(runController.GetGoddessRoomReward());
         }
         private void ApplyRoomObjectOutcome(DungeonRoom room, EventOption choice)
         {
@@ -154,9 +157,15 @@ namespace DungeonSlash
             if (State != GameFlowState.DungeonNavigation) return;
             if (!passage.Discovered)
             {
-                var opened = passage.Search(dungeonController.Exploration.secretWallSearches);
+                var settings = dungeonController.Exploration;
+                if (!passage.TrySearch(settings.secretWallSearches, Time.unscaledTime, settings.secretWallSearchInterval, out var opened)) return;
+                var room = dungeonController.State.Player.CurrentRoom;
+                var other = passage.Other(room);
+                var absolute = DirectionUtility.FromDelta(new DungeonPosition(other.Position.X - room.Position.X, other.Position.Y - room.Position.Y));
+                var relative = DirectionUtility.ToRelative(dungeonController.State.Player.Facing, absolute);
                 ShowNavigation();
-                explorationView.Say(opened ? "ui.explore.wall.opened" : passage.SearchProgress == 1 ? "ui.explore.wall.hollow" : "ui.explore.wall.loose");
+                explorationView.Say(opened ? "ui.explore.wall.opened" : passage.SearchProgress == 1 ? "ui.explore.wall.hollow" : "ui.explore.wall.loose", settings.secretWallSearchInterval);
+                explorationView.ShowWallSearch(relative, opened);
                 return;
             }
             if (passage.Locked)

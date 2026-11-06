@@ -115,8 +115,8 @@ public sealed class FeedbackRevision3LiveProbe:MonoBehaviour
         hp=enemy.CurrentHp;expected=battle.Player.NormalAttackDamage*battle.Player.CriticalDamageMultiplier*oldBonus;battle.Player.ResetAttackCooldown();battle.ExecuteAttack(new AttackSegment(c+Vector2.left*180,c+Vector2.right*180,40),false);yield return null;
         Check(Mathf.Abs(hp-enemy.CurrentHp-expected)<.02f&&Object.FindObjectsByType<DamageNumberView>(FindObjectsSortMode.None).Any(v=>v.IsCritical),"live weapon hit applies guaranteed critical and preserves stun bonus");yield return new WaitForEndOfFrame();Capture("GuaranteedCritical");
         var spell=battle.Content.spells.First(s=>s.id=="EnergyBolt");run.State.LearnSpell(spell,true);battle.Player.RefillMp();battle.Player.ResetAttackCooldown();run.State.RuntimeFor(spell).ResetCooldown();enemy.EnterStun();hp=enemy.CurrentHp;
-        expected=spell.damage*battle.Player.AllDamageMultiplier*battle.Player.ElementMultiplier(spell.element)*battle.Player.CriticalDamageMultiplier*oldBonus;
-        var cast=battle.TryCastSpell(spell.defaultSlot,10);yield return null;
+        expected=spell.hits[0].damage.amount*battle.Player.AllDamageMultiplier*battle.Player.ElementMultiplier(spell.element)*battle.Player.CriticalDamageMultiplier*oldBonus;
+        var cast=battle.TryCastSpell(SwipeDirection.Up,10);yield return null;
         Check(cast&&Mathf.Abs(hp-enemy.CurrentHp-expected)<.02f,"damaging spells use the same critical resolver and stun multiplier");
         run.TryRemovePerk(damage);Check(Mathf.Approximately(battle.Player.CriticalDamageMultiplier,1.5f)&&Mathf.Approximately(battle.Player.StunDamageMultiplier,oldBonus),"removing critical perk leaves old stunned-target bonus intact");
         File.AppendAllText(Log,"CRITICAL COMPLETE\n");
@@ -132,8 +132,8 @@ public sealed class FeedbackRevision3LiveProbe:MonoBehaviour
         for(var i=0;i<4;i++){book.slots[i].onClick.Invoke();yield return null;Canvas.ForceUpdateCanvases();Check(book.SelectedDirection==(SwipeDirection)i&&!book.description.isTextOverflowing,"direction slot previews readable description: "+i);}
         book.slots[0].onClick.Invoke();yield return null;var known=book.knownButtons.Where(b=>b.gameObject.activeSelf).ToArray();Check(known.Length>1,"same-direction learned spells remain accessible");
         foreach(var spell in battle.Content.spells){book.Preview(spell);yield return null;Canvas.ForceUpdateCanvases();Check(!book.description.isTextOverflowing&&!book.heading.isTextOverflowing,"spell detail fits: "+spell.displayName);}
-        known.Last().onClick.Invoke();yield return null;var selected=book.Selected;var previous=run.State.Slot(selected.defaultSlot);Check(previous!=selected,"clicking a learned spell previews before preparing");book.equip.onClick.Invoke();yield return null;
-        Check(run.State.Slot(selected.defaultSlot)==selected,"prepare swaps selected direction without closing book");yield return new WaitForEndOfFrame();Capture("Spellbook");
+        known.Last().onClick.Invoke();yield return null;var selected=book.Selected;var previous=run.State.Slot(SwipeDirection.Left);Check(previous!=selected,"clicking a learned spell previews before preparing");book.equip.onClick.Invoke();yield return null;
+        Check(run.State.Slot(SwipeDirection.Left)==selected,"prepare swaps selected direction without closing book");yield return new WaitForEndOfFrame();Capture("Spellbook");
         book.close.onClick.Invoke();yield return null;Check(!expansion.IsModalOpen&&!battle.InputPaused,"close restores exploration input");File.AppendAllText(Log,"SPELLBOOK COMPLETE\n");
     }
 }

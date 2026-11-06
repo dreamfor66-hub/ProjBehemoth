@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3fb8d9a1a9bc077498b368a090c4b69b, type: 3}
+  m_Name: "Data_Perk_\uBD88\uAF43_\uAC80\uACA9"
+  m_EditorClassIdentifier: 
+  textKeys:
+  - propertyPath: displayName
+    key: "data.perkdata.data_perk_\uC6CC\uB9AC\uC5B4_\uBD88\uAF43_\uAC80\uACA9.displayname"
+    lastText: "\uBD88\uAF43 \uAC80\uACA9"
+  - propertyPath: description
+    key: "data.perkdata.data_perk_\uC6CC\uB9AC\uC5B4_\uBD88\uAF43_\uAC80\uACA9.description"
+    lastText: "\uACF5\uACA9 \uC801\uC911 \uC2DC \uD654\uC5FC \uCD94\uAC00 \uD53C\uD574
+      2\uB97C \uC90D\uB2C8\uB2E4. \uC2A4\uD0AC\uC758 \uAC01 \uD0C0\uACA9\uC5D0\uB3C4
+      \uC801\uC6A9\uB429\uB2C8\uB2E4."
+  textOwnerGuid: 80e2fe5561b73d14080fc6a0dc53e335
+  id: "WarriorSkill_\uBD88\uAF43 \uAC80\uACA9"
+  displayName: "\uBD88\uAF43 \uAC80\uACA9"
+  description: "\uACF5\uACA9 \uC801\uC911 \uC2DC \uD654\uC5FC \uCD94\uAC00 \uD53C\uD574
+    2\uB97C \uC90D\uB2C8\uB2E4. \uC2A4\uD0AC\uC758 \uAC01 \uD0C0\uACA9\uC5D0\uB3C4
+    \uC801\uC6A9\uB429\uB2C8\uB2E4."
+  icon: {fileID: 21300000, guid: f373833942dbf874880c60e8c0cd8825, type: 3}
+  scope: 2
+  exclusiveCharacter: 0
+  excludedCharacters: 
+  offerGroup: {fileID: 0}
+  abilitySource: {fileID: 11400000, guid: 9a507b7636b223e46a1497b7af5c17bb, type: 2}
+  maxStacks: 5
+  soldByMerchant: 1
+  shopPrice: 35
+  modifiers: []

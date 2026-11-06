@@ -1,0 +1,670 @@
+[
+  {
+    "id": "AegisBattery",
+    "displayName": "이지스 배터리",
+    "targetPNG": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_AegisBattery.png",
+    "consumerData": "Assets/Data/Items/Relics/Data_Relic_이지스_배터리.asset",
+    "effectDescription": "최대 방패 +25",
+    "effectInputs": {
+      "scope": 0,
+      "exclusiveCharacter": 0,
+      "power": 0,
+      "legacyGrantedSpell": {
+        "fileID": 0
+      },
+      "additionalModifiers": [],
+      "abilities": [
+        {
+          "mergeConditionTrigger": 0,
+          "conditions": [],
+          "trigger": {
+            "triggerType": 4,
+            "triggerAttackTypeFilter": 7,
+            "triggerAttackWayFilter": 7,
+            "triggerCount": 1,
+            "triggerMaxCount": 0,
+            "intervalSeconds": 0,
+            "cooldownSeconds": 0,
+            "resetCountEachCombat": 1,
+            "includeAdditionalAttacks": 0,
+            "chancePercent": 100,
+            "signal": {
+              "fileID": 0
+            }
+          },
+          "target": 0,
+          "effects": [
+            {
+              "effectType": 2,
+              "effectMagnitude": 25,
+              "effectCount": 1,
+              "effectAngle": 0,
+              "effectTime": 0,
+              "effectStatType": 6,
+              "scale": 0,
+              "scaleRatio": 0,
+              "maximumMagnitude": 0,
+              "element": 0,
+              "targets": 0,
+              "status": 0,
+              "statusDamage": 0,
+              "statusCap": 0,
+              "rule": 0,
+              "spell": {
+                "fileID": 0
+              },
+              "buff": {
+                "fileID": 0
+              },
+              "buffTag": {
+                "fileID": 0
+              },
+              "valueVariables": [],
+              "guardFeedback": 0,
+              "multiplyByBuffStacks": 0,
+              "companion": {
+                "fileID": 0
+              },
+              "buffUses": 0,
+              "consumeOn": 0,
+              "consumeAttackTypes": 0,
+              "buffGroup": null
+            }
+          ]
+        }
+      ],
+      "itemKind": 0,
+      "price": 28,
+      "maxPurchaseCount": 1,
+      "trigger": {
+        "triggerType": 4,
+        "triggerAttackTypeFilter": 7,
+        "triggerAttackWayFilter": 7,
+        "triggerCount": 1,
+        "triggerMaxCount": 0,
+        "intervalSeconds": 0,
+        "cooldownSeconds": 0,
+        "resetCountEachCombat": 0,
+        "includeAdditionalAttacks": 0,
+        "chancePercent": 0,
+        "signal": {
+          "fileID": 0
+        }
+      },
+      "condition": {
+        "conditionType": 0
+      },
+      "targetType": 0,
+      "effect": {
+        "effectType": 2,
+        "effectMagnitude": 25,
+        "effectCount": 1,
+        "effectAngle": 0,
+        "effectTime": 0,
+        "effectStatType": 6,
+        "scale": 0,
+        "scaleRatio": 0,
+        "maximumMagnitude": 0,
+        "element": 0,
+        "targets": 0,
+        "status": 0,
+        "statusDamage": 0,
+        "statusCap": 0,
+        "rule": 0,
+        "spell": {
+          "fileID": 0
+        },
+        "buff": {
+          "fileID": 0
+        },
+        "buffTag": {
+          "fileID": 0
+        },
+        "valueVariables": [],
+        "guardFeedback": 0,
+        "multiplyByBuffStacks": 0,
+        "companion": {
+          "fileID": 0
+        },
+        "buffUses": 0,
+        "consumeOn": 0,
+        "consumeAttackTypes": 0,
+        "buffGroup": null
+      }
+    },
+    "sourceSHA256": "55e6f4737b66391486690b2c237c9d5b494e972091d955dcaee70fdac6bd4286",
+    "board": "Boards/Relics-1.jpg",
+    "cell": 1,
+    "status": "Approved by parent for narrow color correction; forms/material identity preserved",
+    "metaSHA256": "c4afb5bf5978106e2e2885aa92dcf2a5cbd4abb7508a77953e7331b88f53d063",
+    "metaGuid": "f9da84ce49ee73746bf78075d37594d7",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "sourceMode": "RGBA",
+    "consumerSHA256": "855fc44a2de36db9df24b90c7b522c53e4117caa8d37d1525c069dbc5cbaab14"
+  },
+  {
+    "id": "CorePrism",
+    "displayName": "핵심 프리즘",
+    "targetPNG": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_CorePrism.png",
+    "consumerData": "Assets/Data/Items/Relics/Data_Relic_핵심_프리즘.asset",
+    "effectDescription": "차지 베기 피해 +45%",
+    "effectInputs": {
+      "scope": 0,
+      "exclusiveCharacter": 0,
+      "power": 0,
+      "legacyGrantedSpell": {
+        "fileID": 0
+      },
+      "additionalModifiers": [],
+      "abilities": [
+        {
+          "mergeConditionTrigger": 0,
+          "conditions": [],
+          "trigger": {
+            "triggerType": 4,
+            "triggerAttackTypeFilter": 0,
+            "triggerAttackWayFilter": 0,
+            "triggerCount": 1,
+            "triggerMaxCount": 0,
+            "intervalSeconds": 0,
+            "cooldownSeconds": 0,
+            "resetCountEachCombat": 1,
+            "includeAdditionalAttacks": 0,
+            "chancePercent": 100,
+            "signal": {
+              "fileID": 0
+            }
+          },
+          "target": 0,
+          "effects": [
+            {
+              "effectType": 2,
+              "effectMagnitude": 0.45,
+              "effectCount": 1,
+              "effectAngle": 0,
+              "effectTime": 0,
+              "effectStatType": 1,
+              "scale": 0,
+              "scaleRatio": 0,
+              "maximumMagnitude": 0,
+              "element": 0,
+              "targets": 0,
+              "status": 0,
+              "statusDamage": 0,
+              "statusCap": 0,
+              "rule": 0,
+              "spell": {
+                "fileID": 0
+              },
+              "buff": {
+                "fileID": 0
+              },
+              "buffTag": {
+                "fileID": 0
+              },
+              "valueVariables": [],
+              "guardFeedback": 0,
+              "multiplyByBuffStacks": 0,
+              "companion": {
+                "fileID": 0
+              },
+              "buffUses": 0,
+              "consumeOn": 0,
+              "consumeAttackTypes": 0,
+              "buffGroup": null
+            }
+          ]
+        }
+      ],
+      "itemKind": 0,
+      "price": 74,
+      "maxPurchaseCount": 1,
+      "trigger": {
+        "triggerType": 4,
+        "triggerAttackTypeFilter": 0,
+        "triggerAttackWayFilter": 0,
+        "triggerCount": 1,
+        "triggerMaxCount": 0,
+        "intervalSeconds": 0,
+        "cooldownSeconds": 0,
+        "resetCountEachCombat": 0,
+        "includeAdditionalAttacks": 0,
+        "chancePercent": 0,
+        "signal": {
+          "fileID": 0
+        }
+      },
+      "condition": {
+        "conditionType": 0
+      },
+      "targetType": 0,
+      "effect": {
+        "effectType": 2,
+        "effectMagnitude": 0.45,
+        "effectCount": 1,
+        "effectAngle": 0,
+        "effectTime": 0,
+        "effectStatType": 1,
+        "scale": 0,
+        "scaleRatio": 0,
+        "maximumMagnitude": 0,
+        "element": 0,
+        "targets": 0,
+        "status": 0,
+        "statusDamage": 0,
+        "statusCap": 0,
+        "rule": 0,
+        "spell": {
+          "fileID": 0
+        },
+        "buff": {
+          "fileID": 0
+        },
+        "buffTag": {
+          "fileID": 0
+        },
+        "valueVariables": [],
+        "guardFeedback": 0,
+        "multiplyByBuffStacks": 0,
+        "companion": {
+          "fileID": 0
+        },
+        "buffUses": 0,
+        "consumeOn": 0,
+        "consumeAttackTypes": 0,
+        "buffGroup": null
+      }
+    },
+    "sourceSHA256": "83bb12a67cae651a9c1edf049c55079452d2dfc932f0c1fc3df63a250997aead",
+    "board": "Boards/Relics-1.jpg",
+    "cell": 11,
+    "status": "Approved by parent for narrow color correction; forms/material identity preserved",
+    "metaSHA256": "7f42cf178e3584674acce7069f929dc7d4b26ee1534709fe0191438d2d0846c5",
+    "metaGuid": "e47d04f575ed22e47ad6b0c3b00064b9",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "sourceMode": "RGBA",
+    "consumerSHA256": "d0b9224adea1acae73ee80e2048ace7a20c03e180d11e16adbfa737eec719d78"
+  },
+  {
+    "id": "LongDragon",
+    "displayName": "유룡의 두루마리",
+    "targetPNG": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_LongDragon.png",
+    "consumerData": "Assets/Data/Items/Relics/Data_Relic_유룡의_두루마리.asset",
+    "effectDescription": "↑↓→ 후 차지로 유룡연타 해금. 차지 피해 ×0.6로 4회, 약점도 4회 타격.",
+    "effectInputs": {
+      "scope": 2,
+      "exclusiveCharacter": 4,
+      "power": 39,
+      "legacyGrantedSpell": {
+        "fileID": 0
+      },
+      "additionalModifiers": [],
+      "abilities": [
+        {
+          "mergeConditionTrigger": 0,
+          "conditions": [],
+          "trigger": {
+            "triggerType": 7,
+            "triggerAttackTypeFilter": 7,
+            "triggerAttackWayFilter": 7,
+            "triggerCount": 1,
+            "triggerMaxCount": 0,
+            "intervalSeconds": 0,
+            "cooldownSeconds": 0,
+            "resetCountEachCombat": 1,
+            "includeAdditionalAttacks": 0,
+            "chancePercent": 100,
+            "signal": {
+              "fileID": 0
+            }
+          },
+          "target": 2,
+          "effects": [
+            {
+              "effectType": 13,
+              "effectMagnitude": 0,
+              "effectCount": 1,
+              "effectAngle": 0,
+              "effectTime": 0,
+              "effectStatType": 0,
+              "scale": 0,
+              "scaleRatio": 0,
+              "maximumMagnitude": 0,
+              "element": 0,
+              "targets": 0,
+              "status": 0,
+              "statusDamage": 0,
+              "statusCap": 0,
+              "rule": 0,
+              "spell": {
+                "fileID": 0
+              },
+              "buff": {
+                "fileID": 11400000,
+                "guid": "eed833a220849f44883712bf829869b8",
+                "type": 2
+              },
+              "buffTag": {
+                "fileID": 0
+              },
+              "valueVariables": [],
+              "guardFeedback": 0,
+              "multiplyByBuffStacks": 0,
+              "companion": {
+                "fileID": 0
+              },
+              "buffUses": 0,
+              "consumeOn": 0,
+              "consumeAttackTypes": 0,
+              "buffGroup": null
+            }
+          ]
+        }
+      ],
+      "itemKind": 0,
+      "price": 80,
+      "maxPurchaseCount": 1,
+      "trigger": {
+        "triggerType": 4,
+        "triggerAttackTypeFilter": 7,
+        "triggerAttackWayFilter": 7,
+        "triggerCount": 1,
+        "triggerMaxCount": 0,
+        "intervalSeconds": 0,
+        "cooldownSeconds": 0,
+        "resetCountEachCombat": 0,
+        "includeAdditionalAttacks": 0,
+        "chancePercent": 0,
+        "signal": {
+          "fileID": 0
+        }
+      },
+      "condition": {
+        "conditionType": 0
+      },
+      "targetType": 0,
+      "effect": {
+        "effectType": 2,
+        "effectMagnitude": 0,
+        "effectCount": 1,
+        "effectAngle": 0,
+        "effectTime": 0,
+        "effectStatType": 0,
+        "scale": 0,
+        "scaleRatio": 0,
+        "maximumMagnitude": 0,
+        "element": 0,
+        "targets": 0,
+        "status": 0,
+        "statusDamage": 0,
+        "statusCap": 0,
+        "rule": 0,
+        "spell": {
+          "fileID": 0
+        },
+        "buff": {
+          "fileID": 0
+        },
+        "buffTag": {
+          "fileID": 0
+        },
+        "valueVariables": [],
+        "guardFeedback": 0,
+        "multiplyByBuffStacks": 0,
+        "companion": {
+          "fileID": 0
+        },
+        "buffUses": 0,
+        "consumeOn": 0,
+        "consumeAttackTypes": 0,
+        "buffGroup": null
+      }
+    },
+    "sourceSHA256": "e9aea20200900b382749a3ad825abf6ca26d7d9afd152e1ddb7884abfff09176",
+    "board": "Boards/Relics-3.jpg",
+    "cell": 7,
+    "status": "Approved by parent for narrow color correction; forms/material identity preserved",
+    "metaSHA256": "0b7e642c9a70c381c4590a7220bf08e9a7fb91f08746797bbc090008b656700b",
+    "metaGuid": "b7c4e6a74fee46e43886fefdf0221fa8",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "sourceMode": "RGBA",
+    "consumerSHA256": "c78349870f7f9ab5e77c8854961d968e83f39835c71ba5b8a8bdab0546e47137"
+  },
+  {
+    "id": "SpellEcho",
+    "displayName": "주문의 잔향",
+    "targetPNG": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_SpellEcho.png",
+    "consumerData": "Assets/Data/Items/Relics/Data_Relic_주문의_잔향.asset",
+    "effectDescription": "세 번째 주문마다 0.22초 후 같은 주문을 50% 피해로 한 번 더 발동한다.",
+    "effectInputs": {
+      "scope": 2,
+      "exclusiveCharacter": 5,
+      "power": 44,
+      "legacyGrantedSpell": {
+        "fileID": 0
+      },
+      "additionalModifiers": [],
+      "abilities": [
+        {
+          "mergeConditionTrigger": 0,
+          "conditions": [],
+          "trigger": {
+            "triggerType": 12,
+            "triggerAttackTypeFilter": 7,
+            "triggerAttackWayFilter": 7,
+            "triggerCount": 3,
+            "triggerMaxCount": 0,
+            "intervalSeconds": 0,
+            "cooldownSeconds": 0,
+            "resetCountEachCombat": 1,
+            "includeAdditionalAttacks": 0,
+            "chancePercent": 100,
+            "signal": {
+              "fileID": 0
+            }
+          },
+          "target": 1,
+          "effects": [
+            {
+              "effectType": 15,
+              "effectMagnitude": 0.5,
+              "effectCount": 1,
+              "effectAngle": 0,
+              "effectTime": 0.22,
+              "effectStatType": 0,
+              "scale": 0,
+              "scaleRatio": 0,
+              "maximumMagnitude": 0,
+              "element": 0,
+              "targets": 0,
+              "status": 0,
+              "statusDamage": 0,
+              "statusCap": 0,
+              "rule": 0,
+              "spell": {
+                "fileID": 0
+              },
+              "buff": {
+                "fileID": 0
+              },
+              "buffTag": {
+                "fileID": 0
+              },
+              "valueVariables": [],
+              "guardFeedback": 0,
+              "multiplyByBuffStacks": 0,
+              "companion": {
+                "fileID": 0
+              },
+              "buffUses": 0,
+              "consumeOn": 0,
+              "consumeAttackTypes": 0,
+              "buffGroup": null
+            }
+          ]
+        }
+      ],
+      "itemKind": 0,
+      "price": 80,
+      "maxPurchaseCount": 1,
+      "trigger": {
+        "triggerType": 4,
+        "triggerAttackTypeFilter": 7,
+        "triggerAttackWayFilter": 7,
+        "triggerCount": 1,
+        "triggerMaxCount": 0,
+        "intervalSeconds": 0,
+        "cooldownSeconds": 0,
+        "resetCountEachCombat": 0,
+        "includeAdditionalAttacks": 0,
+        "chancePercent": 0,
+        "signal": {
+          "fileID": 0
+        }
+      },
+      "condition": {
+        "conditionType": 0
+      },
+      "targetType": 0,
+      "effect": {
+        "effectType": 2,
+        "effectMagnitude": 0,
+        "effectCount": 1,
+        "effectAngle": 0,
+        "effectTime": 0,
+        "effectStatType": 0,
+        "scale": 0,
+        "scaleRatio": 0,
+        "maximumMagnitude": 0,
+        "element": 0,
+        "targets": 0,
+        "status": 0,
+        "statusDamage": 0,
+        "statusCap": 0,
+        "rule": 0,
+        "spell": {
+          "fileID": 0
+        },
+        "buff": {
+          "fileID": 0
+        },
+        "buffTag": {
+          "fileID": 0
+        },
+        "valueVariables": [],
+        "guardFeedback": 0,
+        "multiplyByBuffStacks": 0,
+        "companion": {
+          "fileID": 0
+        },
+        "buffUses": 0,
+        "consumeOn": 0,
+        "consumeAttackTypes": 0,
+        "buffGroup": null
+      }
+    },
+    "sourceSHA256": "8a5c621202951026ad9dc82b79581baa1b51d93007b74570c770c40eab136fbb",
+    "board": "Boards/Relics-5.jpg",
+    "cell": 2,
+    "status": "Approved by parent for narrow color correction; forms/material identity preserved",
+    "metaSHA256": "bab1c4e8028cd846ea1ca19881cdfd86e637f1f9280d3210ab129c4313c4fc0a",
+    "metaGuid": "74192e23a35b0594290487f54d9b74d1",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "sourceMode": "RGBA",
+    "consumerSHA256": "a4ce2fce3c12a40c5d5f2621d904010663c2b7f49bd9084ff048934c042e84ea"
+  },
+  {
+    "id": "Vitality",
+    "displayName": "활력",
+    "targetPNG": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_Vitality.png",
+    "consumerData": "Assets/Data/Items/Perks/Data_Perk_활력.asset",
+    "effectDescription": "최대 체력 +10",
+    "effectInputs": {
+      "scope": 0,
+      "exclusiveCharacter": 0,
+      "offerGroup": {
+        "fileID": 0
+      },
+      "abilitySource": {
+        "fileID": 11400000,
+        "guid": "a39feb12c3a56a34e90a966f8148473f",
+        "type": 2
+      },
+      "maxStacks": 99,
+      "soldByMerchant": 1,
+      "shopPrice": 45,
+      "modifiers": [
+        {
+          "kind": 4,
+          "value": 10
+        }
+      ]
+    },
+    "sourceSHA256": "3afeaf4b8ad4a757df383f501e4a77858fbb96e7e73922feb9cbea74304a0703",
+    "board": "Boards/Perks-3.jpg",
+    "cell": 11,
+    "status": "Approved by parent for narrow color correction; forms/material identity preserved",
+    "metaSHA256": "5e2b41cbf5a199e152c458b58d12de842f6e558104ee9086d6c637f24e17e692",
+    "metaGuid": "3bc8f87382f5de44688b7e194713e68f",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "sourceMode": "RGBA",
+    "consumerSHA256": "4d69cc0b9697591aedc9122edf54f8fdd5773b79abfba57b3cfef0b2d5e69426"
+  },
+  {
+    "id": "ManaFlow",
+    "displayName": "마력 순환",
+    "targetPNG": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_ManaFlow.png",
+    "consumerData": "Assets/Data/Items/Perks/Data_Perk_마력_순환.asset",
+    "effectDescription": "초당 MP 회복량 +0.05",
+    "effectInputs": {
+      "scope": 0,
+      "exclusiveCharacter": 0,
+      "offerGroup": {
+        "fileID": 11400000,
+        "guid": "630ec376196d442d90c7aa22cd9a1953",
+        "type": 2
+      },
+      "abilitySource": {
+        "fileID": 11400000,
+        "guid": "0619a01667be2604e941edc07f17122e",
+        "type": 2
+      },
+      "maxStacks": 99,
+      "soldByMerchant": 1,
+      "shopPrice": 45,
+      "modifiers": [
+        {
+          "kind": 24,
+          "value": 0.05
+        }
+      ]
+    },
+    "sourceSHA256": "47ded859e611d4b1736ea814a3f27eb309bcbdfd9e59e6b053b43423f9bdcc3c",
+    "board": "Boards/Perks-2.jpg",
+    "cell": 8,
+    "status": "Approved by parent for narrow color correction; forms/material identity preserved",
+    "metaSHA256": "52af071f64ca81c2d6f0709c5a4f3e5805889e31c44ba437a4b17c768b4384e8",
+    "metaGuid": "aad312ba3eb28694cbb933638b91b235",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "sourceMode": "RGBA",
+    "consumerSHA256": "38c46f6d61ac5ed2d77bc743e18564fea6bf24ef44a92e98f4e23f2455e97949"
+  }
+]

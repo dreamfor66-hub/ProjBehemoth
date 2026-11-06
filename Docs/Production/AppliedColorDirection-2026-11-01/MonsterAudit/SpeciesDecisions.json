@@ -1,0 +1,317 @@
+[
+  {
+    "monster": "납골당의 종",
+    "priority": "P2-local",
+    "finding": "청동 종의 넓은 olive 중간값과 둥근 추 반사가 방보다 밝다. 내부 검정은 이미 충분하며 종 전체를 검게 만들 필요는 없다.",
+    "constraints": "청동의 중간면/추 하이라이트만 낮출지 실제 전투 화면에서 확인. Ready/Attack/Dead의 손·눈·금속 구분 유지.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "미궁 스핑크스",
+    "priority": "P1-color",
+    "finding": "cream 갈기·앞다리·흉부와 금색 장식이 모든 자세에서 넓고 균일하게 밝아, 낮은 새 B1 바탕에서 밝은 별도 원화처럼 뜬다.",
+    "constraints": "갈기/석회색 몸의 비조명 면을 낮추되 밝은 털 자체의 정체성은 유지. 날개/갈기/발/얼굴/장비 형상 재설계 금지.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "실인형",
+    "priority": "P2-local",
+    "finding": "후드는 낮은 olive지만 cream 얼굴/팔다리와 붉은 줄이 선명하다. 큰 몸 면이 밝은 사례보다 수정 우선도는 낮다.",
+    "constraints": "뼈색의 비조명 부분과 줄 채도만 조건부 검토. 동공/표정/머리 모양을 이번 색감 감사 명목으로 바꾸지 않음.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "실짜는 공작부인",
+    "priority": "KEEP-current",
+    "finding": "낮은 olive/회보라 몸과 깊은 검정 사이에서 흰 가면·손·실만 초점이 된다. 모든 자세의 큰 몸 면이 밝지 않다.",
+    "constraints": "현재 원화 유지 우선. 실·가면 읽힘을 없애는 전면 노출 저하 금지.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "쌍두 문지기",
+    "priority": "P1-color",
+    "finding": "넓은 olive 피부의 가슴·배·팔·다리가 Idle/Dead/Stunned에서 특히 같은 밝기로 드러난다. Ready/Attack의 가림만 상대적으로 낮다.",
+    "constraints": "자세마다 기존 밝은 피부 면/가림 값 관계를 맞추고 전체 피부를 탁한 낮은 값으로. 두 얼굴·해부·바위무기·그립 변경 금지.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "움직이는 갑옷",
+    "priority": "KEEP-current",
+    "finding": "기존 무광 금속/암부가 이미 낮고 얼굴 구멍은 검다. 검과 작은 모서리만 밝아 단일 재료 위계가 있다.",
+    "constraints": "현재 원화 유지 우선. 기존 표면 잡티를 더 늘려 무드를 만들지 않음.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "철갑 사마귀",
+    "priority": "P1-color",
+    "finding": "밝은 olive 갑각과 넓은 ivory 낫날이 모든 자세에 함께 퍼진다. 새 B1에서 날과 몸통이 동등하게 밝아 평평하게 뜬다.",
+    "constraints": "몸의 큰 비조명 갑각을 낮추고 낫날에 제한된 높은 값만 유지. 낫 곡선/눈/관절/실루엣을 그대로.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "거미",
+    "priority": "P2-local",
+    "finding": "등판 olive와 여러 다리 마디가 고르게 밝다. 색은 고채도는 아니며 큰 몸을 조금 낮추면 되는 후보라 우선적인 형태 재작업 근거는 없다.",
+    "constraints": "등판/밝은 다리 중간값만 조건부 검토. 점눈·다리 수·갑각선·기존 털 수 유지.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "경종 사냥개",
+    "priority": "P1-color",
+    "finding": "몸 전체의 연한 회녹색 털과 큰 노랑 눈/목의 종이 동시에 밝다. Attack/Dead를 포함해 등·얼굴·다리 면이 방에 비해 고르게 드러난다.",
+    "constraints": "넓은 털 비조명 면과 금속 중간값을 낮추고 기존 눈/종 초점은 유지. 머리·귀·꼬리·입·자세 재설계 금지.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "고블린사냥꾼",
+    "priority": "P2-local",
+    "finding": "후드 안 검정은 좋지만 넓은 후드 olive와 귀/손 피부가 상당히 읽힌다. 몸/가죽은 비교적 낮아 전체 재생성 필요성은 낮다.",
+    "constraints": "후드/피부의 일부 중간값을 실제 GameView에서 대조. 종의 녹색과 창/눈 위치를 보존.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "해골 전사",
+    "priority": "P2-local",
+    "finding": "검정 눈/몸통과 밝은 뼈가 분리되고 금속은 중간 회색이다. DD03에도 뼈가 밝으므로 ivory라는 이유만으로 전면 어둡게 하면 안 된다.",
+    "constraints": "투구/갑주의 균일한 반사만 필요할 때 낮춤. 뼈의 읽힘·개수·미간·검·방패는 보존.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "흡혈박쥐",
+    "priority": "KEEP-current",
+    "finding": "검은 몸/목과 작은 눈이 이미 낮은 중심을 만들고 날개막만 갈색 회백 면으로 읽힌다. Stunned는 몸 비중이 커져 더 어둡다.",
+    "constraints": "현재 유지 우선. 날개막 전체를 몸처럼 검게 내려 실루엣을 잃지 않음.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "겨울의 일각수",
+    "priority": "P1-color",
+    "finding": "연한 lilac 몸·cream 얼굴·흰 붕대가 넓고 눈에 띄며, 차가운 새 B2에서도 붕대가 자발광처럼 밝게 남는다.",
+    "constraints": "몸/붕대의 비조명 면을 낮추고 제한된 밝은 면만 유지. 붕대 의미/뿔/갈기/발 위치를 바꾸지 않음.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "수정 등딱지",
+    "priority": "P2-local",
+    "finding": "몸통의 남청은 이미 낮다. 아주 밝은 냉색 수정 집게/등결정이 넓지만 재료·종의 핵심이라 전체를 무채 어둠으로 처리하면 안 된다.",
+    "constraints": "수정 밝은 면의 넓이/최고값만 조건부 조절. 눈·두 집게·결정 꼭짓점·바닥 다리 윤곽 그대로.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "폭풍의 대붕",
+    "priority": "P2-local",
+    "finding": "큰 날개/몸은 이미 낮은 남청이다. white 갈기/번개만 강해 초점이 잡히며 Attack/Stunned가 특히 어두워 전체 기준이 일괄 나쁘지 않다.",
+    "constraints": "밝은 갈기/발/번개 관계만 실제 스케일로 확인. 전체 남청 몸을 더 어둡게 만들지 않음.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "폭풍 해파리",
+    "priority": "P1-color",
+    "finding": "hat/촉수의 넓은 푸른 중간값이 거의 균일하고, 밝은 번개 띠와 cyan 눈까지 함께 떠 있다. Dead도 푸른 몸이 계속 밝다.",
+    "constraints": "이미 있는 촉수/hat 면의 비조명 값을 낮추고 작은 눈/기호 광원만 남김. 촉수 경로/수/외곽 유지.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "가면 성가수",
+    "priority": "KEEP-current",
+    "finding": "몸과 날개는 낮은 남청/먹색, 작은 가면만 높은 명도로 분리된다. 모든 자세가 같은 큰 값 위계를 가진다.",
+    "constraints": "현재 유지 우선. 가면 밝기를 배경 돌과 같게 맞추지 않음.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "거울나방",
+    "priority": "P1-color",
+    "finding": "cream 앞털·큰 흰 날개 무늬·밝은 팔이 동시에 넓어 새 B2 위에서 밝은 캐릭터 배지처럼 읽힌다.",
+    "constraints": "기존 cream 재료의 비조명 면과 무늬의 노출을 낮추되 무늬 형상/갈래/팔·다리 자세는 유지.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "쌍각 파수꾼",
+    "priority": "KEEP-current",
+    "finding": "dark brown 몸/남청 갈기가 이미 낮고 뿔/발끝만 좁게 ivory로 읽힌다. 네 자세 모두 큰 면은 어둡다.",
+    "constraints": "현재 유지 우선. 실제 뿔 색과 단순 면을 유지, 털 잡티 추가 금지.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "결정 성게",
+    "priority": "KEEP-current",
+    "finding": "charcoal 본체와 냉회색 수정, 작은 노랑 눈이 분리되어 새 B2와 같은 낮은 색 영역에 속한다.",
+    "constraints": "현재 유지 우선. 수정/눈의 식별을 지우는 전면 암전 금지.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "깃바늘 정령",
+    "priority": "KEEP-current",
+    "finding": "남청 검정 몸과 제한된 ivory 깃 끝이 위계를 만든다. 기존 작은 깃 면 수는 많지만 어둠 부족의 근거는 아니다.",
+    "constraints": "현재 유지 우선. 더 많은 가시/깃/잔선을 추가하지 않음.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "엄니 순례자",
+    "priority": "KEEP-current",
+    "finding": "짙은 회남청 겉옷/갈색 몸에 제한된 ivory 엄니와 천만 밝다. Ready/Attack도 큰 몸 값이 낮게 유지된다.",
+    "constraints": "현재 유지 우선. 엄니를 전부 어둡게 하거나 옷을 새로 복잡하게 하지 않음.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "장막 예언자",
+    "priority": "KEEP-current",
+    "finding": "서 있는 자세의 남청 robe와 검은 얼굴이 낮고 손/작은 눈만 밝다. Dead는 펼친 robe가 상대적으로 밝지만 새 광택은 아니다.",
+    "constraints": "현재 유지 우선. Dead의 드러난 천 값만 나중 실제 화면에서 확인; 전체 재생성 불필요.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "종토끼",
+    "priority": "P1-color",
+    "finding": "전신 cream-white 털이 넓고 밝아 가장 먼저 시선을 독점한다. Idle/Ready/Attack/Dead와 Portrait 모두 같은 흰 값 우세이며 금색 종도 깨끗하게 빛난다.",
+    "constraints": "형태·귀·눈·표정·털 수는 고정. white의 그늘 중간값과 종의 비조명 면을 낮추고 국부 밝은 털만 남기는 색/명암 편집 우선.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "달 우상",
+    "priority": "P2-local",
+    "finding": "넓은 검정/회색 몸과 밝은 ivory 바깥 날, 붉은 띠가 분리되지만 띠가 큰 영역을 차지한다. Ready는 원래 Idle과 같은 그림을 쓴다.",
+    "constraints": "붉은 띠 채도/밝은 뿔 중간값만 조건부 검토. 기존 Idle/Ready 재사용 연결 유지.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "일식의 키메라",
+    "priority": "P1-color",
+    "finding": "노랑 갈기·붉은 뿔·밝은 olive 피부가 동시에 크게 보인다. 새 B3에서 밝고 다채로운 몸의 비중이 커 화려한 몬스터처럼 뜬다.",
+    "constraints": "갈기/뿔/피부의 큰 중간값과 채도를 낮추고 각 소재의 차이를 보존. 머리/뿔/날개/팔 형태는 그대로.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "잿불 왕",
+    "priority": "P2-local",
+    "finding": "robe는 이미 낮은 charcoal이고 white 털 collar/뼈 얼굴/작은 보랏불만 초점이다. Portrait는 collar 비중이 커 더 밝다.",
+    "constraints": "전신 유지 우선. collar의 밝은 면 범위/보랏불 최고값만 선택적으로 대조.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "잿불의 용",
+    "priority": "P2-local",
+    "finding": "몸통은 이미 낮은 charcoal이다. orange 막/불꽃과 ivory 발톱·가슴이 넓지만 실제 발광/종 핵심이다. Attack의 큰 불꽃은 상태 의미다.",
+    "constraints": "비발광 cream가슴·각질의 중간면만 조건부 조절. 불꽃과 orange 막 색 자체를 없애지 않음.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "해 우상",
+    "priority": "P1-color",
+    "finding": "몸 대부분의 gold-yellow와 아래 흰 천이 모든 자세에서 높은 값으로 표시돼 어두운 B3 위에서 명백히 떠 있다. Dead도 계속 bright gold다.",
+    "constraints": "금속은 더 낮은 muted bronze/charcoal 음영으로, 흰 천의 비조명 값도 낮춤. 원래 태양 원형/뿔/구멍/천 경로 보존.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "재의 대사제",
+    "priority": "KEEP-current",
+    "finding": "robe의 charcoal과 낮은 maroon이 대부분을 차지한다. 뼈 가면/손과 작은 보랏불만 밝아 새B3과 자연스럽게 위계가 나뉜다.",
+    "constraints": "현재 유지 우선. 가면과 손 식별을 없애는 전면 암전 금지.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "파계 기마수",
+    "priority": "P2-local",
+    "finding": "큰 gray armor는 중간값, 붉은 깃발/천과 ivory 뼈가 밝게 읽힌다. 넓은 부속 색을 약간 누를 여지는 있지만 몸 전체가 밝지는 않다.",
+    "constraints": "깃발/천의 채도·armor 상면 중간값만 조건부 대조. rider/horse silhouette, 창·그립 보존.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "핏빛 백작",
+    "priority": "KEEP-current",
+    "finding": "큰 charcoal 옷과 낮은 wine-red lining이 배경과 같은 낮은 영역에 속한다. 얼굴/손/셔츠만 밝아 시선 초점이 명확하다.",
+    "constraints": "현재 유지 우선. pale vampire 얼굴 정체성을 배경색에 맞춰 검게 만들지 않음.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "공허의 눈",
+    "priority": "P2-local",
+    "finding": "넓은 olive 피부·cream 눈·분홍 tongue의 매끈한 반사가 같이 보인다. Dead는 밝은 몸이 가장 많이 펼쳐진다.",
+    "constraints": "피부 중간값/혀와 눈의 반사 강도만 선택 조절. 눈의 수·홍채/눈꺼풀 형태·혀 경로를 바꾸지 않음.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "뱀 수문장",
+    "priority": "P1-color",
+    "finding": "cream/light-olive 몸과 큰 금테가 거의 전신을 덮으며 새B3에서 높은 명도 영역이 지나치게 넓다. 모든 자세가 동일한 값 우세다.",
+    "constraints": "몸의 비조명 큰 면과 금속 중간값을 낮추기. 배쪽색/등줄무늬/마스크/코일/창 형태 보존.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "숯불 도롱뇽",
+    "priority": "P2-local",
+    "finding": "등갑/몸 위쪽은 이미 charcoal이나 노란 목·배가 넓고 꼬리 불과 경쟁한다. 노랑 배는 발광으로 보이지 않는데 같은 높은 값을 갖는다.",
+    "constraints": "노랑 배의 비조명 면만 낮추고 꼬리 불은 유지. 등갑/눈/입/꼬리/다리 형태 그대로.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "재 가고일",
+    "priority": "P1-color",
+    "finding": "밝은 olive-gray 석재 상면이 몸통·팔·다리·뿔까지 넓게 퍼져 새B3보다 고르게 밝다. Dead에도 같은 광량이 유지된다.",
+    "constraints": "기존 큰 석재 면들의 무광 중간값을 낮추되 면 경계/돌 선/뿔/날개/손 자세를 보존.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "향로 망령",
+    "priority": "KEEP-current",
+    "finding": "robe와 몸의 큰 면은 이미 낮은 charcoal/maroon. 얼굴의 구멍·긴 ivory 돌기·청동 향로가 작고 명확하게 읽힌다.",
+    "constraints": "현재 유지 우선. 얼굴의 밝음이 있다는 이유로 전체 재생성하지 않음.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "가시등 시련수",
+    "priority": "P2-local",
+    "finding": "charcoal 등갑은 충분히 낮고 밝은 pale 피부·손톱만 앞쪽에 모인다. Attack은 큰 손톱 노출이 의미 있는 읽힘이다.",
+    "constraints": "피부/손톱의 비조명 면만 조건부 대조. 돌출 가시 수와 등판/얼굴/발 위치 늘리거나 바꾸지 않음.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "경량 훈련 인형",
+    "priority": "P2-material",
+    "finding": "보라 회색 몸의 밝은 세로 반사와 orange trim이 shiny toy 재질로 읽힌다. 다른종과 달리 기존 픽셀 렌더링도 보여 단순 명도만으로 해결 못하는 차이가 있다.",
+    "constraints": "이번 단계는 생성 대기. 향후 몸 반사/trim 색의 선택 조절부터 검토하고 픽셀 스타일을 잡티 추가로 숨기지 않음. 자세/나무 조립 구조 보존.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "균형 훈련 인형",
+    "priority": "P2-material",
+    "finding": "경량과 동일한 원본 역할 그림으로 보라 몸의 광택과 orange trim이 같은 장난감 인상을 준다.",
+    "constraints": "독립 data/GUID 보존. 색 편집을 하더라도 같은 역할 원본의 RGBA 동일성 확인 후 동기화 여부 판단; 서로 다른 자세를 하나로 대체 금지.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "금먹는 두꺼비",
+    "priority": "KEEP-current",
+    "finding": "dark hood/낮은 brown 가방이 큰 면을 차지한다. 녹색 팔·작은 coin과 입안만 높게 읽혀 새방에서 전신 과노출은 아니다.",
+    "constraints": "현재 유지 우선. Ready/Attack의 pale mouth는 실제 입 벌림 상태이며 형태 재설계 근거 아님.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "왕관 거신",
+    "priority": "P1-color",
+    "finding": "밝은 pale-green gray armor가 어깨·가슴·팔·다리에 고르게 퍼지고 gold helmet/가슴표식까지 밝다. 새B3 위에서 가장 큰 밝은 몸 덩어리 중 하나다.",
+    "constraints": "갑주의 큰 비조명 면을 charcoal쪽 낮은 값으로, gold는 제한된 무광중간값. species 크기·주먹/팔/갑주plate/왕관 형상 보존.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "중량 훈련 인형",
+    "priority": "P2-material",
+    "finding": "다른 난도와 같은 픽셀 인형으로, 몸 반사/trim의 shiny toy 재료가 반복된다.",
+    "constraints": "색/반사 단계에서만 후순위 검토. 난도별 gameplay/scale/data를 그림 때문에 변경하지 않음.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "철니 미믹",
+    "priority": "P1-color",
+    "finding": "깨끗한 gold strap/눈테와 분홍 혀가 낡은 brown 상체보다 눈에 먼저 들어온다. 새B1 방에서 고급 상자 배지 같은 높은 금색 면이 넓다.",
+    "constraints": "ordinary chest가 정해질 때 동일 재료 범위의 낮은 금속/목재/혀 값으로 맞출 후보. strap/자물쇠 형태·입·사지·혀경로를 변경하지 않음.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  },
+  {
+    "monster": "회수꾼 도적",
+    "priority": "KEEP-current",
+    "finding": "큰 charcoal hood/옷과 낮은 brown mantle가 새B1의 큰 명도 영역에 들어간다. 얼굴/손/검날만 밝아 초점이 분리된다.",
+    "constraints": "현재 유지 우선. 옷 주름·그립·칼·얼굴·포즈를 재설계하거나 더럽게 만들지 않음.",
+    "status": "Read-only audit; no new painting generated or installed; final GameView review pending"
+  }
+]

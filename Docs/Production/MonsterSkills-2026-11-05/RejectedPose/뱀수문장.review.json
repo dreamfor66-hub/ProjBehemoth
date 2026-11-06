@@ -1,0 +1,89 @@
+{
+  "species": "뱀수문장",
+  "date": "2026-11-05",
+  "mode": "built-in image_gen",
+  "sheet": "Sheets/뱀수문장.png",
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  "references": [
+    {
+      "path": "References/dd-rattler.png",
+      "url": "https://image.pngaaa.com/120/1262120-middle.png",
+      "search": "darkestDungeon snake pliskin adder rattle enemy sprite",
+      "role": "actual DD original, opened"
+    },
+    {
+      "path": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_뱀수문장_Idle.png",
+      "role": "actual installed identity/geometry, opened"
+    }
+  ],
+  "prompts": [
+    "Use case stylized-concept. Input1 is project Snake Gatekeeper IDENTITY, input2 actual DD Rattler reptile DRAWING/SHADOW reference, input3 actual DD Collector robe MATERIAL/INK reference. Original creature: tall ominous male naga guardian, gray desaturated serpent head with pale slit eyes, muscular humanoid torso and two arms, long thick coiled snake lower body (NO legs), charcoal headdress and hanging black cloth, restrained dark aged-brass collar and wrist cuffs, one long dark polearm ending in the exact broad two-edged spearblade shape of original. Preserve large coiled footprint and original proportions. Serpent head must be mature predatory real anatomy, not cute/fantasy mascot. Idle holds spear upright; Ready shifts muscular torso back with spear raised for thrust; Attack drives spear forward with coil braced (whole spear fits frame); Stunned head bows and grip lowers; Dead fallen torso with slack coiled tail and dropped polearm. Maintain correct shoulder-elbow-hand-closed grip contact, straight weapon axis, coherent coils. Muted slate-gray scales with broad skin planes, dark gold only limited accents, not bright yellow. One production transparent RGBA combat sprite sheet, exact 3 columns x2 rows, 1536x1024. Six equal square invisible cells. Top row Idle, Ready, Attack; bottom row Stunned, Dead, EMPTY. Five separately drawn full-body poses of same creature/scale, not transformed duplicates. All extremities/weapons/tails fit fully inside each cell with 35px blank margins; no overlap/grid/text. Background must be fully transparent alpha zero, no white paper/translucent haze, NO ground, NO drop/cast shadow, NO aura/smoke/mist/halo. Darkest Dungeon sequel maturity: selective hand-ink contours and HUGE connected solid black internal shadow masses, few broad quiet matte material planes, limited lit detail. No vector facets, cute cartoon design, photoreal gradients, scratch noise or tiny repeated surface detail."
+  ],
+  "review": {
+    "drawing": "Heavy connected black cloth/body shadows compared against actual DD Rattler and Collector. Broad scales retain intentional body segmentation without fine scale grids.",
+    "design": "Mature gaunt naga guardian, anatomical serpent skull rather than cute face; retains hood, aged-brass collar/cuffs, two arms and thick coiled lower half.",
+    "palette": "Gray desaturated scale skin, charcoal cloth, muted aged brass; small pale slit eyes are the focus.",
+    "geometry": "Five distinct poses with closed hands connected to straight polearm and continuous coiled body. Attack tail crosses nominal grid left boundary; crop override records separable full pose.",
+    "alpha": {
+      "zeroFraction": 0.62784194946,
+      "cornerAlpha": 0,
+      "sixthCellMax": 1,
+      "edgeMax": 1
+    },
+    "limits": "Reviewed production source candidate; root must inspect actual gameplay-size composite and runtime state changes."
+  },
+  "crops": [
+    {
+      "state": "Idle",
+      "x": 0,
+      "y": 0,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "state": "Ready",
+      "x": 512,
+      "y": 0,
+      "width": 470,
+      "height": 512
+    },
+    {
+      "state": "Attack",
+      "x": 985,
+      "y": 0,
+      "width": 551,
+      "height": 512
+    },
+    {
+      "state": "Stunned",
+      "x": 0,
+      "y": 512,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "state": "Dead",
+      "x": 512,
+      "y": 512,
+      "width": 512,
+      "height": 512
+    }
+  ],
+  "status": "rejected_latest_user_camera_pose_preservation",
+  "strictReview": "Connected blacks alone are insufficient: current candidate retains clean triangular/vector construction from original identity source. Must redraw with related actual DD creature as primary input.",
+  "sourceReady": false,
+  "latestUserCorrection": "DD is drawing style only; preserve original front-facing camera, gaze and authored per-state pose. Prior generation invented poses / side views and cannot be installed."
+}

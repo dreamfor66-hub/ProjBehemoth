@@ -102,6 +102,7 @@ namespace DungeonSlash
         public bool IsBuffUnlocked(BuffData buff) => buff != null && (!buff.requiresUnlock || PassiveUnits(default).SelectMany(node=>node.Unit.effects).Any(effect=>effect.effectType==EffectType.UnlockBuff && BuffManager.SameData(effect.buff,buff)));
         public float EffectValue(EquipmentEffect effect, EquipmentTriggerContext context)
         {
+            if (effect.IsAttack && effect.hit != null) return effect.hit.damage.FormulaValue(this, context);
             if (effect.valueVariables != null && effect.valueVariables.Count > 0)
             {
                 var result = effect.effectMagnitude;
@@ -146,7 +147,7 @@ namespace DungeonSlash
         }
         public void ExecuteActivation(EquipmentActivation activation, bool permanent)
         {
-            if (activation.Target == TargetType.Enemy) PendingAbilityEffects.Enqueue(activation);
+            if (activation.Target is TargetType.Enemy or TargetType.Recipient) PendingAbilityEffects.Enqueue(activation);
             else if (activation.Target == TargetType.ThisBuff)
             {
                 var instance = activation.Context.Buff;
@@ -198,7 +199,7 @@ namespace DungeonSlash
                 case EffectType.RestoreMp: Player.RestoreMp(value); return true;
                 case EffectType.RecoverFatigue: Fatigue.Recover(value);return true;
                 case EffectType.Cleanse: Cleanse(); return true;
-                case EffectType.Damage: Player.TakeEnvironmentalDamage(value); return true;
+                case EffectType.Damage: HitPipeline.Attack(new HitRequest(effect.AttackHit, Buffs, value, HitResolution.Environmental, this, activation.Context.Actor, activation.Context)); return true;
                 case EffectType.ApplyStatus:
                     var status = CombatStatusCatalog.Instance?.Get(effect.status);
                     if (status != null) Buffs.Add(status, Mathf.Max(1, Mathf.RoundToInt(value)), this, activation.Source,

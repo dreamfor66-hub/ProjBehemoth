@@ -1,0 +1,4687 @@
+[
+  {
+    "species": "고블린사냥꾼",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          27,
+          4,
+          446,
+          501
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 25,
+          "y": 2,
+          "width": 423,
+          "height": 501
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          515,
+          9,
+          974,
+          501
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 513,
+          "y": 7,
+          "width": 463,
+          "height": 496
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1084,
+          46,
+          1518,
+          509
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1082,
+          "y": 44,
+          "width": 438,
+          "height": 467
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          26,
+          528,
+          462,
+          1014
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 24,
+          "y": 526,
+          "width": 440,
+          "height": 490
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          503,
+          753,
+          1016,
+          1009
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 501,
+          "y": 751,
+          "width": 517,
+          "height": 260
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "해골전사",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          88,
+          55,
+          418,
+          500
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 86,
+          "y": 53,
+          "width": 334,
+          "height": 449
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          574,
+          11,
+          939,
+          500
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 572,
+          "y": 9,
+          "width": 369,
+          "height": 493
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1072,
+          69,
+          1450,
+          530
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1070,
+          "y": 67,
+          "width": 382,
+          "height": 465
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          103,
+          559,
+          415,
+          1000
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 101,
+          "y": 557,
+          "width": 316,
+          "height": 445
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          474,
+          641,
+          1032,
+          1001
+        ],
+        "parts": 3,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 472,
+          "y": 639,
+          "width": 562,
+          "height": 364
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "거미",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          36,
+          43,
+          477,
+          494
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 34,
+          "y": 41,
+          "width": 445,
+          "height": 455
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          537,
+          10,
+          982,
+          489
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 535,
+          "y": 8,
+          "width": 449,
+          "height": 483
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1038,
+          89,
+          1513,
+          527
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1036,
+          "y": 87,
+          "width": 479,
+          "height": 442
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          16,
+          579,
+          509,
+          1008
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 14,
+          "y": 577,
+          "width": 497,
+          "height": 433
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          531,
+          695,
+          1003,
+          987
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 529,
+          "y": 693,
+          "width": 476,
+          "height": 296
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "경종사냥개",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          62,
+          20,
+          406,
+          491
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 60,
+          "y": 18,
+          "width": 348,
+          "height": 475
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          531,
+          42,
+          993,
+          488
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 529,
+          "y": 40,
+          "width": 466,
+          "height": 450
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1059,
+          29,
+          1480,
+          516
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1057,
+          "y": 27,
+          "width": 425,
+          "height": 491
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          50,
+          530,
+          437,
+          999
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 48,
+          "y": 528,
+          "width": 391,
+          "height": 473
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          505,
+          697,
+          1017,
+          971
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 503,
+          "y": 695,
+          "width": 516,
+          "height": 278
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "움직이는갑옷",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          80,
+          66,
+          450,
+          500
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 78,
+          "y": 64,
+          "width": 374,
+          "height": 438
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          557,
+          7,
+          952,
+          498
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 555,
+          "y": 5,
+          "width": 399,
+          "height": 495
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1075,
+          66,
+          1444,
+          536
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1073,
+          "y": 64,
+          "width": 373,
+          "height": 474
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          68,
+          583,
+          435,
+          1000
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 66,
+          "y": 581,
+          "width": 371,
+          "height": 421
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          520,
+          678,
+          994,
+          996
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 518,
+          "y": 676,
+          "width": 478,
+          "height": 322
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "철갑사마귀",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          52,
+          26,
+          459,
+          491
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 50,
+          "y": 24,
+          "width": 411,
+          "height": 469
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          535,
+          19,
+          997,
+          491
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 533,
+          "y": 17,
+          "width": 466,
+          "height": 476
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1039,
+          80,
+          1522,
+          496
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1037,
+          "y": 78,
+          "width": 487,
+          "height": 420
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          17,
+          578,
+          473,
+          997
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 15,
+          "y": 576,
+          "width": 460,
+          "height": 423
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          521,
+          774,
+          1016,
+          1003
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 519,
+          "y": 772,
+          "width": 499,
+          "height": 233
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "흡혈박쥐",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          83,
+          13,
+          423,
+          499
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 81,
+          "y": 11,
+          "width": 344,
+          "height": 490
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          517,
+          38,
+          1008,
+          500
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 515,
+          "y": 36,
+          "width": 495,
+          "height": 466
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          59,
+          550,
+          454,
+          1011
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 57,
+          "y": 548,
+          "width": 399,
+          "height": 465
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          515,
+          700,
+          1021,
+          982
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 513,
+          "y": 698,
+          "width": 510,
+          "height": 286
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "미궁스핑크스",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          17,
+          42,
+          483,
+          497
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 15,
+          "y": 40,
+          "width": 470,
+          "height": 459
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          522,
+          13,
+          1011,
+          491
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 520,
+          "y": 11,
+          "width": 493,
+          "height": 482
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1036,
+          19,
+          1522,
+          492
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1034,
+          "y": 17,
+          "width": 490,
+          "height": 477
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          17,
+          596,
+          484,
+          1015
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 15,
+          "y": 594,
+          "width": 471,
+          "height": 423
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          517,
+          677,
+          1028,
+          1010
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 515,
+          "y": 675,
+          "width": 515,
+          "height": 337
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "실인형",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          146,
+          11,
+          355,
+          495
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 144,
+          "y": 9,
+          "width": 213,
+          "height": 488
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          565,
+          11,
+          938,
+          495
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 563,
+          "y": 9,
+          "width": 377,
+          "height": 488
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1020,
+          11,
+          1507,
+          495
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1018,
+          "y": 9,
+          "width": 491,
+          "height": 488
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          140,
+          522,
+          375,
+          994
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 138,
+          "y": 520,
+          "width": 239,
+          "height": 476
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          524,
+          522,
+          997,
+          999
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 522,
+          "y": 520,
+          "width": 477,
+          "height": 481
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "납골당의종",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          27,
+          12,
+          462,
+          499
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 25,
+          "y": 10,
+          "width": 439,
+          "height": 491
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          517,
+          27,
+          1005,
+          500
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 515,
+          "y": 25,
+          "width": 492,
+          "height": 477
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1028,
+          21,
+          1518,
+          501
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1026,
+          "y": 19,
+          "width": 494,
+          "height": 484
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          26,
+          524,
+          487,
+          1011
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 24,
+          "y": 522,
+          "width": 465,
+          "height": 491
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          517,
+          658,
+          1011,
+          1008
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 515,
+          "y": 656,
+          "width": 498,
+          "height": 354
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "실짜는공작부인",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          38,
+          4,
+          484,
+          503
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 36,
+          "y": 2,
+          "width": 450,
+          "height": 503
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          527,
+          3,
+          1006,
+          505
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 525,
+          "y": 1,
+          "width": 483,
+          "height": 506
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1052,
+          12,
+          1513,
+          550
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1050,
+          "y": 10,
+          "width": 465,
+          "height": 542
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          28,
+          526,
+          484,
+          1020
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 26,
+          "y": 524,
+          "width": 460,
+          "height": 498
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          512,
+          680,
+          1021,
+          997
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 510,
+          "y": 678,
+          "width": 513,
+          "height": 321
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "쌍두문지기",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          26,
+          47,
+          485,
+          507
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 24,
+          "y": 45,
+          "width": 463,
+          "height": 464
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1039,
+          79,
+          1518,
+          523
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1037,
+          "y": 77,
+          "width": 483,
+          "height": 448
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          51,
+          562,
+          470,
+          1008
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 49,
+          "y": 560,
+          "width": 423,
+          "height": 450
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          523,
+          642,
+          1014,
+          1014
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 521,
+          "y": 640,
+          "width": 495,
+          "height": 376
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "겨울의일각수",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          104,
+          6,
+          420,
+          499
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 102,
+          "y": 4,
+          "width": 320,
+          "height": 497
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          541,
+          96,
+          984,
+          499
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 539,
+          "y": 94,
+          "width": 447,
+          "height": 407
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1048,
+          12,
+          1458,
+          509
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1046,
+          "y": 10,
+          "width": 414,
+          "height": 501
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          43,
+          588,
+          464,
+          1001
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 41,
+          "y": 586,
+          "width": 425,
+          "height": 417
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          525,
+          734,
+          1011,
+          993
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 523,
+          "y": 732,
+          "width": 490,
+          "height": 263
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "수정등딱지",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          44,
+          78,
+          482,
+          491
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 42,
+          "y": 76,
+          "width": 442,
+          "height": 417
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          538,
+          44,
+          991,
+          482
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 536,
+          "y": 42,
+          "width": 457,
+          "height": 442
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1050,
+          19,
+          1523,
+          510
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1048,
+          "y": 17,
+          "width": 477,
+          "height": 495
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          19,
+          566,
+          490,
+          989
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 17,
+          "y": 564,
+          "width": 475,
+          "height": 427
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          517,
+          607,
+          1025,
+          965
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 515,
+          "y": 605,
+          "width": 512,
+          "height": 362
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "폭풍의대붕",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          46,
+          83,
+          473,
+          496
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 44,
+          "y": 81,
+          "width": 431,
+          "height": 417
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          508,
+          29,
+          1022,
+          496
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 506,
+          "y": 27,
+          "width": 518,
+          "height": 471
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1042,
+          46,
+          1515,
+          487
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1040,
+          "y": 44,
+          "width": 477,
+          "height": 445
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          34,
+          561,
+          467,
+          997
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 32,
+          "y": 559,
+          "width": 437,
+          "height": 440
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          497,
+          680,
+          1032,
+          994
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 495,
+          "y": 678,
+          "width": 539,
+          "height": 318
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "거울나방",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          51,
+          40,
+          463,
+          495
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 49,
+          "y": 38,
+          "width": 416,
+          "height": 459
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          527,
+          15,
+          1012,
+          499
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 525,
+          "y": 13,
+          "width": 489,
+          "height": 488
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1047,
+          156,
+          1512,
+          512
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1045,
+          "y": 154,
+          "width": 469,
+          "height": 360
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          30,
+          554,
+          493,
+          1006
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 28,
+          "y": 552,
+          "width": 467,
+          "height": 456
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          527,
+          753,
+          1007,
+          988
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 525,
+          "y": 751,
+          "width": 484,
+          "height": 239
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "쌍각파수꾼",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          35,
+          15,
+          475,
+          484
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 33,
+          "y": 13,
+          "width": 444,
+          "height": 473
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          528,
+          11,
+          961,
+          481
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 526,
+          "y": 9,
+          "width": 437,
+          "height": 474
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1002,
+          18,
+          1514,
+          497
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1000,
+          "y": 16,
+          "width": 516,
+          "height": 483
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          20,
+          535,
+          475,
+          997
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 18,
+          "y": 533,
+          "width": 459,
+          "height": 466
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          511,
+          657,
+          1036,
+          973
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 509,
+          "y": 655,
+          "width": 529,
+          "height": 320
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "결정성게",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          36,
+          65,
+          459,
+          479
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 34,
+          "y": 63,
+          "width": 427,
+          "height": 418
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          527,
+          24,
+          996,
+          483
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 525,
+          "y": 22,
+          "width": 473,
+          "height": 463
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1038,
+          31,
+          1512,
+          589
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1036,
+          "y": 29,
+          "width": 478,
+          "height": 562
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          31,
+          590,
+          479,
+          998
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 29,
+          "y": 588,
+          "width": 452,
+          "height": 412
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          512,
+          706,
+          1013,
+          990
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 510,
+          "y": 704,
+          "width": 505,
+          "height": 288
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "깃바늘정령",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          122,
+          15,
+          416,
+          495
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 120,
+          "y": 13,
+          "width": 298,
+          "height": 484
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          514,
+          17,
+          1017,
+          491
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 512,
+          "y": 15,
+          "width": 507,
+          "height": 478
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1023,
+          12,
+          1524,
+          508
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1021,
+          "y": 10,
+          "width": 505,
+          "height": 500
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          101,
+          563,
+          446,
+          1006
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 99,
+          "y": 561,
+          "width": 349,
+          "height": 447
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          512,
+          683,
+          1024,
+          948
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 510,
+          "y": 681,
+          "width": 516,
+          "height": 269
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "엄니순례자",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          39,
+          5,
+          453,
+          505
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 37,
+          "y": 3,
+          "width": 418,
+          "height": 504
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          512,
+          53,
+          996,
+          503
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 510,
+          "y": 51,
+          "width": 488,
+          "height": 454
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1026,
+          7,
+          1520,
+          516
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1024,
+          "y": 5,
+          "width": 498,
+          "height": 513
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          36,
+          542,
+          480,
+          1017
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 34,
+          "y": 540,
+          "width": 448,
+          "height": 479
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          507,
+          676,
+          1017,
+          1007
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 505,
+          "y": 674,
+          "width": 514,
+          "height": 335
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "장막예언자",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          34,
+          8,
+          459,
+          507
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 32,
+          "y": 6,
+          "width": 429,
+          "height": 503
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          539,
+          12,
+          990,
+          506
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 537,
+          "y": 10,
+          "width": 455,
+          "height": 498
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1039,
+          16,
+          1511,
+          506
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1037,
+          "y": 14,
+          "width": 476,
+          "height": 494
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          35,
+          536,
+          470,
+          1014
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 33,
+          "y": 534,
+          "width": 439,
+          "height": 482
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          523,
+          743,
+          1013,
+          1014
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 521,
+          "y": 741,
+          "width": 494,
+          "height": 275
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "종토끼",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          90,
+          7,
+          423,
+          497
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 88,
+          "y": 5,
+          "width": 337,
+          "height": 494
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          555,
+          6,
+          920,
+          500
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 553,
+          "y": 4,
+          "width": 369,
+          "height": 498
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1043,
+          9,
+          1517,
+          507
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1041,
+          "y": 7,
+          "width": 478,
+          "height": 502
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          40,
+          614,
+          471,
+          992
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 38,
+          "y": 612,
+          "width": 435,
+          "height": 382
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          502,
+          721,
+          1062,
+          967
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 500,
+          "y": 719,
+          "width": 564,
+          "height": 250
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "달우상",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          32,
+          11,
+          487,
+          502
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 30,
+          "y": 9,
+          "width": 459,
+          "height": 495
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          531,
+          11,
+          1002,
+          496
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 529,
+          "y": 9,
+          "width": 475,
+          "height": 489
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1048,
+          10,
+          1522,
+          494
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1046,
+          "y": 8,
+          "width": 478,
+          "height": 488
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          26,
+          527,
+          477,
+          1014
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 24,
+          "y": 525,
+          "width": 455,
+          "height": 491
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          521,
+          680,
+          1010,
+          998
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 519,
+          "y": 678,
+          "width": 493,
+          "height": 322
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "폭풍해파리",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          114,
+          14,
+          401,
+          495
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 112,
+          "y": 12,
+          "width": 291,
+          "height": 485
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          511,
+          16,
+          999,
+          493
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 509,
+          "y": 14,
+          "width": 492,
+          "height": 481
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1033,
+          13,
+          1519,
+          506
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1031,
+          "y": 11,
+          "width": 490,
+          "height": 497
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          74,
+          540,
+          433,
+          1000
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 72,
+          "y": 538,
+          "width": 363,
+          "height": 464
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          500,
+          693,
+          1016,
+          1006
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 498,
+          "y": 691,
+          "width": 520,
+          "height": 317
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "일식의키메라",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          19,
+          14,
+          490,
+          494
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 17,
+          "y": 12,
+          "width": 475,
+          "height": 484
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          521,
+          12,
+          1009,
+          487
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 519,
+          "y": 10,
+          "width": 492,
+          "height": 479
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1036,
+          14,
+          1519,
+          509
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1034,
+          "y": 12,
+          "width": 487,
+          "height": 499
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          15,
+          528,
+          484,
+          1009
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 13,
+          "y": 526,
+          "width": 473,
+          "height": 485
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          511,
+          602,
+          1024,
+          1005
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 509,
+          "y": 600,
+          "width": 517,
+          "height": 407
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "잿불왕",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          16,
+          66,
+          506,
+          508
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 14,
+          "y": 64,
+          "width": 494,
+          "height": 446
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          547,
+          8,
+          987,
+          509
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 545,
+          "y": 6,
+          "width": 444,
+          "height": 505
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1033,
+          61,
+          1502,
+          539
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1031,
+          "y": 59,
+          "width": 473,
+          "height": 482
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          16,
+          587,
+          484,
+          1001
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 14,
+          "y": 585,
+          "width": 472,
+          "height": 418
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          496,
+          658,
+          1037,
+          1004
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 494,
+          "y": 656,
+          "width": 545,
+          "height": 350
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "잿불의용",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          22,
+          37,
+          476,
+          495
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 20,
+          "y": 35,
+          "width": 458,
+          "height": 462
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          508,
+          21,
+          1015,
+          495
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 506,
+          "y": 19,
+          "width": 511,
+          "height": 478
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1038,
+          18,
+          1517,
+          499
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1036,
+          "y": 16,
+          "width": 483,
+          "height": 485
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          14,
+          545,
+          478,
+          988
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 12,
+          "y": 543,
+          "width": 468,
+          "height": 447
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          510,
+          633,
+          1019,
+          996
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 508,
+          "y": 631,
+          "width": 513,
+          "height": 367
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "재의대사제",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          118,
+          6,
+          421,
+          504
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 116,
+          "y": 4,
+          "width": 307,
+          "height": 502
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          558,
+          5,
+          960,
+          507
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 556,
+          "y": 3,
+          "width": 406,
+          "height": 506
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1047,
+          5,
+          1513,
+          509
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1045,
+          "y": 3,
+          "width": 470,
+          "height": 508
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          72,
+          548,
+          452,
+          1005
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 70,
+          "y": 546,
+          "width": 384,
+          "height": 461
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          512,
+          749,
+          1029,
+          1006
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 510,
+          "y": 747,
+          "width": 521,
+          "height": 261
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "해우상",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          26,
+          33,
+          481,
+          494
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 24,
+          "y": 31,
+          "width": 459,
+          "height": 465
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          524,
+          13,
+          992,
+          488
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 522,
+          "y": 11,
+          "width": 472,
+          "height": 479
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1025,
+          11,
+          1528,
+          486
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1023,
+          "y": 9,
+          "width": 507,
+          "height": 479
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          19,
+          530,
+          488,
+          1004
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 17,
+          "y": 528,
+          "width": 473,
+          "height": 478
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          524,
+          715,
+          1009,
+          993
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 522,
+          "y": 713,
+          "width": 489,
+          "height": 282
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "파계기마수",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          13,
+          48,
+          504,
+          499
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 11,
+          "y": 46,
+          "width": 495,
+          "height": 455
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          529,
+          10,
+          998,
+          499
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 527,
+          "y": 8,
+          "width": 473,
+          "height": 493
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1061,
+          52,
+          1500,
+          538
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1059,
+          "y": 50,
+          "width": 443,
+          "height": 490
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          11,
+          570,
+          501,
+          1011
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 9,
+          "y": 568,
+          "width": 494,
+          "height": 445
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          511,
+          685,
+          1019,
+          963
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 509,
+          "y": 683,
+          "width": 512,
+          "height": 282
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "핏빛백작",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          37,
+          10,
+          430,
+          494
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 35,
+          "y": 8,
+          "width": 397,
+          "height": 488
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          557,
+          10,
+          966,
+          494
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 555,
+          "y": 8,
+          "width": 413,
+          "height": 488
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1059,
+          17,
+          1484,
+          497
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1057,
+          "y": 15,
+          "width": 429,
+          "height": 484
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          38,
+          529,
+          455,
+          1005
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 36,
+          "y": 527,
+          "width": 421,
+          "height": 480
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          530,
+          673,
+          1006,
+          1003
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 528,
+          "y": 671,
+          "width": 480,
+          "height": 334
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "공허의눈",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          74,
+          50,
+          408,
+          502
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 72,
+          "y": 48,
+          "width": 338,
+          "height": 456
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          539,
+          16,
+          986,
+          500
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 537,
+          "y": 14,
+          "width": 451,
+          "height": 488
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1042,
+          14,
+          1519,
+          510
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1040,
+          "y": 12,
+          "width": 481,
+          "height": 500
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          54,
+          547,
+          461,
+          1000
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 52,
+          "y": 545,
+          "width": 411,
+          "height": 457
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          536,
+          705,
+          996,
+          984
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 534,
+          "y": 703,
+          "width": 464,
+          "height": 283
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "뱀수문장",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          65,
+          46,
+          472,
+          505
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 63,
+          "y": 44,
+          "width": 411,
+          "height": 463
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          533,
+          18,
+          981,
+          510
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 531,
+          "y": 16,
+          "width": 452,
+          "height": 496
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1030,
+          85,
+          1500,
+          506
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1028,
+          "y": 83,
+          "width": 474,
+          "height": 425
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          55,
+          551,
+          466,
+          1003
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 53,
+          "y": 549,
+          "width": 415,
+          "height": 456
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          518,
+          707,
+          1004,
+          1007
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 516,
+          "y": 705,
+          "width": 490,
+          "height": 304
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "숯불도롱뇽",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          17,
+          108,
+          507,
+          466
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 15,
+          "y": 106,
+          "width": 494,
+          "height": 362
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          529,
+          56,
+          999,
+          457
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 527,
+          "y": 54,
+          "width": 474,
+          "height": 405
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1038,
+          44,
+          1510,
+          503
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1036,
+          "y": 42,
+          "width": 476,
+          "height": 463
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          35,
+          584,
+          485,
+          968
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 33,
+          "y": 582,
+          "width": 454,
+          "height": 388
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          512,
+          680,
+          1022,
+          963
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 510,
+          "y": 678,
+          "width": 514,
+          "height": 287
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "재가고일",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          48,
+          70,
+          451,
+          493
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 46,
+          "y": 68,
+          "width": 407,
+          "height": 427
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          492,
+          31,
+          1009,
+          470
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 490,
+          "y": 29,
+          "width": 521,
+          "height": 443
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1021,
+          22,
+          1519,
+          497
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1019,
+          "y": 20,
+          "width": 502,
+          "height": 479
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          22,
+          575,
+          450,
+          992
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 20,
+          "y": 573,
+          "width": 432,
+          "height": 421
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          502,
+          701,
+          1007,
+          985
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 500,
+          "y": 699,
+          "width": 509,
+          "height": 288
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "향로망령",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          77,
+          11,
+          446,
+          504
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 75,
+          "y": 9,
+          "width": 373,
+          "height": 497
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          543,
+          11,
+          982,
+          501
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 541,
+          "y": 9,
+          "width": 443,
+          "height": 494
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1038,
+          12,
+          1511,
+          503
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1036,
+          "y": 10,
+          "width": 477,
+          "height": 495
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          29,
+          528,
+          477,
+          1012
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 27,
+          "y": 526,
+          "width": 452,
+          "height": 488
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          524,
+          736,
+          1009,
+          1011
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 522,
+          "y": 734,
+          "width": 489,
+          "height": 279
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "가시등시련수",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          16,
+          9,
+          487,
+          499
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 14,
+          "y": 7,
+          "width": 475,
+          "height": 494
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          526,
+          8,
+          991,
+          493
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 524,
+          "y": 6,
+          "width": 469,
+          "height": 489
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1029,
+          8,
+          1525,
+          510
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1027,
+          "y": 6,
+          "width": 500,
+          "height": 506
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          36,
+          515,
+          473,
+          1014
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 34,
+          "y": 513,
+          "width": 441,
+          "height": 503
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          535,
+          653,
+          999,
+          1003
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 533,
+          "y": 651,
+          "width": 468,
+          "height": 354
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "금먹는두꺼비",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          19,
+          113,
+          488,
+          489
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 17,
+          "y": 111,
+          "width": 473,
+          "height": 380
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          538,
+          61,
+          996,
+          484
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 536,
+          "y": 59,
+          "width": 462,
+          "height": 427
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1028,
+          59,
+          1524,
+          486
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1026,
+          "y": 57,
+          "width": 500,
+          "height": 431
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          25,
+          612,
+          478,
+          997
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 23,
+          "y": 610,
+          "width": 457,
+          "height": 389
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          522,
+          720,
+          1011,
+          1004
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 520,
+          "y": 718,
+          "width": 493,
+          "height": 288
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "회수꾼도적",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          57,
+          32,
+          456,
+          501
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 55,
+          "y": 30,
+          "width": 403,
+          "height": 473
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          523,
+          14,
+          991,
+          501
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 521,
+          "y": 12,
+          "width": 472,
+          "height": 491
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1075,
+          34,
+          1520,
+          502
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1073,
+          "y": 32,
+          "width": 449,
+          "height": 472
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          94,
+          531,
+          436,
+          1008
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 92,
+          "y": 529,
+          "width": 346,
+          "height": 481
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          523,
+          668,
+          1011,
+          1008
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 521,
+          "y": 666,
+          "width": 492,
+          "height": 344
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "경량훈련인형",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          100,
+          10,
+          429,
+          496
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 98,
+          "y": 8,
+          "width": 333,
+          "height": 490
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          579,
+          12,
+          947,
+          496
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 577,
+          "y": 10,
+          "width": 372,
+          "height": 488
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1088,
+          13,
+          1474,
+          496
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1086,
+          "y": 11,
+          "width": 390,
+          "height": 487
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          105,
+          536,
+          435,
+          1001
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 103,
+          "y": 534,
+          "width": 334,
+          "height": 469
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          523,
+          710,
+          1019,
+          996
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 521,
+          "y": 708,
+          "width": 500,
+          "height": 290
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "균형훈련인형",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          79,
+          16,
+          443,
+          508
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 77,
+          "y": 14,
+          "width": 368,
+          "height": 496
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          548,
+          14,
+          990,
+          508
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 546,
+          "y": 12,
+          "width": 446,
+          "height": 498
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1080,
+          12,
+          1472,
+          509
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1078,
+          "y": 10,
+          "width": 396,
+          "height": 501
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          92,
+          544,
+          448,
+          1006
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 90,
+          "y": 542,
+          "width": 360,
+          "height": 466
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          527,
+          782,
+          1014,
+          1008
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 525,
+          "y": 780,
+          "width": 491,
+          "height": 230
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "중량훈련인형",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          16,
+          31,
+          496,
+          491
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 14,
+          "y": 29,
+          "width": 484,
+          "height": 464
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          521,
+          11,
+          1011,
+          492
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 519,
+          "y": 9,
+          "width": 494,
+          "height": 485
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1036,
+          32,
+          1518,
+          493
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1034,
+          "y": 30,
+          "width": 486,
+          "height": 465
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          12,
+          556,
+          465,
+          998
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 10,
+          "y": 554,
+          "width": 457,
+          "height": 446
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          517,
+          669,
+          1015,
+          985
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 515,
+          "y": 667,
+          "width": 502,
+          "height": 320
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "철니미믹",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          27,
+          121,
+          483,
+          493
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 25,
+          "y": 119,
+          "width": 460,
+          "height": 376
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          531,
+          10,
+          998,
+          497
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 529,
+          "y": 8,
+          "width": 471,
+          "height": 491
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1040,
+          14,
+          1517,
+          513
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1038,
+          "y": 12,
+          "width": 481,
+          "height": 503
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          24,
+          556,
+          493,
+          986
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 22,
+          "y": 554,
+          "width": 473,
+          "height": 434
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          530,
+          688,
+          1005,
+          988
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 528,
+          "y": 686,
+          "width": 479,
+          "height": 304
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "가면성가수",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          93,
+          47,
+          421,
+          499
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 91,
+          "y": 45,
+          "width": 332,
+          "height": 456
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          567,
+          45,
+          955,
+          499
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 565,
+          "y": 43,
+          "width": 392,
+          "height": 458
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1038,
+          56,
+          1510,
+          501
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1036,
+          "y": 54,
+          "width": 476,
+          "height": 449
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          68,
+          579,
+          460,
+          1006
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 66,
+          "y": 577,
+          "width": 396,
+          "height": 431
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          533,
+          775,
+          1001,
+          1010
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 531,
+          "y": 773,
+          "width": 472,
+          "height": 239
+        },
+        "foreignOverlap": false
+      }
+    ]
+  },
+  {
+    "species": "왕관거신",
+    "states": [
+      {
+        "state": "Idle",
+        "ink": [
+          15,
+          28,
+          501,
+          507
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Idle",
+          "x": 13,
+          "y": 26,
+          "width": 490,
+          "height": 483
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Ready",
+        "ink": [
+          522,
+          13,
+          1007,
+          506
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Ready",
+          "x": 520,
+          "y": 11,
+          "width": 489,
+          "height": 497
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Attack",
+        "ink": [
+          1035,
+          14,
+          1522,
+          507
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Attack",
+          "x": 1033,
+          "y": 12,
+          "width": 491,
+          "height": 497
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Stunned",
+        "ink": [
+          15,
+          527,
+          486,
+          1002
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Stunned",
+          "x": 13,
+          "y": 525,
+          "width": 475,
+          "height": 479
+        },
+        "foreignOverlap": false
+      },
+      {
+        "state": "Dead",
+        "ink": [
+          516,
+          693,
+          1017,
+          997
+        ],
+        "parts": 1,
+        "cut": false,
+        "canvasClip": false,
+        "suggested": {
+          "state": "Dead",
+          "x": 514,
+          "y": 691,
+          "width": 505,
+          "height": 308
+        },
+        "foreignOverlap": false
+      }
+    ]
+  }
+]

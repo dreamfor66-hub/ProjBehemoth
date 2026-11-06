@@ -8,6 +8,11 @@ namespace DungeonSlash
     {
         // Shared act-one camera. Art is drawn to this projection; individual acts author only composition sockets.
         public static readonly Vector2 RoomVanishingPoint = new(.5f, .435f);
+        public static Vector2 WallGroundAt(Vector2 support, float horizontal)
+        {
+            var distance = Mathf.Max(.01f, Mathf.Abs(support.x - RoomVanishingPoint.x));
+            return new Vector2(horizontal, RoomVanishingPoint.y + (support.y - RoomVanishingPoint.y) * Mathf.Abs(horizontal - RoomVanishingPoint.x) / distance);
+        }
         public Sprite walls;
         [Tooltip("Complete dead-end camping room, preserving this floor's camera and architecture.")]
         public Sprite campInterior, campUsedInterior;
@@ -37,5 +42,32 @@ namespace DungeonSlash
         // Image-derived presentation, rebuilt after source PNG edits; not duplicate designer settings.
         [HideInInspector] public OpeningContour[] openingContours;
         [HideInInspector] public Color objectIllumination = Color.white;
+        [Serializable]
+        public sealed class PaintingExposure
+        {
+            public Sprite painting;
+            public float left, center, right;
+            public float At(float horizontal) => horizontal < .5f
+                ? Mathf.Lerp(left, center, Mathf.InverseLerp(.2f, .5f, horizontal))
+                : Mathf.Lerp(center, right, Mathf.InverseLerp(.5f, .8f, horizontal));
+        }
+        [SerializeField, HideInInspector] private PaintingExposure[] paintingExposures;
+        public Color IlluminationFor(Sprite painting, Vector2 position)
+        {
+            if (paintingExposures != null) foreach (var profile in paintingExposures)
+                if (profile.painting == painting)
+                {
+                    var value = profile.At(position.x);
+                    return new Color(value, value, value, 1);
+                }
+            return NeutralObjectIllumination;
+        }
+#if UNITY_EDITOR
+        public void SetDerivedExposures(PaintingExposure[] value) => paintingExposures = value;
+#endif
+        public Color NeutralObjectIllumination
+        {
+            get { var exposure = Mathf.Max(objectIllumination.r, objectIllumination.g, objectIllumination.b); return new Color(exposure, exposure, exposure, 1); }
+        }
     }
 }

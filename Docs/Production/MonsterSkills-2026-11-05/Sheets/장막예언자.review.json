@@ -1,0 +1,73 @@
+{
+  "species": "장막예언자",
+  "file": "Sheets/장막예언자.png",
+  "sourceReady": true,
+  "generationMode": "built-in image_gen; transparent_background=true; original per-state pose-preserving style transfer",
+  "prompt": "Use case: precise style-transfer of FOUR EXISTING POSE PAINTINGS, NOT new pose or concept design.\nINPUT ROLES: image1 actual Darkest Dungeon creature is DRAWING TECHNIQUE ONLY, never camera/pose/identity. Images2,3,4,5 are immutable project originals Idle,Ready,Attack,Dead in that order. Transfer the selective irregular hand ink, large connected shadow masses, quiet matte broad local-color planes and mature severe rendering from1 onto EXACT poses in2-5. No pixel art; paint clean high-resolution brush/ink art. Preserve ALL original identities, body proportions, camera yaw/pitch, head/gaze, limbs and equipment positions, attack direction, foreshortening, original silhouette and overlap. Absolutely do not turn screen-facing attacks into lateral DD combat poses. Do not use DD1 pose as reference. No facet tessellation or triangles tiled across every surface; keep organic broad material forms and few contour cuts. No added scratches/noise/grunge/detail. Same palette families and local costume colors, deeper selective occlusion as DD drawing requires, not uniformly darkening.\nOUTPUT 1536x1024 transparent sheet,3cols x2rows,512px cells. top=exact Idle/Ready/Attack from images2/3/4. bottom=Stunned / exact Dead from image5 / EMPTY. Each original whole source composition is uniformly fitted to its cell without rotating/mirroring/recomposing. Transparent gutters; no pose crossing cell bounds; no labels/grid/ground shadow/fog/halo. True alpha0 in background. Stunned has no authored original: add only slight front-facing bent-knee recoil consistent with original Idle camera, never substitute or change any existing state. DEAD MUST PRESERVE original death arrangement (even if seated/frontal/unchanged), do not invent a side fall. Geometry must remain undistorted and hands genuinely grip the same weapons.\nSpecific original-pose locks: Veiled Prophet in blueblack pointedhood covering EMPTY blackface with two narrow paleeyes, pale wrappedforearms/hands, brown waistbelt with single ivory smallhorned skullcharm. Preserve whole robe silhouette/handpositions/camera and front gaze, no staff or weapon. Idle FRONT3quarter near wrapped hand SCREENLEFT at chestheight fingersopen towards camera, other smaller hand SCREENRIGHT at shoulderlevel curled; armsuneven asoriginal. Ready BOTHhandsraised eachSIDE of hood/face curledclaws, headfacingcamera and samefloatrobe. Attack FRONT bothhands reachingcamera, especially large nearhand SCREENLEFT foreground, farther right palm open, hoodbetweenarms turnedtowardviewer; no sidewizardpose or one arm thrownbehind. Dead exact FRONT seatedlow emptyhood droop, both wrappedhands palmdown beforebody, skullcharmfrontcenter, cloaktrain spreads left; never lateral fallen cloak. Ascendedwitch1 is drawing/cloth shadow styleonly; no skullface, raisedstaff, halo, longbanners or pose copied.",
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-ascendedwitch.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/장막예언자/Idle.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/장막예언자/Ready.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/장막예언자/Attack.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/장막예언자/Dead.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "originalPoseReview": {
+    "passed": true,
+    "notes": {
+      "Idle": "Original near hand reaching screen-left and smaller curled hand at screen-right, hood camera and skull charm retained.",
+      "Ready": "Original two hands raised beside hood, fingers curled inward and face forward retained.",
+      "Attack": "Original both hands thrust forward with greatly foreshortened screen-left near hand, frontal hood and robe retained.",
+      "Dead": "Original frontal seated slump, empty bowed hood, skull charm front and two wrapped palms grounded before body retained."
+    },
+    "Stunned": "No authored Stunned original exists. Newly painted small recoil retaining Idle camera is new-state work, not a preservation claim."
+  },
+  "review": {
+    "drawing": "Actual related DD creature reopened and compared with full result: broad selective hand ink, connected black occlusion and quiet matte color masses without extra tiny distress.",
+    "design": "Original monster identity, gaze, camera and each state's original action retained; DD used for drawing treatment only.",
+    "palette": "Original local costume/material color families retained with limited focal light and stronger selective occlusion.",
+    "geometry": "Original limb/wing/crystal overlap, silhouette and camera direction compared directly per state.",
+    "limits": "Source-art review only; actual installed composition, scale and Charge weakpoint inspection remains root runtime work."
+  },
+  "crops": [],
+  "previousRejectedPose": "RejectedPose/장막예언자.png",
+  "alphaAnalysis": {
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "zeroFraction": 0.5855668385823568,
+    "sixthCellVisiblePixels_gt16": 0
+  },
+  "referenceSha256": {
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-ascendedwitch.png": "1f8498e8cc10643dc658edaa6c972aa660df4e5de96b3a20db8b312098002c7f",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/장막예언자/Idle.png": "814b1ebbe43e4d962567d451f2784c978e261bffdae43cc0450580b05c376413",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/장막예언자/Ready.png": "c3dae12be4a9919b7b3cf89fd61c2222e8ad5afaf94c295a2f7c832a9ded2a66",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/장막예언자/Attack.png": "ca4cfa43ce12542149f0ff757a14ed0944cf1a38278f47db1ca29be8f552d7a0",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/장막예언자/Dead.png": "e3f1f72344df1db6cc15b29e045ccaf21ba6aa83d067c000e48db63c6c77f03c"
+  },
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/장막예언자-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  }
+}

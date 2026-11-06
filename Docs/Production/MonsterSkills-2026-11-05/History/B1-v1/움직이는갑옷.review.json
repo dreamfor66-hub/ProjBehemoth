@@ -1,0 +1,38 @@
+{
+  "species": "움직이는갑옷",
+  "file": "Sheets/움직이는갑옷.png",
+  "generationMode": "built-in image_gen; transparent_background=true",
+  "prompt": "Use case: stylized-concept. Production hand-painted 2D game enemy animation contact sheet, Darkest Dungeon sequel art direction. First input is current game identity and view reference, not style to keep. Remaining actual Darkest Dungeon art is drawing/design/value authority. Redraw the same species in selective strong hand ink, connected near-black interior masses, matte broad material color planes, very limited warm/cold light, mature sinister appealing design, no smooth vector facets or photoreal modeling. No microtexture/noise/scattered cracks/excess contour teeth. This is a THREE COLUMNS by TWO ROWS sheet, 1536x1024, equal 512x512 cells, no lines or text. Top-left IDLE, top-middle READY anticipation, top-right ATTACK impact instant. Bottom-left STUNNED recoil still alive, bottom-middle DEAD collapsed body, bottom-right completely EMPTY TRANSPARENT. Exactly five individually drawn distinct whole-body poses of one consistent creature. No tween/squash/stretch variation. Keep same camera orientation and body mass; keep each pose entirely inside its own cell with generous transparent gutters, consistent standing/hanging baseline at y=450 within cells. All body parts fit, no adjacent-cell overlap. Genuine transparent background everywhere except the creature itself: no painted backdrop, no ground shadow, no smoke, no aura, no glow halo, no dust. Empty lower-right cell contains zero visible objects. Do not add effects; poses themselves catch anticipation/impact.  The PNG alpha must be 0 in every background pixel and all gutters. Do not paint gray atmospheric gradients, cell separators or vignette. Fully opaque creature interior; ordinary clean anti-aliasing only at contour. Subject identity: haunted EMPTY suit of full medieval plate armor, gray iron, closed angular visor with narrow dark slit and vertical breath slots, plain pauldrons, gauntlets and articulated legs, no face, NO shield, straight longsword held two-handed. Preserve tall lean upright intimidating identity and original frontal three-quarter enemy view. Mature practical DD plate construction with broad black empty joint cavities, quiet slate iron planes and restrained edge highlights, no faceted vector bevel patchwork/no scratch noise. Sword must have one straight collinear blade-crossguard-grip-pommel and gauntlets truly holding grip. IDLE sword point down before body; READY sword lifted high to side over shoulder, ATTACK powerful two-hand diagonal downward cleave at exact impact follow-through, STUNNED sword lowers/empty helmet cocks aside and knees buckle, DEAD armor collapses into a single recognizable kneeling/fallen suit with helmet slumped and sword beside body. Full sword and limbs inside cell, no particle fragments/no hovering armor pieces.",
+  "references": [
+    "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_움직이는갑옷_Idle.png",
+    "Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png",
+    "Docs/Production/MonsterSkills-2026-11-05/References/DD-Brigand.jpg"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "review": {
+    "drawing": "Heavier selective ink and connected interior black areas; broad quiet material surfaces compared against actual DD03/Esquire/Swine Prince.",
+    "design": "Tall hollow plate armor, no human face; practical articulated body and distinct sword windup/strike.",
+    "palette": "Muted gray/olive/brown, connected black shadows, ivory/iron highlights localized; no broad yellow wash.",
+    "geometry": "Sword blade/hilt aligned, gauntlets closed around grip; knee/shoulder joints checked.",
+    "sourceVisualReview": "pass source inspection; final installed-size/runtime composition pending",
+    "alpha": "Numeric background/empty-cell analysis pending crop selection; hidden RGB atmospheric colors are not themselves visible alpha."
+  },
+  "crops": []
+}

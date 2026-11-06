@@ -1,0 +1,11 @@
+# v5: build, shield distortion, sword length
+
+User clarified: body became too fat relative to initial; shield distortion must be corrected; sword objection was length only. Do not interpret these as a wholesale weapon-design rollback.
+
+Checklist: inspect original production Idle vs v4/v3; retain v4 rear helmet and violet/ivory costume; reduce torso/waist/arm bulk using original as proportion reference; correct shield's rigid contour/rim/plank perspective; retain v3 slender straight sword language and correct length; save transparent editable PNG and inspect side-by-side. Production paintings/bindings unchanged; not installed or live-runtime verified.
+
+Visual findings: v5 visibly narrows the belt/waist and torso vs v4 while keeping a similar helmet size. Left shield now has a more continuous taper, aligned rim and straight planks; original circular boss remains. Right sword is slender with simple guard and straight pointed blade, shorter than the overlong v3. Do not claim exact body-ratio matching or pixel-identical equipment. Side-by-side image uses proportional fit, no horizontal squeezing. User approval remains unclaimed.
+
+Generated using built-in image_gen, transparent background, source exec-a4e1ea0a-e356-42d3-b7d4-046205263313.png. Saved Assets/Art/Trials/WarriorKnight/T_Sprite_Character_Warrior_Idle_v5.png. Inputs: v4 target for helmet/costume/style, original production Idle for initial body proportions only, v3 for slender sword and shield design only.
+
+Prompt: edit v4 in three scoped ways. Lean athletic torso, tapered slim waist and less swollen arms/pauldrons matching initial reference; keep head shape/size and do not shrink or squeeze entire image. Correct modest rigid heater shield as coherent oblique plane, continuous taper to lower point, aligned rim thickness and straight parallel planks. Keep v3 slender double-edge straight blade/tip/simple guard/grip design; correct only exposed length to initial proportion around 1.7–1.9 helmet heights, not oversized v3 and not broad leaf blade rollback. Preserve rear helmet, violet/ivory tabard and right-sword/left-shield Idle. Selective bold ink, connected shadows, quiet matte planes, true transparent single sprite.

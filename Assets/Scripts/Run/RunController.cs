@@ -33,6 +33,13 @@ namespace DungeonSlash
         private readonly Dictionary<(int Seed, int Act, int Room), IReadOnlyList<EquipmentData>> shopInventories = new();
         private readonly Dictionary<(int Seed, int Act, int Room), IReadOnlyList<ShopOffer>> shopStocks = new();
         public ShopInventorySettings ShopInventory => shopInventory;
+        private readonly HashSet<(int Act, int Room)> claimedCombatLoot = new();
+        public (bool Perk, bool Relic) ClaimCombatLoot(int roomId)
+        {
+            if (!claimedCombatLoot.Add((State.CurrentAct, roomId))) return (false, false);
+            var random = new System.Random(unchecked(State.Seed + State.CurrentAct * 104729 + roomId * 7919));
+            return (random.NextDouble() < balanceSettings.combatPerkDropChance, random.NextDouble() < balanceSettings.RelicDropChance(State.CurrentAct));
+        }
         public void ClearChapterShopCache() { shopInventories.Clear(); shopStocks.Clear(); }
 
         public void Configure(PlayerCombatData player, RunBalanceSettings balance, List<PerkData> availablePerks, List<EquipmentData> availableEquipment)
@@ -52,6 +59,7 @@ namespace DungeonSlash
             Shop = new ShopSystem(equipmentSystem);
             shopInventories.Clear();
             shopStocks.Clear();
+            claimedCombatLoot.Clear();
             if (playerData.startingRelic != null) State.TryEquip(playerData.startingRelic);
         }
 
@@ -59,7 +67,7 @@ namespace DungeonSlash
         {
             if (monster == null) return new CombatReward(0, 0);
             return new CombatReward(
-                monster.experienceReward * (elite ? 2 : 1),
+                elite ? 0 : monster.experienceReward,
                 monster.goldReward + (elite ? balanceSettings.eliteGoldBonus : 0));
         }
 
@@ -74,8 +82,16 @@ namespace DungeonSlash
             return reward;
         }
 
+        public CombatReward GetCombatReward(IEnumerable<MonsterData> monsters, RoomEncounterType type)
+        {
+            var reward = GetCombatReward(monsters, type == RoomEncounterType.Elite);
+            return type is RoomEncounterType.Elite or RoomEncounterType.Boss or RoomEncounterType.Chest or RoomEncounterType.Event
+                ? new CombatReward(0, reward.Gold) : reward;
+        }
+
         public CombatReward GetGoldRoomReward(bool major) => new CombatReward(0, major ? balanceSettings.rewardGold * 2 : balanceSettings.rewardGold);
         public CombatReward GetGoddessRoomReward() => new CombatReward(balanceSettings.goddessExperience, 0);
+        public int GoddessPerkChoices => balanceSettings.goddessPerkChoices;
         public float FountainHealAmount => balanceSettings.fountainHeal;
         public float DrinkToxicFountain()
         {
@@ -150,14 +166,15 @@ namespace DungeonSlash
             var potionSlots = shopInventory != null ? shopInventory.potionSlots : 3;
             var perkSlots = shopInventory != null ? shopInventory.perkSlots : 3;
             var relicSlots = shopInventory != null ? shopInventory.relicSlots : 4;
+            var priceMultiplier = shopInventory != null ? shopInventory.priceMultiplier : 5;
             var result = new List<ShopOffer>();
             result.AddRange(equipment.Where(item => item != null && item.IsPotion).Distinct()
-                .OrderBy(_ => random.Next()).Take(potionSlots).Select(item => new ShopOffer(item)));
+                .OrderBy(_ => random.Next()).Take(potionSlots).Select(item => new ShopOffer(item, priceMultiplier)));
             result.AddRange(perks.Where(perk => perk != null && perk.soldByMerchant && PerkSystem.IsAvailable(perk, State)
                 && !State.ActivePerks.Any(active => active.Data == perk && !active.CanStack)).Distinct()
-                .OrderBy(_ => random.Next()).Take(perkSlots).Select(perk => new ShopOffer(perk)));
+                .OrderBy(_ => random.Next()).Take(perkSlots).Select(perk => new ShopOffer(perk, priceMultiplier)));
             result.AddRange(equipment.Where(CanOfferSharedRelic).Distinct().OrderBy(item => OfferScore(item, random))
-                .Take(relicSlots).Select(item => new ShopOffer(item)));
+                .Take(relicSlots).Select(item => new ShopOffer(item, priceMultiplier)));
             // A merchant's first stock is frozen. Purchasing never refills or rerolls a slot.
             stock = result.AsReadOnly(); shopStocks.Add(key, stock); return stock;
         }

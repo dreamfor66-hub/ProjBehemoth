@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 526f8821b35880c4995327257ee3bced, type: 3}
   m_Name: "Data_Spell_\uC544\uC774\uC2DC\uD074_\uC0E4\uC6CC"
-  m_EditorClassIdentifier: 
+  m_EditorClassIdentifier: null
   textKeys:
   - propertyPath: displayName
     key: data.spelldata.icicleshower.displayname
@@ -26,22 +26,67 @@ MonoBehaviour:
   description: "\uACE0\uB4DC\uB984\uC744 6\uCC28\uB840 \uC3DF\uC544 \uAC01\uAC01
     \uB0C9\uAE30 \uD53C\uD574 16\uC744 \uC8FC\uACE0 \uC801\uC758 \uD589\uB3D9\uC744
     \uB2A6\uCD98\uB2E4."
-  icon: {fileID: 21300000, guid: 7a6b6fd379fc57e98c1415eb073ad724, type: 3}
-  mpCost: 16
+  icon: {fileID: 21300000, guid: 291a4118da78562cb25c1120bc5ce212, type: 3}
   tier: 2
-  abilities: []
-  duration: 0
-  pulseInterval: 0.5
-  pulses: 6
   element: 1
-  shape: 5
-  targeting: 0
-  defaultSlot: 0
-  castingSeconds: 0.6
+  mpCost: 16
   cooldownSeconds: 18
-  openingCooldownSeconds: 0
-  damage: 16
-  width: 24
-  radius: 240
-  chainTargets: 3
-  slowSeconds: 1.5
+  allowedCharacters: 
+  aimMode: 0
+  allegiance: 0
+  readyPose: 0
+  castPose: 0
+  actorTargets: 4
+  hitInterval: 0.5
+  indicators:
+  - type: 0
+    startPos: {x: -0, y: -1200}
+    endPos: {x: 0, y: 1200}
+    radius: 240
+    offset: {x: 0, y: 0}
+    hitId: 0
+  - type: 0
+    startPos: {x: -0, y: -1200}
+    endPos: {x: 0, y: 1200}
+    radius: 240
+    offset: {x: 0, y: 0}
+    hitId: 0
+  - type: 0
+    startPos: {x: -0, y: -1200}
+    endPos: {x: 0, y: 1200}
+    radius: 240
+    offset: {x: 0, y: 0}
+    hitId: 0
+  - type: 0
+    startPos: {x: -0, y: -1200}
+    endPos: {x: 0, y: 1200}
+    radius: 240
+    offset: {x: 0, y: 0}
+    hitId: 0
+  - type: 0
+    startPos: {x: -0, y: -1200}
+    endPos: {x: 0, y: 1200}
+    radius: 240
+    offset: {x: 0, y: 0}
+    hitId: 0
+  - type: 0
+    startPos: {x: -0, y: -1200}
+    endPos: {x: 0, y: 1200}
+    radius: 240
+    offset: {x: 0, y: 0}
+    hitId: 0
+  hits:
+  - hitId: 0
+    damage:
+      basis: 0
+      amount: 16
+      variables: []
+      count: 1
+      maximum: 0
+      multiplyByBuffStacks: 0
+      scale: 0
+      scaleRatio: 0
+      guardAmount: -1
+    hitFxType: 5
+    hitApplyBuff:
+    - {fileID: 11400000, guid: 5753ee3827ff4e01957571aabcada032, type: 2}

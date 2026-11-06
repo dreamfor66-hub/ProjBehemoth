@@ -1,0 +1,854 @@
+[
+  {
+    "species": "고블린사냥꾼",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\고블린사냥꾼-v3.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B1_Normal_고블린사냥꾼.asset",
+    "references": [
+      "References/Web/DD-BrigandCutthroat.png",
+      "References/User/07-Brigands-Lineup.png"
+    ],
+    "prompt": "Prompts/고블린사냥꾼-v3.txt",
+    "reviewReport": "Sheets/고블린사냥꾼.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-01.jpg",
+    "screens": [
+      "Screens/고블린사냥꾼-Idle.png",
+      "Screens/고블린사냥꾼-Ready.png",
+      "Screens/고블린사냥꾼-Attack.png",
+      "Screens/고블린사냥꾼-Stunned.png",
+      "Screens/고블린사냥꾼-Dead.png"
+    ]
+  },
+  {
+    "species": "해골전사",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\해골전사.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B1_Normal_해골전사.asset",
+    "references": [
+      "References/Web/DD-BoneSoldier.png"
+    ],
+    "prompt": "Prompts/해골전사.txt",
+    "reviewReport": "Sheets/해골전사.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-01.jpg",
+    "screens": [
+      "Screens/해골전사-Idle.png",
+      "Screens/해골전사-Ready.png",
+      "Screens/해골전사-Attack.png",
+      "Screens/해골전사-Stunned.png",
+      "Screens/해골전사-Dead.png"
+    ]
+  },
+  {
+    "species": "거미",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\거미.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B1_Normal_거미.asset",
+    "references": [
+      "References/Web/DD-Spider.png"
+    ],
+    "prompt": "Prompts/거미.txt",
+    "reviewReport": "Sheets/거미.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-01.jpg",
+    "screens": [
+      "Screens/거미-Idle.png",
+      "Screens/거미-Ready.png",
+      "Screens/거미-Attack.png",
+      "Screens/거미-Stunned.png",
+      "Screens/거미-Dead.png"
+    ]
+  },
+  {
+    "species": "경종사냥개",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\경종사냥개.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B1_Normal_경종사냥개.asset",
+    "references": [
+      "References/Web/DD-Gnasher-DD1.png"
+    ],
+    "prompt": "Prompts/경종사냥개.txt",
+    "reviewReport": "Sheets/경종사냥개.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-02.jpg",
+    "screens": [
+      "Screens/경종사냥개-Idle.png",
+      "Screens/경종사냥개-Ready.png",
+      "Screens/경종사냥개-Attack.png",
+      "Screens/경종사냥개-Stunned.png",
+      "Screens/경종사냥개-Dead.png"
+    ]
+  },
+  {
+    "species": "움직이는갑옷",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\움직이는갑옷.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B1_Elite_움직이는갑옷.asset",
+    "references": [
+      "References/Web/dd-gardenguardian.png",
+      "References/Web/DD-BoneSoldier.png"
+    ],
+    "prompt": "Prompts/움직이는갑옷.txt",
+    "reviewReport": "Sheets/움직이는갑옷.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-02.jpg",
+    "screens": [
+      "Screens/움직이는갑옷-Idle.png",
+      "Screens/움직이는갑옷-Ready.png",
+      "Screens/움직이는갑옷-Attack.png",
+      "Screens/움직이는갑옷-Stunned.png",
+      "Screens/움직이는갑옷-Dead.png"
+    ]
+  },
+  {
+    "species": "철갑사마귀",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\철갑사마귀.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B1_Elite_철갑사마귀.asset",
+    "references": [
+      "References/Web/dd-chevalier.png",
+      "References/Web/dd-ucacrusher.png"
+    ],
+    "prompt": "Prompts/철갑사마귀.txt",
+    "reviewReport": "Sheets/철갑사마귀.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-02.jpg",
+    "screens": [
+      "Screens/철갑사마귀-Idle.png",
+      "Screens/철갑사마귀-Ready.png",
+      "Screens/철갑사마귀-Attack.png",
+      "Screens/철갑사마귀-Stunned.png",
+      "Screens/철갑사마귀-Dead.png"
+    ]
+  },
+  {
+    "species": "흡혈박쥐",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\흡혈박쥐.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B1_Normal_흡혈박쥐.asset",
+    "references": [
+      "References/Web/dd-gargoyle.png",
+      "References/Web/dd-esquire2.png"
+    ],
+    "prompt": "Prompts/흡혈박쥐.txt",
+    "reviewReport": "Sheets/흡혈박쥐.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-03.jpg",
+    "screens": [
+      "Screens/흡혈박쥐-Idle.png",
+      "Screens/흡혈박쥐-Ready.png",
+      "Screens/흡혈박쥐-Attack.png",
+      "Screens/흡혈박쥐-Stunned.png",
+      "Screens/흡혈박쥐-Dead.png"
+    ]
+  },
+  {
+    "species": "미궁스핑크스",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\미궁스핑크스.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B1_Boss_미궁스핑크스.asset",
+    "references": [
+      "References/Web/dd-gargoyle.png",
+      "References/Web/dd-pelagicguardian.png"
+    ],
+    "prompt": "Prompts/미궁스핑크스.txt",
+    "reviewReport": "Sheets/미궁스핑크스.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-03.jpg",
+    "screens": [
+      "Screens/미궁스핑크스-Idle.png",
+      "Screens/미궁스핑크스-Ready.png",
+      "Screens/미궁스핑크스-Attack.png",
+      "Screens/미궁스핑크스-Stunned.png",
+      "Screens/미궁스핑크스-Dead.png"
+    ]
+  },
+  {
+    "species": "실인형",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\실인형.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B1_Boss_실인형.asset",
+    "references": [
+      "References/Web/dd-collected.png",
+      "References/Web/DD-BoneRabble.png"
+    ],
+    "prompt": "Prompts/실인형.txt",
+    "reviewReport": "Sheets/실인형.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-03.jpg",
+    "screens": [
+      "Screens/실인형-Idle.png",
+      "Screens/실인형-Ready.png",
+      "Screens/실인형-Attack.png",
+      "Screens/실인형-Stunned.png",
+      "Screens/실인형-Dead.png"
+    ]
+  },
+  {
+    "species": "납골당의종",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\납골당의종.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B1_Boss_납골당의종.asset",
+    "references": [
+      "References/Web/dd-collector.png",
+      "References/Web/dd-uncleangiant.png"
+    ],
+    "prompt": "Prompts/납골당의종-FinalDirection.txt",
+    "reviewReport": "Sheets/납골당의종.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-04.jpg",
+    "screens": [
+      "Screens/납골당의종-Idle.png",
+      "Screens/납골당의종-Ready.png",
+      "Screens/납골당의종-Attack.png",
+      "Screens/납골당의종-Stunned.png",
+      "Screens/납골당의종-Dead.png"
+    ]
+  },
+  {
+    "species": "실짜는공작부인",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\실짜는공작부인.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B1_Boss_실짜는공작부인.asset",
+    "references": [
+      "References/Web/dd-countess.png",
+      "References/Web/dd-courtesan2.png"
+    ],
+    "prompt": "Prompts/실짜는공작부인-FinalDirection.txt",
+    "reviewReport": "Sheets/실짜는공작부인.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-04.jpg",
+    "screens": [
+      "Screens/실짜는공작부인-Idle.png",
+      "Screens/실짜는공작부인-Ready.png",
+      "Screens/실짜는공작부인-Attack.png",
+      "Screens/실짜는공작부인-Stunned.png",
+      "Screens/실짜는공작부인-Dead.png"
+    ]
+  },
+  {
+    "species": "쌍두문지기",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\쌍두문지기.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B1_Elite_쌍두문지기.asset",
+    "references": [
+      "References/Web/dd-swineprince.png",
+      "References/Web/dd-uncleangiant.png"
+    ],
+    "prompt": "Prompts/쌍두문지기-FinalDirection.txt",
+    "reviewReport": "Sheets/쌍두문지기.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-04.jpg",
+    "screens": [
+      "Screens/쌍두문지기-Idle.png",
+      "Screens/쌍두문지기-Ready.png",
+      "Screens/쌍두문지기-Attack.png",
+      "Screens/쌍두문지기-Stunned.png",
+      "Screens/쌍두문지기-Dead.png"
+    ]
+  },
+  {
+    "species": "겨울의일각수",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\겨울의일각수.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B2_Boss_겨울의일각수.asset",
+    "references": [
+      "References/Web/DD-Gnasher-DD1.png",
+      "References/Web/dd-ghoul.png"
+    ],
+    "prompt": "Prompts/겨울의일각수.txt",
+    "reviewReport": "Sheets/겨울의일각수.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-05.jpg",
+    "screens": [
+      "Screens/겨울의일각수-Idle.png",
+      "Screens/겨울의일각수-Ready.png",
+      "Screens/겨울의일각수-Attack.png",
+      "Screens/겨울의일각수-Stunned.png",
+      "Screens/겨울의일각수-Dead.png"
+    ]
+  },
+  {
+    "species": "수정등딱지",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\수정등딱지.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B2_Boss_수정등딱지.asset",
+    "references": [
+      "References/Web/dd-ucacrusher.png",
+      "References/Web/dd-gardenguardian.png"
+    ],
+    "prompt": "Prompts/수정등딱지.txt",
+    "reviewReport": "Sheets/수정등딱지.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-05.jpg",
+    "screens": [
+      "Screens/수정등딱지-Idle.png",
+      "Screens/수정등딱지-Ready.png",
+      "Screens/수정등딱지-Attack.png",
+      "Screens/수정등딱지-Stunned.png",
+      "Screens/수정등딱지-Dead.png"
+    ]
+  },
+  {
+    "species": "폭풍의대붕",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\폭풍의대붕.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B2_Boss_폭풍의대붕.asset",
+    "references": [
+      "References/Web/dd-shrieker.png",
+      "References/Web/dd-gargoyle.png"
+    ],
+    "prompt": "Prompts/폭풍의대붕.txt",
+    "reviewReport": "Sheets/폭풍의대붕.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-05.jpg",
+    "screens": [
+      "Screens/폭풍의대붕-Idle.png",
+      "Screens/폭풍의대붕-Ready.png",
+      "Screens/폭풍의대붕-Attack.png",
+      "Screens/폭풍의대붕-Stunned.png",
+      "Screens/폭풍의대붕-Dead.png"
+    ]
+  },
+  {
+    "species": "거울나방",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\거울나방.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B2_Elite_거울나방.asset",
+    "references": [
+      "References/Web/dd-courtesan2.png",
+      "References/Web/dd-deepstinger.png"
+    ],
+    "prompt": "Prompts/거울나방.txt",
+    "reviewReport": "Sheets/거울나방.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-06.jpg",
+    "screens": [
+      "Screens/거울나방-Idle.png",
+      "Screens/거울나방-Ready.png",
+      "Screens/거울나방-Attack.png",
+      "Screens/거울나방-Stunned.png",
+      "Screens/거울나방-Dead.png"
+    ]
+  },
+  {
+    "species": "쌍각파수꾼",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\쌍각파수꾼.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B2_Elite_쌍각파수꾼.asset",
+    "references": [
+      "References/Web/dd-swinetaur.png",
+      "References/Web/dd-gardenguardian.png"
+    ],
+    "prompt": "Prompts/쌍각파수꾼.txt",
+    "reviewReport": "Sheets/쌍각파수꾼.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-06.jpg",
+    "screens": [
+      "Screens/쌍각파수꾼-Idle.png",
+      "Screens/쌍각파수꾼-Ready.png",
+      "Screens/쌍각파수꾼-Attack.png",
+      "Screens/쌍각파수꾼-Stunned.png",
+      "Screens/쌍각파수꾼-Dead.png"
+    ]
+  },
+  {
+    "species": "결정성게",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\결정성게.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_결정성게.asset",
+    "references": [
+      "References/Web/dd-growth2.png",
+      "References/Web/dd-deepstinger.png"
+    ],
+    "prompt": "Prompts/결정성게.txt",
+    "reviewReport": "Sheets/결정성게.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-06.jpg",
+    "screens": [
+      "Screens/결정성게-Idle.png",
+      "Screens/결정성게-Ready.png",
+      "Screens/결정성게-Attack.png",
+      "Screens/결정성게-Stunned.png",
+      "Screens/결정성게-Dead.png"
+    ]
+  },
+  {
+    "species": "깃바늘정령",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\깃바늘정령.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_깃바늘정령.asset",
+    "references": [
+      "References/Web/dd-shrieker.png",
+      "References/Web/dd-polyp.png"
+    ],
+    "prompt": "Prompts/깃바늘정령.txt",
+    "reviewReport": "Sheets/깃바늘정령.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-07.jpg",
+    "screens": [
+      "Screens/깃바늘정령-Idle.png",
+      "Screens/깃바늘정령-Ready.png",
+      "Screens/깃바늘정령-Attack.png",
+      "Screens/깃바늘정령-Stunned.png",
+      "Screens/깃바늘정령-Dead.png"
+    ]
+  },
+  {
+    "species": "엄니순례자",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\엄니순례자.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_엄니순례자.asset",
+    "references": [
+      "References/Web/dd-swinedrummer.png",
+      "References/Web/dd-uncleangiant.png"
+    ],
+    "prompt": "Prompts/엄니순례자.txt",
+    "reviewReport": "Sheets/엄니순례자.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-07.jpg",
+    "screens": [
+      "Screens/엄니순례자-Idle.png",
+      "Screens/엄니순례자-Ready.png",
+      "Screens/엄니순례자-Attack.png",
+      "Screens/엄니순례자-Stunned.png",
+      "Screens/엄니순례자-Dead.png"
+    ]
+  },
+  {
+    "species": "장막예언자",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\장막예언자.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_장막예언자.asset",
+    "references": [
+      "References/Web/dd-hatefulvirago.png",
+      "References/Web/dd-collector.png"
+    ],
+    "prompt": "Prompts/장막예언자.txt",
+    "reviewReport": "Sheets/장막예언자.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-07.jpg",
+    "screens": [
+      "Screens/장막예언자-Idle.png",
+      "Screens/장막예언자-Ready.png",
+      "Screens/장막예언자-Attack.png",
+      "Screens/장막예언자-Stunned.png",
+      "Screens/장막예언자-Dead.png"
+    ]
+  },
+  {
+    "species": "종토끼",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\종토끼.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_종토끼.asset",
+    "references": [
+      "References/Web/DD-Gnasher-DD1.png",
+      "References/Web/dd-fleshhound.png"
+    ],
+    "prompt": "Prompts/종토끼.txt",
+    "reviewReport": "Sheets/종토끼.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-08.jpg",
+    "screens": [
+      "Screens/종토끼-Idle.png",
+      "Screens/종토끼-Ready.png",
+      "Screens/종토끼-Attack.png",
+      "Screens/종토끼-Stunned.png",
+      "Screens/종토끼-Dead.png"
+    ]
+  },
+  {
+    "species": "달우상",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\달우상.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B3_Boss_달우상.asset",
+    "references": [
+      "References/Web/dd-gardenguardian.png",
+      "References/Web/dd-polyp.png"
+    ],
+    "prompt": "Prompts/달우상.txt",
+    "reviewReport": "Sheets/달우상.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-08.jpg",
+    "screens": [
+      "Screens/달우상-Idle.png",
+      "Screens/달우상-Ready.png",
+      "Screens/달우상-Attack.png",
+      "Screens/달우상-Stunned.png",
+      "Screens/달우상-Dead.png"
+    ]
+  },
+  {
+    "species": "폭풍해파리",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\폭풍해파리.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B2_Boss_폭풍해파리.asset",
+    "references": [
+      "References/Web/dd-deepstinger.png",
+      "References/Web/dd-polyp.png"
+    ],
+    "prompt": "Prompts/폭풍해파리.txt",
+    "reviewReport": "Sheets/폭풍해파리.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-08.jpg",
+    "screens": [
+      "Screens/폭풍해파리-Idle.png",
+      "Screens/폭풍해파리-Ready.png",
+      "Screens/폭풍해파리-Attack.png",
+      "Screens/폭풍해파리-Stunned.png",
+      "Screens/폭풍해파리-Dead.png"
+    ]
+  },
+  {
+    "species": "일식의키메라",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\일식의키메라.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B3_Boss_일식의키메라.asset",
+    "references": [
+      "References/Web/dd-shambler.png",
+      "References/Web/dd-templar.png"
+    ],
+    "prompt": "Prompts/일식의키메라.txt",
+    "reviewReport": "Sheets/일식의키메라.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-09.jpg",
+    "screens": [
+      "Screens/일식의키메라-Idle.png",
+      "Screens/일식의키메라-Ready.png",
+      "Screens/일식의키메라-Attack.png",
+      "Screens/일식의키메라-Stunned.png",
+      "Screens/일식의키메라-Dead.png"
+    ]
+  },
+  {
+    "species": "잿불왕",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\잿불왕.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B3_Boss_잿불왕.asset",
+    "references": [
+      "References/Web/dd-swineprince.png",
+      "References/Web/dd-gardenguardian.png"
+    ],
+    "prompt": "Prompts/잿불왕.txt",
+    "reviewReport": "Sheets/잿불왕.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-09.jpg",
+    "screens": [
+      "Screens/잿불왕-Idle.png",
+      "Screens/잿불왕-Ready.png",
+      "Screens/잿불왕-Attack.png",
+      "Screens/잿불왕-Stunned.png",
+      "Screens/잿불왕-Dead.png"
+    ]
+  },
+  {
+    "species": "잿불의용",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\잿불의용.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B3_Boss_잿불의용.asset",
+    "references": [
+      "References/Web/dd-crocodile.png",
+      "References/Web/dd-shambler.png"
+    ],
+    "prompt": "Prompts/잿불의용.txt",
+    "reviewReport": "Sheets/잿불의용.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-09.jpg",
+    "screens": [
+      "Screens/잿불의용-Idle.png",
+      "Screens/잿불의용-Ready.png",
+      "Screens/잿불의용-Attack.png",
+      "Screens/잿불의용-Stunned.png",
+      "Screens/잿불의용-Dead.png"
+    ]
+  },
+  {
+    "species": "재의대사제",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\재의대사제.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B3_Elite_재의대사제.asset",
+    "references": [
+      "References/Web/dd-ascendedwitch.png",
+      "References/Web/dd-rapturouscultist.png"
+    ],
+    "prompt": "Prompts/재의대사제.txt",
+    "reviewReport": "Sheets/재의대사제.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-10.jpg",
+    "screens": [
+      "Screens/재의대사제-Idle.png",
+      "Screens/재의대사제-Ready.png",
+      "Screens/재의대사제-Attack.png",
+      "Screens/재의대사제-Stunned.png",
+      "Screens/재의대사제-Dead.png"
+    ]
+  },
+  {
+    "species": "해우상",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\해우상.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B3_Boss_해우상.asset",
+    "references": [
+      "References/Web/dd-gardenguardian.png",
+      "References/Web/dd-polyp.png"
+    ],
+    "prompt": "Prompts/해우상.txt",
+    "reviewReport": "Sheets/해우상.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-10.jpg",
+    "screens": [
+      "Screens/해우상-Idle.png",
+      "Screens/해우상-Ready.png",
+      "Screens/해우상-Attack.png",
+      "Screens/해우상-Stunned.png",
+      "Screens/해우상-Dead.png"
+    ]
+  },
+  {
+    "species": "파계기마수",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\파계기마수.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B3_Elite_파계기마수.asset",
+    "references": [
+      "References/Web/dd-swinetaur.png",
+      "References/Web/DD-Gnasher-DD1.png"
+    ],
+    "prompt": "Prompts/파계기마수.txt",
+    "reviewReport": "Sheets/파계기마수.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-10.jpg",
+    "screens": [
+      "Screens/파계기마수-Idle.png",
+      "Screens/파계기마수-Ready.png",
+      "Screens/파계기마수-Attack.png",
+      "Screens/파계기마수-Stunned.png",
+      "Screens/파계기마수-Dead.png"
+    ]
+  },
+  {
+    "species": "핏빛백작",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\핏빛백작.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B3_Elite_핏빛백작.asset",
+    "references": [
+      "References/Web/dd-viscount.png",
+      "References/Web/dd-esquire.png"
+    ],
+    "prompt": "Prompts/핏빛백작.txt",
+    "reviewReport": "Sheets/핏빛백작.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-11.jpg",
+    "screens": [
+      "Screens/핏빛백작-Idle.png",
+      "Screens/핏빛백작-Ready.png",
+      "Screens/핏빛백작-Attack.png",
+      "Screens/핏빛백작-Stunned.png",
+      "Screens/핏빛백작-Dead.png"
+    ]
+  },
+  {
+    "species": "공허의눈",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\공허의눈.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_공허의눈.asset",
+    "references": [
+      "References/Web/dd-shamblertentacle.png",
+      "References/Web/dd-polyp.png"
+    ],
+    "prompt": "Prompts/공허의눈.txt",
+    "reviewReport": "Sheets/공허의눈.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-11.jpg",
+    "screens": [
+      "Screens/공허의눈-Idle.png",
+      "Screens/공허의눈-Ready.png",
+      "Screens/공허의눈-Attack.png",
+      "Screens/공허의눈-Stunned.png",
+      "Screens/공허의눈-Dead.png"
+    ]
+  },
+  {
+    "species": "뱀수문장",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\뱀수문장.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_뱀수문장.asset",
+    "references": [
+      "References/Web/dd-templar.png",
+      "References/Web/dd-crocodile.png"
+    ],
+    "prompt": "Prompts/뱀수문장.txt",
+    "reviewReport": "Sheets/뱀수문장.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-11.jpg",
+    "screens": [
+      "Screens/뱀수문장-Idle.png",
+      "Screens/뱀수문장-Ready.png",
+      "Screens/뱀수문장-Attack.png",
+      "Screens/뱀수문장-Stunned.png",
+      "Screens/뱀수문장-Dead.png"
+    ]
+  },
+  {
+    "species": "숯불도롱뇽",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\숯불도롱뇽.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_숯불도롱뇽.asset",
+    "references": [
+      "References/Web/dd-crocodile.png",
+      "References/Web/dd-fleshhound.png"
+    ],
+    "prompt": "Prompts/숯불도롱뇽.txt",
+    "reviewReport": "Sheets/숯불도롱뇽.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-12.jpg",
+    "screens": [
+      "Screens/숯불도롱뇽-Idle.png",
+      "Screens/숯불도롱뇽-Ready.png",
+      "Screens/숯불도롱뇽-Attack.png",
+      "Screens/숯불도롱뇽-Stunned.png",
+      "Screens/숯불도롱뇽-Dead.png"
+    ]
+  },
+  {
+    "species": "재가고일",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\재가고일.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_재가고일.asset",
+    "references": [
+      "References/Web/dd-gargoyle.png",
+      "References/Web/dd-gardenguardian.png"
+    ],
+    "prompt": "Prompts/재가고일.txt",
+    "reviewReport": "Sheets/재가고일.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-12.jpg",
+    "screens": [
+      "Screens/재가고일-Idle.png",
+      "Screens/재가고일-Ready.png",
+      "Screens/재가고일-Attack.png",
+      "Screens/재가고일-Stunned.png",
+      "Screens/재가고일-Dead.png"
+    ]
+  },
+  {
+    "species": "향로망령",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\향로망령.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_향로망령.asset",
+    "references": [
+      "References/Web/dd-collector.png",
+      "References/Web/dd-ascendedwitch.png"
+    ],
+    "prompt": "Prompts/향로망령.txt",
+    "reviewReport": "Sheets/향로망령.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-12.jpg",
+    "screens": [
+      "Screens/향로망령-Idle.png",
+      "Screens/향로망령-Ready.png",
+      "Screens/향로망령-Attack.png",
+      "Screens/향로망령-Stunned.png",
+      "Screens/향로망령-Dead.png"
+    ]
+  },
+  {
+    "species": "가시등시련수",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\가시등시련수.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_Special_가시등시련수.asset",
+    "references": [
+      "References/Web/dd-uncleangiant.png",
+      "References/Web/dd-gardenguardian.png"
+    ],
+    "prompt": "Prompts/가시등시련수.txt",
+    "reviewReport": "Sheets/가시등시련수.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-13.jpg",
+    "screens": [
+      "Screens/가시등시련수-Idle.png",
+      "Screens/가시등시련수-Ready.png",
+      "Screens/가시등시련수-Attack.png",
+      "Screens/가시등시련수-Stunned.png",
+      "Screens/가시등시련수-Dead.png"
+    ]
+  },
+  {
+    "species": "금먹는두꺼비",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\금먹는두꺼비.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_Special_금먹는두꺼비.asset",
+    "references": [
+      "References/Web/dd-pelagicguardian.png",
+      "References/Web/dd-swineprince.png"
+    ],
+    "prompt": "Prompts/금먹는두꺼비.txt",
+    "reviewReport": "Sheets/금먹는두꺼비.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-13.jpg",
+    "screens": [
+      "Screens/금먹는두꺼비-Idle.png",
+      "Screens/금먹는두꺼비-Ready.png",
+      "Screens/금먹는두꺼비-Attack.png",
+      "Screens/금먹는두꺼비-Stunned.png",
+      "Screens/금먹는두꺼비-Dead.png"
+    ]
+  },
+  {
+    "species": "회수꾼도적",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\회수꾼도적.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_Special_회수꾼도적.asset",
+    "references": [
+      "References/Web/DD-BrigandCutthroat.png",
+      "References/Web/dd-esquire.png"
+    ],
+    "prompt": "Prompts/회수꾼도적.txt",
+    "reviewReport": "Sheets/회수꾼도적.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-13.jpg",
+    "screens": [
+      "Screens/회수꾼도적-Idle.png",
+      "Screens/회수꾼도적-Ready.png",
+      "Screens/회수꾼도적-Attack.png",
+      "Screens/회수꾼도적-Stunned.png",
+      "Screens/회수꾼도적-Dead.png"
+    ]
+  },
+  {
+    "species": "경량훈련인형",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\경량훈련인형.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_Special_경량훈련인형.asset",
+    "references": [
+      "References/Web/dd-gardenguardian.png",
+      "References/Web/dd-swineslasher.png"
+    ],
+    "prompt": "Prompts/경량훈련인형.txt",
+    "reviewReport": "Sheets/경량훈련인형.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-14.jpg",
+    "screens": [
+      "Screens/경량훈련인형-Idle.png",
+      "Screens/경량훈련인형-Ready.png",
+      "Screens/경량훈련인형-Attack.png",
+      "Screens/경량훈련인형-Stunned.png",
+      "Screens/경량훈련인형-Dead.png"
+    ]
+  },
+  {
+    "species": "균형훈련인형",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\균형훈련인형.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_Special_균형훈련인형.asset",
+    "references": [
+      "References/Web/dd-gardenguardian.png",
+      "References/Web/dd-swineslasher.png"
+    ],
+    "prompt": "Prompts/균형훈련인형.txt",
+    "reviewReport": "Sheets/균형훈련인형.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-14.jpg",
+    "screens": [
+      "Screens/균형훈련인형-Idle.png",
+      "Screens/균형훈련인형-Ready.png",
+      "Screens/균형훈련인형-Attack.png",
+      "Screens/균형훈련인형-Stunned.png",
+      "Screens/균형훈련인형-Dead.png"
+    ]
+  },
+  {
+    "species": "중량훈련인형",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\중량훈련인형.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_Special_중량훈련인형.asset",
+    "references": [
+      "References/Web/dd-gardenguardian.png",
+      "References/Web/dd-swineslasher.png"
+    ],
+    "prompt": "Prompts/중량훈련인형.txt",
+    "reviewReport": "Sheets/중량훈련인형.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-14.jpg",
+    "screens": [
+      "Screens/중량훈련인형-Idle.png",
+      "Screens/중량훈련인형-Ready.png",
+      "Screens/중량훈련인형-Attack.png",
+      "Screens/중량훈련인형-Stunned.png",
+      "Screens/중량훈련인형-Dead.png"
+    ]
+  },
+  {
+    "species": "철니미믹",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\철니미믹.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_Special_철니미믹.asset",
+    "references": [
+      "References/Web/dd-shambler.png",
+      "References/Web/dd-gardenguardian.png"
+    ],
+    "prompt": "Prompts/철니미믹.txt",
+    "reviewReport": "Sheets/철니미믹.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-15.jpg",
+    "screens": [
+      "Screens/철니미믹-Idle.png",
+      "Screens/철니미믹-Ready.png",
+      "Screens/철니미믹-Attack.png",
+      "Screens/철니미믹-Stunned.png",
+      "Screens/철니미믹-Dead.png"
+    ]
+  },
+  {
+    "species": "가면성가수",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\가면성가수.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_B2_Elite_가면성가수.asset",
+    "references": [
+      "References/Web/dd-ascendedwitch.png",
+      "References/Web/dd-pelagicshaman.png"
+    ],
+    "prompt": "Prompts/가면성가수-AlphaFix.txt",
+    "reviewReport": "Sheets/가면성가수.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-15.jpg",
+    "screens": [
+      "Screens/가면성가수-Idle.png",
+      "Screens/가면성가수-Ready.png",
+      "Screens/가면성가수-Attack.png",
+      "Screens/가면성가수-Stunned.png",
+      "Screens/가면성가수-Dead.png"
+    ]
+  },
+  {
+    "species": "왕관거신",
+    "sheet": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterDDRedesign-2026-11-06\\Sheets\\왕관거신.png",
+    "monster": "Assets/Data/Combat/Monsters/Data_Monster_Special_왕관거신.asset",
+    "references": [
+      "References/Web/dd-uncleangiant.png",
+      "References/Web/dd-gardenguardian.png"
+    ],
+    "prompt": "Prompts/왕관거신-Fix.txt",
+    "reviewReport": "Sheets/왕관거신.review.json",
+    "runtimeBoard": "ReviewBoards/Runtime-15.jpg",
+    "screens": [
+      "Screens/왕관거신-Idle.png",
+      "Screens/왕관거신-Ready.png",
+      "Screens/왕관거신-Attack.png",
+      "Screens/왕관거신-Stunned.png",
+      "Screens/왕관거신-Dead.png"
+    ]
+  }
+]

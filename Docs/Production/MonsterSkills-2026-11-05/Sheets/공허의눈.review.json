@@ -1,0 +1,119 @@
+{
+  "species": "공허의눈",
+  "sourceReady": true,
+  "status": "original_pose_source_and_scoped_runtime_visual_pass",
+  "date": "2026-11-05",
+  "mode": "built-in image_gen",
+  "sheet": "Sheets/공허의눈.png",
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  "references": [
+    {
+      "path": "PoseOriginals/공허의눈/OriginalStates.png",
+      "role": "immutable original full pose/camera/gaze authority"
+    },
+    {
+      "path": "References/dd-mammothcyst.png",
+      "url": "https://bogleech.com/vgmonsters/dd-mammothcyst.png",
+      "search": "darkestDungeon mammoth cyst monster sprite",
+      "role": "actual related DD eye horror, DRAWING STYLE ONLY, opened"
+    }
+  ],
+  "prompts": [
+    "STRICT ORIGINAL-POSE STYLE-TRANSFER. Image1 is immutable original Void Eye 3x2 contact sheet: top Idle Ready Attack, bottom-middle Dead. Preserve EXACT creature outer shape, forward-facing camera, central slit-eye gaze into PLAYER, four eye-stalk placements/angles, mouth/tongue curvature and relative proportions for each original state. Do NOT reinterpret into a side-view monster, no new attack trajectory, no new face design, no new stalk count. Idle is original open maw/lolling curved tongue; Ready lowered narrowed main eyelid and pulled-in tongue; Attack original large open forward maw and tongue foreshortened out at player; Dead original flattened low body with all5 eyes shut, tongue along floor. Bottom-left missing original Stunned: separately paint only minimal droop of original frontal Idle stalks/lid, same camera/body orientation. Image2 ACTUAL DD Mammoth Cyst is related creature DRAWING STYLE ONLY, never adopt its viewpoint/shape/pink palette. Repaint original gray-olive flesh/claret eyelids/tongue/pale eyes with selective irregular forceful DD pen ink, big joined opaque black mouth/socket/underside shadows, few broad quiet matte flesh planes. Preserve original mature menace through shadow/ink, no cute polished cartoon glints, no uniform vector outlines or triangular facets. No fine wrinkle clutter/noise/extra fangs/stalks. Keep original camera-facing anatomy and all complete eyes/tongue in cells, faithful paintings not transformed duplicates. 1536x1024 landscape, same3x2. True alpha ZERO background beyond artwork including sixth cell, no paper/fog/halo/aura/smoke/ground/drop shadow/text/grid."
+  ],
+  "originalPoseReview": {
+    "passed": true,
+    "notes": "All4 original state PNGs reopened individually. Main eye still meets camera, original4 stalk positions/angles and body/maw silhouette retained. Ready original narrowed main lid and curved retracted tongue; Attack original forward giant maw and foreshortened long tongue toward player; Dead original flattened body with5 eyes shut/tongue low. New Stunned uses same original frontal frame with slight lower stalk/lid droop.",
+    "states": {
+      "Idle": true,
+      "Ready": true,
+      "Attack": true,
+      "Dead": true,
+      "Stunned": "new same frontal camera, minimal stalk/lid droop; original absent"
+    }
+  },
+  "review": {
+    "drawing": "Compared against actual Mammoth Cyst: selected forceful hand ink with connected mouth/socket/underside black masses and broad matte flesh; no triangular tile facets/fine wrinkle clutter. Original design/camera retained, DD shape not copied.",
+    "design": "Original eldritch5-eye/fanged-maw character now more oppressive ink structure; no adopted DD side eye position or new mutant anatomy.",
+    "palette": "Muted olive gray/claret/pallid eyes; black concentrates mouth and stalk undersides. No across-scene tint/color drift.",
+    "geometry": "Exactly4 stalk eyes plus main eye, tongue attaches inside original maw; no broken shapes. Attack tongue exceeds nominal y512 by5px, custom crop captures it without actual overlap.",
+    "alpha": {
+      "zeroFraction": 0.63621521,
+      "cornerAlpha": 0,
+      "note": "Top Attack tongue crosses row boundary to y516; alpha in empty region after y540 is low residual. Crop override handles this."
+    },
+    "limits": "Scoped actual Unity visual capture review passed; physical input/hit dispatch and DPS/balance are not claimed by this art inspection."
+  },
+  "crops": [
+    {
+      "state": "Idle",
+      "x": 0,
+      "y": 0,
+      "width": 512,
+      "height": 530
+    },
+    {
+      "state": "Ready",
+      "x": 512,
+      "y": 0,
+      "width": 512,
+      "height": 530
+    },
+    {
+      "state": "Attack",
+      "x": 1024,
+      "y": 0,
+      "width": 512,
+      "height": 535
+    },
+    {
+      "state": "Stunned",
+      "x": 0,
+      "y": 540,
+      "width": 512,
+      "height": 484
+    },
+    {
+      "state": "Dead",
+      "x": 512,
+      "y": 540,
+      "width": 530,
+      "height": 484
+    }
+  ],
+  "history": "Previous invented-pose candidate archived under History/B3PriorPose/공허의눈.*",
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/공허의눈-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  },
+  "runtimeReview": {
+    "passed": true,
+    "report": "B3-RuntimeVisualReview.json",
+    "scope": "Actual existing Unity capture Idle/Ready/Attack/Stunned/Dead and all authored weak/body-circle screenshots compared with immutable original states and related actual DD references at gameplay size. Visual geometry review, not input-hit resolution or DPS/balance testing.",
+    "notes": "Original four stalk eyes plus main player-facing eye, narrowed Ready, forward huge tongue Attack and low five-closed-eye Dead retained. Custom crop retains full Attack tongue. Broad organic ink folds and restricted pale eye focus. Two weak centers overlay face/mouth painted core; body circle is low main head area, outside stalks excluded.",
+    "captureFiles": [
+      "Screens/공허의눈-Ready.png",
+      "Screens/공허의눈-Attack.png",
+      "Screens/공허의눈-Dead.png",
+      "Screens/공허의눈-Idle.png",
+      "Screens/공허의눈-Stunned.png"
+    ],
+    "followUp": null
+  }
+}

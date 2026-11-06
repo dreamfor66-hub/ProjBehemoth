@@ -17,10 +17,14 @@ MonoBehaviour:
   guard: {fileID: 0}
   ready: {fileID: 21300000, guid: 13eeb99dc145cf144b146d0598bdad12, type: 2}
   dead: {fileID: 21300000, guid: be11c4dcc35237b4eb2e6a76e3ca2ca1, type: 2}
-  stunned: {fileID: 0}
+  stunned: {fileID: 21300000, guid: 595d59308008ebb468cc8bbe8509f97e, type: 3}
   attackPoseSeconds: 0.3
   readyLeftToRight: {fileID: 0}
   attackLeftToRight: {fileID: 0}
+  readyTopToBottom: {fileID: 0}
+  attackTopToBottom: {fileID: 0}
+  readyBottomToTop: {fileID: 0}
+  attackBottomToTop: {fileID: 0}
   canvasScale: 1
   canvasPaddingPixels: {x: 0, y: 0, z: 0, w: 0}
   illustratedMotion: 0

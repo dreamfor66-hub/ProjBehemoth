@@ -1,0 +1,63 @@
+{
+  "species": "왕관거신",
+  "file": "Sheets/왕관거신.png",
+  "generationMode": "built-in image_gen; transparent_background=true",
+  "prompt": "Use case: style-transfer. Asset type: 2D GAME ENEMY five-pose production sprite sheet, landscape 1536x1024 exactly, TRUE transparent alpha.\nFirst input is actual Darkest Dungeon RELATED creature art controlling drawn design, ink and material simplification. Second input actual DD1 combat controls palette/value hierarchy. LAST input is current game identity/silhouette/view only, DO NOT inherit its clean polygonal planes or smooth synthetic contours. Use DD's mature authored volume, deep irregular ink-black occlusion and lighting-led partial visibility, not a darkened version of last image.\nRedraw same identity so context-free it belongs in a Darkest Dungeon sequel. Selective broad hand-ink outlines and large connected interior black masses, only two or three broad muted material planes. Mature menace/weight, NO smooth clean vector facets, NO 3D modeling, no micro cracks, tiny scratches, surface noise or many teeth in contours. Lit face/equipment edges local, most unlit surfaces almost black.\nLAYOUT STRICT: Three columns x two rows, equal 512x512 cells. Top row: Idle / Ready / Attack. Bottom row: Stunned / Dead / EMPTY. Exactly FIVE distinct individually drawn WHOLE BODY poses. Standing scale/camera/body proportions same in all poses; painted anticipation and painted impact rather than rotating/squashing one image. Body entirely within own cell including weapons, plenty transparent gutters, no drawing across 512/1024px divisions or horizontal512 line. No grid lines, captions, UI, no border, no ground shadows, no smoke/aura/glow/dust. All unpainted background pixels genuinely alpha0, not an opaque checkerboard. Lower-right cell wholly empty transparent.\nSubject identity: colossal broad medieval armored crown golem, fully enclosed faceless dark steel plate, small closed slit helmet wearing simple three-point antique gold crown, broad massive shoulders, huge fists, short tabard at hip, prominent simple vertical gold crossed-ring emblem on breastplate. No weapon, no shield, no flesh; TWO arms/TWO legs. Preserve hulking squat mass from last image, translate its polygon planes into powerful matte DD iron with broad organic ink shadows, quiet scuffed planes WITHOUT small scratches and WITHOUT rock facets. Crown and emblem are dim ochre, only small iron edges lit. IDLE planted fists at sides; READY pulls right huge fist back at shoulder, other fist near chest; ATTACK a committed right punch down and forward with clear shoulder/hip shift; STUNNED bows crown/helmet and braces one knee; DEAD collapses on left side with crown/emblem still identifiable. No flying armor pieces, no rubble, no aura.",
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-BlightedGiant.png",
+    "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png",
+    "E:/Github/Proj_Behemoth/Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_왕관거신_Idle.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "review": {
+    "drawing": "Selective hand-ink, major connected interior shadows, broad matte quiet planes. Compared to actual related DD creature supplied FIRST; source identity LAST. Removed old uniformly legible clean vector facet construction.",
+    "design": "Crown/slit helm, crossed-ring emblem and huge enclosed iron fists preserve source identity. Severe dark iron giant, no copied Giant flesh/tree-club. Punch/anticipation/recoil/dead all distinct.",
+    "geometry": "Helmet/crown axis, two arm chains and heavy knuckle perspective checked; no floating fists. Fall coherent as same connected armored body.",
+    "palette": "Restrained grey/olive/brick-brown materials with focal pale face/equipment, deep black masses. No unmotivated yellow wash; small warm metal allowed.",
+    "sourceVisualReview": "source review pass; final installed-size/runtime pending root",
+    "alpha": "Numeric scan follows; hidden RGB background visible in tool preview is not alpha.",
+    "finalScope": "Source artwork reviewed for ink, mature design, palette hierarchy and coherent geometry. Installed size/composition remains root verification."
+  },
+  "crops": [],
+  "alphaAnalysis": {
+    "size": [
+      1536,
+      1024
+    ],
+    "zeroFraction": 0.5783481597900391,
+    "emptyCellVisiblePixelCount_gt16": 0,
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "sourceReady": false,
+  "originalPoseReview": {
+    "passed": false,
+    "notes": "Rejected after direct original-vs-candidate five-state camera/gaze/pose comparison. Latest rule: DD is drawing style ONLY.",
+    "failedStates": {
+      "Ready": "Original right fist drawn backward outward and other fist down; candidate other fist lifts before chest.",
+      "Attack": "Original foreshortened right fist punches toward viewer-left, helm faces camera; candidate fist down toward ground and helm bows.",
+      "Dead": "Original frontal seated/slumped golem remains head-up; candidate side fall."
+    }
+  }
+}

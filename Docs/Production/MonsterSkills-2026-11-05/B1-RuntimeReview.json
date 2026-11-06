@@ -1,0 +1,603 @@
+{
+  "scope": "Read-only installed B1 monster art review: 11 assigned species, all five states and every charge screenshot; Skeleton belongs to root. Source creation, static input audit and runtime visual review are distinct.",
+  "direction": "Each frozen original state is absolute pose/composition/camera/gaze/anatomy authority. Actual DD imagery supplies drawing style only.",
+  "reviewedStates": [
+    "Idle",
+    "Ready",
+    "Attack",
+    "Stunned",
+    "Dead"
+  ],
+  "reviewedSpecies": 11,
+  "reviewers": {
+    "skill_poses": 7,
+    "fx_runtime": 4
+  },
+  "sourceArtResult": "11/11 visual pass in reviewed installed captures for drawing, original design/pose, palette/value hierarchy and undistorted connected geometry; no missing authored limbs/equipment or PNG clipping found.",
+  "initialCaptureGeneration": "2026-11-05 15:49–15:50 KST",
+  "affectedRecaptureGeneration": "2026-11-05 20:46:23–20:46:54 KST",
+  "runtimeEvidence": {
+    "liveLog": "Live.txt",
+    "matrixResult": "COMPLETE failures=0",
+    "captionGroup": "Screens/Caption-ThreeCharges.png",
+    "captionChecks": "Three real actors charged together; TMP captions/countdowns readable and action rows disjoint."
+  },
+  "resolvedFindings": [
+    {
+      "issue": "Attack-name/countdown brush panels obscured bell clapper, right puppet and wing portions.",
+      "fix": "Shared MonsterSafeBounds right-column caption layout, bounded text width and encounter-order row stack.",
+      "evidence": [
+        "Screens/납골당의종-Ready.png",
+        "Screens/납골당의종-WeakPoints-0.png",
+        "Screens/실짜는공작부인-Ready.png",
+        "Screens/미궁스핑크스-WeakPoints-1.png",
+        "Screens/Caption-ThreeCharges.png"
+      ]
+    },
+    {
+      "issue": "Training name/HP crossed head/chest because native vertex bounds did not describe the displayed rect.",
+      "fix": "MonsterView computes caption top from the same rect/pivot/PPU used to draw every active pose.",
+      "evidence": [
+        "Screens/균형훈련인형-Ready.png"
+      ]
+    },
+    {
+      "issue": "Directional-guard label/bar covered creature material.",
+      "fix": "Guard occupies a conditional row beneath currently visible action/countdown in the same clear column.",
+      "evidence": [
+        "Screens/수정등딱지-Ready.png",
+        "Screens/미궁스핑크스-WeakPoints-1.png"
+      ]
+    },
+    {
+      "issue": "Ogre, Armor and Bat weakpoint centers were outside/at ambiguous edge of intended anatomy.",
+      "fix": "Root moved authored weakpoint positions while preserving the original paintings and species scale.",
+      "evidence": [
+        "Screens/쌍두문지기-WeakPoints-0.png",
+        "Screens/움직이는갑옷-WeakPoints-0.png",
+        "Screens/흡혈박쥐-WeakPoints-0.png"
+      ]
+    }
+  ],
+  "notes": [
+    "Sphinx original Dead duplicates its open-eyed Idle-like crouch. That original composition was preserved deliberately; no new corpse was invented.",
+    "Puppet is an authored small orbiting support (useOrbit=1, diesWithLeader=1), with the same species size in solo and Duchess group.",
+    "Sphinx Ready/Attack alpha width is 89.16%/87.34% of its original while height is retained. Actual complete body/wing mass is substantial and close; source/body framing is not undersized in the reviewed scene.",
+    "Cyan circles and 120-second charge holds are verification-only overlays/data clones. The review does not claim exact silhouette collision or balance tuning.",
+    "Root traced the wall shield to RoomWallMarkPainting and key to ExplorationView slots. QA-only ClearExplorationPainting removed both in clean 21:03 supplemental captures; no MonsterView product artifact remained."
+  ],
+  "pendingRuntimeArtFailures": [],
+  "supplementalCleanFixtureCapture": "Completed and reopened 2026-11-05 21:03 KST: clean Caption-ThreeCharges plus directional-guard Ready cases. No wall shield/key remains; independent caption rows and readable guard rows remain correct.",
+  "species": [
+    {
+      "species": "미궁스핑크스",
+      "reference": "DD-Gargoyle",
+      "captureTime": "2026-11-05 15:49:47–48 KST",
+      "poses": "Original forward-facing lion camera/gaze retained. Ready raises chest, Attack lowers/extends both front paws and roars at player. Dead intentionally preserves original Idle-like standing/crouch pose; no invented corpse.",
+      "scale": "Substantial foreground body volume and spread wings; full tips, paws, tail fit. Static alpha-width retention Ready 89.16%/Attack 87.34% versus original, with original height retained. Actual composition remains large and close; no immediate resize required from screenshot.",
+      "weakpoints": "Charge0 all four markers centered on two wing feather masses and two identifiable front paws. Charge1 reviewed separately. Charge1 face, chest amulet, right wing and right forepaw centers lie on corresponding painted anatomy; all markers exposed.",
+      "style": "Large linked black chest/wing shadows, selective broad hand inks, dark gray feathers/skin and localized ivory mane match actual DD rendering language while retaining original lion anatomy. Matte broad planes readable at runtime.",
+      "notes": "Right-side attack banner covers a small patch of right wing; all attack targets remain exposed. Cyan body circles are probe-only debug overlays and approximate wing/body silhouettes, not production art.",
+      "idleAndStunned": "Idle keeps frontal crouch, spread wings and curled right tail; Stunned keeps low shoulder/head bowed down-left and drooped wings.",
+      "currentStatus": "visual_pass",
+      "initialFindingStatus": "pass_with_notes",
+      "afterFix": "20:46 WeakPoints1 and Idle/Stunned: attack/time/directional guard in right clear column, full wing/face/amulet/paw targets exposed. Old wing-banner overlap resolved.",
+      "captureFiles": [
+        {
+          "path": "Screens\\미궁스핑크스-Idle.png",
+          "modifiedAtKST": "2026-11-05T20:46:24.873990",
+          "sha256": "ab7561e9c8d8a40929fd95ae4e193f149408e8135eaf3bd25bab56d6bf36a6c3"
+        },
+        {
+          "path": "Screens\\미궁스핑크스-Ready.png",
+          "modifiedAtKST": "2026-11-05T20:46:25.062268",
+          "sha256": "16beb88a59349178cfadc8f70cb43ab5ac824488b387919926f06317b1fe4d0b"
+        },
+        {
+          "path": "Screens\\미궁스핑크스-Attack.png",
+          "modifiedAtKST": "2026-11-05T20:46:25.596703",
+          "sha256": "d767954dd510b747470bb1ad74e5c5065d2b2f29e4912c923b50f6cd11fa9225"
+        },
+        {
+          "path": "Screens\\미궁스핑크스-Stunned.png",
+          "modifiedAtKST": "2026-11-05T20:46:25.764942",
+          "sha256": "824dc04d26d50e7207ca2869b5b09a9c3d4685afdb4c67a07876f703024b7326"
+        },
+        {
+          "path": "Screens\\미궁스핑크스-Dead.png",
+          "modifiedAtKST": "2026-11-05T20:46:25.936690",
+          "sha256": "50f580a7fe82ef230af0b2b5363315bef053886cfe77379570bb2275ded44e5f"
+        },
+        {
+          "path": "Screens\\미궁스핑크스-WeakPoints-0.png",
+          "modifiedAtKST": "2026-11-05T20:46:25.249928",
+          "sha256": "e407735f91f58942bbb6e474498afee7866f5440abfddcde40c155cca805ff58"
+        },
+        {
+          "path": "Screens\\미궁스핑크스-WeakPoints-1.png",
+          "modifiedAtKST": "2026-11-05T20:46:25.439885",
+          "sha256": "3280d42ea196c10c203abc78790465508fb500138cc3c2a50ddfcc04b03cadf6"
+        }
+      ]
+    },
+    {
+      "species": "납골당의종",
+      "reference": "DD-Collector + DD-BoneRabble",
+      "captureTime": "2026-11-05 15:49:45–46 KST",
+      "poses": "Original eye direction/front bell aperture and skeletal arms preserved. Ready lifts both claws and swings pendulum right; Attack near left claw reaches viewer and pendulum projects forward; Dead tilts down-right with both hands on ground.",
+      "scale": "Complete ring/claws/feet contained and grounded, substantial boss body volume. Dead low in foreground matches original.",
+      "weakpoints": "Left claw and eye markers centered on painted body parts. Right clapper marker visible and positioned at the original clapper location, but black attack banner hides the clapper painting underneath.",
+      "style": "Selective connected black hollow/shadow, softly brushed old bronze and cream skeletal edges read with DD occult-undead technique rather than vector plane fills. Broad material values stay coherent at gameplay size.",
+      "notes": "UI issue: attack banner at x~1130–1640,y~500–600 obscures most right-swinging clapper, including its anatomical cue. Painting/slicing itself is complete; root should assess banner placement.",
+      "idleAndStunned": "Idle keeps mid-height left claw, low right claw and hanging clapper; Stunned keeps both arms lowered, bell slump and half-closed eye.",
+      "currentStatus": "visual_pass",
+      "initialFindingStatus": "art_pass_ui_issue",
+      "afterFix": "20:46 Ready/WeakPoints0: compact attack/timer outside actor-safe bounds; full clapper and all three targets visible. Previous banner occlusion resolved.",
+      "captureFiles": [
+        {
+          "path": "Screens\\납골당의종-Idle.png",
+          "modifiedAtKST": "2026-11-05T20:46:23.626228",
+          "sha256": "859540c734e6d720cd84988cff91599677c971ea6796af1b4ff7914d65d5ad98"
+        },
+        {
+          "path": "Screens\\납골당의종-Ready.png",
+          "modifiedAtKST": "2026-11-05T20:46:23.803533",
+          "sha256": "47967b7279686c4d11c457fffa4684fec9905c9163916c1fd2025bb3c2fdc9e6"
+        },
+        {
+          "path": "Screens\\납골당의종-Attack.png",
+          "modifiedAtKST": "2026-11-05T20:46:24.196815",
+          "sha256": "f6ae90eddd068a56da2184455f8829403204fde43b8cd6e02851706e41b53ae5"
+        },
+        {
+          "path": "Screens\\납골당의종-Stunned.png",
+          "modifiedAtKST": "2026-11-05T20:46:24.387045",
+          "sha256": "1ed2cf7c1f6e8502cb35c8bcd8c703f47639795ec2382aed2502a054bc540f55"
+        },
+        {
+          "path": "Screens\\납골당의종-Dead.png",
+          "modifiedAtKST": "2026-11-05T20:46:24.558158",
+          "sha256": "0bf8dd1a46e9e97837c8cc0c45cc3b8cb33362c47946082448b4b06fbd38860d"
+        },
+        {
+          "path": "Screens\\납골당의종-WeakPoints-0.png",
+          "modifiedAtKST": "2026-11-05T20:46:24.003824",
+          "sha256": "9066df88e1b2831a96143fda26425040e690107bc318b628da86d4c2a34c5678"
+        }
+      ]
+    },
+    {
+      "species": "실인형",
+      "reference": "DD-BoneRabble + DD-BrigandCutthroat",
+      "captureTime": "2026-11-05 15:49:49 KST",
+      "poses": "Original frontal skull-mask, hanging wood crossbar/ribbon joints, bent-knee Ready, near-left claw forward Attack, prone hands-forward closed-eye Dead retained.",
+      "scale": "Whole creature ~135px tall at 1920×1080, visibly much smaller than normal monsters; original high PPU/species geometry retained. Complete bar/fingers/feet contained. Do not enlarge without checking intended summoned-support role.",
+      "weakpoints": "Single target at torso/lower body lies on visible creature and is unobstructed. Large reticle covers most small torso.",
+      "style": "At source and screen reading, thick connected hood ink, bone/skull highlights and muted green/red match actual DD skeleton/hood ink technique; face remains original simple skull-mask identity, no borrowed profile.",
+      "notes": "Current small species scale limits visible pose detail; report as baseline scale observation, not a source slicing or missing painting error. MonsterData confirms useOrbit=1 and diesWithLeader=1; the small summoned-support species scale is intentional authored data and unchanged in the Duchess group.",
+      "idleAndStunned": "Idle keeps the original bar/strings and forward skull-mask; Stunned keeps head tilted down-left, slack lowered hands and diagonally tipped bar.",
+      "currentStatus": "visual_pass",
+      "initialFindingStatus": "art_pass_original_small_scale",
+      "captureFiles": [
+        {
+          "path": "Screens\\실인형-Idle.png",
+          "modifiedAtKST": "2026-11-05T15:49:48.914103",
+          "sha256": "755c38a6103c23514587102e2b23393802542febca89ea97db595534a4120c86"
+        },
+        {
+          "path": "Screens\\실인형-Ready.png",
+          "modifiedAtKST": "2026-11-05T15:49:49.075982",
+          "sha256": "5bbcb29e59805e5cf2cd9c2c3079e6f0fe626d2361197f900035ea18ac98d4d8"
+        },
+        {
+          "path": "Screens\\실인형-Attack.png",
+          "modifiedAtKST": "2026-11-05T15:49:49.392226",
+          "sha256": "006b30402894e855877ec382ab6548f554f3944aa22165ad2a4d203bcaacba03"
+        },
+        {
+          "path": "Screens\\실인형-Stunned.png",
+          "modifiedAtKST": "2026-11-05T15:49:49.548595",
+          "sha256": "d919ec7118e9247af67e5770d8d982d6187daa719ea8a544205fd3aad1f54c50"
+        },
+        {
+          "path": "Screens\\실인형-Dead.png",
+          "modifiedAtKST": "2026-11-05T15:49:49.699094",
+          "sha256": "c5a3edb67d0b01a66cf0cb4d5578d122eb7393c2ea1f1c1d2730a1ef572265bb"
+        },
+        {
+          "path": "Screens\\실인형-WeakPoints-0.png",
+          "modifiedAtKST": "2026-11-05T15:49:49.239355",
+          "sha256": "b2c173cbdc04a49e3ce1ab964c0939e0665386ff5500606951316e962d3e9d00"
+        }
+      ]
+    },
+    {
+      "species": "실짜는공작부인",
+      "reference": "DD-Countess + DD-Spider",
+      "captureTime": "2026-11-05 15:49:50 KST",
+      "poses": "Original mask/front camera, high left-hand Ready, foreshortened near left-hand Attack and bowed hands/pooled-threads Dead retained. Full spider legs/hood/threads fit and connect naturally.",
+      "scale": "Large central boss body and clear tiny orbiting puppet adds; puppet species stays same small size in solo/group. Feet and thread pool ground consistently.",
+      "weakpoints": "Two charge markers land on identifiable left/right forward spider legs. No target centered in empty space.",
+      "style": "Hand-ink hood/body shadow masses, muted green cloth and gray exoskeleton with localized pale hands/threads match actual Countess/Webber ink and values while retaining original masked silhouette.",
+      "notes": "UI issue: black attack-name panel covers the right summoned puppet's head/upper body in Ready and charge screenshots (and a small right leg part). Banner-free Attack/Dead shows full intact puppet art; this is UI overlap, not missing/cropped sprite.",
+      "idleAndStunned": "Idle keeps raised thread hands; Stunned keeps bowed mask, both slack hands and hanging threads while the spider body stays planted.",
+      "currentStatus": "visual_pass",
+      "initialFindingStatus": "art_pass_ui_issue",
+      "afterFix": "20:46 Ready/WeakPoints0: full right summoned puppet, its head and both spider-leg target centers exposed. Previous banner occlusion resolved.",
+      "captureFiles": [
+        {
+          "path": "Screens\\실짜는공작부인-Idle.png",
+          "modifiedAtKST": "2026-11-05T20:46:26.241582",
+          "sha256": "3f4537612ade69242bb0bc06f394955ddabd35b7775ebbce774af076ee7ab7a4"
+        },
+        {
+          "path": "Screens\\실짜는공작부인-Ready.png",
+          "modifiedAtKST": "2026-11-05T20:46:26.447745",
+          "sha256": "8d13658ab04c07746bb0efce03b0f58beef2abb183773e2afb32a4a54e4792e1"
+        },
+        {
+          "path": "Screens\\실짜는공작부인-Attack.png",
+          "modifiedAtKST": "2026-11-05T20:46:26.825438",
+          "sha256": "4064cdd8060538fc8b04d36efaaa41e66a8ce2065ede2d213073166b90d29f26"
+        },
+        {
+          "path": "Screens\\실짜는공작부인-Stunned.png",
+          "modifiedAtKST": "2026-11-05T20:46:26.990259",
+          "sha256": "05475c752a9eca1a6fd87b2bbbbe0e68e8f99cf273a914f0ffec2291c5bca7c1"
+        },
+        {
+          "path": "Screens\\실짜는공작부인-Dead.png",
+          "modifiedAtKST": "2026-11-05T20:46:27.172063",
+          "sha256": "53d446fe878099f123ddd09015127130ba238fb42be625aa70d9228fb6fbea3f"
+        },
+        {
+          "path": "Screens\\실짜는공작부인-WeakPoints-0.png",
+          "modifiedAtKST": "2026-11-05T20:46:26.648252",
+          "sha256": "d62c373a3a1a18cd4c50484fd77c14877408390b81b383ece3986eaee943e3e1"
+        }
+      ]
+    },
+    {
+      "species": "쌍두문지기",
+      "reference": "DD-SwinePrince",
+      "captureTime": "2026-11-05 15:49:51 KST",
+      "poses": "Original frontal two heads and one-hand overhead Ready, two-hand club driven lower-right toward player Attack, seated closed-eye Dead retained. Club/hand attachments and perspective coherent.",
+      "scale": "Large complete club/body/feet fit. Rock club stays distinct from original skin/cloth. No sprite clipping.",
+      "weakpoints": "Right marker lies on right upper arm/forearm. Left marker center at approximately x790,y486 falls in background outside left torso/under lifted arm; right edge barely overlaps harness silhouette. Needs authored weak-point anatomy placement review by root.",
+      "style": "DD-like connected shadows swallow underside of arms/belly/harness; broad desaturated olive and brown material values preserve mature heavy original creature rather than new profile redesign.",
+      "notes": "UI banner also partly covers free right hand, while target remains exposed. Left weakpoint center-on-empty-space is the significant issue.",
+      "idleAndStunned": "Idle keeps one-hand shoulder club; Stunned keeps one knee down, left head up/right head drooped, grounded club and free right palm.",
+      "currentStatus": "visual_pass",
+      "initialFindingStatus": "art_pass_weakpoint_alignment_issue",
+      "afterFix": "20:46 WeakPoints0: both centers now sit on the two identifiable heads; previous off-body left center resolved. Complete free right hand visible after caption move.",
+      "captureFiles": [
+        {
+          "path": "Screens\\쌍두문지기-Idle.png",
+          "modifiedAtKST": "2026-11-05T20:46:27.513256",
+          "sha256": "00799367b337b100cdd6ed99ab58c4a7ca37f207596d22ea4cd9bcb311775651"
+        },
+        {
+          "path": "Screens\\쌍두문지기-Ready.png",
+          "modifiedAtKST": "2026-11-05T20:46:27.706284",
+          "sha256": "644f3fa615fe052f0f95c2242aa82045faecd1e163c824155dd5c1f13739f4a9"
+        },
+        {
+          "path": "Screens\\쌍두문지기-Attack.png",
+          "modifiedAtKST": "2026-11-05T20:46:28.115080",
+          "sha256": "c33e473256c5750cc35062d242a53ede709cbe97bf7146404051565bf8146c52"
+        },
+        {
+          "path": "Screens\\쌍두문지기-Stunned.png",
+          "modifiedAtKST": "2026-11-05T20:46:28.300786",
+          "sha256": "12b1836008ef4e0f5fec5548dca3adce7366b0a0351810a1fbe789e335256e49"
+        },
+        {
+          "path": "Screens\\쌍두문지기-Dead.png",
+          "modifiedAtKST": "2026-11-05T20:46:28.506026",
+          "sha256": "3f7568bfcb4297bae48d9e1ad9508b774809bf773ef032f13dabb7a5a32f5c1e"
+        },
+        {
+          "path": "Screens\\쌍두문지기-WeakPoints-0.png",
+          "modifiedAtKST": "2026-11-05T20:46:27.928481",
+          "sha256": "8ae834ec4a6c638d50a0a844d93b49dba16f4b9195fe8da128ebd87c0e5f845c"
+        }
+      ]
+    },
+    {
+      "species": "움직이는갑옷",
+      "reference": "User actual DD Crusader",
+      "captureTime": "2026-11-05 15:49:52 KST",
+      "poses": "Exact original frontal helmet, overhead two-hand Ready, long upper-left foreshortened sword Attack and seated legs-splayed Dead retained. Sword/gauntlet axis remains continuous.",
+      "scale": "Complete sword/feet/sitting figure retained, no clipping. Same authored plate design and PPU scale.",
+      "weakpoints": "Both original weak-point centers (~859,560 and1060,560 screen) lie outside the narrow Ready hips/thighs rather than centered on visible armor. Markers' inward edges overlap thigh silhouettes. Needs alignment to identifiable knee/plate or chest/helmet body parts; painting pose should stay fixed.",
+      "style": "Selective deep black plate overlap, matte gray/ivory metal with restrained edge light follows actual DD knight technique while preserving source helmet design. No uniform white metal or vector tile-only values.",
+      "notes": "Source visual art passes; anatomy placement of charge markers is pending root adjustment.",
+      "idleAndStunned": "Idle keeps both gauntlets on down-pointing sword; Stunned keeps one-knee sword-supported bowed posture.",
+      "currentStatus": "visual_pass",
+      "initialFindingStatus": "art_pass_weakpoint_alignment_issue",
+      "afterFix": "20:46 WeakPoints0: both centers now sit on actual knee plates; previous outer-background centers resolved.",
+      "captureFiles": [
+        {
+          "path": "Screens\\움직이는갑옷-Idle.png",
+          "modifiedAtKST": "2026-11-05T20:46:28.868138",
+          "sha256": "eab79799eae14a8cf6c23ce7aa787f5ea6223b2344650cb305b1b8941ccdfefb"
+        },
+        {
+          "path": "Screens\\움직이는갑옷-Ready.png",
+          "modifiedAtKST": "2026-11-05T20:46:29.079840",
+          "sha256": "b9ef12bbfdcc30a33f2ac890a789ac9abd98fa9da562bcbe71a3b2cb0a73adf0"
+        },
+        {
+          "path": "Screens\\움직이는갑옷-Attack.png",
+          "modifiedAtKST": "2026-11-05T20:46:29.503761",
+          "sha256": "20636da1670db3d8367daa0bef91ba7f947eca12298d9c0af14e8e63a5b3d886"
+        },
+        {
+          "path": "Screens\\움직이는갑옷-Stunned.png",
+          "modifiedAtKST": "2026-11-05T20:46:29.715823",
+          "sha256": "f3326737ba2e613153554920549a4c43e0da9fbb35ebf7d78750124e550e11ea"
+        },
+        {
+          "path": "Screens\\움직이는갑옷-Dead.png",
+          "modifiedAtKST": "2026-11-05T20:46:29.937855",
+          "sha256": "6493cc601218a47e3504f6dcc55785cf7973a6d0e0205ff5780fee6a59a7ca47"
+        },
+        {
+          "path": "Screens\\움직이는갑옷-WeakPoints-0.png",
+          "modifiedAtKST": "2026-11-05T20:46:29.302310",
+          "sha256": "f9be5ceccc11adc23de2891740a79f4c7063faf30e8e4a1faf06be3290e45cac"
+        }
+      ]
+    },
+    {
+      "species": "철갑사마귀",
+      "reference": "DD-Chevalier",
+      "captureTime": "2026-11-05 15:49:53 KST",
+      "poses": "Original front gaze, high spread blades Ready, asymmetrical high-left/low-right sweep Attack, bowed kneeling Dead preserved. All six limbs/scythes connected.",
+      "scale": "Substantial elite stance, complete antennae/scythes/feet without clipping, same ground line.",
+      "weakpoints": "Both centers sit on identifiable left/right knee/shin armor plates. Rings overlap the painted limb boundaries naturally.",
+      "style": "DD-like large connected shell/joint shadow masses and restrained gray/olive with local ivory blade highlights; source contours are no longer clean polygon planes.",
+      "notes": "Old banner clips a small patch of right shin; shared UI-column fix pending recapture.",
+      "idleAndStunned": "Idle keeps both main scythes down; Stunned keeps kneeling droop, lowered scythes and slack small middle claws.",
+      "currentStatus": "visual_pass",
+      "initialFindingStatus": "pass",
+      "afterFix": "Original UI overlap limited to right shin; new shared column verified in affected cases. This species source/pose/weak-point geometry unchanged.",
+      "captureFiles": [
+        {
+          "path": "Screens\\철갑사마귀-Idle.png",
+          "modifiedAtKST": "2026-11-05T15:49:53.440724",
+          "sha256": "6ee0efb7c2fa1bdfe363f4e22be197d6954f1d742ad321557902b1a768568c2c"
+        },
+        {
+          "path": "Screens\\철갑사마귀-Ready.png",
+          "modifiedAtKST": "2026-11-05T15:49:53.620871",
+          "sha256": "f73518eaceaabffaded43ededcfeb8722882acf85da5f458f913ca10ee2c332e"
+        },
+        {
+          "path": "Screens\\철갑사마귀-Attack.png",
+          "modifiedAtKST": "2026-11-05T15:49:54.082820",
+          "sha256": "bef281e9845b042e29bc684b604705acf3e5c6a85047e7fa9c535ebbb68e3ac5"
+        },
+        {
+          "path": "Screens\\철갑사마귀-Stunned.png",
+          "modifiedAtKST": "2026-11-05T15:49:54.297168",
+          "sha256": "0dbdc398c5b9cd6190daa3491e9930fe758669cb585411d2bda0d2d363a60658"
+        },
+        {
+          "path": "Screens\\철갑사마귀-Dead.png",
+          "modifiedAtKST": "2026-11-05T15:49:54.536721",
+          "sha256": "4928d785121ea546deb56c1ccd8ffcb757b7c4f00eaff5e703e4d2d52bdff568"
+        },
+        {
+          "path": "Screens\\철갑사마귀-WeakPoints-0.png",
+          "modifiedAtKST": "2026-11-05T15:49:53.855922",
+          "sha256": "1ca66f0a9fc8c1baa7a0c7e2673682c6cc90f977a8ec5585f3115f148030e10a"
+        }
+      ]
+    },
+    {
+      "species": "고블린사냥꾼",
+      "reviewer": "fx_runtime",
+      "currentStatus": "visual_pass",
+      "poses": "All original five states retained: upright spear Idle, high/back spear Ready, front reaching spear thrust Attack, crouched bowed Stunned and low side-prone Dead next to spear. Hood/knife/belt remain.",
+      "style": "Actual Brigand Cutthroat compared: connected olive hood/leather shadows and broad matte planes, severe small goblin face, limited warm-brown highlights and natural spear grip/arm axis.",
+      "weakpoints": "Chest center overlaps painted torso. Authored circles span lower torso/core; no off-body focus.",
+      "notes": [],
+      "originalPoseAndCameraPreserved": true,
+      "afterFix": "No initial failure; all five installed states and charge screenshot compared to original and actual subject DD.",
+      "evidenceReview": "RuntimeReview-FxAgent-B1Small4.json",
+      "captureFiles": [
+        {
+          "path": "Screens\\고블린사냥꾼-Idle.png",
+          "modifiedAtKST": "2026-11-05T15:49:57.732121",
+          "sha256": "ac9e6190b7a833bd7a203bb6b078a30cf67ee2ac49730b67a398d4ee98d65eb4"
+        },
+        {
+          "path": "Screens\\고블린사냥꾼-Ready.png",
+          "modifiedAtKST": "2026-11-05T15:49:57.951857",
+          "sha256": "ee7257f9f2544ec4a3d457193c3f2772c4f97f780337310168ffeffbbd19fd3d"
+        },
+        {
+          "path": "Screens\\고블린사냥꾼-Attack.png",
+          "modifiedAtKST": "2026-11-05T15:49:58.360354",
+          "sha256": "aca0d10ff29fcdeea16f04ad0c2f411c5618364b33bf711c4da3f041e3205ec2"
+        },
+        {
+          "path": "Screens\\고블린사냥꾼-Stunned.png",
+          "modifiedAtKST": "2026-11-05T15:49:58.571479",
+          "sha256": "dd78bee69aaabfdf71847356638f62d3a60bd0ae0fb79170aca8bc685ea7be71"
+        },
+        {
+          "path": "Screens\\고블린사냥꾼-Dead.png",
+          "modifiedAtKST": "2026-11-05T15:49:58.803955",
+          "sha256": "4f8b8dee6421ceadc472351c6966bfbaa48f04c7bde983b988bea5232b4f9596"
+        },
+        {
+          "path": "Screens\\고블린사냥꾼-WeakPoints-0.png",
+          "modifiedAtKST": "2026-11-05T15:49:58.171935",
+          "sha256": "72596c89089690621e156ed02013d64dbaf1cb3b239ebe20e52e0cc5cb12eb69"
+        }
+      ]
+    },
+    {
+      "species": "경종사냥개",
+      "reviewer": "fx_runtime",
+      "currentStatus": "visual_pass",
+      "poses": "All five original front-facing views retained: low stalk, lower crouch Ready, open-jaw near-claw lunge Attack, drooped ear/shoulder Stunned, belly-prone closed-eye Dead. Bell/collar/tail/claws intact.",
+      "style": "Actual DD Gnasher compared: broad grey organic forms, connected black mouth/limb underside, restrained dull-brass bell and mature hostile jaw; no copied DD profile or gore.",
+      "weakpoints": "Center overlaps bell/underjaw chest. Five body circles form the chest/foreleg core.",
+      "notes": [],
+      "originalPoseAndCameraPreserved": true,
+      "afterFix": "No initial failure; all five installed states and charge screenshot compared to original and actual subject DD.",
+      "evidenceReview": "RuntimeReview-FxAgent-B1Small4.json",
+      "captureFiles": [
+        {
+          "path": "Screens\\경종사냥개-Idle.png",
+          "modifiedAtKST": "2026-11-05T15:49:56.366944",
+          "sha256": "9f7ce6ca9d0694c65f637e228e8b554f1c0a8650352ca1d451a5409d88bee8cc"
+        },
+        {
+          "path": "Screens\\경종사냥개-Ready.png",
+          "modifiedAtKST": "2026-11-05T15:49:56.565496",
+          "sha256": "42438795669aa8a67d8651dcf1ba7d034c581a60dc60ab3ebb6cc6bbe218e32e"
+        },
+        {
+          "path": "Screens\\경종사냥개-Attack.png",
+          "modifiedAtKST": "2026-11-05T15:49:56.951121",
+          "sha256": "7c465cef95297f934562b6b36409b81e13f1fcf6e545c78cd8d383d3def79dc7"
+        },
+        {
+          "path": "Screens\\경종사냥개-Stunned.png",
+          "modifiedAtKST": "2026-11-05T15:49:57.148641",
+          "sha256": "077c9e2129ca03a4876cdf3970d7bf6837e1eeb919525a6fed8d524d16fe4c7d"
+        },
+        {
+          "path": "Screens\\경종사냥개-Dead.png",
+          "modifiedAtKST": "2026-11-05T15:49:57.364419",
+          "sha256": "e21301d77083e1bc9f2a627fd5b9db81a9e8eb5fe62942aeb90107ced8050acb"
+        },
+        {
+          "path": "Screens\\경종사냥개-WeakPoints-0.png",
+          "modifiedAtKST": "2026-11-05T15:49:56.772417",
+          "sha256": "bca46f19dc0552b836defb03598feec21e87fe84cbf8cbd1f20814510c907d32"
+        }
+      ]
+    },
+    {
+      "species": "거미",
+      "reviewer": "fx_runtime",
+      "currentStatus": "visual_pass",
+      "poses": "Original frontal eight-leg Idle, raised reared Ready, down-forward spread-leg Attack, lowered crouched Stunned and low curled closed-eye Dead retained. Fang pair and leg count readable.",
+      "style": "Actual DD Spider compared: broad matte olive/cool legs with large black joint/abdomen gaps, severe multi-eye face and few selective highlights; no extra fractures or fine modeled texture.",
+      "weakpoints": "Single focus center overlaps frontal face/chest, authored circles around core and front legs.",
+      "notes": [],
+      "originalPoseAndCameraPreserved": true,
+      "afterFix": "No initial failure; all five installed states and charge screenshot compared to original and actual subject DD.",
+      "evidenceReview": "RuntimeReview-FxAgent-B1Small4.json",
+      "captureFiles": [
+        {
+          "path": "Screens\\거미-Idle.png",
+          "modifiedAtKST": "2026-11-05T15:49:54.919856",
+          "sha256": "c0255d58c892e690f672b13c8d51f5c14c247c14f2c12fffc6cf2d72c8bf467a"
+        },
+        {
+          "path": "Screens\\거미-Ready.png",
+          "modifiedAtKST": "2026-11-05T15:49:55.161566",
+          "sha256": "82d8b3a1af123a989fba64de757bbada2e2ec3099b2eb9fa52ef31520e362fe7"
+        },
+        {
+          "path": "Screens\\거미-Attack.png",
+          "modifiedAtKST": "2026-11-05T15:49:55.597951",
+          "sha256": "155770323887108567f27b24db7c30b56e2bd38fc05855367aa3277d1db9185e"
+        },
+        {
+          "path": "Screens\\거미-Stunned.png",
+          "modifiedAtKST": "2026-11-05T15:49:55.796430",
+          "sha256": "938f20e65e39221a11b455b4595683c23c0fb53aea01ba05aea1d675afb51c86"
+        },
+        {
+          "path": "Screens\\거미-Dead.png",
+          "modifiedAtKST": "2026-11-05T15:49:56.001942",
+          "sha256": "45848efae335ae8fd16353e2ebbf464ecec4800f8c20133a0fdb908f7d9b9d39"
+        },
+        {
+          "path": "Screens\\거미-WeakPoints-0.png",
+          "modifiedAtKST": "2026-11-05T15:49:55.383824",
+          "sha256": "d03d93da1186dfce648e48beab79b3f28331839303f3e35ba285cd5bed54cdb9"
+        }
+      ]
+    },
+    {
+      "species": "흡혈박쥐",
+      "reviewer": "fx_runtime",
+      "currentStatus": "visual_pass",
+      "poses": "All original five compositions retained: unequal high wings Idle/Ready, frontal down-swept wings Attack, head-tilted low wings Stunned, low folded front corpse Dead. Ear/wing/fang anatomy retained.",
+      "style": "Actual DD Gargoyle compared: broad desaturated ivory wing membrane, connected dark fur/wing-arm shapes and tiny warm eye accents; no added DD humanoid limbs or stone fragments.",
+      "weakpoints": "New two red focus centers lie inside brighter raised left/right wing membranes rather than lower inner-wing edge/gaps. Small authored species size and five original poses remain unchanged.",
+      "notes": [],
+      "originalPoseAndCameraPreserved": true,
+      "afterFix": "fx_runtime reopened 20:46 five states and WeakPoints0: both red centers now lie inside bright wing membranes; previous boundary/gap ambiguity resolved. Confirmed independently by skill_poses in current WeakPoints0.",
+      "evidenceReview": "RuntimeReview-FxAgent-B1Small4.json",
+      "captureFiles": [
+        {
+          "path": "Screens\\흡혈박쥐-Idle.png",
+          "modifiedAtKST": "2026-11-05T20:46:30.316478",
+          "sha256": "8db2aab18506519e83c289b17ca8a662a01ae84a8412d4e71baa213e927d00ef"
+        },
+        {
+          "path": "Screens\\흡혈박쥐-Ready.png",
+          "modifiedAtKST": "2026-11-05T20:46:30.511052",
+          "sha256": "35891dab8cf6ede1cbc402cf5ef4bc400b25ccccad767be8942bd724a5ce66ed"
+        },
+        {
+          "path": "Screens\\흡혈박쥐-Attack.png",
+          "modifiedAtKST": "2026-11-05T20:46:30.906294",
+          "sha256": "835268de4094ec3fc499ede30f4ac18da933a11e5b655b7a47856f44ef1d8e85"
+        },
+        {
+          "path": "Screens\\흡혈박쥐-Stunned.png",
+          "modifiedAtKST": "2026-11-05T20:46:31.115255",
+          "sha256": "a5cb295e43cb886ba7520355af24c0eae8a08cd4f1cc315a3a0f048ce561d8fc"
+        },
+        {
+          "path": "Screens\\흡혈박쥐-Dead.png",
+          "modifiedAtKST": "2026-11-05T20:46:31.318343",
+          "sha256": "b22f9e3522d45b8ce1ed4e2261529772568411a619315eebd7319460e6aedb03"
+        },
+        {
+          "path": "Screens\\흡혈박쥐-WeakPoints-0.png",
+          "modifiedAtKST": "2026-11-05T20:46:30.694776",
+          "sha256": "191052cfc8b91082faf6359ad464b8431010c9207bc71d95ea4f224d94af2382"
+        }
+      ]
+    }
+  ],
+  "supplementalEvidence": [
+    {
+      "path": "Screens/Caption-ThreeCharges.png",
+      "modifiedAtKST": "2026-11-05T21:03:46.211477",
+      "sha256": "01008926663c39247e5107a60c876cc7b57aa102a1270af69e0a4cf32f1c3940"
+    },
+    {
+      "path": "Screens/수정등딱지-Ready.png",
+      "modifiedAtKST": "2026-11-05T21:03:39.561555",
+      "sha256": "52a528de97427815ddc44a4f28884ca6e100ede304eee1e3e6ed33688d020819"
+    },
+    {
+      "path": "Screens/쌍각파수꾼-Ready.png",
+      "modifiedAtKST": "2026-11-05T21:03:41.672901",
+      "sha256": "6b3a72399fc9edaa899c3b8ea6186e744a6e0158f701da43b169f9e6d71b3910"
+    },
+    {
+      "path": "Screens/거울나방-Ready.png",
+      "modifiedAtKST": "2026-11-05T21:03:40.583949",
+      "sha256": "5d4a436ce4abd70eedb375d2b94f4e437117592731cfe617846078268ed665ce"
+    },
+    {
+      "path": "Screens/균형훈련인형-Ready.png",
+      "modifiedAtKST": "2026-11-05T20:46:49.374815",
+      "sha256": "b8c537be6f577ebfa9139913df223e4b125e83696c9222cb438b9b1e3b87ea90"
+    }
+  ],
+  "finalResult": "B1 assigned 11 species: all five installed authored state compositions and all charge views reviewed against actual DD style-only references and original poses. Found UI/weakpoint issues were fixed and reopened in 20:46 evidence; clean QA overlay proof reopened at21:03. No remaining B1 art/pose/weakpoint/UI finding in reviewed captures."
+}

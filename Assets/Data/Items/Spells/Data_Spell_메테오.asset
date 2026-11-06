@@ -11,36 +11,50 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 526f8821b35880c4995327257ee3bced, type: 3}
   m_Name: "Data_Spell_\uBA54\uD14C\uC624"
-  m_EditorClassIdentifier: 
+  m_EditorClassIdentifier: null
   textKeys:
   - propertyPath: displayName
     key: data.spelldata.meteor.displayname
     lastText: "\uBA54\uD14C\uC624"
   - propertyPath: description
     key: data.spelldata.meteor.description
-    lastText: "\uAC70\uB300\uD55C \uC6B4\uC11D\uC744 \uB5A8\uC5B4\uB728\uB824 \uB113\uC740
-      \uBC94\uC704\uC5D0 \uD654\uC5FC \uD53C\uD574 120\uC744 \uC900\uB2E4."
+    lastText: "\uC9C0\uC815\uD55C \uC138\uB85C \uAE30\uB465 \uBC94\uC704\uC5D0 \uC6B4\uC11D\uC744
+      \uB5A8\uC5B4\uB728\uB824 \uD654\uC5FC \uD53C\uD574 120\uC744 \uC90D\uB2C8\uB2E4."
   textOwnerGuid: 15f8c15aaf0f0c14abb90ea37bf83535
   id: Meteor
   displayName: "\uBA54\uD14C\uC624"
-  description: "\uAC70\uB300\uD55C \uC6B4\uC11D\uC744 \uB5A8\uC5B4\uB728\uB824 \uB113\uC740
-    \uBC94\uC704\uC5D0 \uD654\uC5FC \uD53C\uD574 120\uC744 \uC900\uB2E4."
-  icon: {fileID: 21300000, guid: fe835e51ee815df69773b46363d59cd6, type: 3}
-  mpCost: 18
+  description: "\uC9C0\uC815\uD55C \uC138\uB85C \uAE30\uB465 \uBC94\uC704\uC5D0 \uC6B4\uC11D\uC744
+    \uB5A8\uC5B4\uB728\uB824 \uD654\uC5FC \uD53C\uD574 120\uC744 \uC90D\uB2C8\uB2E4."
+  icon: {fileID: 21300000, guid: 2baed48bf800538d9493505e83d85c54, type: 3}
   tier: 2
-  abilities: []
-  duration: 0
-  pulseInterval: 1
-  pulses: 1
   element: 0
-  shape: 1
-  targeting: 0
-  defaultSlot: 0
-  castingSeconds: 0.6
+  mpCost: 18
   cooldownSeconds: 20
-  openingCooldownSeconds: 0
-  damage: 120
-  width: 24
-  radius: 270
-  chainTargets: 3
-  slowSeconds: 0
+  allowedCharacters: 
+  aimMode: 0
+  allegiance: 0
+  readyPose: 0
+  castPose: 0
+  actorTargets: 4
+  hitInterval: 0.12
+  indicators:
+  - type: 1
+    startPos: {x: -0, y: -1200}
+    endPos: {x: 0, y: 1200}
+    radius: 540
+    offset: {x: 0, y: 0}
+    hitId: 0
+  hits:
+  - hitId: 0
+    damage:
+      basis: 0
+      amount: 120
+      variables: []
+      count: 1
+      maximum: 0
+      multiplyByBuffStacks: 0
+      scale: 0
+      scaleRatio: 0
+      guardAmount: -1
+    hitFxType: 4
+    hitApplyBuff: []

@@ -1,0 +1,24 @@
+{
+  "target": "Assets/Data/Presentation/RoomThemes/Data_RoomTheme_잊힌서약실.asset",
+  "backup": "E:/Github/Proj_Behemoth/Docs/Production/PaletteCohesion-2026-11-01/Before/Assets/Data/Presentation/RoomThemes/Data_RoomTheme_잊힌서약실.asset",
+  "changes": [
+    {
+      "field": "acts[1].walls",
+      "beforeSerializedValue": "{fileID: 21300000, guid: 6230db0b1e29ad145bfd7753e8baf787, type: 3}",
+      "expectedOurAfterSerializedValue": "{fileID: 21300000, guid: 06340d8952d90454d98a2e0d213a6051, type: 3}"
+    },
+    {
+      "field": "acts[2].walls",
+      "beforeSerializedValue": "{fileID: 21300000, guid: 6230db0b1e29ad145bfd7753e8baf787, type: 3}",
+      "expectedOurAfterSerializedValue": "{fileID: 21300000, guid: f56d22e3afaf3574abe83af7dfd9a45d, type: 3}"
+    },
+    {
+      "field": "useFloorLighting",
+      "beforeSerializedValue": "1",
+      "expectedOurAfterSerializedValue": "0"
+    }
+  ],
+  "wholeAssetRestoreProhibited": true,
+  "preserve": "acts directionalWalls, wallMarks and all unrelated designer data",
+  "newPNGHandling": "The two created B2/B3 oath PNGs have no pre-Palette source. After guarded rebind to original shared wall, their rejected images become inactive. Root must check incoming serialized/dynamic references before any optional deletion. This plan performs no deletion."
+}

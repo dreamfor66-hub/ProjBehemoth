@@ -1,0 +1,24 @@
+PASS reachable button Choice_0
+PASS pointer reaches Choice_0; actual Choice_0
+PASS merchant art chapter1
+PASS actual merchant stock placement
+PASS actual merchant owns 10 offers across pages
+PASS actual merchant offer art 독 포션
+PASS actual merchant offer art 격노의 포션
+PASS actual merchant offer art 살아남은 불씨
+PASS actual merchant offer art 마력 그릇
+PASS actual merchant offer art 묵직한 무기
+PASS actual merchant offer art 받아치기
+SCREEN UI-Merchant-Stock-Page1
+PASS reachable button Next Stock
+PASS pointer reaches Next Stock; actual Next Stock
+PASS actual merchant offer art 독안개의 마도서
+PASS actual merchant offer art 벼락표식의 마도서
+PASS actual merchant offer art 청색 매의 발톱
+PASS actual merchant offer art 장거리 잔상
+SCREEN UI-Merchant-Stock-Page2
+PASS every authored merchant offer reachable with actual pagination
+PASS reachable button Leave
+PASS pointer reaches Leave; actual Leave
+PASS merchant art review returns start
+21 checks; 0 failures. Scoped Unity Canvas/event-system review; no extra Editor or balance suite.

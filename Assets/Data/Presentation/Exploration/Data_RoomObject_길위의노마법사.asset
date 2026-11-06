@@ -18,8 +18,19 @@ MonoBehaviour:
   wallMounted: 0
   fitsDoorway: 0
   includesDoorframe: 0
+  doorLeafRegion:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
   wallSuspended: 0
+  wallRelief: 0
   facePlayerOnFirstEncounter: 1
+  gazePaintedLeft: 0
+  sideGazePaintedLeft: 1
+  rearGazePaintedLeft: 0
+  sidePaintedForRightWall: 0
   rearApproach: {fileID: 11400000, guid: 5b2155e45032383418d43ef2b8a14101, type: 2}
   roomInterior: 0
   usedForm: {fileID: 0}
@@ -35,39 +46,39 @@ MonoBehaviour:
   - sprite: {fileID: 21300000, guid: ca3727e3e5cea34439960899dd65dc58, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.083984375
-      y: 0.008463542
-      width: 0.8105469
-      height: 0.9830729
+      x: 0.09863281
+      y: 0.009765625
+      width: 0.81152344
+      height: 0.97591144
     footprint:
       serializedVersion: 2
-      x: 0.119140625
+      x: 0.19628906
       y: 0.016927084
-      width: 0.6669922
-      height: 0.21613282
+      width: 0.63671875
+      height: 0.21455729
   - sprite: {fileID: 21300000, guid: 261b81d309780c64394e2abcca8fd261, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.08300781
-      y: 0.015625
-      width: 0.8251953
-      height: 0.96028644
+      x: 0.07128906
+      y: 0.014973958
+      width: 0.90234375
+      height: 0.96158856
     footprint:
       serializedVersion: 2
-      x: 0.2685547
-      y: 0.021484375
-      width: 0.55078125
-      height: 0.21111979
+      x: 0.25390625
+      y: 0.022786459
+      width: 0.6503906
+      height: 0.21140626
   - sprite: {fileID: 21300000, guid: 56e3fc94e2ae6fd4b8b50a8bc96b3495, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.08105469
-      y: 0.014973958
-      width: 0.8779297
-      height: 0.97981775
+      x: 0.068359375
+      y: 0.011067708
+      width: 0.9033203
+      height: 0.97526044
     footprint:
       serializedVersion: 2
-      x: 0.13183594
-      y: 0.022786459
-      width: 0.71191406
-      height: 0.21541667
+      x: 0.1171875
+      y: 0.018229166
+      width: 0.75683594
+      height: 0.21441406

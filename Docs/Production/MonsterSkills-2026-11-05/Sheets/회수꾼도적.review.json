@@ -1,0 +1,96 @@
+{
+  "species": "회수꾼도적",
+  "file": "Sheets/회수꾼도적.png",
+  "sourceReady": true,
+  "generationMode": "built-in image_gen; transparent_background=true; per-state original pose style transfer",
+  "prompt": "Use case: precise style-transfer of FOUR EXISTING POSE PAINTINGS, NOT new pose or concept design.\nINPUT ROLES: image1 actual Darkest Dungeon creature is DRAWING TECHNIQUE ONLY, never camera/pose/identity. Images2,3,4,5 are immutable project originals Idle,Ready,Attack,Dead in that order. Transfer the selective irregular hand ink, large connected shadow masses, quiet matte broad local-color planes and mature severe rendering from1 onto EXACT poses in2-5. No pixel art; paint clean high-resolution brush/ink art. Preserve ALL original identities, body proportions, camera yaw/pitch, head/gaze, limbs and equipment positions, attack direction, foreshortening, original silhouette and overlap. Absolutely do not turn screen-facing attacks into lateral DD combat poses. Do not use DD1 pose as reference. No facet tessellation or triangles tiled across every surface; keep organic broad material forms and few contour cuts. No added scratches/noise/grunge/detail. Same palette families and local costume colors, deeper selective occlusion as DD drawing requires, not uniformly darkening.\nOUTPUT 1536x1024 transparent sheet,3cols x2rows,512px cells. top=exact Idle/Ready/Attack from images2/3/4. bottom=Stunned / exact Dead from image5 / EMPTY. Each original whole source composition is uniformly fitted to its cell without rotating/mirroring/recomposing. Transparent gutters; no pose crossing cell bounds; no labels/grid/ground shadow/fog/halo. True alpha0 in background. Stunned has no authored original: add only slight front-facing bent-knee recoil consistent with original Idle camera, never substitute or change any existing state. DEAD MUST PRESERVE original death arrangement (even if seated/frontal/unchanged), do not invent a side fall. Geometry must remain undistorted and hands genuinely grip the same weapons.\nSpecific original-pose locks: Recovery bandit: preserve current hood, angular partly visible lower face, rope coil on his left shoulder (screen-right), brown short cape, brass tag, dark tunic, boots and one dagger. Idle original upright slight three-quarter toward screen-left, dagger low at screen-left. Ready exact WIDE squat stance, head/front gaze toward camera, right elbow high screen-left with dagger nearly HORIZONTAL ABOVE HEAD pointing screen-right, free left hand forward screen-right. Attack exact FRONTWARD LUNGE at camera: right fist/dagger large foreshortened toward screen-left foreground, blade points down-left; forward bent knee/boot strongly projected toward camera, left hand curls at screen-right. NOT a lateral rightward profile thrust. Dead exact SIDE lie as image5: head and bent hood at screen-left, long legs right, rope stays shoulder, left forearm rests forward, loose dagger below face pointing lower-right. No changes in body direction.",
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-BrigandCutthroat.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/회수꾼도적/Idle.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/회수꾼도적/Ready.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/회수꾼도적/Attack.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/회수꾼도적/Dead.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "originalPoseReview": {
+    "passed": true,
+    "notes": {
+      "Idle": "Original near-front slightly turned idle, lower visible face, low right dagger and shoulder rope retained.",
+      "Ready": "Original wide squat, raised dagger nearly horizontal above head and open free hand toward screen-right restored.",
+      "Attack": "Original forward camera-facing lunge, large near right dagger/fist at screen-left and foreshortened forward boot restored; not lateral profile.",
+      "Dead": "Original left head/right extended legs, shoulder rope, loose dagger below head and foreground arm arrangement retained."
+    },
+    "Stunned": "No pre-existing Stunned source. Newly painted small front-facing recoil from original Idle, recorded as new state rather than preservation claim."
+  },
+  "review": {
+    "drawing": "Actual related DD source reopened beside result; selective broad irregular ink and connected dark occlusion, quiet broad matte planes, no new dense scratches/detail.",
+    "design": "Equipment/body identity and original per-state camera/gaze/action retained after previous mismatched candidate rejection.",
+    "palette": "Original material/local-color families preserved with selective deep shadows and limited pale focal edges.",
+    "geometry": "Original whole-body silhouette/limb chains/weapon grip and viewing angle checked per state.",
+    "limits": "Source pose/art inspection only; root installed-size and actual Charge weakpoint review pending."
+  },
+  "crops": [
+    {
+      "state": "Idle",
+      "x": 0,
+      "y": 0,
+      "width": 512,
+      "height": 517
+    },
+    {
+      "state": "Ready",
+      "x": 512,
+      "y": 0,
+      "width": 512,
+      "height": 516
+    },
+    {
+      "state": "Attack",
+      "x": 1024,
+      "y": 0,
+      "width": 512,
+      "height": 517
+    }
+  ],
+  "previousRejectedPose": "RejectedPose/회수꾼도적.png",
+  "alphaAnalysis": {
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "zeroFraction": 0.6608371734619141,
+    "sixthCellVisiblePixels_gt16": 46
+  },
+  "referenceSha256": {
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-BrigandCutthroat.png": "ab56215d3ce1777ca03188c3f84d20d158d98e6bf7e4fc08aec4957d56da5e64",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/회수꾼도적/Idle.png": "ee5df48471f02f0cdc4cc44263b3a79507ffb9ef5466e1c1cdc5da30bcd67903",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/회수꾼도적/Ready.png": "5f97ff2cefd0f0f277671d2e5929e883bdf61ab3c0ac93aa16376a4b777a0532",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/회수꾼도적/Attack.png": "2dff8fe59c8b56b1e505aeb4af3bf7a7ee7024bddd17edfc920cbf6eb27308de",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/회수꾼도적/Dead.png": "5f6aa9706c8458c4cb9cefa4ef422365d408797d594ed8abdc974201a9f157c1"
+  },
+  "cropReview": "Top-left sheet pixel rectangles preserve complete silhouettes that extend a few pixels past nominal grid. Neighbor bodies remain outside each rectangle.",
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/회수꾼도적-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  }
+}

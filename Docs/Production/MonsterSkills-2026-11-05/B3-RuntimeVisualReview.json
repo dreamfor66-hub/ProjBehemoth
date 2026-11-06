@@ -1,0 +1,415 @@
+{
+  "date": "2026-11-05",
+  "scope": "Visual inspection of actual existing Unity Editor capture matrix at1920x1080, generated15:49–15:50. No new Unity run or desktop action by this reviewer. Actual related DD art, immutable source states, Ready/Attack/Dead and all weak/body-circle captures opened. Unscaled screenshot crop contacts aid comparisons; they are not production artwork. This is visual geometry inspection, not attack-input/hit resolution testing. Idle and Stunned actual captures also independently opened after initial review, using unscaled contact crops. Final Sun/Moon second correction subset actual captures21:03 independently opened against actual DD Garden Guardian/Mammoth Cyst and immutable original states.",
+  "counts": {
+    "reviewedSpecies": 13,
+    "artPoseCameraAlphaPass": 13,
+    "collisionOutlinePass": 13,
+    "collisionOutlinePendingCorrection": 0,
+    "artStateEquipmentPendingCorrection": 0
+  },
+  "limitations": "Authored circle colliders intentionally represent body cores and do not trace whole silhouettes; this review does not assert pixel-perfect hit coverage, attack-input/hit resolution testing, DPS balance or user approval. Runtime assertions are from parent live matrix.",
+  "records": [
+    {
+      "species": "재가고일",
+      "artPoseCameraAlphaPass": true,
+      "collisionOutlinePass": true,
+      "overallVisualStatus": "pass_in_scoped_captures",
+      "notes": "Original front-facing stern stone head, cocked fist Ready, fist foreshortened toward player Attack, low closed-eye prone Dead retained. At game size stone is quiet broad material with connected wing/body blacks. Weak-point centers overlay lower torso; cyan body circle covers central core/legs, outer wings and fists remain outside authored core.",
+      "originals": "PoseOriginals/재가고일/OriginalStates.png",
+      "actualDDReferences": [
+        "References/dd-gargoyle.png"
+      ],
+      "runtimeContact": "RuntimeReviewB3/재가고일-RuntimeCrops.png",
+      "reviewedCaptures": [
+        "Screens/재가고일-Ready.png",
+        "Screens/재가고일-Attack.png",
+        "Screens/재가고일-Dead.png",
+        "Screens/재가고일-Idle.png",
+        "Screens/재가고일-Stunned.png"
+      ],
+      "additionalCaptureSelection": "All present WeakPoints-n screenshots; BodyCircles if no Charge.",
+      "idleStunnedVisualPass": true
+    },
+    {
+      "species": "뱀수문장",
+      "artPoseCameraAlphaPass": true,
+      "collisionOutlinePass": true,
+      "overallVisualStatus": "pass_in_scoped_captures",
+      "notes": "Original hood/head gaze, spear held high Ready, outward two-hand spear Attack and bowed low coiled Dead retained. Broad ventral bands, solid black undersides and connected pen shadows; no backdrop. Two weak centers on coil/abdomen; cyan circle is central coil/body core, spear/upper head remain outside authored core.",
+      "originals": "PoseOriginals/뱀수문장/OriginalStates.png",
+      "actualDDReferences": [
+        "References/dd-rattler.png"
+      ],
+      "runtimeContact": "RuntimeReviewB3/뱀수문장-RuntimeCrops.png",
+      "reviewedCaptures": [
+        "Screens/뱀수문장-Ready.png",
+        "Screens/뱀수문장-Attack.png",
+        "Screens/뱀수문장-Dead.png",
+        "Screens/뱀수문장-Idle.png",
+        "Screens/뱀수문장-Stunned.png"
+      ],
+      "additionalCaptureSelection": "All present WeakPoints-n screenshots; BodyCircles if no Charge.",
+      "idleStunnedVisualPass": true
+    },
+    {
+      "species": "숯불도롱뇽",
+      "artPoseCameraAlphaPass": true,
+      "collisionOutlinePass": true,
+      "overallVisualStatus": "pass_in_scoped_captures",
+      "notes": "Original low four-leg camera, crouched Ready, open maw/near right claw Attack and closed-eye folded Dead retained. Source tail flame retained. Black hide/throat structure reads at actual size without source vector facets. Weak center on shoulder/back; body circle follows broad forebody core, tail/outer toes outside authored core.",
+      "originals": "PoseOriginals/숯불도롱뇽/OriginalStates.png",
+      "actualDDReferences": [
+        "References/dd-crocodile.png"
+      ],
+      "runtimeContact": "RuntimeReviewB3/숯불도롱뇽-RuntimeCrops.png",
+      "reviewedCaptures": [
+        "Screens/숯불도롱뇽-Ready.png",
+        "Screens/숯불도롱뇽-Attack.png",
+        "Screens/숯불도롱뇽-Dead.png",
+        "Screens/숯불도롱뇽-Idle.png",
+        "Screens/숯불도롱뇽-Stunned.png"
+      ],
+      "additionalCaptureSelection": "All present WeakPoints-n screenshots; BodyCircles if no Charge.",
+      "idleStunnedVisualPass": true
+    },
+    {
+      "species": "공허의눈",
+      "artPoseCameraAlphaPass": true,
+      "collisionOutlinePass": true,
+      "overallVisualStatus": "pass_in_scoped_captures",
+      "notes": "Original four stalk eyes plus main player-facing eye, narrowed Ready, forward huge tongue Attack and low five-closed-eye Dead retained. Custom crop retains full Attack tongue. Broad organic ink folds and restricted pale eye focus. Two weak centers overlay face/mouth painted core; body circle is low main head area, outside stalks excluded.",
+      "originals": "PoseOriginals/공허의눈/OriginalStates.png",
+      "actualDDReferences": [
+        "References/dd-mammothcyst.png"
+      ],
+      "runtimeContact": "RuntimeReviewB3/공허의눈-RuntimeCrops.png",
+      "reviewedCaptures": [
+        "Screens/공허의눈-Ready.png",
+        "Screens/공허의눈-Attack.png",
+        "Screens/공허의눈-Dead.png",
+        "Screens/공허의눈-Idle.png",
+        "Screens/공허의눈-Stunned.png"
+      ],
+      "additionalCaptureSelection": "All present WeakPoints-n screenshots; BodyCircles if no Charge.",
+      "idleStunnedVisualPass": true
+    },
+    {
+      "species": "향로망령",
+      "artPoseCameraAlphaPass": true,
+      "collisionOutlinePass": true,
+      "overallVisualStatus": "pass_in_scoped_captures",
+      "notes": "Original frontal white-eye head, raised claw/held chain Ready, near claw and forward censer Attack, low crouch/floor hands/censer Dead retained. Connected purple-black robe and pale focal face/hand read with quiet materials. Weak centers overlay lower robe; body circle central lower-body core, head/raised arms outside authored core.",
+      "originals": "PoseOriginals/향로망령/OriginalStates.png",
+      "actualDDReferences": [
+        "References/dd-collector.png"
+      ],
+      "runtimeContact": "RuntimeReviewB3/향로망령-RuntimeCrops.png",
+      "reviewedCaptures": [
+        "Screens/향로망령-Ready.png",
+        "Screens/향로망령-Attack.png",
+        "Screens/향로망령-Dead.png",
+        "Screens/향로망령-Idle.png",
+        "Screens/향로망령-Stunned.png"
+      ],
+      "additionalCaptureSelection": "All present WeakPoints-n screenshots; BodyCircles if no Charge.",
+      "idleStunnedVisualPass": true
+    },
+    {
+      "species": "핏빛백작",
+      "artPoseCameraAlphaPass": true,
+      "collisionOutlinePass": true,
+      "overallVisualStatus": "pass_in_scoped_captures",
+      "notes": "Original three-quarter head/gaze retained rather than copying DD side view. Cocked claw Ready, original huge camera-reaching open claw Attack, seated slumped closed-eye Dead with goblet retained. Quiet claret/black cape and hand-ink face/claw. Three weak centers overlay coat/waist areas. Cyan circle covers coat/lower body core, head/claw outside authored area.",
+      "originals": "PoseOriginals/핏빛백작/OriginalStates.png",
+      "actualDDReferences": [
+        "References/dd-esquire.png"
+      ],
+      "runtimeContact": "RuntimeReviewB3/핏빛백작-RuntimeCrops.png",
+      "reviewedCaptures": [
+        "Screens/핏빛백작-Ready.png",
+        "Screens/핏빛백작-Attack.png",
+        "Screens/핏빛백작-Dead.png",
+        "Screens/핏빛백작-Idle.png",
+        "Screens/핏빛백작-Stunned.png"
+      ],
+      "additionalCaptureSelection": "All present WeakPoints-n screenshots; BodyCircles if no Charge.",
+      "idleStunnedVisualPass": true
+    },
+    {
+      "species": "재의대사제",
+      "artPoseCameraAlphaPass": true,
+      "collisionOutlinePass": true,
+      "overallVisualStatus": "pass_in_scoped_captures",
+      "notes": "Original skull mask/gaze, lantern raised above bent arm Ready, near big open claw/forward lantern Attack, kneeling slumped head/floor hand/sideways lantern Dead retained. Substantial connected hood/robe blacks, muted claret and localized violet cage light. Weak centers over lower stole/robe, cyan circle lower body core; no clipping/opaque fog.",
+      "originals": "PoseOriginals/재의대사제/OriginalStates.png",
+      "actualDDReferences": [
+        "References/dd-necromancer.png"
+      ],
+      "runtimeContact": "RuntimeReviewB3/재의대사제-RuntimeCrops.png",
+      "reviewedCaptures": [
+        "Screens/재의대사제-Ready.png",
+        "Screens/재의대사제-Attack.png",
+        "Screens/재의대사제-Dead.png",
+        "Screens/재의대사제-Idle.png",
+        "Screens/재의대사제-Stunned.png"
+      ],
+      "additionalCaptureSelection": "All present WeakPoints-n screenshots; BodyCircles if no Charge.",
+      "idleStunnedVisualPass": true
+    },
+    {
+      "species": "해우상",
+      "artPoseCameraAlphaPass": true,
+      "collisionOutlinePass": true,
+      "overallVisualStatus": "pass_in_scoped_captures",
+      "notes": "Actual final21:03 capture compared with immutable original state sheet and related actual DD art. Original player-directed face/central eye, state-specific pose/camera, broad quiet material and connected ink values retained. Two authored circles now cover main face/central eye core and lower bindings/cloth. Original on-screen framing restored; artwork no longer shifts down over player. Rays/outer horn extremities remain outside central-core circles by intentional authored coverage. No opaque fog/alpha rectangle or clipping.",
+      "originals": "PoseOriginals/해우상/OriginalStates.png",
+      "actualDDReferences": [
+        "References/dd-gardenguardian.png"
+      ],
+      "runtimeContact": "RuntimeReviewB3/해우상-RuntimeCrops.png",
+      "reviewedCaptures": [
+        "Screens/해우상-Ready.png",
+        "Screens/해우상-Attack.png",
+        "Screens/해우상-Dead.png",
+        "Screens/해우상-Idle.png",
+        "Screens/해우상-Stunned.png"
+      ],
+      "additionalCaptureSelection": "All present WeakPoints-n screenshots; BodyCircles if no Charge.",
+      "idleStunnedVisualPass": true,
+      "priorReviewNotes": "Original round severe sun face and three rays, original upright Ready, tilted/side-cloth Attack and intact low closed-eye tilted Dead retained. Quiet matte bronze/ivory at actual game size. ART passes, but cyan body circle centers on lower cloth tails and misses most face plaque. Collision-outline alignment fails pending authored geometry correction.",
+      "framingPass": true,
+      "followUpCapture": "Screens/해우상-BodyCircles.png",
+      "followUpCaptureLocalTime": "2026-11-05 21:03",
+      "finalHitboxes": [
+        {
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 65
+        },
+        {
+          "center": {
+            "x": 20,
+            "y": 105
+          },
+          "radius": 65
+        }
+      ],
+      "derivedFootprintY": -65
+    },
+    {
+      "species": "달우상",
+      "artPoseCameraAlphaPass": true,
+      "collisionOutlinePass": true,
+      "overallVisualStatus": "pass_in_scoped_captures",
+      "notes": "Actual final21:03 capture compared with immutable original state sheet and related actual DD art. Original player-directed face/central eye, state-specific pose/camera, broad quiet material and connected ink values retained. Two authored circles now cover main face/central eye core and lower bindings/cloth. Original on-screen framing restored; artwork no longer shifts down over player. Rays/outer horn extremities remain outside central-core circles by intentional authored coverage. No opaque fog/alpha rectangle or clipping.",
+      "originals": "PoseOriginals/달우상/OriginalStates.png",
+      "actualDDReferences": [
+        "References/dd-gardenguardian.png",
+        "References/dd-mammothcyst.png"
+      ],
+      "runtimeContact": "RuntimeReviewB3/달우상-RuntimeCrops.png",
+      "reviewedCaptures": [
+        "Screens/달우상-Ready.png",
+        "Screens/달우상-Attack.png",
+        "Screens/달우상-Dead.png",
+        "Screens/달우상-Idle.png",
+        "Screens/달우상-Stunned.png"
+      ],
+      "additionalCaptureSelection": "All present WeakPoints-n screenshots; BodyCircles if no Charge.",
+      "idleStunnedVisualPass": true,
+      "priorReviewNotes": "Original frontal central slit eye, upright Ready, near low left horn/raised right horn Attack, intact low closed-eye fallen Dead retained. Last ink revision uses connected blacks and quiet curved matte fields; no surface pits at gameplay size. ART passes, but cyan circle centers on hanging ribbon below the eye/central crescent body. Collision-outline alignment fails pending correction.",
+      "framingPass": true,
+      "followUpCapture": "Screens/달우상-BodyCircles.png",
+      "followUpCaptureLocalTime": "2026-11-05 21:03",
+      "finalHitboxes": [
+        {
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 65
+        },
+        {
+          "center": {
+            "x": 20,
+            "y": 105
+          },
+          "radius": 65
+        }
+      ],
+      "derivedFootprintY": -65
+    },
+    {
+      "species": "잿불왕",
+      "artPoseCameraAlphaPass": true,
+      "collisionOutlinePass": true,
+      "overallVisualStatus": "pass_in_scoped_captures",
+      "notes": "Original frontal skull/robe, left curled hand Ready, near reaching claw Attack and seated head-down Dead/staff along floor preserved. Mature broad robe blacks and selective ivory fur/stole light. Both charge-pattern screenshots reviewed; all weak centers overlay robe/waist core, cyan lower-body core is consistent. No clipping/alpha rectangle.",
+      "originals": "PoseOriginals/잿불왕/OriginalStates.png",
+      "actualDDReferences": [
+        "References/dd-necromancer.png",
+        "References/dd-collector.png"
+      ],
+      "runtimeContact": "RuntimeReviewB3/잿불왕-RuntimeCrops.png",
+      "reviewedCaptures": [
+        "Screens/잿불왕-Ready.png",
+        "Screens/잿불왕-Attack.png",
+        "Screens/잿불왕-Dead.png",
+        "Screens/잿불왕-Idle.png",
+        "Screens/잿불왕-Stunned.png"
+      ],
+      "additionalCaptureSelection": "All present WeakPoints-n screenshots; BodyCircles if no Charge.",
+      "idleStunnedVisualPass": true
+    },
+    {
+      "species": "일식의키메라",
+      "artPoseCameraAlphaPass": true,
+      "collisionOutlinePass": true,
+      "overallVisualStatus": "pass_in_scoped_captures",
+      "notes": "Original frontal roaring head/chest, cocked fist Ready, large near open claw Attack and frontal folded low Dead preserved. Ominous lion/ram identity, substantial connected blacks, source wings/tail complete. Three charge-pattern captures reviewed; weak centers over abdomen/lower torso; cyan is central core/legs, outer wings/arms outside authored area. Separate support statues retain species scale.",
+      "originals": "PoseOriginals/일식의키메라/OriginalStates.png",
+      "actualDDReferences": [
+        "References/dd-gargoyle.png",
+        "References/DD-SwinePrince.png"
+      ],
+      "runtimeContact": "RuntimeReviewB3/일식의키메라-RuntimeCrops.png",
+      "reviewedCaptures": [
+        "Screens/일식의키메라-Ready.png",
+        "Screens/일식의키메라-Attack.png",
+        "Screens/일식의키메라-Dead.png",
+        "Screens/일식의키메라-Idle.png",
+        "Screens/일식의키메라-Stunned.png"
+      ],
+      "additionalCaptureSelection": "All present WeakPoints-n screenshots; BodyCircles if no Charge.",
+      "idleStunnedVisualPass": true
+    },
+    {
+      "species": "파계기마수",
+      "artPoseCameraAlphaPass": true,
+      "collisionOutlinePass": true,
+      "overallVisualStatus": "pass_in_scoped_captures",
+      "notes": "Original frontal helmet, overhead halberd/lifted foreleg Ready, two-hand forward diagonal leap Attack and low folded horse legs/floor halberd Dead retained. Four horse legs and straight connected shaft/hand grips intact; matte armor/claret reads with connected blacks. Three weak centers cover hindquarter/torso/leg region and body circle central horse core. No alpha box or clipping.",
+      "originals": "PoseOriginals/파계기마수/OriginalStates.png",
+      "actualDDReferences": [
+        "References/dd-swinetaur.png"
+      ],
+      "runtimeContact": "RuntimeReviewB3/파계기마수-RuntimeCrops.png",
+      "reviewedCaptures": [
+        "Screens/파계기마수-Ready.png",
+        "Screens/파계기마수-Attack.png",
+        "Screens/파계기마수-Dead.png",
+        "Screens/파계기마수-Idle.png",
+        "Screens/파계기마수-Stunned.png"
+      ],
+      "additionalCaptureSelection": "All present WeakPoints-n screenshots; BodyCircles if no Charge.",
+      "idleStunnedVisualPass": true,
+      "stunnedIssue": "Resolved by Stunned-only crop.source override; original halberd held in closed image-right hand, four connected skeletal legs and bow maintained. Actual20:46:45 screenshot opened with original Idle and actual DD Swinetaur; no clipping, alpha backdrop, extra limb or detached equipment.",
+      "stunnedFollowUpCapture": "Screens/파계기마수-Stunned.png",
+      "stunnedOverrideSource": "Sheets/파계기마수-StunnedCorrection.png",
+      "unchangedOtherProductionFrames": {
+        "installed idle png": true,
+        "installed ready png": true,
+        "installed attack png": true,
+        "installed dead png": true
+      }
+    },
+    {
+      "species": "잿불의용",
+      "artPoseCameraAlphaPass": true,
+      "collisionOutlinePass": true,
+      "overallVisualStatus": "pass_in_scoped_captures",
+      "notes": "Original player-facing three-quarter dragon, braced open-mouth Ready, upright original fire-breath down-right Attack, original repeated upright Idle Dead retained. Source-original Dead is intentionally not a corpse redesign. Large on-screen near body volume and four distinct anatomical weak centers at head, chest, forepaws; body circles cover head/torso/paws. No opaque fog or alpha box.",
+      "originals": "PoseOriginals/잿불의용/OriginalStates.png",
+      "actualDDReferences": [
+        "References/dd-crocodile.png",
+        "References/dd-gargoyle.png"
+      ],
+      "runtimeContact": "RuntimeReviewB3/잿불의용-RuntimeCrops.png",
+      "reviewedCaptures": [
+        "Screens/잿불의용-Ready.png",
+        "Screens/잿불의용-Attack.png",
+        "Screens/잿불의용-Dead.png",
+        "Screens/잿불의용-Idle.png",
+        "Screens/잿불의용-Stunned.png"
+      ],
+      "additionalCaptureSelection": "All present WeakPoints-n screenshots; BodyCircles if no Charge.",
+      "idleStunnedVisualPass": true
+    }
+  ],
+  "idleStunnedContacts": {
+    "RuntimeReviewB3/IdleStun-1.png": [
+      "재가고일",
+      "뱀수문장",
+      "숯불도롱뇽"
+    ],
+    "RuntimeReviewB3/IdleStun-2.png": [
+      "공허의눈",
+      "향로망령",
+      "핏빛백작"
+    ],
+    "RuntimeReviewB3/IdleStun-3.png": [
+      "재의대사제",
+      "해우상",
+      "달우상"
+    ],
+    "RuntimeReviewB3/IdleStun-4.png": [
+      "잿불왕",
+      "일식의키메라"
+    ],
+    "RuntimeReviewB3/IdleStun-5.png": [
+      "파계기마수",
+      "잿불의용"
+    ]
+  },
+  "resolvedIssues": [
+    {
+      "species": "파계기마수",
+      "issue": "Stunned had no halberd",
+      "resolution": "Original other4 production frame PNG bytes unchanged; only Stunned from approved crop.source override. Actual fresh Stunned screenshot20:46:45 passes equipment/pose/geometry/alpha and actual DD rendering comparison."
+    },
+    {
+      "species": [
+        "해우상",
+        "달우상"
+      ],
+      "priorIssue": [
+        {
+          "species": [
+            "해우상",
+            "달우상"
+          ],
+          "cyanCircleScreenBounds": [
+            899,
+            604,
+            1020,
+            725
+          ],
+          "cyanCircleScreenCenter": [
+            959.5,
+            664.5
+          ],
+          "approximateIntendedBodyFocus": [
+            980,
+            566
+          ],
+          "currentAuthoredHitbox": {
+            "center": {
+              "x": 0,
+              "y": 0
+            },
+            "radius": 65,
+            "combatScale": 0.74
+          },
+          "suggestion": "Preserve radius65 and first try center approximately(20,105) in authored actor-local units. Parent must confirm default formation and saved footprint behavior plus actual rerun. No data changed by reviewer."
+        }
+      ],
+      "intermediateAttempt": "Moving only collider center aligned face core but root observed framing shifted downward because tightPoseFrames was false. Rejected before final capture.",
+      "resolution": "Restore original(0,0)r65 plus second(20,105)r65 authored circle per species using existing reusable hitbox list. DerivedFootprintY=-65 preserved, final actual21:03 captures show original framing and aligned face/eye plus cloth coverage. Actual DD and original states re-opened; pass."
+    }
+  ],
+  "openIssues": [],
+  "overallVisualStatus": "13_species_pass_in_scoped_actual_captures"
+}

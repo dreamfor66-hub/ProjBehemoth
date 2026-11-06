@@ -1,0 +1,38 @@
+[
+  {
+    "key": "DoorForwardCrop",
+    "target": "Assets/Art/World/Angular/Backdrops/B3-Forward.png",
+    "args": {
+      "prompt": "Use case: lighting-weather / COLOR-ONLY retouch of image1. Image1 is a tight crop of the actual ORIGINAL doorway, so you can preserve the precise original drawing. Image2 is the new B3 color-only background for existing material colors only. Change ONLY colors/brightness INSIDE original painted planes to low-chroma dark neutral charcoal stone, tiny muted local amber faces near the mid arch, dark oxblood on existingredbands. Keep EXACT original door-frame drawing, aspect, all stone borders, vertex/joint positions, black door aperture shape, threshold corners, inner/outer jambs and existing contours; no extra cracks, grain, mottling, texture, bevels, jagged edges, material marks or architecture. No enlargement in one axis, no camera change. Keep opaque black doorway hole and true transparent outside. One existing doorway frame only. This is NOT a new frame design. Preserve the entire original frame silhouette including its exact narrow/tall aspect; do not add any surrounding wall/pillar/border/pedestal.",
+      "referenced_image_paths": [
+        "E:/Github/Proj_Behemoth/Docs/Production/AppliedColorDirection-2026-11-01/B3/CropInputs/B3-Forward-Original.png",
+        "C:/Users/user/.codex/generated_images/01a19684-e510-77c1-ad42-ab37880c25b8/exec-c7e2f5ec-b382-4f90-8df8-a2cc08829498.png"
+      ],
+      "transparent_background": true
+    }
+  },
+  {
+    "key": "DoorLeftCrop",
+    "target": "Assets/Art/World/Angular/Backdrops/B3-Left.png",
+    "args": {
+      "prompt": "Use case: lighting-weather / COLOR-ONLY retouch of image1. Image1 is a tight crop of the actual ORIGINAL doorway, so you can preserve the precise original drawing. Image2 is the new B3 color-only background for existing material colors only. Change ONLY colors/brightness INSIDE original painted planes to low-chroma dark neutral charcoal stone, tiny muted local amber faces near the mid arch, dark oxblood on existingredbands. Keep EXACT original door-frame drawing, aspect, all stone borders, vertex/joint positions, black door aperture shape, threshold corners, inner/outer jambs and existing contours; no extra cracks, grain, mottling, texture, bevels, jagged edges, material marks or architecture. No enlargement in one axis, no camera change. Keep opaque black doorway hole and true transparent outside. One existing doorway frame only. This is NOT a new frame design. Remove ONLY the unrelated copied pillar/wall segment ABOVE the actual sloped lintel apex at about cropx105,y115: return alpha0 above the door's real top contour. Do NOT shorten/reshape the actual triangular lintel or jamb. The entire real frame below that apex is preserved. No background rectangle.",
+      "referenced_image_paths": [
+        "E:/Github/Proj_Behemoth/Docs/Production/AppliedColorDirection-2026-11-01/B3/CropInputs/B3-Left-Original.png",
+        "C:/Users/user/.codex/generated_images/01a19684-e510-77c1-ad42-ab37880c25b8/exec-c7e2f5ec-b382-4f90-8df8-a2cc08829498.png"
+      ],
+      "transparent_background": true
+    }
+  },
+  {
+    "key": "DoorRightCrop",
+    "target": "Assets/Art/World/Angular/Backdrops/B3-Right.png",
+    "args": {
+      "prompt": "Use case: lighting-weather / COLOR-ONLY retouch of image1. Image1 is a tight crop of the actual ORIGINAL doorway, so you can preserve the precise original drawing. Image2 is the new B3 color-only background for existing material colors only. Change ONLY colors/brightness INSIDE original painted planes to low-chroma dark neutral charcoal stone, tiny muted local amber faces near the mid arch, dark oxblood on existingredbands. Keep EXACT original door-frame drawing, aspect, all stone borders, vertex/joint positions, black door aperture shape, threshold corners, inner/outer jambs and existing contours; no extra cracks, grain, mottling, texture, bevels, jagged edges, material marks or architecture. No enlargement in one axis, no camera change. Keep opaque black doorway hole and true transparent outside. One existing doorway frame only. This is NOT a new frame design. Preserve the entire original frame silhouette including its exact narrow/tall aspect; do not add any surrounding wall/pillar/border/pedestal.",
+      "referenced_image_paths": [
+        "E:/Github/Proj_Behemoth/Docs/Production/AppliedColorDirection-2026-11-01/B3/CropInputs/B3-Right-Original.png",
+        "C:/Users/user/.codex/generated_images/01a19684-e510-77c1-ad42-ab37880c25b8/exec-c7e2f5ec-b382-4f90-8df8-a2cc08829498.png"
+      ],
+      "transparent_background": true
+    }
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "species": "철갑사마귀",
+  "file": "Sheets/철갑사마귀.png",
+  "sourceReady": false,
+  "generationMode": "built-in image_gen; transparent_background=true",
+  "prompt": "Create NEW original production paintings from the subject description below, using the FIRST actual Darkest Dungeon sprite as the PRIMARY pictorial authority for BOTH hand drawing technique and mature character design. This must look as if Chris Bourassa's Darkest Dungeon production team painted a new sequel enemy, not a clean angular cartoon repainted darker. Draw irregular selective brush-ink contours, broad connected black shadow shapes swallowing parts of the anatomy, simple organically curving local-color silhouettes, quiet broad flat matte hand-painted middle tones and scarce sharp warm highlights; NO speckles, corrosion mottling, film grain or dry-brush noise. Bold expressive anatomy and credible sinister gravity; never a toy, chibi mascot, vector icon, cel-shaded 3D or geometric low-poly monster. Absolutely NO patchwork triangle/quadrilateral bevel facets, no little polygon highlights tiled over every limb. Vary line thickness naturally, use rounded anatomical masses where anatomy is round; don't keep the old polygon contour. Keep the same species identity described, NOT the old drawing style. The LAST input is existing project identity only; thoroughly redesign its illustration. No tracing/copying any DD enemy; create new poses of the project's creature. Draw FIVE distinct entire-body paintings on a 1536x1024 sheet with 3 columns,2 rows: top Idle/Ready/Attack, bottom Stunned/Dead/EMPTY. 512x512 equal cells, each full creature contained with transparent gutters, no labels/grid lines. Static, individually authored anticipation, exact striking instant, real hurt posture and collapsed death. All body parts stay anatomically connected; preserve same body mass/view across poses. Background is truly alpha=0 everywhere outside creature; NO gradient/halo/fog/shadow/ground/effect/panel/background paint. Characters opaque, clean anti-aliased contour. Empty bottom-right contains NOTHING. Subject: Ironclad Mantis, an upright stylized fantasy insect creature for a game. Six limbs total: two large curved raptorial forelimbs, two small hooked middle claws, two long bent rear supporting legs. Triangular head with two antennae, small pale eyes, paired mandibles. Muted gray-olive chitin body, broad strong crescent forelimbs, quiet curved shell plates with dark undersides. First actual DD Chevalier is the relevant large arthropod picture reference for insect anatomy and economical hand-ink, not a model to copy; retain the project's mantis and no uniform, wig, nose or bright accents. Make credible predatory insect anatomy with six naturally joined limbs, not a humanoid robot of polygon armor. Five poses: Idle forelimbs down, Ready draws main forelimbs above shoulders, Attack forward crossing scythes in exact action instant, Stunned thorax turned and one forelimb low, Dead full body lying folded on side with all six legs present. No gore. Anatomy/antennae/blade shapes entirely contained inside each cell. Calm broad matte surfaces and large connected shadows, no added spikes or grain.",
+  "references": [
+    "Docs/Production/MonsterSkills-2026-11-05/References/DD-Chevalier.png",
+    "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철갑사마귀_Idle.png"
+  ],
+  "subjectReference": "Actual DD Chevalier isolated sprite; raptorial forelimbs/arthropod joints/ink masses, without copying its clothing or red throat.",
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "review": {
+    "drawing": "Broad irregular hand-ink and connected shadows; organic rounded volumes and selective curved plate/chitin highlights instead of clean triangular tiles. Compared directly actual DD subject again at 512px cells.",
+    "design": "Mature six-limb chitin predator retains two large scythes, two middle hooks, two hind legs and antennae.",
+    "palette": "Muted gray/olive/brown materials, black cavities, selected old bone/metal light; no luminous plane wash.",
+    "geometry": "All six limbs remain attached, scythes continuous, antennae intact, body volume retained; dead claw tips include custom crop.",
+    "result": "Source ready for installation, final installed-size/runtime composition pending root.",
+    "history": "Initial clean vector/toy result preserved under History/B1-v1 and not a style authority."
+  },
+  "crops": [
+    {
+      "state": "Dead",
+      "x": 510,
+      "y": 512,
+      "width": 540,
+      "height": 512
+    }
+  ],
+  "provenanceFile": "References/B1-SubjectReferences.json",
+  "originalPoseReview": {
+    "passed": false,
+    "notes": "Rejected after latest explicit user correction: all original state composition, pose and player-facing gaze must remain. Prior creative redraw is not accepted."
+  }
+}

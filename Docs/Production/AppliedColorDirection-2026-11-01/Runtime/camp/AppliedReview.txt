@@ -1,0 +1,37 @@
+PASS reachable button Choice_0
+PASS pointer reaches Choice_0; actual Choice_0
+PASS camp actual chapter 1
+PASS saved blind camp alcove B1
+SCREEN Camp-B1-World
+PASS reachable button Interaction Area
+PASS pointer reaches Interaction Area; actual Interaction Area
+PASS new actual painted camp popup B1
+PASS full resolution painted camp source B1
+SCREEN Camp-B1-Popup
+PASS reachable button CompactChoice_2
+PASS pointer reaches CompactChoice_2; actual CompactChoice_2
+PASS camp leave returns to same alcove B1
+PASS camp actual chapter 2
+PASS saved blind camp alcove B2
+SCREEN Camp-B2-World
+PASS reachable button Interaction Area
+PASS pointer reaches Interaction Area; actual Interaction Area
+PASS new actual painted camp popup B2
+PASS full resolution painted camp source B2
+SCREEN Camp-B2-Popup
+PASS reachable button CompactChoice_2
+PASS pointer reaches CompactChoice_2; actual CompactChoice_2
+PASS camp leave returns to same alcove B2
+PASS camp actual chapter 3
+PASS saved blind camp alcove B3
+SCREEN Camp-B3-World
+PASS reachable button Interaction Area
+PASS pointer reaches Interaction Area; actual Interaction Area
+PASS new actual painted camp popup B3
+PASS full resolution painted camp source B3
+SCREEN Camp-B3-Popup
+PASS reachable button CompactChoice_2
+PASS pointer reaches CompactChoice_2; actual CompactChoice_2
+PASS camp leave returns to same alcove B3
+PASS camp review returns to start
+30 checks; 0 failures. Scoped Unity Canvas/event-system review; no extra Editor or balance suite.

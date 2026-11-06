@@ -1,0 +1,39 @@
+﻿{
+    "Method":  "Deterministic pointwise RGB material grading; no regeneration",
+    "Gains":  [
+                  0.91612903225806452,
+                  0.93877551020408168,
+                  0.94482758620689655,
+                  0.87330316742081449,
+                  0.88888888888888884,
+                  0.9050279329608939,
+                  0.8,
+                  0.75555555555555554,
+                  0.76470588235294124,
+                  0.98148148148148151,
+                  0.96396396396396389,
+                  0.925
+              ],
+    "GainOrder":  "steel RGB, ivory RGB, blue RGB, leather RGB",
+    "Master":  "E:\\Github\\Proj_Behemoth\\Docs\\Production\\WarriorIdleColorRestore-2026-11-06\\Prepared\\Master.png",
+    "Targets":  [
+                    {
+                        "ChangedRgbPixels":  320254,
+                        "Prepared":  "E:\\Github\\Proj_Behemoth\\Docs\\Production\\WarriorIdleColorRestore-2026-11-06\\Prepared\\World.png",
+                        "ProtectedInkPixels":  238869,
+                        "Width":  2896,
+                        "Height":  2704,
+                        "Target":  "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Warrior_Idle.png",
+                        "Backup":  "E:\\Github\\Proj_Behemoth\\Docs\\Production\\WarriorIdleColorRestore-2026-11-06\\Before\\Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Warrior_Idle.png"
+                    },
+                    {
+                        "ChangedRgbPixels":  22612,
+                        "Prepared":  "E:\\Github\\Proj_Behemoth\\Docs\\Production\\WarriorIdleColorRestore-2026-11-06\\Prepared\\Combat.png",
+                        "ProtectedInkPixels":  17110,
+                        "Width":  518,
+                        "Height":  432,
+                        "Target":  "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Characters\\Combat\\Warrior\\T_Sprite_Character_Warrior_Idle.png",
+                        "Backup":  "E:\\Github\\Proj_Behemoth\\Docs\\Production\\WarriorIdleColorRestore-2026-11-06\\Before\\Assets\\Art\\Characters\\Combat\\Warrior\\T_Sprite_Character_Warrior_Idle.png"
+                    }
+                ]
+}

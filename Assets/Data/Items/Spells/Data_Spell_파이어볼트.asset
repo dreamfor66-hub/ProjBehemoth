@@ -11,36 +11,50 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 526f8821b35880c4995327257ee3bced, type: 3}
   m_Name: "Data_Spell_\uD30C\uC774\uC5B4\uBCFC\uD2B8"
-  m_EditorClassIdentifier: 
+  m_EditorClassIdentifier: null
   textKeys:
   - propertyPath: displayName
     key: data.spelldata.ember.displayname
     lastText: "\uD30C\uC774\uC5B4\uBCFC\uD2B8"
   - propertyPath: description
     key: data.spelldata.ember.description
-    lastText: "\uADF8\uC740 \uBC29\uD5A5\uC73C\uB85C \uD654\uC5FC\uD0C4\uC744 \uB0A0\uB824
-      \uC801\uC744 \uAD00\uD1B5\uD55C\uB2E4."
+    lastText: "\uC9C0\uC815\uD55C \uC6D0\uD615 \uBC94\uC704\uC758 \uC801\uC5D0\uAC8C
+      \uD654\uC5FC\uD0C4\uC744 \uB0A0\uB824 \uD654\uC5FC \uD53C\uD574 36\uC744 \uC90D\uB2C8\uB2E4."
   textOwnerGuid: fee773feed6f55743b7a6ebb9bb8e1aa
   id: Ember
   displayName: "\uD30C\uC774\uC5B4\uBCFC\uD2B8"
-  description: "\uADF8\uC740 \uBC29\uD5A5\uC73C\uB85C \uD654\uC5FC\uD0C4\uC744 \uB0A0\uB824
-    \uC801\uC744 \uAD00\uD1B5\uD55C\uB2E4."
-  icon: {fileID: 21300000, guid: 6d0ae3efd0365ad09b6f9452cb06cb1a, type: 3}
-  mpCost: 8
+  description: "\uC9C0\uC815\uD55C \uC6D0\uD615 \uBC94\uC704\uC758 \uC801\uC5D0\uAC8C
+    \uD654\uC5FC\uD0C4\uC744 \uB0A0\uB824 \uD654\uC5FC \uD53C\uD574 36\uC744 \uC90D\uB2C8\uB2E4."
+  icon: {fileID: 21300000, guid: 6aff5091f5f58794b9333cf065e3d993, type: 3}
   tier: 0
-  abilities: []
-  duration: 0
-  pulseInterval: 1
-  pulses: 1
   element: 0
-  shape: 0
-  targeting: 1
-  defaultSlot: 1
-  castingSeconds: 0.4
+  mpCost: 8
   cooldownSeconds: 4
-  openingCooldownSeconds: 0
-  damage: 36
-  width: 25
-  radius: 145
-  chainTargets: 3
-  slowSeconds: 0
+  allowedCharacters: 
+  aimMode: 0
+  allegiance: 0
+  readyPose: 0
+  castPose: 0
+  actorTargets: 4
+  hitInterval: 0.12
+  indicators:
+  - type: 0
+    startPos: {x: -0, y: -1200}
+    endPos: {x: 0, y: 1200}
+    radius: 145
+    offset: {x: 0, y: 0}
+    hitId: 0
+  hits:
+  - hitId: 0
+    damage:
+      basis: 0
+      amount: 36
+      variables: []
+      count: 1
+      maximum: 0
+      multiplyByBuffStacks: 0
+      scale: 0
+      scaleRatio: 0
+      guardAmount: -1
+    hitFxType: 4
+    hitApplyBuff: []

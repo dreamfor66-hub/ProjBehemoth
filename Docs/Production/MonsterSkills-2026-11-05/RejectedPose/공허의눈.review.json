@@ -1,0 +1,58 @@
+{
+  "species": "공허의눈",
+  "date": "2026-11-05",
+  "mode": "built-in image_gen",
+  "sheet": "Sheets/공허의눈.png",
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  "references": [
+    {
+      "path": "References/dd-mammothcyst.png",
+      "url": "https://bogleech.com/vgmonsters/dd-mammothcyst.png",
+      "search": "darkestDungeon shambler official monster sprite",
+      "role": "actual DD original image linked from monster article, directly opened"
+    },
+    {
+      "path": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_공허의눈_Idle.png",
+      "role": "installed identity, silhouette and count of four eye stalks, opened"
+    }
+  ],
+  "prompts": [
+    "Use case: stylized-concept. Production combat sprite sheet for Behemoth: original Void Eye horror. Input1 actual Darkest Dungeon Mammoth Cyst is DRAWING/SHADOW/MATURE HORROR reference only, do not copy its subject. Input2 current project Void Eye is IDENTITY reference: one large central pale slit-pupil eye above a fanged mouth, exactly four short eye stalks around a heavy rounded body, gray-olive flesh and muted claret eyelids/tongue. Redraw as a convincingly ominous Darkest Dungeon sequel enemy, an adult eldritch organism, no mascot/anime/cute expression, no round glossy cartoon eyes. Preserve core silhouette, eye-stalk count and body volume. Heavy selective hand ink with huge connected solid-black interior shadow masses, only a few broad matte olive-gray flesh planes; limited pallid light on central eye and teeth; no tiny texture or wrinkles across everything, no polished gradients or triangle facets. ONE landscape 1536x1024 exact 3x2 sheet, six equal invisible square cells. Top row Idle (hovering forward with limbs held low), Ready (stalks braced back, central pupil contracted, maw gathering tension), Attack (central eye wide, mouth thrust forward and thick tongue lashing, no projectile/effect). Bottom row Stunned (main eye squinted/slumped stalks), Dead (collapsed body, stalks limp, eye shut, lifeless without blood spray), sixth cell completely EMPTY. Five separately drawn authored full-body poses of precisely the same design/scale; not rotations/scaling of one image, no repeats. Every subject completely inside its cell, at least 35px transparent margin on every side and no overlaps. The output must have TRUE transparent alpha ZERO background, including between the stalks and all sixth cell; do not paint white/gray translucent paper. No smoke, no aura, no glow, no mist, no cast/drop shadows, no ground, no stage, no labels, no text or panel lines.",
+    "Edit target image 1 Void Eye five-pose sprite sheet, actual DD monster image2 is the horror/ink reference. Two fixes together: (1) The current sheet is too friendly/cute and smooth. Keep exactly one main slit eye, four eye stalks, tooth maw and thick tongue and SAME cell layout/silhouette/palette, but make a disturbing adult eldritch organism: deep sunken eyelid rims with black socket masses, a huge unblinking cream eyeball with no cartoon glints, thick taut muscle folds described with just a few forceful ink cuts, uneven predatory teeth, a long heavy muscular tongue rather than a cute curled smile. Replace smooth uniform outline with selective brutal DD ink and connected hard black shadows. No surface speckles or micro-detail. (2) Remove every white/gray background pixel and soft halo. Background alpha must be exactly ZERO everywhere outside the five opaque creatures; bottom-right cell must be entirely transparent alpha ZERO, not white translucent paper. No cast shadow, no aura, no smoke. Five distinct original full-body poses remain top Idle/Ready/Attack, bottom Stunned/Dead/empty with 35px clear margins inside each equal 512px square cell. Keep complete stalks/tongue in frame, no labels/grid."
+  ],
+  "review": {
+    "drawing": "Candidate compared to actual DD Mammoth Cyst: heavy joined black socket/maw/underside and forceful selected folds replace flat vector look. Matte broad flesh; some close folds, no uniform speckles.",
+    "design": "Initial cute smooth candidate rejected. Revised sunken rims, no cartoon glints and predatory irregular teeth retain one central eye and exactly four stalks.",
+    "palette": "Muted olive-gray, claret tongue/eyelids and cream eye focus preserve identity while exposing only limited flesh planes.",
+    "geometry": "Five distinct drawings, complete eye stalks, tongue attaches inside maw; Attack elongation is newly drawn, not a transform. Cell margins intact.",
+    "alpha": {
+      "zeroFraction": 0.5668481191,
+      "corner": [
+        26,
+        23,
+        16,
+        0
+      ],
+      "sixthCellMax": 1,
+      "edgeMax": 1
+    },
+    "limits": "Root needs actual combat-size review and runtime install. Initial sheet failed background alpha; corrected using built-in imagegen."
+  },
+  "status": "rejected_latest_user_camera_pose_preservation",
+  "strictReview": "Connected blacks alone are insufficient: current candidate retains clean triangular/vector construction from original identity source. Must redraw with related actual DD creature as primary input.",
+  "sourceReady": false,
+  "latestUserCorrection": "DD is drawing style only; preserve original front-facing camera, gaze and authored per-state pose. Prior generation invented poses / side views and cannot be installed."
+}

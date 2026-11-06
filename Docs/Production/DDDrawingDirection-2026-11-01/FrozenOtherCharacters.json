@@ -1,0 +1,802 @@
+[
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Barbarian.meta",
+    "sha256": "47d743551aac11589b2f90f50741ff64a54761dc6447d9362aff27f19fe2633a"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Monk.meta",
+    "sha256": "758f2161e5e6c5580c44ad8a3c77b6528920558be813a2c09368e4563ffff784"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Rogue.meta",
+    "sha256": "f6840af35d5eb295e3ec50465caee5bf3654d4b3e8253fc35d8a51267e4802ae"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Samurai.meta",
+    "sha256": "06ae76ef7d0493d2571ebb1cc965ab55c96894d46929f414a205253b78e8ab51"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Wizard.meta",
+    "sha256": "49205a43df188c6108a1fd2e0ff0bdcb3d0626d46d8e57167287e378a96f54ae"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Barbarian\\T_Sprite_Character_Barbarian_Attack.png",
+    "sha256": "f5c9ea6e36c480956d531bbe607aa143e8fd13b5090dae8c2f446e35c632d535"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Barbarian\\T_Sprite_Character_Barbarian_Attack.png.meta",
+    "sha256": "57a34a433f47398c26854814305d985b00bbb0c3948f50cd8a9e63523e6a0915"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Barbarian\\T_Sprite_Character_Barbarian_Guard.png",
+    "sha256": "e3ceeb4e4cd792a358e5c910c7d2f2af9342c83c12f7b0eb8b22379dedf44cef"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Barbarian\\T_Sprite_Character_Barbarian_Guard.png.meta",
+    "sha256": "d5860666fee94702902879b6fbe7a8c8e32f207645370ead573d8d8b2f747033"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Barbarian\\T_Sprite_Character_Barbarian_Idle.png",
+    "sha256": "5acf02b01a9e467ffdd5532cb418212cd1c35519cdd05d272c68fef9f310ec80"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Barbarian\\T_Sprite_Character_Barbarian_Idle.png.meta",
+    "sha256": "069400aa2bd1fb42d52fb3ce145cb71f59dd869dfcc7d447fdff2f78d942544f"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Monk\\T_Sprite_Character_Monk_Attack.png",
+    "sha256": "76c4e26b6e30fa6a8e65c786a34066bea83e962d8f0f6bb7e7b91b104bc424bd"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Monk\\T_Sprite_Character_Monk_Attack.png.meta",
+    "sha256": "8bbbc0a475cf1bac65b51acb8f0619d3783c0f448f3fd5e67e43b16a20a48aa4"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Monk\\T_Sprite_Character_Monk_Guard.png",
+    "sha256": "a20a74d05d4027443354508abd26ec6f330a7d4466329357fe70dfc02aedc627"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Monk\\T_Sprite_Character_Monk_Guard.png.meta",
+    "sha256": "cb96520f22288363297dd6810fc06ddeecef96974d495a69b1f3775669436aa3"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Monk\\T_Sprite_Character_Monk_Idle.png",
+    "sha256": "b9d8e0f84b980d1643219cde45f7e77d13371c5ec846ef6f224ca62db3d6abdf"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Monk\\T_Sprite_Character_Monk_Idle.png.meta",
+    "sha256": "653e4538d36693a5517c919d80842fb5177de821e94d1a9f10f00365edb5cf28"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Rogue\\T_Sprite_Character_Rogue_Attack.png",
+    "sha256": "f074704fad05d0aa7f66ed9c8b8feda119358c25fb0123176fefefec0f91ec0a"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Rogue\\T_Sprite_Character_Rogue_Attack.png.meta",
+    "sha256": "cc52922097df776c96a66422fc6244f06f7a0bad882b698b50d4bafe84139651"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Rogue\\T_Sprite_Character_Rogue_Guard.png",
+    "sha256": "eb0cb3336790f33b2010f8fb304cbd42dd4cc44330276e806cfeac6c5dff07a2"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Rogue\\T_Sprite_Character_Rogue_Guard.png.meta",
+    "sha256": "47865ab8579b519b43b834001f2af507486e0c7173222d0f5eb5dea8f1e5741e"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Rogue\\T_Sprite_Character_Rogue_Idle.png",
+    "sha256": "c604cc65c15123297d98fc37d14eb5e1513d16ad4cc60f3d8affe8948f20c44d"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Rogue\\T_Sprite_Character_Rogue_Idle.png.meta",
+    "sha256": "29c810d2d02542dcb3634224fc2f5889901cc40298c3b29da6b24ef13202ee02"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Samurai\\T_Sprite_Character_Samurai_Attack.png",
+    "sha256": "5f08051cdefa034169512a431827531ec6cf7da77cc448f9c00f59d41e163f92"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Samurai\\T_Sprite_Character_Samurai_Attack.png.meta",
+    "sha256": "95efcd7cd6629b04401db7da616895a9f046795b99e70c1f231cfeb9bb74458d"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Samurai\\T_Sprite_Character_Samurai_Guard.png",
+    "sha256": "1306d688e286fc95462931f98e90906f693f2177cd742f75eb7ad7e8d471b8e7"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Samurai\\T_Sprite_Character_Samurai_Guard.png.meta",
+    "sha256": "31fc6553e4afb61d9e4c6e7d3ffa809c2d7e5097e2a27ec828f503e8fb72b5c5"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Samurai\\T_Sprite_Character_Samurai_Idle.png",
+    "sha256": "828afdcdec047ce2626530af3d55b8aa4d4f3e4e39ae05573788bc863cd7a0ac"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Samurai\\T_Sprite_Character_Samurai_Idle.png.meta",
+    "sha256": "bb04bd0a8e3f9a15f4ca7746f8b665caf1308b73cdc3f8d72d0c0fafb08194f8"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Wizard\\T_Sprite_Character_Wizard_Attack.png",
+    "sha256": "7911732f12103d87d819900bd41ef65b62ba7848b35b9f23f3d6870e48fa9b2c"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Wizard\\T_Sprite_Character_Wizard_Attack.png.meta",
+    "sha256": "011c21525e9e72d003c8a47bbdca9e3d4f07b44f17f9738988f2c22c2d15aac6"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Wizard\\T_Sprite_Character_Wizard_Guard.png",
+    "sha256": "6ed1e955ae08b9303d2ecbb5a890ee9c6d7db41dd72cb488b7df75d113198882"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Wizard\\T_Sprite_Character_Wizard_Guard.png.meta",
+    "sha256": "125c3e88b8454ed73671a140c71192c16d928d1f114594777c94eeb98879d0ac"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Wizard\\T_Sprite_Character_Wizard_Idle.png",
+    "sha256": "54e40fb5be1e77e9a6b635e45d6dcdef61c19245f9bcca38c5f6ffdeab24234c"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Combat\\Wizard\\T_Sprite_Character_Wizard_Idle.png.meta",
+    "sha256": "1dd6a6bcd950adb5f57760aa6b188fc26965dbc36da4704aabb923dc7411e9f5"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Portraits\\Barbarian.meta",
+    "sha256": "d114f38147db559095d04300b7e8ee0bc347bc93d8a144b4e9d29e5fb117d2af"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Portraits\\Monk.meta",
+    "sha256": "c8c7e42de74a03f8509372537167b95dd35d73b4d43564e91e7dd0e3dabc7c9b"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Portraits\\Rogue.meta",
+    "sha256": "36bf2d4f47d5b1a5bc13c02e2c24ca186dcabf9585bfa181dc3e1c5bbd059086"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Portraits\\Samurai.meta",
+    "sha256": "9e096d4356f501e48133d33b2a35a945b658a3a3d2e128148130107bcc3eca47"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Portraits\\Wizard.meta",
+    "sha256": "0e4b8a8703b3e98eff3567cdcf8ffec099da9c9e1f63247693c887faee9b8b7a"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Portraits\\Barbarian\\T_Sprite_Character_Barbarian_Rear.png",
+    "sha256": "07244d61fb46d3f77807d27a36363e64055eece2a6d7d41ddbfd6050a717453d"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Portraits\\Barbarian\\T_Sprite_Character_Barbarian_Rear.png.meta",
+    "sha256": "d1da4e6ca05f6600ff13f5cc97278bfe4ff57838366e361373ffc5b988128086"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Portraits\\Barbarian\\T_Sprite_Character_Barbarian_Thumbnail.png",
+    "sha256": "1cdf4c8031b96a405de0d0e7bd9beac71162c50b089521df531daa939eaaa637"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Portraits\\Barbarian\\T_Sprite_Character_Barbarian_Thumbnail.png.meta",
+    "sha256": "f88052c64fad8ff5ca0fbf2aef9294febbd818ca16005e7b6fe54e4aa89f99c6"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Portraits\\Monk\\T_Sprite_Character_Monk_Rear.png",
+    "sha256": "046e2cf509dfef59bcb6b768d215b201a3c3ea7bd15eef870e2431413ef9d835"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Portraits\\Monk\\T_Sprite_Character_Monk_Rear.png.meta",
+    "sha256": "f8d8b93e9ac9f9dc31bc6cdd84cdce22b018754aeb09ff6516ce05ef5d19444a"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Portraits\\Monk\\T_Sprite_Character_Monk_Thumbnail.png",
+    "sha256": "30179fc2991d9aa0252aeedd02466ad0bd8db43239ff42a67baeba84a033e1de"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Portraits\\Monk\\T_Sprite_Character_Monk_Thumbnail.png.meta",
+    "sha256": "28f470586a070735b7d68cb622201443fd7b5fdaf7288bd12004c1036f3701c5"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Portraits\\Rogue\\T_Sprite_Character_Rogue_Rear.png",
+    "sha256": "684cd81a411ae26dbdcd063d801861107dce14c11d9f7d37c94f7e61c0158791"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Portraits\\Rogue\\T_Sprite_Character_Rogue_Rear.png.meta",
+    "sha256": "03b7eced65d68e43f70b17f97f8b24b55fad536726384af23993dbdce5c5952c"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Portraits\\Rogue\\T_Sprite_Character_Rogue_Thumbnail.png",
+    "sha256": "5f96133072bfe25708a2845bc4a122a1f25e9f634859479108a2393268bf6be4"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Portraits\\Rogue\\T_Sprite_Character_Rogue_Thumbnail.png.meta",
+    "sha256": "d90702304659fa1ddacb44a22f0daa6227f3e298bb65e44840560f8ebdb2a802"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Portraits\\Samurai\\T_Sprite_Character_Samurai_Rear.png",
+    "sha256": "5352bfe860fc0e1dbdff5e3ccc9cf913b81e7d05923ffb81846c6913950036af"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Portraits\\Samurai\\T_Sprite_Character_Samurai_Rear.png.meta",
+    "sha256": "6eed6d8dcfa568c33407ffe66742b58690f2e09e8309cd7a2bc18f4a9ad8857c"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Portraits\\Samurai\\T_Sprite_Character_Samurai_Thumbnail.png",
+    "sha256": "d8c638a42fe88f27316d5d62ae521fc31dc036a746070191fac33ae67d28f1a5"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Portraits\\Samurai\\T_Sprite_Character_Samurai_Thumbnail.png.meta",
+    "sha256": "63da2b117ac603b03ba771e687a4a24cc02644df39051bfd957b88c9a3b0b7a7"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Portraits\\Wizard\\T_Sprite_Character_Wizard_Rear.png",
+    "sha256": "08c49507ece0cc237c28ffca86fc1d4c001408e6af632ce9fbb5a6b99a4a35d9"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Portraits\\Wizard\\T_Sprite_Character_Wizard_Rear.png.meta",
+    "sha256": "09083a0c5ea96d7f964c64b53fc971cbb6be274168a95b9a6c0b310b05f60bb7"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Portraits\\Wizard\\T_Sprite_Character_Wizard_Thumbnail.png",
+    "sha256": "01c13e01c89cead89bb3d981b26dba99052555ca6e4df1ab5d6990b897e3d739"
+  },
+  {
+    "path": "Assets\\Art\\Characters\\Portraits\\Wizard\\T_Sprite_Character_Wizard_Thumbnail.png.meta",
+    "sha256": "3f99d8c3f5965df0cddb3ee6c4a9a44769d50835847578db01298177c53197ef"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\T_Sprite_Character_Barbarian_Portrait.png",
+    "sha256": "e2f128fb0b733db692dafc4496b284860aed80550bcb4652f1afe41e23339e76"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\T_Sprite_Character_Barbarian_Portrait.png.meta",
+    "sha256": "6210ea73c5c32714fdd6a991c5711804593a4b71a39b483b41d62c4529065261"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\T_Sprite_Character_Barbarian_Selection.png",
+    "sha256": "f483ba697b17518895d84fef127ecb48287d7564dc7bcf5f41e7cbb5971e18c8"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\T_Sprite_Character_Barbarian_Selection.png.meta",
+    "sha256": "f37cffc0e29fcab350b96c61e4dc1766cd2cfa8e9e57bc800db8bc212ba69b6d"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\T_Sprite_Character_Monk_Portrait.png",
+    "sha256": "4cd52c7c07aa830d631bd43931e4ae5f0a1601b19d3ee9408fb4b83253b2cbaa"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\T_Sprite_Character_Monk_Portrait.png.meta",
+    "sha256": "d762e1808801e4afa3289b404557c7f7704c8ccbb42285d781d8c05abf296c18"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\T_Sprite_Character_Monk_Selection.png",
+    "sha256": "07d3eb64f02916ecce6b79ab328c5d0d736e394ca7d1616a16eead9850e69f07"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\T_Sprite_Character_Monk_Selection.png.meta",
+    "sha256": "32a67eb5109c0c99e5d6421c7d17d99783ee6aa21508735c0e13882762c9bdc9"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\T_Sprite_Character_Rogue_Portrait.png",
+    "sha256": "7f149508becec8f0668178b4bd4c09e3cbd8195d5cbc4fb1c9426ce493c7eef6"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\T_Sprite_Character_Rogue_Portrait.png.meta",
+    "sha256": "dfed0bacb04499721e39c3a22d040ac9cede842cdd89f5f3a14f19e04f5bd3e5"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\T_Sprite_Character_Rogue_Selection.png",
+    "sha256": "1d9864872d063ae221332663c975fc577bdf04d6abe8f6db6fc56243b4bd1c68"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\T_Sprite_Character_Rogue_Selection.png.meta",
+    "sha256": "31a144e384214efb6818014879dae375b70f6688a8bf50bf5178fed984dae7e7"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\T_Sprite_Character_Samurai_Portrait.png",
+    "sha256": "72b7898a7801ca572fe48f126839f64286364317bba747591997724998ea2f2d"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\T_Sprite_Character_Samurai_Portrait.png.meta",
+    "sha256": "4f3818ba0c1c2544e156b965d87d7c1770f1124c8fa609573dff8dcf5fcb5ec3"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\T_Sprite_Character_Samurai_Selection.png",
+    "sha256": "82b51cf8879ddbe5cb296976af241a999a0b437509c1e897ba344a351328464e"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\T_Sprite_Character_Samurai_Selection.png.meta",
+    "sha256": "cab124e6834502f5cce332421cc81c011490e3db08bd7a910ba0eb0ad275ec1d"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\T_Sprite_Character_Wizard_Portrait.png",
+    "sha256": "e11328b40b6c58484852bf00d70bec72a443a7da5c5b72274c3baffe634394fd"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\T_Sprite_Character_Wizard_Portrait.png.meta",
+    "sha256": "03bef05c9c74ea4d6a26d3ae1dc7798ff9743e178f796aab8b8f2dcbecf85a90"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\T_Sprite_Character_Wizard_Selection.png",
+    "sha256": "ee6241a7d7e3337d08e7eff4702989aa4ac63e9db1c5c203dcf9398f58b3fcbe"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\T_Sprite_Character_Wizard_Selection.png.meta",
+    "sha256": "5b16901460b965c0ad852dc7e7edc1d9fdc7ae78b88a9243953cb72a6236b284"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\StyleCorrections03\\RogueFaceAudit.json",
+    "sha256": "8449132f23b5cf63bef75c42d6052e19c6e80bd172e6beef451351fac30f871f"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\StyleCorrections03\\RogueFaceAudit.json.meta",
+    "sha256": "523ae97e2df5a82eb70afa5bcd854a43e3b84d82e39dda5be89057148618d789"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\StyleCorrections03\\RogueFaceVerified.json",
+    "sha256": "edcffdd23f139d0e6fb125bd70a799f9da74a42712b6fcd4c975eb20523b74d6"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\StyleCorrections03\\RogueFaceVerified.json.meta",
+    "sha256": "6e17e7151b710be32a1873d5fd0697a931bbce3e48b4d61edc476985b8f5a0b2"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\StyleCorrections03\\Samurai-Redraw.json",
+    "sha256": "b74d579760c763fdec1a4381bdbcd2cf4e230630798631e2ba4a76a6869a235e"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\StyleCorrections03\\Samurai-Redraw.json.meta",
+    "sha256": "1d149a4eb8c545187bd200dae606fe14cd8f719aa938a8daa2bbb192bcb53445"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\StyleCorrections03\\Samurai-Selection.json",
+    "sha256": "35323489a5e222bc4d7ff2b4d100d27a5d31a2652be6fc567fad07769405a492"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\StyleCorrections03\\Samurai-Selection.json.meta",
+    "sha256": "4dc71cec955067056da72a685b1cacf9defd1e2c6c80e3b943728b3f35726657"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\StyleCorrections03\\T_Sprite_Character_Samurai_Selection.png",
+    "sha256": "453efbdcea32a2f9f60756c521868962cb26e8305295e4887a02a96827ed4390"
+  },
+  {
+    "path": "Assets\\Art\\Trials\\Angular01\\StyleCorrections03\\T_Sprite_Character_Samurai_Selection.png.meta",
+    "sha256": "fbee28c9bd49a16b61d1de4dd53f60a4a17276ead1b4e9ca7a0b2e00336b7ee2"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Items2D\\Relics\\T_UI_Icon_StarterBarbarian.png",
+    "sha256": "1dbc28d863f5fbd5fab4cf37d9e6e5a2186025cc087ea38f96881b043504feba"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Items2D\\Relics\\T_UI_Icon_StarterBarbarian.png.meta",
+    "sha256": "0b7aecb732288b411a26cd7e6263cea63a43bbd4c4b3090041e671f0efe27b4f"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Items2D\\Relics\\T_UI_Icon_StarterMonk.png",
+    "sha256": "f11086418b55c8ea928257e5b1d1f8b03956098a4ae87ed68e04c641b98ebd38"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Items2D\\Relics\\T_UI_Icon_StarterMonk.png.meta",
+    "sha256": "60eaea5699ac1779812a67f72be9d321d9f8f047424265b3c3c8b087e4297010"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Items2D\\Relics\\T_UI_Icon_StarterRogue.png",
+    "sha256": "898e87deb55b69cc8f4dde58d5e089a13da09c0f9c828ce685190711c7acee11"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Items2D\\Relics\\T_UI_Icon_StarterRogue.png.meta",
+    "sha256": "35865cc69b75386a1224f7b0b36512c68426f1374667106d198614bb24978902"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Items2D\\Relics\\T_UI_Icon_StarterSamurai.png",
+    "sha256": "a3f01a56c47e3afd6d8baa5a0d2716d1f7280290d2c108552635f3295a337a75"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Items2D\\Relics\\T_UI_Icon_StarterSamurai.png.meta",
+    "sha256": "ef86627c4bff51992d7ac046b578564dc437d009a426616fd43bf3aba97c46bf"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Items2D\\Relics\\T_UI_Icon_StarterWizard.png",
+    "sha256": "54377243b941eaec2ce05507e8b4e4ad6e2dec5e4ff076230499658b64046d76"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Items2D\\Relics\\T_UI_Icon_StarterWizard.png.meta",
+    "sha256": "b851c91b6f10e1af3dd50d1df94b8b390e364acef1daf545dc708a911856f3ac"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Outgame\\T_UI_CharacterButton_Barbarian.png",
+    "sha256": "ae458a0590b61a2b21a1fd2cdb215ea101bb320a1949ed2234d5234ec0b8c6a1"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Outgame\\T_UI_CharacterButton_Barbarian.png.meta",
+    "sha256": "e2e022640bfaf6b516a88067063581899a18e27cb5b402631161123ed0cc2ef0"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Outgame\\T_UI_CharacterButton_Monk.png",
+    "sha256": "7d24ed0b61a6208c0441b2ab4eb1e5e4971b71bb43f19105cd6664fc16419316"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Outgame\\T_UI_CharacterButton_Monk.png.meta",
+    "sha256": "a2a3dee4bcaa2ca39115decc431646db99b076d85d7cfa531bafbe4ccf2e8d0e"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Outgame\\T_UI_CharacterButton_Rogue.png",
+    "sha256": "342c3fbcd392fb28e5ada9d537c890da9e78fd6aace886399f03905bcfab8abf"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Outgame\\T_UI_CharacterButton_Rogue.png.meta",
+    "sha256": "4cbc1ddab71c5141bfd8e0f328fc1f139e16be04a18138d9c66e910f6dcc7d10"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Outgame\\T_UI_CharacterButton_Samurai.png",
+    "sha256": "e7d87a9503bf281cc6b6d1453e53ffb5cf437bdeec78eac167196ec5e9e8ce29"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Outgame\\T_UI_CharacterButton_Samurai.png.meta",
+    "sha256": "e1ed99140d6a4f4da6d25d28ec2654a763b81a2b555542cd5014db7634b3b393"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Outgame\\T_UI_CharacterButton_Wizard.png",
+    "sha256": "0f3895ba077735a106e1edb4c97446f6b03304aac94dd4fb8a2e730a0914b918"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Outgame\\T_UI_CharacterButton_Wizard.png.meta",
+    "sha256": "736ed1f4c865308ed852c1bfd417f6b4977bc45295a19dfaf67b121ce967d887"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Outgame\\T_UI_CharacterSelection_Barbarian.png",
+    "sha256": "2ed2846c2b4acca5ea97205d2268a4e85d8307d4f356d72e2bfee650b215d16b"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Outgame\\T_UI_CharacterSelection_Barbarian.png.meta",
+    "sha256": "fe46af8a87d6478a3b1eee7bf0c0d0a870ac0d86018c5651b09eeecce3bc054b"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Outgame\\T_UI_CharacterSelection_Monk.png",
+    "sha256": "b5ea7e0e18dd61b9fab3ef6a1fca756c0ad7326f79db05e64705c0cc066dc311"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Outgame\\T_UI_CharacterSelection_Monk.png.meta",
+    "sha256": "e255d88e40ba8fc97a9d87ac928a0075c6c165aed3b060f20b6f4c7d8db78539"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Outgame\\T_UI_CharacterSelection_Rogue.png",
+    "sha256": "00f31755f859563debd3211279e4b83b4995f532660bb835a76ab4a0aa9ffebb"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Outgame\\T_UI_CharacterSelection_Rogue.png.meta",
+    "sha256": "27398b1f5b993e600806ab298e1aef3d7af704713555822f494715e160dff9b7"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Outgame\\T_UI_CharacterSelection_Samurai.png",
+    "sha256": "29bac71b5714b8d3f2f1564fb49f63182bb15aa3359657bef7c8e552e3761a07"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Outgame\\T_UI_CharacterSelection_Samurai.png.meta",
+    "sha256": "185acd5a4140905e5bf6e1817fce5a2483d9abb15db2e104fed25e70f3cdc910"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Outgame\\T_UI_CharacterSelection_Wizard.png",
+    "sha256": "0abaa9109bcc9183ead098396b1f4fef47a75a432c939230eb7a168241031167"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Outgame\\T_UI_CharacterSelection_Wizard.png.meta",
+    "sha256": "4c6f8515b25bde23e6a016dd4fab70c6ae058b2ba0d74ba36efbcfffaf599f00"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Portraits\\Angular\\T_UI_Portrait_Barbarian.png",
+    "sha256": "e382d5c6a94d82ddbcec5dafc7db4f730a46afd1852c1c6d389db381737a255c"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Portraits\\Angular\\T_UI_Portrait_Barbarian.png.meta",
+    "sha256": "eaf52993d5de7411bd8bf94c92616bcdaad20290430c824d65cfe6c7de332a0a"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Portraits\\Angular\\T_UI_Portrait_Monk.png",
+    "sha256": "8cc545e3be301a68313f9dcdff60f019d5d9bbf6e61e0b22576f6e261519e8d9"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Portraits\\Angular\\T_UI_Portrait_Monk.png.meta",
+    "sha256": "ca9b8edd6942f84f39136703c438b07b72ce9868805f7b06addf29cfcbc1d09e"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Portraits\\Angular\\T_UI_Portrait_Rogue.png",
+    "sha256": "8307f3a113a3afdb82add99aba5760b115678a47a4e7d22c7a0c28f4c8cec424"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Portraits\\Angular\\T_UI_Portrait_Rogue.png.meta",
+    "sha256": "d836bcb27510673bfa364f4d6c03a107157636a0c7a5e9c0c205144e61b2aced"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Portraits\\Angular\\T_UI_Portrait_Samurai.png",
+    "sha256": "3030cf028928581dd145312500ced7d1debc459396436b83b1fb4baada01661c"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Portraits\\Angular\\T_UI_Portrait_Samurai.png.meta",
+    "sha256": "6a9012ce0c5f0e44d0c820f0fa38a49ac441f39057a05e79e87a41cb41970f11"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Portraits\\Angular\\T_UI_Portrait_Wizard.png",
+    "sha256": "38400512368c538f3cc2336931d5e53766cdf8a0ff12df429c280560d255c2aa"
+  },
+  {
+    "path": "Assets\\Art\\UI\\Portraits\\Angular\\T_UI_Portrait_Wizard.png.meta",
+    "sha256": "0cb8c8fd40e47a776a2018a7629997b1f6612c6b59bad14d80e070d6cee859e5"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\Heroes\\T_Sprite_Character_Barbarian_Portrait.png",
+    "sha256": "7b09d31df4b1fd5b160bccebc0d08c06c36dd3daf79305b05d56b1fa72ef93d3"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\Heroes\\T_Sprite_Character_Barbarian_Portrait.png.meta",
+    "sha256": "826ec3763d825abfe047fe65b4df813a1d1d318ed01f34a5a3793b452a0b3d57"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\Heroes\\T_Sprite_Character_Monk_Portrait.png",
+    "sha256": "1a7586d5acd99bc24531aa09b58377e6eefd1d84848d0964269d0102666ecc15"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\Heroes\\T_Sprite_Character_Monk_Portrait.png.meta",
+    "sha256": "39338db8781235e1d0e746db12f821c26725c062f3f5feec375bbebdea0ccad5"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\Heroes\\T_Sprite_Character_Rogue_Portrait.png",
+    "sha256": "22b12b76cd935fb5d547d1ba581747ac2e07c4a70a1ec2506b083ef12004ea9d"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\Heroes\\T_Sprite_Character_Rogue_Portrait.png.meta",
+    "sha256": "cd3ff5733b5a64eb6bf1d09ca3c1c40628556aadeba88d31e8d5f0c2cb0cbe58"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\Heroes\\T_Sprite_Character_Samurai_Portrait.png",
+    "sha256": "9756893e53863570fd7584a24a8c624609ea1825d6d8cf12d9476812fab285fc"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\Heroes\\T_Sprite_Character_Samurai_Portrait.png.meta",
+    "sha256": "0a2ab4ac01c05fd11dff81fdc1187a1b0aba169c8751c30cfbc513481b33dd0a"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\Heroes\\T_Sprite_Character_Wizard_Portrait.png",
+    "sha256": "17408d56c9fd107df01ae80c9fb4f8abc467a5d30ebcc760309d5e9a4d673ea3"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\Heroes\\T_Sprite_Character_Wizard_Portrait.png.meta",
+    "sha256": "5f81dffe4bf9d3b73f56e17dc0bc9abaa71859d2538b09d958a14700045f20bd"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Barbarian_Attack.png",
+    "sha256": "d98c92dce970f4f5d90540030bedf8a5af134b80e43259fbccd797ccaba003ec"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Barbarian_Attack.png.meta",
+    "sha256": "93be06c5432335f06981f7af97ac3dfc86e0168239285c7ba90ae4afe4a2b1dd"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Barbarian_Guard.png",
+    "sha256": "b975e430c3d64e3f39cc8d36d911c72de8dac7f81455224408d63320cb260073"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Barbarian_Guard.png.meta",
+    "sha256": "3d7cdd2c8a35989b90f48483d301a5724549e3c7a30ed1ec59d4524c0ba4a202"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Barbarian_Idle.png",
+    "sha256": "fe83f783bf6a269eee4e6a1475c2c0096d97fc0f5049d604e8b2d853d8de7328"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Barbarian_Idle.png.meta",
+    "sha256": "05c136197c8e28184ba46b2b28172b47debc5c8964731a8c5e5d11fa89c1ea6a"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Barbarian_Ready.png",
+    "sha256": "9ff11265262f08c8d0ee1ad149e807e78431f2b10c9df533dbc5003e9a111ca2"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Barbarian_Ready.png.meta",
+    "sha256": "dd310f22e3354e0c2a64657e2720ad087f374e9b458733ff83a9e250ac515dff"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Monk_Attack.png",
+    "sha256": "08882c7b71085cbdbc4476e2ffcee575d9c3736a0799a2ac28a12dd5cc9f984a"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Monk_Attack.png.meta",
+    "sha256": "992d8d68f45ab3f47bd3610f8e99c75018424fd8645039dd07d31ecf2667a5fd"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Monk_Guard.png",
+    "sha256": "29d5b355480b1070b7e33f22989446ff8f4a79992ccef7e022010889a1db64a7"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Monk_Guard.png.meta",
+    "sha256": "47de87cae8c50479c3d02e7e6d5fe4634940f4245b6c80b0411fb1c81549964e"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Monk_Idle.png",
+    "sha256": "b74fc2d76477eb5acf04c0b00df9e3e77c135f35bb57984af2fd8edd11be54c4"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Monk_Idle.png.meta",
+    "sha256": "6a64d78c5dd4b50e2890b2e574c7e0f78e381bcbccb498a6b28c0036ed9fdcad"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Monk_Ready.png",
+    "sha256": "9ca68e0881b588071e2ec33624e342ac5d42d1288bbfdee94a426c63b4fb51b6"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Monk_Ready.png.meta",
+    "sha256": "154800d7bd9aabbcdab85176b08352a7a341b0dbb6a76a0328cc53b27080f332"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Rogue_Attack.png",
+    "sha256": "503814688664bad571413768c262c8de6a0e642454aa85816afac7223da5ed53"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Rogue_Attack.png.meta",
+    "sha256": "fe6d4876c8b53700753ed163ace1fc27733e6ff6fe3f2dec12d239fb1186797e"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Rogue_Guard.png",
+    "sha256": "885e794c30e354e96d32aa4fa7e1683506c1c1a1d0d9536054a979b2715fe2dd"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Rogue_Guard.png.meta",
+    "sha256": "1eb91e4f8924c8b1e6cbcd20d0d017c5df3eabd9e98335bd45fb89f68b6f5439"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Rogue_Idle.png",
+    "sha256": "b6dff2e2c8e6ea8600f398dd8862625dc3613b4ca90acd23fb6b8fa0168f1dd7"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Rogue_Idle.png.meta",
+    "sha256": "ff87ee6369e35bccad9b76ca6b691201006849983ae83a8682963efa0b243dc3"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Rogue_Ready.png",
+    "sha256": "cbf84f5625eb0f7e24c4c92625be4fb5df0d5433e04e4a960194d57689101ac4"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Rogue_Ready.png.meta",
+    "sha256": "b2957ab8a583c0d8737c738c5889a29a673b6dbbfe5a22a7ce4b62f5e65630f0"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Samurai_Attack.png",
+    "sha256": "fb665a7848595a7b4238ceee7a28a333731961f5295d49548280d77384592d8c"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Samurai_Attack.png.meta",
+    "sha256": "ec1f231cb560fadc03d92ecd921515d41d53653a917a8fef76a9e9188b41b2d8"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Samurai_Guard.png",
+    "sha256": "2b7f5ea8576305453daf32ae362a52f8d16e9dadbc6f59fed9b731242a238454"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Samurai_Guard.png.meta",
+    "sha256": "f34630774aa81e52171d805575b114179a0eb28840bb4bf28b9760eb206bd682"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Samurai_Idle.png",
+    "sha256": "28a7c054baa8941ffe16ead47a86cc0c3bbf481056f96e5e5fa8f8eddd27b32c"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Samurai_Idle.png.meta",
+    "sha256": "54a7a030acb88c86b26b446b4a16b6809a5f7eac092457f44e8c2f5e4e2e109c"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Samurai_Ready.png",
+    "sha256": "d2ebc648e349eb19f0ef398788b6797a83429b06e024e3b43d5c5f045883af99"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Samurai_Ready.png.meta",
+    "sha256": "74d15559cf9defc5f1a6e28bcfc245e7e698e74c5c2a2effb0beee4a3032d375"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Wizard_Attack.png",
+    "sha256": "0cef9981308b1916ced9ad6828fc04d2de3b5f5367731c5de20c9e24be5522d8"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Wizard_Attack.png.meta",
+    "sha256": "5b38d3c195f75390e6d3c3de3b2471ca1f30f146cc4d27fefcbb3c56bb27efad"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Wizard_Guard.png",
+    "sha256": "fa3eae743ee76ea275eb80f5e7b1562789327634f3589f6ca5d0cf85dbc4193b"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Wizard_Guard.png.meta",
+    "sha256": "cff3cfd3ee3bc9dff00a9b4faed165b6c106d26701d12a080e508f6b1ca26b00"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Wizard_Idle.png",
+    "sha256": "71c5c89f8ed5f950db2ee2e3d05fb153ded47007d89a23d3578a1611240f492e"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Wizard_Idle.png.meta",
+    "sha256": "861fc57f3661e626834b21627903dbf1a26d07a9d8530903566501ea337d375e"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Wizard_Ready.png",
+    "sha256": "d96c4f706beebf9680ddf465ba46264d4d6e5d5d085dfa60be97943663ba76b6"
+  },
+  {
+    "path": "Assets\\Art\\World\\Angular\\States\\Heroes\\T_Sprite_Character_Wizard_Ready.png.meta",
+    "sha256": "955de3ae2dd82d80363b59456b54e9d5b586dfd7549614c13be6d00b1d7bc2ec"
+  },
+  {
+    "path": "Assets\\Data\\Presentation\\Angular\\Animations\\Hero-Barbarian.asset",
+    "sha256": "8f19cc25a8f172be5f438c123011b39ba18c90a1f55e7f48ff3b6438d49e9a1c"
+  },
+  {
+    "path": "Assets\\Data\\Presentation\\Angular\\Animations\\Hero-Barbarian.asset.meta",
+    "sha256": "7bcc97bf5d07449bccea8707081b513be205f5328b7751f96d28aa6fc342a703"
+  },
+  {
+    "path": "Assets\\Data\\Presentation\\Angular\\Animations\\Hero-Monk.asset",
+    "sha256": "3a8975cc4a968ff0a47e4b95dd8baa5aced781f0ec1b4a44d769f300f5b03dd7"
+  },
+  {
+    "path": "Assets\\Data\\Presentation\\Angular\\Animations\\Hero-Monk.asset.meta",
+    "sha256": "dbbea0e5cb5bca6a4087009ca628370b9c897aa30bb21a6c73e6b91a8837931f"
+  },
+  {
+    "path": "Assets\\Data\\Presentation\\Angular\\Animations\\Hero-Rogue.asset",
+    "sha256": "44a5b20a47695ccdeb6f9ed01335fe52fb77b0ef35deb92f70542a9df38a8eb6"
+  },
+  {
+    "path": "Assets\\Data\\Presentation\\Angular\\Animations\\Hero-Rogue.asset.meta",
+    "sha256": "64b0c25047a125cf256bb388dab86128a2a6ed16c0286ba53350d69ff1a4a6a8"
+  },
+  {
+    "path": "Assets\\Data\\Presentation\\Angular\\Animations\\Hero-Samurai.asset",
+    "sha256": "2dc29a58a0ed329201ad60a1aef473f682405cc31758eb9093b3963774cd98d2"
+  },
+  {
+    "path": "Assets\\Data\\Presentation\\Angular\\Animations\\Hero-Samurai.asset.meta",
+    "sha256": "e2c6267fe1ffe3f115b609b5297497fd439ad0d545777ee131f4e23d9bf51c23"
+  },
+  {
+    "path": "Assets\\Data\\Presentation\\Angular\\Animations\\Hero-Wizard.asset",
+    "sha256": "8d6c9d64037e1d571253e9e88f9c352397e11400ffc840eecf4ed787c9526560"
+  },
+  {
+    "path": "Assets\\Data\\Presentation\\Angular\\Animations\\Hero-Wizard.asset.meta",
+    "sha256": "aaaed9ab90480849ef0a7a04b469a6a71e96749d0daebf11ee725fc59ae7d049"
+  },
+  {
+    "path": "Assets\\Data\\Presentation\\Animations\\Hero_Barbarian.asset",
+    "sha256": "090d96b90c4b1bf9f24ff720c5645cf00df1d826315541467af51e28aed20646"
+  },
+  {
+    "path": "Assets\\Data\\Presentation\\Animations\\Hero_Barbarian.asset.meta",
+    "sha256": "e6d69083a3e26631019884d61bc7d4f3d299740a6abddbabc05aaee292a9d6ba"
+  },
+  {
+    "path": "Assets\\Data\\Presentation\\Animations\\Hero_Monk.asset",
+    "sha256": "cc17c6736da32acb9e975aea23e267b392bec9a782f7b653853335652be699d0"
+  },
+  {
+    "path": "Assets\\Data\\Presentation\\Animations\\Hero_Monk.asset.meta",
+    "sha256": "92ca1cdf0faf06d24d71c8256c585d3c4208d21fce5ec168e6b5dbc4cc576aa8"
+  },
+  {
+    "path": "Assets\\Data\\Presentation\\Animations\\Hero_Rogue.asset",
+    "sha256": "93f270b49295115991d5425c48fb072ac1e0184e54aff6e86aaef0fbb908a185"
+  },
+  {
+    "path": "Assets\\Data\\Presentation\\Animations\\Hero_Rogue.asset.meta",
+    "sha256": "837489d0b0e011245e4598906fd27c9a37c142af5242e35a745503bb9034126d"
+  },
+  {
+    "path": "Assets\\Data\\Presentation\\Animations\\Hero_Samurai.asset",
+    "sha256": "f7a3a1a6e803e2670add76873c8f9470dd1c5b8e264663e636e13cc567157f69"
+  },
+  {
+    "path": "Assets\\Data\\Presentation\\Animations\\Hero_Samurai.asset.meta",
+    "sha256": "8d784d26d4d466fc5a69e6797004a1917acf258f8bdf307a94eaf3eb8ebf2d64"
+  },
+  {
+    "path": "Assets\\Data\\Presentation\\Animations\\Hero_Wizard.asset",
+    "sha256": "016f43ecdb5f278322e57e96e1cf65b12649d330100c941ff05ba15414ac8ad2"
+  },
+  {
+    "path": "Assets\\Data\\Presentation\\Animations\\Hero_Wizard.asset.meta",
+    "sha256": "8553739f18ed29a0c343ec6fcf884bc575366a74ea66fb3b0871c6ccf88e7003"
+  }
+]

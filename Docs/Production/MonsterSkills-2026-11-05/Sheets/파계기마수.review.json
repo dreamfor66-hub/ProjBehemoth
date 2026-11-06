@@ -1,0 +1,59 @@
+{
+  "species": "파계기마수",
+  "generationMode": "built-in image_gen",
+  "source": "C:\\Users\\user\\.codex\\generated_images\\01a1a7ac-acf5-7472-ad38-882419eee974\\exec-2697cafe-d55c-42c4-b575-d445d97f0610.png",
+  "prompt": "Use case: style-transfer. FIRST INPUT is original game sprite states. Repaint existing cell-by-cell ORIGINAL POSES, exact camera/composition, forward gaze at player/viewer, head/body direction, limb/weapon positions, foreshortening and action direction. NO DD side-view transfer, no new poses for existing states. Actual DD images after first give ONLY drawing: selective variable-width hand ink, huge connected internal black shadows, broad quiet subdued matte light/color. Replace vector/polygon/toy rendering with mature ominous illustrated material, without changing proportions/equipment or adding clutter/noise/shards. OUTPUT true-transparent 1536x1024 3x2 sheet: Idle/Ready/Attack, Stunned/Dead/EMPTY. Entire figures/tail/weapon in own cell with safe margin. If original Stunned empty, add a FIFTH frontal minimally sagging stagger in bottom-left, not a new camera. Keep all four existing original states. No fog/halo/shadow/floor/checkerboard/text, opaque ink inside body. Armored undead CENTAUR as original FOUR skeletal horse legs plus human torso/two arms, horned ivory barred helmet facing toward viewer, dark segmented steel armor, muted red stoles, rear tall red battle flag. Idle halberd upright image-right; Ready original halberd raised overhead diagonally and image-right foreleg lifts forward; Attack original horse body leaps diagonally toward camera/image-right while TWO hands hold halberd horizontally toward image-right; preserve original foreshortening and camera with helmet directed player, no plain side profile gallop. Dead original lowered front torso/forelegs, hand and horizontal halberd at floor and flag behind, not side-lying horse. New Stunned bottom-left only frontal bowed helmet/sagged centaur standing, not new action. Halberd pole single straight connected line, hands close around it. DD Swinetaur ink/heavy armor only, do not copy pig body or pose.",
+  "sourceReady": true,
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/파계기마수/OriginalStates.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-swinetaur.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ]
+  },
+  "crops": [
+    {
+      "state": "Stunned",
+      "source": "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/Sheets/파계기마수-StunnedCorrection.png",
+      "x": 0,
+      "y": 512,
+      "width": 512,
+      "height": 512
+    }
+  ],
+  "originalPoseReview": {
+    "passed": true,
+    "notes": "Original four skeletal horse legs/two arms/front-aimed helmet, upright halberd Idle, overhead halberd/lifted foreleg Ready, original diagonal forward leap with two-hand horizontal halberd Attack, frontal lowered body and ground halberd Dead all compared. New Stunned frontal bowed helmet, same camera."
+  },
+  "review": {
+    "drawing": "Actual DD named related creature compared; expressive organic broad selective ink with connected interior blacks and limited material planes. Fine matte source grain evaluated at installed size.",
+    "design": "Original identity and state-specific camera, gaze, direction, equipment arrangement retained.",
+    "palette": "Original color families under restrained light and substantial occluding blacks.",
+    "geometry": "Final Stunned-only correction restores a straight connected halberd shaft in closed image-right hand and all four connected hooves; original other four production cells remain byte-identical. Actual original and DD Swinetaur compared together, all four visual axes passed. Runtime pending.",
+    "runtime": "Installed Stunned correction verified in actual 20:46 screenshot; see B3-RuntimeVisualReview.json."
+  },
+  "runtimeIssue": "Resolved: held halberd visible in new actual Stunned capture; four other production PNG/native frames SHA unchanged.",
+  "stateCorrection": {
+    "state": "Stunned",
+    "generationMode": "built-in image_gen",
+    "source": "C:/Users/user/.codex/generated_images/01a1a7ad-55a0-7552-9565-3ab0175db54e/exec-51f7a428-f063-4dc9-a928-05e9d3b95483.png",
+    "prompt": "Edit only bottom-left Stunned to retain original halberd in image-right hand; preserve same bowed front camera, equipment, body, flag and four skeletal horse legs. Actual DD Swinetaur drawing style only; no changes to other production states.",
+    "otherFourProductionCells": "Original source sheet remains byte-identical; corrected source is read only for the Stunned cell."
+  },
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/파계기마수-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  }
+}

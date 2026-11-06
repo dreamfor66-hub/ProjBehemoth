@@ -1,0 +1,39 @@
+PASS reachable button Choice_0
+PASS pointer reaches Choice_0; actual Choice_0
+PASS actual actor chapter Warrior B1
+PASS clear actor inspection room
+PASS actual navigation PNG Warrior B1
+SCREEN Actor-Warrior-B1-Navigation
+PASS actual actor chapter Warrior B2
+PASS clear actor inspection room
+PASS actual navigation PNG Warrior B2
+SCREEN Actor-Warrior-B2-Navigation
+PASS actual actor chapter Warrior B3
+PASS clear actor inspection room
+PASS actual navigation PNG Warrior B3
+SCREEN Actor-Warrior-B3-Navigation
+PASS actual combat actor Warrior
+PASS reachable button Choice_0
+PASS pointer reaches Choice_0; actual Choice_0
+PASS combat begins after actual confirmation/tutorial input
+PASS actor painting is unobscured by tutorial/message modal Warrior
+PASS authored player animator Warrior
+PASS actual distinct PNG Warrior/Idle
+PASS no procedural pose displacement Warrior/Idle
+SCREEN Actor-Warrior-Idle
+PASS actual distinct PNG Warrior/Ready
+PASS no procedural pose displacement Warrior/Ready
+SCREEN Actor-Warrior-Ready
+PASS actual distinct PNG Warrior/Attack
+PASS no procedural pose displacement Warrior/Attack
+SCREEN Actor-Warrior-Attack
+PASS actual distinct PNG Warrior/Guard
+PASS no procedural pose displacement Warrior/Guard
+SCREEN Actor-Warrior-Guard
+PASS actual directional PNG Warrior/Ready
+SCREEN Actor-Warrior-Ready-LeftToRight
+PASS actual directional PNG Warrior/Attack
+SCREEN Actor-Warrior-Attack-LeftToRight
+PASS return to original selected class chapter1 start
+Art framing/PNG binding only. No DPS, reward, fatigue or whole-system regression.
+28 checks; 0 failures. Scoped Unity Canvas/event-system review; no extra Editor or balance suite.

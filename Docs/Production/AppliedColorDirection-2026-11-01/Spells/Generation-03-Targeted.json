@@ -1,0 +1,36 @@
+[
+  {
+    "key": "Spell-Ember-v3",
+    "id": "Ember",
+    "target": "Assets/Art/UI/Icons/Items/T_UI_Icon_Ember.png",
+    "spellDataPath": "Assets/Data/Items/Spells/Data_Spell_파이어볼트.asset",
+    "effectDescription": "그은 방향으로 화염탄을 날려 적을 관통한다.",
+    "prompt": "Use case: precise-object-edit. Image1 is the EDIT TARGET, a fiery piercing projectile icon, already correctly composed upper-right with a dark crimson body and orange head, transparent canvas. Images2/3 are actual Darkest Dungeon UI references, image4 actual project item illustration, image5 current project room for color context. Keep the exact projectile concept, direction, black internal openings, original broad hand-painted angular planes and original canvas occupancy. Change ONLY the many little secondary barbs along the outside flames: remove roughly half of those small notches so each of the THREE main tail tongues has a long calm drawn edge and one natural taper. Keep a few major angular bends and drawn character, do NOT turn it into a smooth swoosh/logo or children's cartoon flame. Keep dark red broad planes, restrict the orange to the head and thin inner edge, no yellow or white flare. No new texture, grain, ink cuts, cracks, triangular tessellation, debris, particles or extra tails. Retain subtle material paint and substantial black; no flat vector gradient/gloss. One finished independent raster game icon, transparent outside silhouette, square512canvas, not a sheet.",
+    "referenced_image_paths": [
+      "C:/Users/user/.codex/generated_images/01a19705-897e-7e23-a5c3-5e3d7c8a0da4/exec-ae726aae-cf75-4686-b52f-1b072589e9ea.png",
+      "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/04-ProvisionerDD1.png",
+      "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/05-ProvisionerDD2.png",
+      "E:/Github/Proj_Behemoth/Assets/Art/UI/Items2D/Perks/T_UI_Icon_HeavyWeapon.png",
+      "E:/Github/Proj_Behemoth/Docs/Production/AppliedColorDirection-2026-11-01/Runtime/Backgrounds/Screens/Final-Applied-B1-Base-Player-Doors.jpg"
+    ],
+    "transparent_background": true,
+    "version": "v3"
+  },
+  {
+    "key": "Spell-EnergyBolt-v2",
+    "id": "EnergyBolt",
+    "target": "Assets/Art/UI/Icons/Items/T_UI_Icon_EnergyBolt.png",
+    "spellDataPath": "Assets/Data/Items/Spells/Data_Spell_에너지_볼트.asset",
+    "effectDescription": "그은 방향으로 에너지 볼트를 날려 적을 관통한다.",
+    "prompt": "Use case: precise-object-edit. Image1 is the EDIT TARGET, a cold blue-grey piercing energy projectile icon directed upper-right. Images2/3 actual Darkest Dungeon UI, image4 current project item illustration, image5 actual dim game room. Keep exact arcane projectile concept, direction, rounded blunt energy head (not fire or an ice crystal), three main flowing tails, dark slate material, internal ink shadow and same canvas occupancy. Change ONLY visual density: merge the small toothlike nicks and little pale triangular shards into THREE long broad slate-blue tail planes, with calm drawn edges, and make the pale cyan color a restricted head rim/inner streak rather than covering whole broad faces. Preserve the original selective hand-painted angular drawing; don't replace it by a smooth vector logo, rounded cartoon swoosh, crystal or glossy3D. Large cool-black regions, muted medium bluegrey body, a single smaller icy accent at the leading head. No extra facets, pointy shards, grain, chips, hatching, glowing aura, sparkles or floating particles. One independent raster game icon, transparent outside silhouette, square512canvas, no text or frame.",
+    "referenced_image_paths": [
+      "C:/Users/user/.codex/generated_images/01a19705-897e-7e23-a5c3-5e3d7c8a0da4/exec-2728e164-1181-459c-8517-10edd4b16539.png",
+      "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/04-ProvisionerDD1.png",
+      "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/05-ProvisionerDD2.png",
+      "E:/Github/Proj_Behemoth/Assets/Art/UI/Items2D/Perks/T_UI_Icon_HeavyWeapon.png",
+      "E:/Github/Proj_Behemoth/Docs/Production/AppliedColorDirection-2026-11-01/Runtime/Backgrounds/Screens/Final-Applied-B1-Base-Player-Doors.jpg"
+    ],
+    "transparent_background": true,
+    "version": "v2"
+  }
+]

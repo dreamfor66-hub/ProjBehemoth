@@ -139,6 +139,11 @@ Unity 메뉴 `Behemoth/데이터 찾기`에서 한국어명, 기존 영문명, I
 |BuffData|호신격| / Shelter|Assets/Data/Combat/Buffs/Data_Buff_호신격.asset|
 |BuffData|호신경| / ShelterCounter|Assets/Data/Combat/Buffs/Data_Buff_호신경.asset|
 |BuffData|화상| / Burn|Assets/Data/Combat/Buffs/Data_Buff_화상.asset|
+|BuffData|흉터| / Data_Buff_흉터|Assets/Data/Combat/Buffs/Data_Buff_흉터.asset|
+|BuffData|둔화 1.5초| / Data_Buff_둔화_1.5초|Assets/Data/Combat/Buffs/OnHit/Data_Buff_둔화_1_5초.asset|
+|BuffData|둔화 2.2초| / Data_Buff_둔화_2.2초|Assets/Data/Combat/Buffs/OnHit/Data_Buff_둔화_2_2초.asset|
+|BuffData|둔화 3초| / Data_Buff_둔화_3초|Assets/Data/Combat/Buffs/OnHit/Data_Buff_둔화_3초.asset|
+|BuffData|정화| / Data_Buff_정화발동|Assets/Data/Combat/Buffs/OnHit/Data_Buff_정화.asset|
 |BuffTagData|납도 패리| / SheathParry|Assets/Data/Combat/BuffTags/Data_BuffTag_납도_패리.asset|
 |BuffTagData|뇌전 부여| / EnchantLightning|Assets/Data/Combat/BuffTags/Data_BuffTag_뇌전_부여.asset|
 |BuffTagData|독| / Poison|Assets/Data/Combat/BuffTags/Data_BuffTag_독.asset|
@@ -199,19 +204,30 @@ Unity 메뉴 `Behemoth/데이터 찾기`에서 한국어명, 기존 영문명, I
 |EncounterData|가면 성가수|WispChoir / WispChoir|Assets/Data/Dungeon/Encounters/Data_Encounter_가면성가수.asset|
 |EncounterData|가시등 시련수|Trial / Trial|Assets/Data/Dungeon/Encounters/Data_Encounter_가시등_시련수.asset|
 |EncounterData|거미|MazeRat / MazeRat|Assets/Data/Dungeon/Encounters/Data_Encounter_거미.asset|
+|EncounterData|거미 무리|Maze_e38eba67e08948347ab295b6c79c7e34_Pack2 / Data_Encounter_1막_거미_2체|Assets/Data/Dungeon/Encounters/Data_Encounter_거미_무리_3e1c60.asset|
+|EncounterData|거미 무리|Maze_e38eba67e08948347ab295b6c79c7e34_Pack3 / Data_Encounter_1막_거미_3체|Assets/Data/Dungeon/Encounters/Data_Encounter_거미_무리_a366d1.asset|
 |EncounterData|거울나방|IceMirror / IceMirror|Assets/Data/Dungeon/Encounters/Data_Encounter_거울나방.asset|
 |EncounterData|겨울의 일각수|FrostQueen / FrostQueen|Assets/Data/Dungeon/Encounters/Data_Encounter_겨울의일각수.asset|
 |EncounterData|결정 성게|FrostNeedle / FrostNeedle|Assets/Data/Dungeon/Encounters/Data_Encounter_결정성게.asset|
 |EncounterData|결정 성게 · 깃바늘 정령|FrostPair / FrostPair|Assets/Data/Dungeon/Encounters/Data_Encounter_결정성게_깃바늘정령.asset|
+|EncounterData|결정 성게 무리|Frost_811d13f58aeee4747b1ee2e42a8f3c3a_Pack3 / Data_Encounter_2막_결정성게_3체|Assets/Data/Dungeon/Encounters/Data_Encounter_결정성게_무리_1e0ec3.asset|
+|EncounterData|결정 성게 무리|Frost_811d13f58aeee4747b1ee2e42a8f3c3a_Pack2 / Data_Encounter_2막_결정성게_2체|Assets/Data/Dungeon/Encounters/Data_Encounter_결정성게_무리_cae60d.asset|
 |EncounterData|경종 사냥개 · 고블린사냥꾼|MazeAmbush / MazeAmbush|Assets/Data/Dungeon/Encounters/Data_Encounter_경종사냥개_고블린사냥꾼.asset|
 |EncounterData|고블린사냥꾼|MazeBat / MazeBat|Assets/Data/Dungeon/Encounters/Data_Encounter_고블린사냥꾼.asset|
+|EncounterData|고블린사냥꾼 무리|Maze_59d88fb5cea09ae409b378a705c6c6e1_Pack2 / Data_Encounter_1막_고블린사냥꾼_2체|Assets/Data/Dungeon/Encounters/Data_Encounter_고블린사냥꾼_무리_0a13ca.asset|
+|EncounterData|고블린사냥꾼 무리|Maze_59d88fb5cea09ae409b378a705c6c6e1_Pack3 / Data_Encounter_1막_고블린사냥꾼_3체|Assets/Data/Dungeon/Encounters/Data_Encounter_고블린사냥꾼_무리_9f7e9f.asset|
 |EncounterData|공허의 눈 · 재 가고일|AshMaw / AshMaw|Assets/Data/Dungeon/Encounters/Data_Encounter_공허의눈_재가고일.asset|
 |EncounterData|깃바늘 정령|FrostBat / FrostBat|Assets/Data/Dungeon/Encounters/Data_Encounter_깃바늘정령.asset|
+|EncounterData|깃바늘 정령 무리|Frost_9a8888d9e5c52744fb1d2f2302d20795_Pack3 / Data_Encounter_2막_깃바늘정령_3체|Assets/Data/Dungeon/Encounters/Data_Encounter_깃바늘정령_무리_e1a0d7.asset|
+|EncounterData|깃바늘 정령 무리|Frost_9a8888d9e5c52744fb1d2f2302d20795_Pack2 / Data_Encounter_2막_깃바늘정령_2체|Assets/Data/Dungeon/Encounters/Data_Encounter_깃바늘정령_무리_fb3ca6.asset|
 |EncounterData|납골당의 종|BellKeeper / BellKeeper|Assets/Data/Dungeon/Encounters/Data_Encounter_납골당의종.asset|
 |EncounterData|미궁 스핑크스|MazeGuardian / MazeGuardian|Assets/Data/Dungeon/Encounters/Data_Encounter_미궁스핑크스.asset|
 |EncounterData|뱀 수문장|AshShade / AshShade|Assets/Data/Dungeon/Encounters/Data_Encounter_뱀수문장.asset|
+|EncounterData|뱀 수문장 무리|Ash_b7ca2b2d5338d534fa09cb132ac0e0d4_Pack2 / Data_Encounter_3막_뱀수문장_2체|Assets/Data/Dungeon/Encounters/Data_Encounter_뱀수문장_무리.asset|
 |EncounterData|수정 등딱지|CrystalSpider / CrystalSpider|Assets/Data/Dungeon/Encounters/Data_Encounter_수정등딱지.asset|
 |EncounterData|숯불 도롱뇽|AshHound / AshHound|Assets/Data/Dungeon/Encounters/Data_Encounter_숯불도롱뇽.asset|
+|EncounterData|숯불 도롱뇽 무리|Ash_b26dee8bc7d43af4e8bc812b5bf6296e_Pack3 / Data_Encounter_3막_숯불도롱뇽_3체|Assets/Data/Dungeon/Encounters/Data_Encounter_숯불도롱뇽_무리_3b583d.asset|
+|EncounterData|숯불 도롱뇽 무리|Ash_b26dee8bc7d43af4e8bc812b5bf6296e_Pack2 / Data_Encounter_3막_숯불도롱뇽_2체|Assets/Data/Dungeon/Encounters/Data_Encounter_숯불도롱뇽_무리_b8971e.asset|
 |EncounterData|숯불 도롱뇽 · 뱀 수문장|AshPair / AshPair|Assets/Data/Dungeon/Encounters/Data_Encounter_숯불도롱뇽_뱀수문장.asset|
 |EncounterData|실짜는 공작부인 · 실인형|BroodKeeper / BroodKeeper|Assets/Data/Dungeon/Encounters/Data_Encounter_실짜는공작부인_실인형.asset|
 |EncounterData|쌍각 파수꾼|FrostOgre / FrostOgre|Assets/Data/Dungeon/Encounters/Data_Encounter_쌍각파수꾼.asset|
@@ -222,7 +238,10 @@ Unity 메뉴 `Behemoth/데이터 찾기`에서 한국어명, 기존 영문명, I
 |EncounterData|일식의 키메라 · 해 우상 · 달 우상|EclipseBeast / EclipseBeast|Assets/Data/Dungeon/Encounters/Data_Encounter_일식의키메라_해우상_달우상.asset|
 |EncounterData|장막 예언자|FrostWraith / FrostWraith|Assets/Data/Dungeon/Encounters/Data_Encounter_장막예언자.asset|
 |EncounterData|장막 예언자 · 깃바늘 정령|FrostTrio / FrostTrio|Assets/Data/Dungeon/Encounters/Data_Encounter_장막예언자_깃바늘정령.asset|
+|EncounterData|장막 예언자 무리|Frost_3767fc650961daa46940e81e17116958_Pack2 / Data_Encounter_2막_장막예언자_2체|Assets/Data/Dungeon/Encounters/Data_Encounter_장막예언자_무리.asset|
 |EncounterData|재 가고일|AshCrow / AshCrow|Assets/Data/Dungeon/Encounters/Data_Encounter_재가고일.asset|
+|EncounterData|재 가고일 무리|Ash_bb3b020db885c984995fc41f14641176_Pack3 / Data_Encounter_3막_재가고일_3체|Assets/Data/Dungeon/Encounters/Data_Encounter_재가고일_무리_0adcf5.asset|
+|EncounterData|재 가고일 무리|Ash_bb3b020db885c984995fc41f14641176_Pack2 / Data_Encounter_3막_재가고일_2체|Assets/Data/Dungeon/Encounters/Data_Encounter_재가고일_무리_db6a17.asset|
 |EncounterData|재의 대사제 · 재 가고일|LampPriest / LampPriest|Assets/Data/Dungeon/Encounters/Data_Encounter_재의대사제_재가고일.asset|
 |EncounterData|잿불 왕|AshGeneral / AshGeneral|Assets/Data/Dungeon/Encounters/Data_Encounter_잿불왕.asset|
 |EncounterData|잿불의 용|SoulEater / SoulEater|Assets/Data/Dungeon/Encounters/Data_Encounter_잿불의용.asset|
@@ -232,6 +251,7 @@ Unity 메뉴 `Behemoth/데이터 찾기`에서 한국어명, 기존 영문명, I
 |EncounterData|핏빛 백작|BloodExecutioner / BloodExecutioner|Assets/Data/Dungeon/Encounters/Data_Encounter_핏빛백작.asset|
 |EncounterData|해골 전사|MazeSkeleton / MazeSkeleton|Assets/Data/Dungeon/Encounters/Data_Encounter_해골전사.asset|
 |EncounterData|해골 전사 · 고블린사냥꾼|MazePair / MazePair|Assets/Data/Dungeon/Encounters/Data_Encounter_해골전사_고블린사냥꾼.asset|
+|EncounterData|해골 전사 무리|Maze_f71f3849353c3a741b7371d1d3419ed1_Pack2 / Data_Encounter_1막_해골전사_2체|Assets/Data/Dungeon/Encounters/Data_Encounter_해골전사_무리.asset|
 |EncounterData|향로 망령 · 숯불 도롱뇽|AshLamps / AshLamps|Assets/Data/Dungeon/Encounters/Data_Encounter_향로망령_숯불도롱뇽.asset|
 |EncounterData|회수꾼도적|RecoveryCutpurse / Data_Encounter_회수꾼도적|Assets/Data/Dungeon/Encounters/Data_Encounter_회수꾼도적.asset|
 |EncounterData|훈련 인형 · 140|TrainingMedium / TrainingMedium|Assets/Data/Dungeon/Encounters/Data_Encounter_훈련_인형_140.asset|
@@ -269,6 +289,7 @@ Unity 메뉴 `Behemoth/데이터 찾기`에서 한국어명, 기존 영문명, I
 |StageSetData|서리의 성소|Frost / Frost|Assets/Data/Dungeon/Stages/Data_Stage_서리의_성소.asset|
 |StageSetData|영혼의 잿더미|Ash / Ash|Assets/Data/Dungeon/Stages/Data_Stage_영혼의_잿더미.asset|
 |StageSetData|잊힌 미궁|Maze / Maze|Assets/Data/Dungeon/Stages/Data_Stage_잊힌_미궁.asset|
+|SpellData|난무 · 5개 경로 예제|Example_FivePaths / Data_Spell_난무_5개경로예제|Assets/Data/Examples/Spells/Data_Spell_난무_5개_경로_예제.asset|
 |EquipmentData|검세 회수|SwordRecovery / SwordRecovery|Assets/Data/Items/PerkAbilities/Data_PerkAbility_검세_회수.asset|
 |EquipmentData|광폭한 주먹|FrenziedFist / FrenziedFist|Assets/Data/Items/PerkAbilities/Data_PerkAbility_광폭한_주먹.asset|
 |EquipmentData|긴 칼날|LongBlade / LongBlade|Assets/Data/Items/PerkAbilities/Data_PerkAbility_긴_칼날.asset|
@@ -287,9 +308,11 @@ Unity 메뉴 `Behemoth/데이터 찾기`에서 한국어명, 기존 영문명, I
 |EquipmentData|묵직한 무기|HeavyWeapon / HeavyWeapon|Assets/Data/Items/PerkAbilities/Data_PerkAbility_묵직한_무기.asset|
 |EquipmentData|받아치기|Counter / Counter|Assets/Data/Items/PerkAbilities/Data_PerkAbility_받아치기.asset|
 |EquipmentData|방패 중격|ShieldImpact / ShieldImpact|Assets/Data/Items/PerkAbilities/Data_PerkAbility_방패_중격.asset|
+|EquipmentData|방패의 검격|WarriorSkill_방패의 검격_Ability / Data_PerkAbility_워리어_방패의 검격|Assets/Data/Items/PerkAbilities/Data_PerkAbility_방패의_검격.asset|
 |EquipmentData|번개 숙련|LightningMastery / LightningMastery|Assets/Data/Items/PerkAbilities/Data_PerkAbility_번개_숙련.asset|
 |EquipmentData|변초|ChangingForms / ChangingForms|Assets/Data/Items/PerkAbilities/Data_PerkAbility_변초.asset|
 |EquipmentData|분노의 무게|RageWeight / RageWeight|Assets/Data/Items/PerkAbilities/Data_PerkAbility_분노의_무게.asset|
+|EquipmentData|불꽃 검격|WarriorSkill_불꽃 검격_Ability / Data_PerkAbility_워리어_불꽃 검격|Assets/Data/Items/PerkAbilities/Data_PerkAbility_불꽃_검격.asset|
 |EquipmentData|빈틈 공략|Exploit / Exploit|Assets/Data/Items/PerkAbilities/Data_PerkAbility_빈틈_공략.asset|
 |EquipmentData|삼원 공명|ThreeElements / ThreeElements|Assets/Data/Items/PerkAbilities/Data_PerkAbility_삼원_공명.asset|
 |EquipmentData|암살|Assassination / Assassination|Assets/Data/Items/PerkAbilities/Data_PerkAbility_암살.asset|
@@ -308,12 +331,15 @@ Unity 메뉴 `Behemoth/데이터 찾기`에서 한국어명, 기존 영문명, I
 |EquipmentData|호신경|ShelterCounter / ShelterCounter|Assets/Data/Items/PerkAbilities/Data_PerkAbility_호신경.asset|
 |EquipmentData|화염 숙련|FireMastery / FireMastery|Assets/Data/Items/PerkAbilities/Data_PerkAbility_화염_숙련.asset|
 |EquipmentData|활력|Vitality / Vitality|Assets/Data/Items/PerkAbilities/Data_PerkAbility_활력.asset|
+|EquipmentData|흉터 폭발|WarriorSkill_흉터 폭발_Ability / Data_PerkAbility_워리어_흉터 폭발|Assets/Data/Items/PerkAbilities/Data_PerkAbility_흉터_폭발.asset|
 |PerkOfferGroup|마나 퍽 제안 묶음| / MP|Assets/Data/Items/PerkOfferGroups/Data_PerkOfferGroup_마나_퍽_제안_묶음.asset|
 |PerkData|검세 회수|SwordRecovery / SwordRecovery|Assets/Data/Items/Perks/Data_Perk_검세_회수.asset|
+|PerkData|견고한 방패|WarriorSkill_견고한 방패 / Data_Perk_워리어_견고한 방패|Assets/Data/Items/Perks/Data_Perk_견고한_방패.asset|
 |PerkData|결정타|DecisiveBlow / DecisiveBlow|Assets/Data/Items/Perks/Data_Perk_결정타.asset|
 |PerkData|광폭한 주먹|FrenziedFist / FrenziedFist|Assets/Data/Items/Perks/Data_Perk_광폭한_주먹.asset|
 |PerkData|긴 칼날|LongBlade / LongBlade|Assets/Data/Items/Perks/Data_Perk_긴_칼날.asset|
 |PerkData|깊은 주입|DeepInjection / DeepInjection|Assets/Data/Items/Perks/Data_Perk_깊은_주입.asset|
+|PerkData|깊은 치명상|WarriorSkill_깊은 치명상 / Data_Perk_워리어_깊은 치명상|Assets/Data/Items/Perks/Data_Perk_깊은_치명상.asset|
 |PerkData|끓는 피|BoilingBlood / BoilingBlood|Assets/Data/Items/Perks/Data_Perk_끓는_피.asset|
 |PerkData|날 선 무기|SharpWeapon / SharpWeapon|Assets/Data/Items/Perks/Data_Perk_날_선_무기.asset|
 |PerkData|내공|InnerStrength / InnerStrength|Assets/Data/Items/Perks/Data_Perk_내공.asset|
@@ -325,31 +351,43 @@ Unity 메뉴 `Behemoth/데이터 찾기`에서 한국어명, 기존 영문명, I
 |PerkData|마력 그릇|ManaVessel / ManaVessel|Assets/Data/Items/Perks/Data_Perk_마력_그릇.asset|
 |PerkData|마력 순환|ManaFlow / ManaFlow|Assets/Data/Items/Perks/Data_Perk_마력_순환.asset|
 |PerkData|마력 연소|ManaBurn / ManaBurn|Assets/Data/Items/Perks/Data_Perk_마력_연소.asset|
+|PerkData|마력 회복|WarriorSkill_마력 회복 / Data_Perk_워리어_마력 회복|Assets/Data/Items/Perks/Data_Perk_마력_회복.asset|
+|PerkData|무기 숙련|WarriorSkill_무기 숙련 / Data_Perk_워리어_무기 숙련|Assets/Data/Items/Perks/Data_Perk_무기_숙련.asset|
 |PerkData|묵직한 무기|HeavyWeapon / HeavyWeapon|Assets/Data/Items/Perks/Data_Perk_묵직한_무기.asset|
 |PerkData|받아치기|Counter / Counter|Assets/Data/Items/Perks/Data_Perk_받아치기.asset|
+|PerkData|방어 효율|WarriorSkill_방어 효율 / Data_Perk_워리어_방어 효율|Assets/Data/Items/Perks/Data_Perk_방어_효율.asset|
 |PerkData|방패 중격|ShieldImpact / ShieldImpact|Assets/Data/Items/Perks/Data_Perk_방패_중격.asset|
+|PerkData|방패 회복|WarriorSkill_방패 회복 / Data_Perk_워리어_방패 회복|Assets/Data/Items/Perks/Data_Perk_방패_회복.asset|
+|PerkData|방패의 검격|WarriorSkill_방패의 검격 / Data_Perk_워리어_방패의 검격|Assets/Data/Items/Perks/Data_Perk_방패의_검격.asset|
 |PerkData|번개 숙련|LightningMastery / LightningMastery|Assets/Data/Items/Perks/Data_Perk_번개_숙련.asset|
 |PerkData|변초|ChangingForms / ChangingForms|Assets/Data/Items/Perks/Data_Perk_변초.asset|
 |PerkData|분노의 무게|RageWeight / RageWeight|Assets/Data/Items/Perks/Data_Perk_분노의_무게.asset|
+|PerkData|불꽃 검격|WarriorSkill_불꽃 검격 / Data_Perk_워리어_불꽃 검격|Assets/Data/Items/Perks/Data_Perk_불꽃_검격.asset|
 |PerkData|빈틈 공략|Exploit / Exploit|Assets/Data/Items/Perks/Data_Perk_빈틈_공략.asset|
+|PerkData|빠른 검|WarriorSkill_빠른 검 / Data_Perk_워리어_빠른 검|Assets/Data/Items/Perks/Data_Perk_빠른_검.asset|
+|PerkData|빠른 재사용|WarriorSkill_빠른 재사용 / Data_Perk_워리어_빠른 재사용|Assets/Data/Items/Perks/Data_Perk_빠른_재사용.asset|
 |PerkData|삼원 공명|ThreeElements / ThreeElements|Assets/Data/Items/Perks/Data_Perk_삼원_공명.asset|
 |PerkData|암살|Assassination / Assassination|Assets/Data/Items/Perks/Data_Perk_암살.asset|
 |PerkData|압박|Pressure / Pressure|Assets/Data/Items/Perks/Data_Perk_압박.asset|
 |PerkData|연속 발도|RapidDraw / RapidDraw|Assets/Data/Items/Perks/Data_Perk_연속_발도.asset|
 |PerkData|연환의 끝|FlowFinish / FlowFinish|Assets/Data/Items/Perks/Data_Perk_연환의_끝.asset|
 |PerkData|예리한 감각|KeenInstinct / KeenInstinct|Assets/Data/Items/Perks/Data_Perk_예리한_감각.asset|
+|PerkData|예리한 눈|WarriorSkill_예리한 눈 / Data_Perk_워리어_예리한 눈|Assets/Data/Items/Perks/Data_Perk_예리한_눈.asset|
 |PerkData|원소 집중|ElementFocus / ElementFocus|Assets/Data/Items/Perks/Data_Perk_원소_집중.asset|
 |PerkData|일문전수|OneSchool / OneSchool|Assets/Data/Items/Perks/Data_Perk_일문전수.asset|
 |PerkData|잔불|Embers / Embers|Assets/Data/Items/Perks/Data_Perk_잔불.asset|
 |PerkData|재정비|Reform / Reform|Assets/Data/Items/Perks/Data_Perk_재정비.asset|
 |PerkData|전진 방어|ForwardGuard / ForwardGuard|Assets/Data/Items/Perks/Data_Perk_전진_방어.asset|
 |PerkData|전환 충격|ConversionImpact / ConversionImpact|Assets/Data/Items/Perks/Data_Perk_전환_충격.asset|
+|PerkData|집중된 준비|WarriorSkill_집중된 준비 / Data_Perk_워리어_집중된 준비|Assets/Data/Items/Perks/Data_Perk_집중된_준비.asset|
 |PerkData|축약 영창|ShortIncantation / ShortIncantation|Assets/Data/Items/Perks/Data_Perk_축약_영창.asset|
 |PerkData|축적 일섬|PatientDraw / PatientDraw|Assets/Data/Items/Perks/Data_Perk_축적_일섬.asset|
 |PerkData|패리 잔격|ParryEcho / ParryEcho|Assets/Data/Items/Perks/Data_Perk_패리_잔격.asset|
 |PerkData|호신경|ShelterCounter / ShelterCounter|Assets/Data/Items/Perks/Data_Perk_호신경.asset|
-|PerkData|화염 숙련|FireMastery / FireMastery|Assets/Data/Items/Perks/Data_Perk_화염_숙련.asset|
+|PerkData|화염 숙련|WarriorSkill_화염 숙련 / Data_Perk_워리어_화염 숙련|Assets/Data/Items/Perks/Data_Perk_화염_숙련_595864.asset|
+|PerkData|화염 숙련|FireMastery / FireMastery|Assets/Data/Items/Perks/Data_Perk_화염_숙련_a3131a.asset|
 |PerkData|활력|Vitality / Vitality|Assets/Data/Items/Perks/Data_Perk_활력.asset|
+|PerkData|흉터 폭발|WarriorSkill_흉터 폭발 / Data_Perk_워리어_흉터 폭발|Assets/Data/Items/Perks/Data_Perk_흉터_폭발.asset|
 |EquipmentData|격노의 포션|RagePotion / RagePotion|Assets/Data/Items/Potions/Data_Potion_격노의_포션.asset|
 |EquipmentData|기운 회복 포션|FatiguePotion / FatiguePotion|Assets/Data/Items/Potions/Data_Potion_기운_회복_포션.asset|
 |EquipmentData|독 포션|PoisonPotion / PoisonPotion|Assets/Data/Items/Potions/Data_Potion_독_포션.asset|
@@ -368,6 +406,7 @@ Unity 메뉴 `Behemoth/데이터 찾기`에서 한국어명, 기존 영문명, I
 |EquipmentData|금강 호신|ShelterMaster / ShelterMaster|Assets/Data/Items/Relics/Data_Relic_금강_호신.asset|
 |EquipmentData|금빛 이빨|GoldenTooth / GoldenTooth|Assets/Data/Items/Relics/Data_Relic_금빛_이빨.asset|
 |EquipmentData|기다림의 칼|PatientSheath / PatientSheath|Assets/Data/Items/Relics/Data_Relic_기다림의_칼.asset|
+|EquipmentData|기술의 두루마리|AdditionalSkillSlot / Data_Relic_기술의_두루마리|Assets/Data/Items/Relics/Data_Relic_기술의_두루마리.asset|
 |EquipmentData|기혈 파쇄|PressurePoint / PressurePoint|Assets/Data/Items/Relics/Data_Relic_기혈_파쇄.asset|
 |EquipmentData|길잡이의 등불|GuidingWisp / GuidingWisp|Assets/Data/Items/Relics/Data_Relic_길잡이의_등불.asset|
 |EquipmentData|깨어진 모래시계|Hourglass / Hourglass|Assets/Data/Items/Relics/Data_Relic_깨어진_모래시계.asset|
@@ -453,6 +492,11 @@ Unity 메뉴 `Behemoth/데이터 찾기`에서 한국어명, 기존 영문명, I
 |EquipmentData|혈근의 씨|AmberSeed / AmberSeed|Assets/Data/Items/Relics/Data_Relic_혈근의_씨.asset|
 |EquipmentData|화염 개화의 마도서|Tome_FireBloom / Tome_FireBloom|Assets/Data/Items/Relics/Data_Relic_화염_개화의_마도서.asset|
 |EquipmentData|회수견의 목줄|StrayDog / StrayDog|Assets/Data/Items/Relics/Data_Relic_회수견의_목줄.asset|
+|SpellData|내려찍기|Skill_내려찍기 / Data_Skill_내려찍기|Assets/Data/Items/Skills/Data_Spell_내려찍기.asset|
+|SpellData|방패 밀치기|ShieldBash / Data_Spell_방패_밀치기|Assets/Data/Items/Skills/Data_Spell_방패_밀치기.asset|
+|SpellData|연속베기|Skill_연속베기 / Data_Skill_연속베기|Assets/Data/Items/Skills/Data_Spell_연속베기.asset|
+|SpellData|연환타|Skill_연환타 / Data_Skill_연환타|Assets/Data/Items/Skills/Data_Spell_연환타.asset|
+|SpellData|열참|Skill_열참 / Data_Skill_열참|Assets/Data/Items/Skills/Data_Spell_열참.asset|
 |SpellData|독안개|PoisonMist / PoisonMist|Assets/Data/Items/Spells/Data_Spell_독안개.asset|
 |SpellData|메테오|Meteor / Meteor|Assets/Data/Items/Spells/Data_Spell_메테오.asset|
 |SpellData|벼락표식|LightningMark / LightningMark|Assets/Data/Items/Spells/Data_Spell_벼락표식.asset|
@@ -842,46 +886,6 @@ Unity 메뉴 `Behemoth/데이터 찾기`에서 한국어명, 기존 영문명, I
 |Art|T_Sprite_Monster_겨울의일각수_StateSheetSource| / 겨울의일각수-상태원화|Assets/Art/Monsters/겨울의일각수/Sources/T_Sprite_Monster_겨울의일각수_StateSheetSource.png|
 |Art|T_Sprite_Monster_폭풍의대붕_StateSheetSource| / 폭풍의대붕-상태원화|Assets/Art/Monsters/폭풍의대붕/Sources/T_Sprite_Monster_폭풍의대붕_StateSheetSource.png|
 |Art|T_Sprite_Monster_잿불의용_StateSheetSource| / 잿불의용-상태원화|Assets/Art/Monsters/잿불의용/Sources/T_Sprite_Monster_잿불의용_StateSheetSource.png|
-|Asset|가면성가수| / PaleWisp|Assets/Art/Enemies/Combat/가면성가수|
-|Asset|가시등시련수| / TrialGuardian|Assets/Art/Enemies/Combat/가시등시련수|
-|Asset|거미| / TunnelRat|Assets/Art/Enemies/Combat/거미|
-|Asset|거울나방| / IceMirror|Assets/Art/Enemies/Combat/거울나방|
-|Asset|겨울의일각수| / FrostQueen|Assets/Art/Enemies/Combat/겨울의일각수|
-|Asset|결정성게| / IceNeedle|Assets/Art/Enemies/Combat/결정성게|
-|Asset|경량훈련인형| / TrainingLight|Assets/Art/Enemies/Combat/경량훈련인형|
-|Asset|경종사냥개| / AlarmHound|Assets/Art/Enemies/Combat/경종사냥개|
-|Asset|고블린사냥꾼| / Bat|Assets/Art/Enemies/Combat/고블린사냥꾼|
-|Asset|공허의눈| / VoidMaw|Assets/Art/Enemies/Combat/공허의눈|
-|Asset|금먹는두꺼비| / MerchantMutant|Assets/Art/Enemies/Combat/금먹는두꺼비|
-|Asset|깃바늘정령| / FrostBat|Assets/Art/Enemies/Combat/깃바늘정령|
-|Asset|납골당의종| / BellKeeper|Assets/Art/Enemies/Combat/납골당의종|
-|Asset|미궁스핑크스| / MazeGuardian|Assets/Art/Enemies/Combat/미궁스핑크스|
-|Asset|뱀수문장| / ShadeLancer|Assets/Art/Enemies/Combat/뱀수문장|
-|Asset|수정등딱지| / CrystalSpider|Assets/Art/Enemies/Combat/수정등딱지|
-|Asset|숯불도롱뇽| / AshHound|Assets/Art/Enemies/Combat/숯불도롱뇽|
-|Asset|실인형| / OrbitBat|Assets/Art/Enemies/Combat/실인형|
-|Asset|실짜는공작부인| / BroodKeeper|Assets/Art/Enemies/Combat/실짜는공작부인|
-|Asset|쌍각파수꾼| / FrostOgre|Assets/Art/Enemies/Combat/쌍각파수꾼|
-|Asset|쌍두문지기| / Minotaur|Assets/Art/Enemies/Combat/쌍두문지기|
-|Asset|엄니순례자| / Yeti|Assets/Art/Enemies/Combat/엄니순례자|
-|Asset|왕관거신| / DeepTrialGuardian|Assets/Art/Enemies/Combat/왕관거신|
-|Asset|움직이는갑옷| / MirrorKnight|Assets/Art/Enemies/Combat/움직이는갑옷|
-|Asset|장막예언자| / IceWraith|Assets/Art/Enemies/Combat/장막예언자|
-|Asset|재가고일| / AshCrow|Assets/Art/Enemies/Combat/재가고일|
-|Asset|재의대사제| / LampPriest|Assets/Art/Enemies/Combat/재의대사제|
-|Asset|잿불왕| / AshGeneral|Assets/Art/Enemies/Combat/잿불왕|
-|Asset|잿불의용| / SoulEater|Assets/Art/Enemies/Combat/잿불의용|
-|Asset|종토끼| / SnowBell|Assets/Art/Enemies/Combat/종토끼|
-|Asset|철갑사마귀| / ArmoredExecutioner|Assets/Art/Enemies/Combat/철갑사마귀|
-|Asset|철니미믹| / Mimic|Assets/Art/Enemies/Combat/철니미믹|
-|Asset|파계기마수| / SoulKnight|Assets/Art/Enemies/Combat/파계기마수|
-|Asset|폭풍의대붕| / StormMatriarch|Assets/Art/Enemies/Combat/폭풍의대붕|
-|Asset|폭풍해파리| / StormOrb|Assets/Art/Enemies/Combat/폭풍해파리|
-|Asset|핏빛백작| / BloodExecutioner|Assets/Art/Enemies/Combat/핏빛백작|
-|Asset|해골전사| / Skeleton|Assets/Art/Enemies/Combat/해골전사|
-|Asset|해우상| / ElderLeftHeart|Assets/Art/Enemies/Combat/해우상|
-|Asset|향로망령| / SoulLamp|Assets/Art/Enemies/Combat/향로망령|
-|Asset|흡혈박쥐| / Leech|Assets/Art/Enemies/Combat/흡혈박쥐|
 |Asset|T_Sprite_Monster_경량훈련인형_Attack| / Attack|Assets/Art/Monsters/경량훈련인형/Sources/T_Sprite_Monster_경량훈련인형_AttackSource.png|
 |Asset|T_Sprite_Monster_경량훈련인형_Dead| / Dead|Assets/Art/Monsters/경량훈련인형/Sources/T_Sprite_Monster_경량훈련인형_DeadSource.png|
 |Asset|T_Sprite_Monster_경량훈련인형_Idle| / Idle|Assets/Art/Monsters/경량훈련인형/Sources/T_Sprite_Monster_경량훈련인형_IdleSource.png|

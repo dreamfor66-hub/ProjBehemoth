@@ -1,0 +1,53 @@
+{
+  "species": "미궁스핑크스",
+  "file": "Sheets/미궁스핑크스.png",
+  "generationMode": "built-in image_gen; transparent_background=true",
+  "prompt": "Create NEW production paintings from the subject description below, using the FIRST actual Darkest Dungeon sprite as the PRIMARY pictorial authority for BOTH hand drawing technique and mature character design. This must look as if Chris Bourassa's Darkest Dungeon production team painted a new sequel enemy, not a clean angular cartoon repainted darker. Draw irregular selective brush-ink contours, broad connected black shadow shapes swallowing parts of the anatomy, simple organically curving local-color silhouettes, quiet softly brushed middle tone and scarce sharp warm highlights. Bold expressive anatomy and credible sinister gravity; never a toy, chibi mascot, vector icon, cel-shaded 3D or geometric low-poly monster. Absolutely NO patchwork triangle/quadrilateral bevel facets, no little polygon highlights tiled over every limb. Vary line thickness naturally, use rounded anatomical masses where anatomy is round; don't keep the old polygon contour. Keep the same species identity described, NOT the old drawing style. The LAST input is existing project identity only; thoroughly redesign its illustration. No tracing/copying any DD enemy; create new poses of the project's creature. Draw FIVE distinct entire-body paintings on a 1536x1024 sheet with 3 columns,2 rows: top Idle/Ready/Attack, bottom Stunned/Dead/EMPTY. 512x512 equal cells, each full creature contained with transparent gutters, no labels/grid lines. Static, individually authored anticipation, exact striking instant, real hurt posture and collapsed death. All body parts stay anatomically connected; preserve same body mass/view across poses. Background is truly alpha=0 everywhere outside creature; NO gradient/halo/fog/shadow/ground/effect/panel/background paint. Characters opaque, clean anti-aliased contour. Empty bottom-right contains NOTHING. Subject: Labyrinth Sphinx, massive LION-FACED winged lion stone guardian. Four muscular lion legs and enormous front paws, wide heavy lion torso/chest, full but quiet ivory-gray lion mane in a few overlapping natural locks, dark slate gray lion face and muscular body, two broad dark FEATHERED wings attached to shoulders, one long tufted tail; no human face. ONE simple tarnished gold round pectoral emblem. Frontal three-quarter low crouching boss composition. First Gargoyle actual DD sprite informs heavy animated stone beast brush ink and anatomy, NOT its face/horns, not its exact wing design. Avoid old illustration's angular planes and tidy symmetrical feathers: thick curved powerful lion limbs with black underside masses, a few solid feather groups with organic feathers, expressive foreface with deep brow. Mature credible lion weight/threat, not noble children's cartoon. Idle huge paws planted/relaxed wings spread; Ready shoulders raised/head dropped and one front paw lifted, Attack massive forepaw rakes forcefully toward ground near viewer with chest following; Stunned head flinches sideways and wings droop; Dead whole body rolled onto side, head low, folded legs/wings and slack tail. All wing tips inside cells; preserve substantial body volume instead of thin long wing span.",
+  "references": [
+    "Docs/Production/MonsterSkills-2026-11-05/References/DD-Gargoyle.png",
+    "Assets/Art/References/DarkestDungeonVisual/Images/02-FungalWarmCombat.png",
+    "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_미궁스핑크스_Idle.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "review": {
+    "drawing": "Large connected black underside and rounded feline muscles replace tiled triangular facets; quiet brush material, broad feather/mane groups. Actual DD Gargoyle compared again.",
+    "design": "Mature snarling lion face, huge forepaws/chest and credible winged body weight; not thin-wing-dominated.",
+    "palette": "Restrained slate/olive/bone; broad black cavities and local light, no neon or global yellow tint.",
+    "geometry": "Four limbs/wing roots/tail continuous, near paw foreshortening clear; complete death tail retained using crop.",
+    "sourceVisualReview": "Source reviewed at 300-500px; ready for installation. Final in-game composition pending root.",
+    "history": "History/B1-v1 preserves earlier rejected candidate; not production style authority."
+  },
+  "crops": [
+    {
+      "state": "Dead",
+      "x": 510,
+      "y": 512,
+      "width": 550,
+      "height": 512
+    }
+  ],
+  "sourceReady": false,
+  "cleanupPrompt": "Correct only surface texture: remove mottled tiny rust/grain while preserving mature anatomy, organic ink contours, broad connected blacks, colors and all poses; actual DD subject reference retained as first input.",
+  "provenanceFile": "References/B1-SubjectReferences.json",
+  "originalPoseReview": {
+    "passed": false,
+    "notes": "Rejected after latest explicit user correction: all original state composition, pose and player-facing gaze must remain. Prior creative redraw is not accepted."
+  }
+}

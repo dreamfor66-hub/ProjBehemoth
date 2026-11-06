@@ -1,0 +1,35 @@
+PASS actual saved OutGameScene menu
+PASS title is the start state
+SCREEN Outgame-Title
+PASS reachable button Options
+PASS pointer reaches Options; actual Options
+PASS actual options button opens options
+PASS options have no exposed legacy pixel background
+SCREEN Outgame-Options
+PASS reachable button Back
+PASS pointer reaches Back; actual Back
+PASS reachable button NewGame
+PASS pointer reaches NewGame; actual NewGame
+PASS authored Warrior-only playable roster; original catalog retained
+PASS roster controls visible availability 0
+PASS reachable button Warrior
+PASS pointer reaches Warrior; actual Warrior
+PASS actual active character selection Data_Character_워리어
+PASS actual authored selection painting Data_Character_워리어
+SCREEN Outgame-Data_Character_워리어
+PASS roster controls visible availability 1
+PASS unavailable index cannot be selected 1
+PASS roster controls visible availability 2
+PASS unavailable index cannot be selected 2
+PASS roster controls visible availability 3
+PASS unavailable index cannot be selected 3
+PASS roster controls visible availability 4
+PASS unavailable index cannot be selected 4
+PASS roster controls visible availability 5
+PASS unavailable index cannot be selected 5
+PASS left navigation skips frozen classes
+PASS right navigation skips frozen classes
+PASS reachable button StartRun
+PASS pointer reaches StartRun; actual StartRun
+PASS actual Start button enters saved playable scene
+PASS actual new run uses Warrior

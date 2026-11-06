@@ -15,9 +15,11 @@ namespace DungeonSlash
         [Header("Default monster formation (encounter offsets can override)")]
         [SerializeField] private float multiMonsterSpacing = 370f;
         [SerializeField] private float multiMonsterDepth = 65f;
-        [SerializeField] private Vector2 twoMonsterOffset = new Vector2(270f, -35f);
+        [SerializeField] private Vector2 twoMonsterOffset = new Vector2(230f, -35f);
         public Image criticalFlash;
         private float flashUntil;
+        private float flashStarted;
+        private float flashPeak;
         public bool IsCriticalFlashing => criticalFlash!=null&&criticalFlash.enabled;
 
         private Vector2 logicalAreaRestPosition;
@@ -46,7 +48,7 @@ namespace DungeonSlash
             {
                 var remaining=flashUntil-Time.unscaledTime;
                 criticalFlash.enabled=remaining>0;
-                if(remaining>0)criticalFlash.color=new Color(1,1,1,remaining>.065f?.03f:remaining>.035f?0:.01f);
+                if(remaining>0)criticalFlash.color=new Color(1,1,1,flashPeak * Mathf.Clamp01(remaining / Mathf.Max(.001f, flashUntil - flashStarted)));
             }
         }
 
@@ -56,7 +58,15 @@ namespace DungeonSlash
             if(criticalFlash!=null)criticalFlash.enabled=false;
         }
 
-        public void TriggerCriticalFlash() { flashUntil=Time.unscaledTime+.1f; }
+        public void TriggerCriticalFlash() => TriggerImpactFlash(.03f, .1f);
+        public void TriggerImpactFlash(float opacity, float duration)
+        {
+            if (opacity <= 0 || duration <= 0) return;
+            flashPeak = Time.unscaledTime < flashUntil ? Mathf.Max(flashPeak, opacity) : opacity;
+            flashStarted = Time.unscaledTime;
+            flashUntil = flashStarted + duration;
+            if (criticalFlash != null) { criticalFlash.enabled = true; criticalFlash.color = new Color(1, 1, 1, flashPeak); }
+        }
 
         public void Configure(RectTransform area, RectTransform player, RectTransform monster)
         {

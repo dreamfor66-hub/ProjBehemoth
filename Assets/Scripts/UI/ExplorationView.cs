@@ -18,6 +18,7 @@ namespace DungeonSlash
         public TextMeshProUGUI narrationText;
         public TextMeshProUGUI hoverText;
         public TextMeshProUGUI inventoryKeys;
+        public WallSearchEffect wallSearchEffect;
         public void ShowKeys(int count)
         {
             if (inventoryKeys == null) return;
@@ -32,6 +33,7 @@ namespace DungeonSlash
         public int VisibleObjects => nextSlot;
         public void Clear()
         {
+            wallSearchEffect?.Cancel();
             nextSlot = 0;
             foreach (var slot in slots) if (slot != null) slot.Hide();
             Hover(null);
@@ -49,8 +51,9 @@ namespace DungeonSlash
             var slot = slots[nextSlot++];
             var scale = objectLayer != null ? objectLayer.rect.height / 1000f : 1;
             var height = art.displayHeight * perspective * scale;
+            if (art.wallRelief && !art.wallSuspended) anchor += Vector2.up * .04f;
             var floor = Floor;
-            var illumination = floor != null ? floor.objectIllumination : Color.white;
+            var illumination = backdrop != null ? backdrop.ObjectIllumination(anchor) : Color.white;
             var aperture = art.fitsDoorway && floor?.openingContours?.Length >= 3 ? floor.openingContours[view == 0 ? 0 : view == 1 ? 1 : 2] : null;
             var frontDoor = floor?.openingContours?.Length >= 3 ? floor.openingContours[0].bounds : new Rect(0,0,.16f,.5f);
             var frontAspect = objectLayer != null ? frontDoor.width*objectLayer.rect.width / Mathf.Max(1,frontDoor.height*objectLayer.rect.height) : .56f;
@@ -58,32 +61,42 @@ namespace DungeonSlash
             var heightFactor=(frontDoor.yMax+frontDoor.height*.14f-frontGround+.005f)/frontDoor.height;
             var referenceFloor=backdrop?.artwork?.Length>0?backdrop.artwork[0]:null;
             var sideRatio=referenceFloor?.openingContours?.Length>=3?referenceFloor.openingContours[view==1?1:2].bounds.width/referenceFloor.openingContours[0].bounds.width:.6f;
+            if (art.HasSideFacade(view) && aperture != null)
+            {
+                anchor = FloorArtwork.WallGroundAt(anchor, aperture.bounds.center.x);
+                height = objectLayer.rect.height * frontDoor.height * heightFactor * Perspective(anchor) / Perspective(new Vector2(.5f, frontGround));
+            }
             slot.Bind(art, view, used, anchor, height, illumination, aperture, clicked, Hover, frontAspect,heightFactor,frontDoor.width*sideRatio);
             if (art.roomInterior && Floor?.campInterior != null) slot.UseInteriorPainting();
             // Use the same depth order for pictures and their separate pointer surfaces.
             foreach(var item in slots.Take(nextSlot).Where(s=>s!=null&&s.gameObject.activeSelf).OrderByDescending(s=>s.Depth))
             {item.transform.SetAsLastSibling();if(item.hitArea!=null)item.hitArea.SetAsLastSibling();}
         }
-        public void AddHiddenWall(RoomObjectData wall, int view, Vector2 anchor, Action clicked)
+        public void AddHiddenWall(RoomObjectData wall, int view, Vector2 anchor, Action clicked, float readyAt = 0)
         {
             var before = nextSlot;
             Add(wall, view, false, anchor, 1, false, clicked);
-            if (nextSlot > before) slots[before].UseHiddenWall();
+            if (nextSlot > before) { slots[before].UseHiddenWall(); slots[before].SetSearchCooldown(readyAt); }
         }
-        public void Say(string key)
+        public void Say(string key, float minimumSeconds = 2.2f)
         {
             if (narration == null || narrationText == null) return;
             if (toast != null) StopCoroutine(toast);
-            narrationText.text = GameText.Get(key); toast = StartCoroutine(FadeNarration());
+            narrationText.text = GameText.Get(key); toast = StartCoroutine(FadeNarration(Mathf.Max(2.2f, minimumSeconds)));
         }
-        private IEnumerator FadeNarration()
+        public void ShowWallSearch(RelativeDirection wall, bool opened)
+        {
+            if (wallSearchEffect != null) wallSearchEffect.Play(Wall(wall) + Vector2.up * .23f, opened);
+        }
+        private IEnumerator FadeNarration(float seconds)
         {
             narration.alpha = 1;
-            yield return new WaitForSecondsRealtime(2.2f);
+            yield return new WaitForSecondsRealtime(seconds);
             for (var t = 0f; t < .35f; t += Time.unscaledDeltaTime) { narration.alpha = 1 - t / .35f; yield return null; }
             narration.alpha = 0; toast = null;
         }
         private void Hover(string value) { if (hoverText != null) { hoverText.text = value ?? ""; hoverText.gameObject.SetActive(!string.IsNullOrEmpty(value)); } }
+        public void ShowPassageHint(string key) => Hover(string.IsNullOrEmpty(key) ? null : GameText.Get(key));
         public Vector2 Corner(int relative)
         {
             var index = (relative % 4 + 4) % 4;

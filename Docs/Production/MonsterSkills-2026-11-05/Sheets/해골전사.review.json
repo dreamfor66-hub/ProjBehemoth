@@ -1,0 +1,50 @@
+{
+  "species": "해골전사",
+  "generationMode": "built-in image_gen",
+  "source": "C:\\Users\\user\\.codex\\generated_images\\01a1a7ac-acf5-7472-ad38-882419eee974\\exec-426051c8-8c0f-4dab-b9f6-75ca42eac789.png",
+  "prompt": "Use case: style-transfer. FIRST INPUT is the exact original five game poses arranged Idle/Ready/Attack, Stunned/Dead/empty in a 3x2 reference sheet. Repaint that exact sheet. SECOND INPUT is actual DD Bone Soldier: DRAWING STYLE ONLY. Do NOT copy its SIDE VIEW camera or pose. Preserve FIRST input's original camera, frontal viewer-facing gaze, head and chest direction, limb/hand/foot positions, sword/shield angles and silhouette landmarks for EACH CELL. No recomposition or new actions. Idle sword up-left of frontal kettle helmet; Ready raised sword above head points upper-right; Attack direct forward lunge with near boot enlarged, sword toward viewer down-left, shield on right; Stunned forward bent sword vertical down-left shield down-right; Dead collapsed head at left and shield right. All original directions and foreshortening are mandatory. Same equipment and olive/plum/iron/wood identity. Transform clean polygon planes and cartoon material rendering into authentic Darkest Dungeon hand drawing: selective thick/thin ink, severe organic line shapes, large connected interior black shadows, broad muted matte lit areas. Grave gaunt skull with adult skeletal anatomy while retaining original pose and identity; no surface scratch noise, triangulated bevels or cartoon smooth outlines. Five independent repainted sprites occupying same cell order and similar source proportions with complete weapons/feet and generous margins. TRUE transparent backdrop, opaque black ink INSIDE subject. No haze/halo/floor/shadow/checkerboard/text. Do not make the actor look sideways.",
+  "sourceReady": true,
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/해골전사/OriginalStates.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-BoneSoldier.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ]
+  },
+  "crops": [
+    {
+      "state": "Dead",
+      "width": 600,
+      "y": 512,
+      "height": 512,
+      "x": 512
+    }
+  ],
+  "originalPoseReview": {
+    "passed": true,
+    "notes": "Compared all five original paintings directly. Frontal skull/chest and viewer attack preserved: Idle sword up-left, Ready over-head upper-right blade, Attack near boot/down-left forward sword, Stunned leaning/sword down/shield low, Dead head-left/shield-right. No lateral camera."
+  },
+  "review": {
+    "drawing": "Selective organic broad ink, interior blacks; no vector faceting. Material brush quieter at game scale.",
+    "design": "Original head/body gaze, kettle helmet, round shield, olive/plum costume and state actions retained.",
+    "palette": "Muted iron/bone, olive/plum and deep black masses against actual Bone Soldier.",
+    "geometry": "Connected weapon grips, consistent shield/limbs; generous cell separation. No gross distortion.",
+    "runtime": "pending updated installed capture"
+  },
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/해골전사-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  }
+}

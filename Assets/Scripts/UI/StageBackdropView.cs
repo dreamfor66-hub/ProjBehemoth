@@ -11,11 +11,28 @@ namespace DungeonSlash
         public DungeonController dungeon;
         public FloorArtwork[] artwork;
         public Image[] doorLayers;
+        public RoomApertureShadow[] apertureShadows;
         private int current = -1;
         private ExplorationView exploration;
+        private void OnDisable()
+        {
+            if(apertureShadows!=null)foreach(var shadow in apertureShadows)
+                if(shadow!=null)shadow.Show(null,false);
+        }
         public int VisibleDoorMask { get; private set; }
         public RoomThemeData VisibleTheme { get; private set; }
         [SerializeField] private RoomWallMarkLayer wallMarks;
+        public Color ObjectIllumination(Vector2 position)
+        {
+            if (artwork == null || artwork.Length == 0 || run?.State == null) return Color.white;
+            var art = artwork[Mathf.Clamp(run.State.CurrentAct - 1, 0, artwork.Length - 1)];
+            if (art == null) return Color.white;
+            var state = dungeon?.State;
+            var room = state?.Player?.CurrentRoom;
+            var painting = PaintingFor(art, state, room, state?.Player?.Facing ?? FacingDirection.North, room?.ObjectUsed == true, out var theme);
+            var light = art.IlluminationFor(painting, position);
+            return theme != null && theme.useFloorLighting ? light * art.NeutralObjectIllumination : light;
+        }
 
         public static RoomThemeData ThemeFor(FloorArtwork art, DungeonRunState state, DungeonRoom room)
         {
@@ -55,12 +72,12 @@ namespace DungeonSlash
                 var campUsed = state?.Inspection == true ? state.Player.CurrentRoom.ObjectUsed : run?.State?.Fatigue.CampUsed == true;
                 var walls=PaintingFor(art,state,state?.Player?.CurrentRoom,state?.Player?.Facing??FacingDirection.North,campUsed,out var theme);
                 VisibleTheme=theme;
-                background.color=theme!=null&&theme.useFloorLighting?art.objectIllumination:Color.white;
+                background.color=theme!=null&&theme.useFloorLighting?art.NeutralObjectIllumination:Color.white;
                 // Swap artwork without overwriting the authored RectTransform layout.
                 if(current!=index||background.sprite!=walls){background.sprite=walls;current=index;}
                 VisibleDoorMask=ConnectionMask(state);
                 if(wallMarks==null)wallMarks=background.GetComponentInChildren<RoomWallMarkLayer>(true);
-                if(wallMarks!=null)wallMarks.Show(theme,state,VisibleDoorMask,art.objectIllumination);
+                if(wallMarks!=null)wallMarks.Show(theme,state,VisibleDoorMask,art.NeutralObjectIllumination);
                 if(doorLayers==null)return;
                 for(var i=0;i<doorLayers.Length;i++)
                 {
@@ -73,13 +90,18 @@ namespace DungeonSlash
                     rect.anchorMin=canvasOffset;rect.anchorMax=canvasOffset+canvasScale;
                     rect.offsetMin=rect.offsetMax=Vector2.zero;
                     var light=shape!=null&&shape.exposure>0?shape.exposure:1;
+                    var position = shape != null ? shape.bounds.center : new Vector2(i == 0 ? .5f : i == 1 ? .2f : .8f, .5f);
+                    var baseLight = art.IlluminationFor(art.walls, position).r;
+                    light *= ObjectIllumination(position).r / Mathf.Max(.01f, baseLight);
                     layer.color=new Color(light,light,light,1);
                     if(exploration==null)exploration=FindFirstObjectByType<ExplorationView>();
                     var paintedFrame=false;
                     if(exploration?.slots!=null)foreach(var slot in exploration.slots)
-                        if(slot!=null&&slot.gameObject.activeInHierarchy&&slot.BoundData!=null&&slot.BoundData.includesDoorframe
+                        if(slot!=null&&slot.gameObject.activeInHierarchy&&slot.BoundData!=null&&(!slot.BoundData.UsesInsetDoor && slot.BoundData.includesDoorframe || slot.BoundData.HasSideFacade(slot.BoundView))
                             &&slot.BoundView==(i==0?0:i==1?1:3)){paintedFrame=true;break;}
                     layer.enabled=!camping&&!paintedFrame&&i<3&&(VisibleDoorMask&(1<<i))!=0&&layer.sprite!=null;
+                    if(apertureShadows!=null&&i<apertureShadows.Length&&apertureShadows[i]!=null)
+                        apertureShadows[i].Show(shape,layer.enabled);
                 }
                 return;
             }

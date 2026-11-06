@@ -1,0 +1,1356 @@
+[
+  {
+    "monster": "납골당의 종",
+    "status": "원화 유지 후보·전체화면 재판정 대기",
+    "reason": "종 내부/눈 주위의 넓은 먹과 무광 낡은 청동, 밖으로 나온 골격 손이 초점. 모든5pose에 깊은 종 속 검정 유지.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_납골당의종_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_납골당의종_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_납골당의종_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_납골당의종_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_납골당의종_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_납골당의종_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_납골당의종_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_납골당의종_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_납골당의종_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_납골당의종_Dead.asset"
+      },
+      "stunned": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_납골당의종_Stunned.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_납골당의종_Stunned.asset"
+      }
+    }
+  },
+  {
+    "monster": "미궁 스핑크스",
+    "status": "독립 원화 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [
+      "idle",
+      "ready",
+      "attack",
+      "stunned"
+    ],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_미궁스핑크스_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_미궁스핑크스_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_미궁스핑크스_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_미궁스핑크스_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_미궁스핑크스_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_미궁스핑크스_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_미궁스핑크스_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_미궁스핑크스_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_미궁스핑크스_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_미궁스핑크스_Dead.asset"
+      },
+      "stunned": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_미궁스핑크스_Stunned.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_미궁스핑크스_Stunned.asset"
+      }
+    }
+  },
+  {
+    "monster": "실인형",
+    "status": "원화 유지 후보·전체화면 재판정 대기",
+    "reason": "해골 눈/입의 빈 검정과 몸통의 후드 검정, 탁한 붉은 끈과 낡은 olive 천. 장난스러운 눈이나 반사재 없음.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_실인형_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_실인형_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실인형_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실인형_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실인형_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실인형_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실인형_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실인형_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실인형_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실인형_Dead.asset"
+      },
+      "stunned": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실인형_Stunned.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실인형_Stunned.asset"
+      }
+    }
+  },
+  {
+    "monster": "실짜는 공작부인",
+    "status": "원화 유지 후보·전체화면 재판정 대기",
+    "reason": "눈 없는 뼈 가면이 큰 후드 내부 검정에 둘러싸이고 몸은 검은 다리/옷 가림으로 분리됨. 얇은 실과 손이 단일 초점, 재료가 무광.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_실짜는공작부인_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_실짜는공작부인_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실짜는공작부인_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실짜는공작부인_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실짜는공작부인_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실짜는공작부인_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실짜는공작부인_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실짜는공작부인_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실짜는공작부인_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실짜는공작부인_Dead.asset"
+      },
+      "stunned": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실짜는공작부인_Stunned.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실짜는공작부인_Stunned.asset"
+      }
+    }
+  },
+  {
+    "monster": "쌍두 문지기",
+    "status": "독립 원화 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [
+      "idle"
+    ],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_쌍두문지기_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_쌍두문지기_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍두문지기_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍두문지기_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍두문지기_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍두문지기_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍두문지기_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍두문지기_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍두문지기_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍두문지기_Dead.asset"
+      },
+      "stunned": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍두문지기_Stunned.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍두문지기_Stunned.asset"
+      }
+    }
+  },
+  {
+    "monster": "움직이는 갑옷",
+    "status": "원화 유지 후보·전체화면 재판정 대기",
+    "reason": "기존 교정된 낡은 무광 철 표면, 가면 안의 깊은 검정, 갑옷 관절 가림과 비교적 절제된 넓은 철면. 새 공장 철판으로 재설계하지 않음.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_움직이는갑옷_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_움직이는갑옷_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_움직이는갑옷_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_움직이는갑옷_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_움직이는갑옷_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_움직이는갑옷_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_움직이는갑옷_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_움직이는갑옷_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_움직이는갑옷_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_움직이는갑옷_Dead.asset"
+      },
+      "stunned": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_움직이는갑옷_Stunned.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_움직이는갑옷_Stunned.asset"
+      }
+    }
+  },
+  {
+    "monster": "철갑 사마귀",
+    "status": "독립 원화 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_철갑사마귀_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_철갑사마귀_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철갑사마귀_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철갑사마귀_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철갑사마귀_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철갑사마귀_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철갑사마귀_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철갑사마귀_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철갑사마귀_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철갑사마귀_Dead.asset"
+      },
+      "stunned": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철갑사마귀_Stunned.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철갑사마귀_Stunned.asset"
+      }
+    }
+  },
+  {
+    "monster": "거미",
+    "status": "독립 원화 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [
+      "idle"
+    ],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_거미_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_거미_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거미_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거미_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거미_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거미_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거미_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거미_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거미_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거미_Dead.asset"
+      },
+      "stunned": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거미_Stunned.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거미_Stunned.asset"
+      }
+    }
+  },
+  {
+    "monster": "경종 사냥개",
+    "status": "독립 원화 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [
+      "idle",
+      "ready",
+      "attack",
+      "dead",
+      "stunned"
+    ],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_경종사냥개_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_경종사냥개_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경종사냥개_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경종사냥개_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경종사냥개_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경종사냥개_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경종사냥개_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경종사냥개_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경종사냥개_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경종사냥개_Dead.asset"
+      },
+      "stunned": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경종사냥개_Stunned.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경종사냥개_Stunned.asset"
+      }
+    }
+  },
+  {
+    "monster": "고블린사냥꾼",
+    "status": "원화 유지 후보·전체화면 재판정 대기",
+    "reason": "얼굴 대부분이 후드 먹그늘이며 작은 차가운 눈/좁은 코만 보임. 무광 갈색 가죽과 탁한 olive 천/마모 창이 위협적인 조우와 일치.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_고블린사냥꾼_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_고블린사냥꾼_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_고블린사냥꾼_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_고블린사냥꾼_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_고블린사냥꾼_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_고블린사냥꾼_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_고블린사냥꾼_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_고블린사냥꾼_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_고블린사냥꾼_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_고블린사냥꾼_Dead.asset"
+      },
+      "stunned": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_고블린사냥꾼_Stunned.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_고블린사냥꾼_Stunned.asset"
+      }
+    }
+  },
+  {
+    "monster": "해골 전사",
+    "status": "독립 원화 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [
+      "idle",
+      "ready",
+      "attack",
+      "dead",
+      "stunned"
+    ],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_해골전사_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_해골전사_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해골전사_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해골전사_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해골전사_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해골전사_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해골전사_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해골전사_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해골전사_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해골전사_Dead.asset"
+      },
+      "stunned": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해골전사_Stunned.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해골전사_Stunned.asset"
+      }
+    }
+  },
+  {
+    "monster": "흡혈박쥐",
+    "status": "원화 유지 후보·전체화면 재판정 대기",
+    "reason": "몸/날개뿌리/귀안쪽 큰 먹, 작은 주황 눈과 가는 송곳니가 초점. 얇은 광택이나 동그란 눈이 없고 날개막은 차분한 넓은 회색 면.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_흡혈박쥐_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_흡혈박쥐_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_흡혈박쥐_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_흡혈박쥐_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_흡혈박쥐_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_흡혈박쥐_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_흡혈박쥐_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_흡혈박쥐_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_흡혈박쥐_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_흡혈박쥐_Dead.asset"
+      },
+      "stunned": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_흡혈박쥐_Stunned.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_흡혈박쥐_Stunned.asset"
+      }
+    }
+  },
+  {
+    "monster": "겨울의 일각수",
+    "status": "독립 원화 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [
+      "idle",
+      "ready",
+      "attack",
+      "stunned"
+    ],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_겨울의일각수_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_겨울의일각수_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Monsters/겨울의일각수/T_Sprite_Monster_겨울의일각수_Idle.png",
+        "wrapper": "Art/Monsters/겨울의일각수/T_Sprite_Monster_겨울의일각수_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Monsters/겨울의일각수/T_Sprite_Monster_겨울의일각수_Ready.png",
+        "wrapper": "Art/Monsters/겨울의일각수/T_Sprite_Monster_겨울의일각수_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Monsters/겨울의일각수/T_Sprite_Monster_겨울의일각수_Attack.png",
+        "wrapper": "Art/Monsters/겨울의일각수/T_Sprite_Monster_겨울의일각수_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Monsters/겨울의일각수/T_Sprite_Monster_겨울의일각수_Idle.png",
+        "wrapper": "Art/Monsters/겨울의일각수/T_Sprite_Monster_겨울의일각수_Idle.asset"
+      },
+      "stunned": {
+        "png": "Art/Monsters/겨울의일각수/T_Sprite_Monster_겨울의일각수_Stunned.png",
+        "wrapper": "Art/Monsters/겨울의일각수/T_Sprite_Monster_겨울의일각수_Stunned.asset"
+      }
+    }
+  },
+  {
+    "monster": "수정 등딱지",
+    "status": "독립 원화 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_수정등딱지_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_수정등딱지_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_수정등딱지_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_수정등딱지_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_수정등딱지_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_수정등딱지_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_수정등딱지_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_수정등딱지_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_수정등딱지_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_수정등딱지_Dead.asset"
+      }
+    }
+  },
+  {
+    "monster": "폭풍의 대붕",
+    "status": "독립 원화 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [
+      "idle"
+    ],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_폭풍의대붕_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_폭풍의대붕_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Monsters/폭풍의대붕/T_Sprite_Monster_폭풍의대붕_Idle.png",
+        "wrapper": "Art/Monsters/폭풍의대붕/T_Sprite_Monster_폭풍의대붕_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Monsters/폭풍의대붕/T_Sprite_Monster_폭풍의대붕_Ready.png",
+        "wrapper": "Art/Monsters/폭풍의대붕/T_Sprite_Monster_폭풍의대붕_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Monsters/폭풍의대붕/T_Sprite_Monster_폭풍의대붕_Attack.png",
+        "wrapper": "Art/Monsters/폭풍의대붕/T_Sprite_Monster_폭풍의대붕_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Monsters/폭풍의대붕/T_Sprite_Monster_폭풍의대붕_Idle.png",
+        "wrapper": "Art/Monsters/폭풍의대붕/T_Sprite_Monster_폭풍의대붕_Idle.asset"
+      },
+      "stunned": {
+        "png": "Art/Monsters/폭풍의대붕/T_Sprite_Monster_폭풍의대붕_Stunned.png",
+        "wrapper": "Art/Monsters/폭풍의대붕/T_Sprite_Monster_폭풍의대붕_Stunned.asset"
+      }
+    }
+  },
+  {
+    "monster": "폭풍 해파리",
+    "status": "독립 원화 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_폭풍해파리_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_폭풍해파리_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_폭풍해파리_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_폭풍해파리_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_폭풍해파리_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_폭풍해파리_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_폭풍해파리_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_폭풍해파리_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_폭풍해파리_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_폭풍해파리_Dead.asset"
+      }
+    }
+  },
+  {
+    "monster": "가면 성가수",
+    "status": "원화 유지 후보·전체화면 재판정 대기",
+    "reason": "가면의 검은 눈과 아래 빈 공간/검은 깃 겹침이 주체. 의례복의 남청과 회백 마스크가 제한되어 밝은 소품 같은 외곽광 없음.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_가면성가수_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_가면성가수_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가면성가수_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가면성가수_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가면성가수_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가면성가수_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가면성가수_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가면성가수_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가면성가수_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가면성가수_Dead.asset"
+      }
+    }
+  },
+  {
+    "monster": "거울나방",
+    "status": "독립 원화 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [
+      "idle"
+    ],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_거울나방_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_거울나방_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거울나방_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거울나방_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거울나방_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거울나방_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거울나방_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거울나방_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거울나방_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거울나방_Dead.asset"
+      }
+    }
+  },
+  {
+    "monster": "쌍각 파수꾼",
+    "status": "분담 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_쌍각파수꾼_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_쌍각파수꾼_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍각파수꾼_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍각파수꾼_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍각파수꾼_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍각파수꾼_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍각파수꾼_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍각파수꾼_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍각파수꾼_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍각파수꾼_Dead.asset"
+      }
+    }
+  },
+  {
+    "monster": "결정 성게",
+    "status": "분담 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_결정성게_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_결정성게_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_결정성게_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_결정성게_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_결정성게_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_결정성게_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_결정성게_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_결정성게_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_결정성게_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_결정성게_Dead.asset"
+      }
+    }
+  },
+  {
+    "monster": "깃바늘 정령",
+    "status": "분담 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_깃바늘정령_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_깃바늘정령_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_깃바늘정령_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_깃바늘정령_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_깃바늘정령_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_깃바늘정령_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_깃바늘정령_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_깃바늘정령_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_깃바늘정령_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_깃바늘정령_Dead.asset"
+      }
+    }
+  },
+  {
+    "monster": "엄니 순례자",
+    "status": "분담 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_엄니순례자_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_엄니순례자_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_엄니순례자_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_엄니순례자_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_엄니순례자_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_엄니순례자_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_엄니순례자_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_엄니순례자_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_엄니순례자_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_엄니순례자_Dead.asset"
+      }
+    }
+  },
+  {
+    "monster": "장막 예언자",
+    "status": "분담 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_장막예언자_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_장막예언자_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_장막예언자_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_장막예언자_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_장막예언자_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_장막예언자_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_장막예언자_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_장막예언자_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_장막예언자_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_장막예언자_Dead.asset"
+      }
+    }
+  },
+  {
+    "monster": "종토끼",
+    "status": "독립 원화 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_종토끼_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_종토끼_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_종토끼_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_종토끼_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_종토끼_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_종토끼_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_종토끼_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_종토끼_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_종토끼_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_종토끼_Dead.asset"
+      }
+    }
+  },
+  {
+    "monster": "달 우상",
+    "status": "독립 원화 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_달우상_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_달우상_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_달우상_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_달우상_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_달우상_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_달우상_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_달우상_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_달우상_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_달우상_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_달우상_Dead.asset"
+      }
+    }
+  },
+  {
+    "monster": "일식의 키메라",
+    "status": "분담 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_일식의키메라_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_일식의키메라_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_일식의키메라_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_일식의키메라_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_일식의키메라_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_일식의키메라_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_일식의키메라_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_일식의키메라_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_일식의키메라_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_일식의키메라_Dead.asset"
+      }
+    }
+  },
+  {
+    "monster": "잿불 왕",
+    "status": "원화 유지 후보·전체화면 재판정 대기",
+    "reason": "마른 해골 응시, 목/옷 겹침의 깊은 검정과 무광 어두운 로브가 화면 위계를 만듦. 빛나는 표시는 지팡이 불꽃으로 한정됨.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_잿불왕_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_잿불왕_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_잿불왕_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_잿불왕_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_잿불왕_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_잿불왕_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_잿불왕_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_잿불왕_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_잿불왕_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_잿불왕_Dead.asset"
+      }
+    }
+  },
+  {
+    "monster": "잿불의 용",
+    "status": "독립 원화 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_잿불의용_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_잿불의용_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Monsters/잿불의용/T_Sprite_Monster_잿불의용_Idle.png",
+        "wrapper": "Art/Monsters/잿불의용/T_Sprite_Monster_잿불의용_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Monsters/잿불의용/T_Sprite_Monster_잿불의용_Ready.png",
+        "wrapper": "Art/Monsters/잿불의용/T_Sprite_Monster_잿불의용_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Monsters/잿불의용/T_Sprite_Monster_잿불의용_Attack.png",
+        "wrapper": "Art/Monsters/잿불의용/T_Sprite_Monster_잿불의용_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Monsters/잿불의용/T_Sprite_Monster_잿불의용_Idle.png",
+        "wrapper": "Art/Monsters/잿불의용/T_Sprite_Monster_잿불의용_Idle.asset"
+      },
+      "stunned": {
+        "png": "Art/Monsters/잿불의용/T_Sprite_Monster_잿불의용_Stunned.png",
+        "wrapper": "Art/Monsters/잿불의용/T_Sprite_Monster_잿불의용_Stunned.asset"
+      }
+    }
+  },
+  {
+    "monster": "해 우상",
+    "status": "분담 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_해우상_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_해우상_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해우상_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해우상_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해우상_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해우상_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해우상_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해우상_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해우상_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해우상_Dead.asset"
+      }
+    }
+  },
+  {
+    "monster": "재의 대사제",
+    "status": "원화 유지 후보·전체화면 재판정 대기",
+    "reason": "긴 뼈 가면의 빈 눈과 후드/팔/몸통 가림 먹이 넓고, 붉은 띠는 낮은 채도. 작은 보랏빛 등불을 제외한 무광 재질의 불길한 성직자.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_재의대사제_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_재의대사제_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재의대사제_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재의대사제_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재의대사제_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재의대사제_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재의대사제_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재의대사제_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재의대사제_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재의대사제_Dead.asset"
+      }
+    }
+  },
+  {
+    "monster": "파계 기마수",
+    "status": "독립 원화 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_파계기마수_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_파계기마수_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_파계기마수_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_파계기마수_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_파계기마수_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_파계기마수_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_파계기마수_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_파계기마수_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_파계기마수_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_파계기마수_Dead.asset"
+      }
+    }
+  },
+  {
+    "monster": "핏빛 백작",
+    "status": "분담 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_핏빛백작_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_핏빛백작_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_핏빛백작_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_핏빛백작_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_핏빛백작_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_핏빛백작_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_핏빛백작_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_핏빛백작_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_핏빛백작_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_핏빛백작_Dead.asset"
+      }
+    }
+  },
+  {
+    "monster": "공허의 눈",
+    "status": "원화 유지 후보·전체화면 재판정 대기",
+    "reason": "눈은 종의 핵심이며 위치/개수 보존 필요. 실제 중심 입이 깊은 검정이고 큰 주름/턱의 가림 면으로 부피가 읽힘. 길고 탁한 마룬 혀와 좁은 세로 동공.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_공허의눈_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_공허의눈_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_공허의눈_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_공허의눈_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_공허의눈_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_공허의눈_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_공허의눈_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_공허의눈_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_공허의눈_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_공허의눈_Dead.asset"
+      }
+    }
+  },
+  {
+    "monster": "뱀 수문장",
+    "status": "분담 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_뱀수문장_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_뱀수문장_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_뱀수문장_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_뱀수문장_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_뱀수문장_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_뱀수문장_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_뱀수문장_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_뱀수문장_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_뱀수문장_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_뱀수문장_Dead.asset"
+      }
+    }
+  },
+  {
+    "monster": "숯불 도롱뇽",
+    "status": "원화 유지 후보·전체화면 재판정 대기",
+    "reason": "검은 등판/입/다리 안쪽의 큰 먹 덩어리, 무광 숯색과 제한된 꼬리 불꽃. 과도한 광택/개별 비늘 노이즈가 없어 몸의 큰 무게 유지.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_숯불도롱뇽_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_숯불도롱뇽_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_숯불도롱뇽_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_숯불도롱뇽_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_숯불도롱뇽_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_숯불도롱뇽_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_숯불도롱뇽_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_숯불도롱뇽_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_숯불도롱뇽_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_숯불도롱뇽_Dead.asset"
+      }
+    }
+  },
+  {
+    "monster": "재 가고일",
+    "status": "독립 원화 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [
+      "idle"
+    ],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_재가고일_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_재가고일_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재가고일_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재가고일_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재가고일_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재가고일_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재가고일_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재가고일_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재가고일_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재가고일_Dead.asset"
+      }
+    }
+  },
+  {
+    "monster": "향로 망령",
+    "status": "원화 유지 후보·전체화면 재판정 대기",
+    "reason": "얼굴의 길고 깊은 검정 입과 후드 내 빈 공간, 검은 로브 가림으로 불길함 형성. 물성은 무광 천/무딘 청동 향로이며 핵심 손·입으로 시선 집중.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_향로망령_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_향로망령_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_향로망령_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_향로망령_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_향로망령_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_향로망령_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_향로망령_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_향로망령_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_향로망령_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_향로망령_Dead.asset"
+      }
+    }
+  },
+  {
+    "monster": "가시등 시련수",
+    "status": "독립 원화 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_가시등시련수_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_가시등시련수_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가시등시련수_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가시등시련수_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가시등시련수_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가시등시련수_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가시등시련수_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가시등시련수_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가시등시련수_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가시등시련수_Dead.asset"
+      }
+    }
+  },
+  {
+    "monster": "경량 훈련 인형",
+    "status": "독립 원화 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [
+      "idle"
+    ],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_경량훈련인형_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_경량훈련인형_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경량훈련인형_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경량훈련인형_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경량훈련인형_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경량훈련인형_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경량훈련인형_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경량훈련인형_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경량훈련인형_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경량훈련인형_Dead.asset"
+      }
+    }
+  },
+  {
+    "monster": "균형 훈련 인형",
+    "status": "독립 원화 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_균형훈련인형_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_균형훈련인형_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_균형훈련인형_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_균형훈련인형_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_균형훈련인형_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_균형훈련인형_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_균형훈련인형_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_균형훈련인형_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_균형훈련인형_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_균형훈련인형_Dead.asset"
+      }
+    }
+  },
+  {
+    "monster": "금먹는 두꺼비",
+    "status": "독립 원화 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Combat/Lore01/T_Sprite_Monster_후드행상변이_Idle.png",
+        "wrapper": null
+      },
+      "idle": {
+        "png": "Art/Combat/Lore01/T_Sprite_Monster_후드행상변이_Idle.png",
+        "wrapper": null
+      },
+      "ready": {
+        "png": "Art/Combat/Lore01/T_Sprite_Monster_후드행상변이_Ready.png",
+        "wrapper": null
+      },
+      "attack": {
+        "png": "Art/Combat/Lore01/T_Sprite_Monster_후드행상변이_Attack.png",
+        "wrapper": null
+      },
+      "dead": {
+        "png": "Art/Combat/Lore01/T_Sprite_Monster_후드행상변이_Dead.png",
+        "wrapper": null
+      }
+    }
+  },
+  {
+    "monster": "왕관 거신",
+    "status": "분담 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_왕관거신_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_왕관거신_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_왕관거신_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_왕관거신_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_왕관거신_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_왕관거신_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_왕관거신_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_왕관거신_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_왕관거신_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_왕관거신_Dead.asset"
+      }
+    }
+  },
+  {
+    "monster": "중량 훈련 인형",
+    "status": "독립 원화 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_중량훈련인형_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_중량훈련인형_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_중량훈련인형_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_중량훈련인형_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_중량훈련인형_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_중량훈련인형_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_중량훈련인형_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_중량훈련인형_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_중량훈련인형_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_중량훈련인형_Dead.asset"
+      }
+    }
+  },
+  {
+    "monster": "철니 미믹",
+    "status": "원화 유지 후보·전체화면 재판정 대기",
+    "reason": "이미 새 ordinary chest의 무광 회갈 철띠/낡은 나무 상체, 깊은 검은 입, 탁한 생체 혀/손발이 연결됨. 밝은 금장이나 웃는 눈이 없어 현 identity를 보존.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_철니미믹_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_철니미믹_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철니미믹_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철니미믹_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철니미믹_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철니미믹_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철니미믹_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철니미믹_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철니미믹_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철니미믹_Dead.asset"
+      }
+    }
+  },
+  {
+    "monster": "회수꾼 도적",
+    "status": "독립 원화 교정 중",
+    "reason": "기존의 매끈하고 밝은 면/큰 만화 눈/먹 부족 또는 픽셀 혼재를 교정. 종/장비/몸 좌표 보존.",
+    "selectedRoles": [],
+    "roles": {
+      "portrait": {
+        "png": "Art/Combat/Lore01/T_Sprite_Monster_회수꾼도적_Idle.png",
+        "wrapper": null
+      },
+      "idle": {
+        "png": "Art/Combat/Lore01/T_Sprite_Monster_회수꾼도적_Idle.png",
+        "wrapper": null
+      },
+      "ready": {
+        "png": "Art/Combat/Lore01/T_Sprite_Monster_회수꾼도적_Ready.png",
+        "wrapper": null
+      },
+      "attack": {
+        "png": "Art/Combat/Lore01/T_Sprite_Monster_회수꾼도적_Attack.png",
+        "wrapper": null
+      },
+      "dead": {
+        "png": "Art/Combat/Lore01/T_Sprite_Monster_회수꾼도적_Dead.png",
+        "wrapper": null
+      }
+    }
+  }
+]

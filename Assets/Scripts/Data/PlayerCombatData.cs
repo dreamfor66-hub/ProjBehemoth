@@ -1,3 +1,4 @@
+using Sirenix.OdinInspector;
 using System.Collections.Generic;
 using UnityEngine;
 namespace DungeonSlash
@@ -21,7 +22,7 @@ namespace DungeonSlash
         public CombatSpriteAnimation combatAnimation;
         public GameVariables gameVariables;
         public EquipmentData startingRelic;
-        public List<SpellData> startingSpells = new();
+        [InspectorName("시작 스킬")] public List<SpellData> startingSpells = new();
         public List<StartingSupply> startingSupplies = new();
         public List<BuffData> attackBuffs = new();
         [Header("Health and Shield")]
@@ -37,8 +38,10 @@ namespace DungeonSlash
         [Header("Attacks")]
         [Range(0,1)] public float criticalChance;
         [Min(1)] public float criticalDamageMultiplier = 1.5f;
-        [Min(0f)] public float baseAttackDamage = 12f;
-        [Min(0f)] public float baseChargeDamage = 28f;
+        public HitData normalHit = HitData.Fixed(12);
+        public float baseAttackDamage { get => normalHit.damage.amount; set => normalHit.damage.amount = value; }
+        public HitData chargeHit = HitData.Fixed(28);
+        public float baseChargeDamage { get => chargeHit.damage.amount; set => chargeHit.damage.amount = value; }
         [Min(.01f)] public float attackCooldown = .5f;
         [Min(.01f)] public float chargeDuration = .75f;
         public GameVariables Variables => gameVariables != null ? gameVariables : GameVariables.Default;

@@ -1,0 +1,2222 @@
+[
+  {
+    "monster": "미궁 스핑크스",
+    "role": "portrait",
+    "target": "Assets/Art/Enemies/Portraits/Catalog/T_Sprite_Monster_미궁스핑크스_Portrait.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Boss_미궁스핑크스.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_미궁스핑크스.asset",
+    "currentSha256": "a9a1bd9fe05325ac820d0f900daba3aca7f0bb1a4804ae4c00a55f417139924b",
+    "canvas": [
+      612,
+      613
+    ],
+    "alpha16Bounds": [
+      0,
+      0,
+      612,
+      613
+    ],
+    "contactSheet": "Current-AllPoses-01.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 134.0522,
+      "p85SRGBLuma": 214.38799999999998,
+      "opaqueFractionAbove180": 0.2627403948594006,
+      "medianSaturation": 0.15436241610738255,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "cream 갈기·앞다리·흉부와 금색 장식이 모든 자세에서 넓고 균일하게 밝아, 낮은 새 B1 바탕에서 밝은 별도 원화처럼 뜬다.",
+    "constraints": "갈기/석회색 몸의 비조명 면을 낮추되 밝은 털 자체의 정체성은 유지. 날개/갈기/발/얼굴/장비 형상 재설계 금지.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "미궁 스핑크스",
+    "role": "idle",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_미궁스핑크스_Idle.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Boss_미궁스핑크스.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_미궁스핑크스.asset",
+    "currentSha256": "434512113609460c0818c0a976b65524b296c88122ea48c9e87b13e4bfb3048f",
+    "canvas": [
+      2033,
+      1024
+    ],
+    "alpha16Bounds": [
+      4,
+      6,
+      2029,
+      1024
+    ],
+    "contactSheet": "Current-AllPoses-01.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 82.7822,
+      "p85SRGBLuma": 154.4448,
+      "opaqueFractionAbove180": 0.10514246417389911,
+      "medianSaturation": 0.08620689655172414,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "cream 갈기·앞다리·흉부와 금색 장식이 모든 자세에서 넓고 균일하게 밝아, 낮은 새 B1 바탕에서 밝은 별도 원화처럼 뜬다.",
+    "constraints": "갈기/석회색 몸의 비조명 면을 낮추되 밝은 털 자체의 정체성은 유지. 날개/갈기/발/얼굴/장비 형상 재설계 금지.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "미궁 스핑크스",
+    "role": "ready",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_미궁스핑크스_Ready.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Boss_미궁스핑크스.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_미궁스핑크스.asset",
+    "currentSha256": "62b4cf5651bdd55a826ced70ba42114d2f42b7f5fa44dffbb4e66491a53df662",
+    "canvas": [
+      2000,
+      1024
+    ],
+    "alpha16Bounds": [
+      4,
+      1,
+      1997,
+      1022
+    ],
+    "contactSheet": "Current-AllPoses-01.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 88.2796,
+      "p85SRGBLuma": 156.6138,
+      "opaqueFractionAbove180": 0.12376379797274122,
+      "medianSaturation": 0.08108108108108109,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "cream 갈기·앞다리·흉부와 금색 장식이 모든 자세에서 넓고 균일하게 밝아, 낮은 새 B1 바탕에서 밝은 별도 원화처럼 뜬다.",
+    "constraints": "갈기/석회색 몸의 비조명 면을 낮추되 밝은 털 자체의 정체성은 유지. 날개/갈기/발/얼굴/장비 형상 재설계 금지.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "미궁 스핑크스",
+    "role": "attack",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_미궁스핑크스_Attack.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Boss_미궁스핑크스.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_미궁스핑크스.asset",
+    "currentSha256": "8dcfac5e628b973c8f3a8cfd3dc45002fbfa5b2762920a8db8b928fb4b70479a",
+    "canvas": [
+      2038,
+      1003
+    ],
+    "alpha16Bounds": [
+      4,
+      3,
+      2034,
+      999
+    ],
+    "contactSheet": "Current-AllPoses-01.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 90.78219999999999,
+      "p85SRGBLuma": 156.90259999999998,
+      "opaqueFractionAbove180": 0.13229311252572631,
+      "medianSaturation": 0.09090909090909091,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "cream 갈기·앞다리·흉부와 금색 장식이 모든 자세에서 넓고 균일하게 밝아, 낮은 새 B1 바탕에서 밝은 별도 원화처럼 뜬다.",
+    "constraints": "갈기/석회색 몸의 비조명 면을 낮추되 밝은 털 자체의 정체성은 유지. 날개/갈기/발/얼굴/장비 형상 재설계 금지.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "미궁 스핑크스",
+    "role": "dead",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_미궁스핑크스_Dead.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Boss_미궁스핑크스.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_미궁스핑크스.asset",
+    "currentSha256": "434512113609460c0818c0a976b65524b296c88122ea48c9e87b13e4bfb3048f",
+    "canvas": [
+      2033,
+      1024
+    ],
+    "alpha16Bounds": [
+      4,
+      6,
+      2029,
+      1024
+    ],
+    "contactSheet": "Current-AllPoses-01.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 82.7822,
+      "p85SRGBLuma": 154.4448,
+      "opaqueFractionAbove180": 0.10514246417389911,
+      "medianSaturation": 0.08620689655172414,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "cream 갈기·앞다리·흉부와 금색 장식이 모든 자세에서 넓고 균일하게 밝아, 낮은 새 B1 바탕에서 밝은 별도 원화처럼 뜬다.",
+    "constraints": "갈기/석회색 몸의 비조명 면을 낮추되 밝은 털 자체의 정체성은 유지. 날개/갈기/발/얼굴/장비 형상 재설계 금지.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "미궁 스핑크스",
+    "role": "stunned",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_미궁스핑크스_Stunned.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Boss_미궁스핑크스.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_미궁스핑크스.asset",
+    "currentSha256": "3f79e5777c53347d60fc5b313dbdc89ca16e862446e9fe9a2023853ada65ce78",
+    "canvas": [
+      1658,
+      760
+    ],
+    "alpha16Bounds": [
+      3,
+      3,
+      1655,
+      757
+    ],
+    "contactSheet": "Current-AllPoses-01.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 80.7782,
+      "p85SRGBLuma": 153.69,
+      "opaqueFractionAbove180": 0.10965080372508575,
+      "medianSaturation": 0.06862745098039216,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "cream 갈기·앞다리·흉부와 금색 장식이 모든 자세에서 넓고 균일하게 밝아, 낮은 새 B1 바탕에서 밝은 별도 원화처럼 뜬다.",
+    "constraints": "갈기/석회색 몸의 비조명 면을 낮추되 밝은 털 자체의 정체성은 유지. 날개/갈기/발/얼굴/장비 형상 재설계 금지.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "쌍두 문지기",
+    "role": "portrait",
+    "target": "Assets/Art/Enemies/Portraits/Catalog/T_Sprite_Monster_쌍두문지기_Portrait.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Elite_쌍두문지기.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_쌍두문지기.asset",
+    "currentSha256": "4d456cf6188662af6c0a803b52180934a389fdb0c3f707296d8aa646a5ccba05",
+    "canvas": [
+      624,
+      624
+    ],
+    "alpha16Bounds": [
+      0,
+      0,
+      624,
+      624
+    ],
+    "contactSheet": "Current-AllPoses-02.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 106.83800000000001,
+      "p85SRGBLuma": 136.9022,
+      "opaqueFractionAbove180": 0.03090520013853842,
+      "medianSaturation": 0.24822695035460993,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "넓은 olive 피부의 가슴·배·팔·다리가 Idle/Dead/Stunned에서 특히 같은 밝기로 드러난다. Ready/Attack의 가림만 상대적으로 낮다.",
+    "constraints": "자세마다 기존 밝은 피부 면/가림 값 관계를 맞추고 전체 피부를 탁한 낮은 값으로. 두 얼굴·해부·바위무기·그립 변경 금지.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "쌍두 문지기",
+    "role": "idle",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍두문지기_Idle.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Elite_쌍두문지기.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_쌍두문지기.asset",
+    "currentSha256": "02682cf8a3505a90d89265493c18a3fe0818c629218194b5c91a34aed987f961",
+    "canvas": [
+      1243,
+      1241
+    ],
+    "alpha16Bounds": [
+      4,
+      4,
+      1231,
+      1237
+    ],
+    "contactSheet": "Current-AllPoses-02.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 103.5532,
+      "p85SRGBLuma": 136.6856,
+      "opaqueFractionAbove180": 0.018162724106407572,
+      "medianSaturation": 0.24324324324324326,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "넓은 olive 피부의 가슴·배·팔·다리가 Idle/Dead/Stunned에서 특히 같은 밝기로 드러난다. Ready/Attack의 가림만 상대적으로 낮다.",
+    "constraints": "자세마다 기존 밝은 피부 면/가림 값 관계를 맞추고 전체 피부를 탁한 낮은 값으로. 두 얼굴·해부·바위무기·그립 변경 금지.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "쌍두 문지기",
+    "role": "ready",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍두문지기_Ready.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Elite_쌍두문지기.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_쌍두문지기.asset",
+    "currentSha256": "f0c5e69e8ca7d0928fb720ffdbaa3c950751c84d9bf08343d37a9cc88a14597f",
+    "canvas": [
+      1243,
+      1246
+    ],
+    "alpha16Bounds": [
+      36,
+      2,
+      1239,
+      1242
+    ],
+    "contactSheet": "Current-AllPoses-02.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 84.838,
+      "p85SRGBLuma": 146.89939999999999,
+      "opaqueFractionAbove180": 0.02758692855516093,
+      "medianSaturation": 0.2619047619047619,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "넓은 olive 피부의 가슴·배·팔·다리가 Idle/Dead/Stunned에서 특히 같은 밝기로 드러난다. Ready/Attack의 가림만 상대적으로 낮다.",
+    "constraints": "자세마다 기존 밝은 피부 면/가림 값 관계를 맞추고 전체 피부를 탁한 낮은 값으로. 두 얼굴·해부·바위무기·그립 변경 금지.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "쌍두 문지기",
+    "role": "attack",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍두문지기_Attack.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Elite_쌍두문지기.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_쌍두문지기.asset",
+    "currentSha256": "449bcff14c03296cccbc9429e4816ffde45e6e8dddf9d8167119233d7f2694c1",
+    "canvas": [
+      1243,
+      1120
+    ],
+    "alpha16Bounds": [
+      7,
+      4,
+      1233,
+      1116
+    ],
+    "contactSheet": "Current-AllPoses-02.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 77.7914,
+      "p85SRGBLuma": 138.40079999999998,
+      "opaqueFractionAbove180": 0.033021138929919244,
+      "medianSaturation": 0.23275862068965517,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "넓은 olive 피부의 가슴·배·팔·다리가 Idle/Dead/Stunned에서 특히 같은 밝기로 드러난다. Ready/Attack의 가림만 상대적으로 낮다.",
+    "constraints": "자세마다 기존 밝은 피부 면/가림 값 관계를 맞추고 전체 피부를 탁한 낮은 값으로. 두 얼굴·해부·바위무기·그립 변경 금지.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "쌍두 문지기",
+    "role": "dead",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍두문지기_Dead.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Elite_쌍두문지기.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_쌍두문지기.asset",
+    "currentSha256": "662123bde3f84db9a63c52ba91ecb31d2f833361aeec38a50bfeba0e6e97186f",
+    "canvas": [
+      1243,
+      719
+    ],
+    "alpha16Bounds": [
+      8,
+      4,
+      1237,
+      715
+    ],
+    "contactSheet": "Current-AllPoses-02.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 104.50659999999998,
+      "p85SRGBLuma": 138.469,
+      "opaqueFractionAbove180": 0.029834612866426177,
+      "medianSaturation": 0.2608695652173913,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "넓은 olive 피부의 가슴·배·팔·다리가 Idle/Dead/Stunned에서 특히 같은 밝기로 드러난다. Ready/Attack의 가림만 상대적으로 낮다.",
+    "constraints": "자세마다 기존 밝은 피부 면/가림 값 관계를 맞추고 전체 피부를 탁한 낮은 값으로. 두 얼굴·해부·바위무기·그립 변경 금지.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "쌍두 문지기",
+    "role": "stunned",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍두문지기_Stunned.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Elite_쌍두문지기.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_쌍두문지기.asset",
+    "currentSha256": "ef0118bd578733cf287b376bfb549dc36b01ebb29ef595e6b91d36765fc7f18c",
+    "canvas": [
+      1235,
+      1055
+    ],
+    "alpha16Bounds": [
+      3,
+      3,
+      1232,
+      1052
+    ],
+    "contactSheet": "Current-AllPoses-02.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 109.1188,
+      "p85SRGBLuma": 139.6816,
+      "opaqueFractionAbove180": 0.03536608461261343,
+      "medianSaturation": 0.26495726495726496,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "넓은 olive 피부의 가슴·배·팔·다리가 Idle/Dead/Stunned에서 특히 같은 밝기로 드러난다. Ready/Attack의 가림만 상대적으로 낮다.",
+    "constraints": "자세마다 기존 밝은 피부 면/가림 값 관계를 맞추고 전체 피부를 탁한 낮은 값으로. 두 얼굴·해부·바위무기·그립 변경 금지.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "철갑 사마귀",
+    "role": "portrait",
+    "target": "Assets/Art/Enemies/Portraits/Catalog/T_Sprite_Monster_철갑사마귀_Portrait.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Elite_철갑사마귀.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_철갑사마귀.asset",
+    "currentSha256": "7601043e323deb9e0cb21a90b55222487fd9f6b23f443667195b8fac16b0f1e4",
+    "canvas": [
+      500,
+      501
+    ],
+    "alpha16Bounds": [
+      0,
+      0,
+      500,
+      501
+    ],
+    "contactSheet": "Current-AllPoses-03.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 110.91699999999999,
+      "p85SRGBLuma": 137.556,
+      "opaqueFractionAbove180": 0.05645638926545493,
+      "medianSaturation": 0.14285714285714285,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "밝은 olive 갑각과 넓은 ivory 낫날이 모든 자세에 함께 퍼진다. 새 B1에서 날과 몸통이 동등하게 밝아 평평하게 뜬다.",
+    "constraints": "몸의 큰 비조명 갑각을 낮추고 낫날에 제한된 높은 값만 유지. 낫 곡선/눈/관절/실루엣을 그대로.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "철갑 사마귀",
+    "role": "idle",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철갑사마귀_Idle.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Elite_철갑사마귀.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_철갑사마귀.asset",
+    "currentSha256": "aca5b50ae8d3d5741261239a281e6353f20ce44c48835cc54c21f4d043790ef3",
+    "canvas": [
+      1245,
+      1240
+    ],
+    "alpha16Bounds": [
+      39,
+      4,
+      1230,
+      1236
+    ],
+    "contactSheet": "Current-AllPoses-03.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 108.18339999999999,
+      "p85SRGBLuma": 137.69639999999998,
+      "opaqueFractionAbove180": 0.09384386002730473,
+      "medianSaturation": 0.13970588235294118,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "밝은 olive 갑각과 넓은 ivory 낫날이 모든 자세에 함께 퍼진다. 새 B1에서 날과 몸통이 동등하게 밝아 평평하게 뜬다.",
+    "constraints": "몸의 큰 비조명 갑각을 낮추고 낫날에 제한된 높은 값만 유지. 낫 곡선/눈/관절/실루엣을 그대로.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "철갑 사마귀",
+    "role": "ready",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철갑사마귀_Ready.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Elite_철갑사마귀.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_철갑사마귀.asset",
+    "currentSha256": "0bdcc3b953d31f321c38501eb07ccd25b930df5e34c0ce686d6a0f6bd036bc09",
+    "canvas": [
+      1245,
+      1233
+    ],
+    "alpha16Bounds": [
+      18,
+      4,
+      1231,
+      1229
+    ],
+    "contactSheet": "Current-AllPoses-03.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 112.274,
+      "p85SRGBLuma": 142.9175599999997,
+      "opaqueFractionAbove180": 0.10409204931766894,
+      "medianSaturation": 0.14285714285714285,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "밝은 olive 갑각과 넓은 ivory 낫날이 모든 자세에 함께 퍼진다. 새 B1에서 날과 몸통이 동등하게 밝아 평평하게 뜬다.",
+    "constraints": "몸의 큰 비조명 갑각을 낮추고 낫날에 제한된 높은 값만 유지. 낫 곡선/눈/관절/실루엣을 그대로.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "철갑 사마귀",
+    "role": "attack",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철갑사마귀_Attack.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Elite_철갑사마귀.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_철갑사마귀.asset",
+    "currentSha256": "308d36040e18c9c2171c41ab23a611482ab29b6e41cc691b12e5f7423bcc11c8",
+    "canvas": [
+      1245,
+      1219
+    ],
+    "alpha16Bounds": [
+      4,
+      4,
+      1241,
+      1215
+    ],
+    "contactSheet": "Current-AllPoses-03.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 112.2018,
+      "p85SRGBLuma": 143.556,
+      "opaqueFractionAbove180": 0.10166216378423158,
+      "medianSaturation": 0.13986013986013987,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "밝은 olive 갑각과 넓은 ivory 낫날이 모든 자세에 함께 퍼진다. 새 B1에서 날과 몸통이 동등하게 밝아 평평하게 뜬다.",
+    "constraints": "몸의 큰 비조명 갑각을 낮추고 낫날에 제한된 높은 값만 유지. 낫 곡선/눈/관절/실루엣을 그대로.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "철갑 사마귀",
+    "role": "dead",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철갑사마귀_Dead.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Elite_철갑사마귀.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_철갑사마귀.asset",
+    "currentSha256": "f48829cd5e92fdf5fe97acdd5c8a67a374b28cd3d85d486b529ac4d5ee567e9d",
+    "canvas": [
+      1245,
+      697
+    ],
+    "alpha16Bounds": [
+      7,
+      4,
+      1236,
+      693
+    ],
+    "contactSheet": "Current-AllPoses-03.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 117.1296,
+      "p85SRGBLuma": 155.7646,
+      "opaqueFractionAbove180": 0.11331643969715369,
+      "medianSaturation": 0.15172413793103448,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "밝은 olive 갑각과 넓은 ivory 낫날이 모든 자세에 함께 퍼진다. 새 B1에서 날과 몸통이 동등하게 밝아 평평하게 뜬다.",
+    "constraints": "몸의 큰 비조명 갑각을 낮추고 낫날에 제한된 높은 값만 유지. 낫 곡선/눈/관절/실루엣을 그대로.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "철갑 사마귀",
+    "role": "stunned",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철갑사마귀_Stunned.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Elite_철갑사마귀.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_철갑사마귀.asset",
+    "currentSha256": "5ca29c502f0cca5942ba375230d56bf67735d8b6cee1e89c5929d827aa8c23bd",
+    "canvas": [
+      1189,
+      1128
+    ],
+    "alpha16Bounds": [
+      4,
+      3,
+      1186,
+      1125
+    ],
+    "contactSheet": "Current-AllPoses-03.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 112.917,
+      "p85SRGBLuma": 140.84079999999997,
+      "opaqueFractionAbove180": 0.10310319747865204,
+      "medianSaturation": 0.14084507042253522,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "밝은 olive 갑각과 넓은 ivory 낫날이 모든 자세에 함께 퍼진다. 새 B1에서 날과 몸통이 동등하게 밝아 평평하게 뜬다.",
+    "constraints": "몸의 큰 비조명 갑각을 낮추고 낫날에 제한된 높은 값만 유지. 낫 곡선/눈/관절/실루엣을 그대로.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "경종 사냥개",
+    "role": "portrait",
+    "target": "Assets/Art/Enemies/Portraits/Catalog/T_Sprite_Monster_경종사냥개_Portrait.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Normal_경종사냥개.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_경종사냥개.asset",
+    "currentSha256": "4f710b940edd16bee28ab1c9e2324852cd754eaa3d5212bb699787a8d3fa160d",
+    "canvas": [
+      563,
+      563
+    ],
+    "alpha16Bounds": [
+      0,
+      0,
+      563,
+      563
+    ],
+    "contactSheet": "Current-AllPoses-03.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 134.0666,
+      "p85SRGBLuma": 148.63739999999999,
+      "opaqueFractionAbove180": 0.054439492915237135,
+      "medianSaturation": 0.11258278145695365,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "몸 전체의 연한 회녹색 털과 큰 노랑 눈/목의 종이 동시에 밝다. Attack/Dead를 포함해 등·얼굴·다리 면이 방에 비해 고르게 드러난다.",
+    "constraints": "넓은 털 비조명 면과 금속 중간값을 낮추고 기존 눈/종 초점은 유지. 머리·귀·꼬리·입·자세 재설계 금지.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "경종 사냥개",
+    "role": "idle",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경종사냥개_Idle.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Normal_경종사냥개.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_경종사냥개.asset",
+    "currentSha256": "eeb776ffc357e7049839cb8ac6af00348f46ec2595438d53d09691107da02707",
+    "canvas": [
+      1247,
+      1172
+    ],
+    "alpha16Bounds": [
+      16,
+      3,
+      1232,
+      1168
+    ],
+    "contactSheet": "Current-AllPoses-03.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 115.7124,
+      "p85SRGBLuma": 144.5692,
+      "opaqueFractionAbove180": 0.034654648167604385,
+      "medianSaturation": 0.1056338028169014,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "몸 전체의 연한 회녹색 털과 큰 노랑 눈/목의 종이 동시에 밝다. Attack/Dead를 포함해 등·얼굴·다리 면이 방에 비해 고르게 드러난다.",
+    "constraints": "넓은 털 비조명 면과 금속 중간값을 낮추고 기존 눈/종 초점은 유지. 머리·귀·꼬리·입·자세 재설계 금지.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "경종 사냥개",
+    "role": "ready",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경종사냥개_Ready.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Normal_경종사냥개.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_경종사냥개.asset",
+    "currentSha256": "c5a123b6a604bbdae9cd9c49c4edbe22368164c5318813e4064b49b874e33a71",
+    "canvas": [
+      1247,
+      1065
+    ],
+    "alpha16Bounds": [
+      15,
+      4,
+      1243,
+      1061
+    ],
+    "contactSheet": "Current-AllPoses-03.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 107.21379999999999,
+      "p85SRGBLuma": 153.7818,
+      "opaqueFractionAbove180": 0.052729650863028096,
+      "medianSaturation": 0.1038961038961039,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "몸 전체의 연한 회녹색 털과 큰 노랑 눈/목의 종이 동시에 밝다. Attack/Dead를 포함해 등·얼굴·다리 면이 방에 비해 고르게 드러난다.",
+    "constraints": "넓은 털 비조명 면과 금속 중간값을 낮추고 기존 눈/종 초점은 유지. 머리·귀·꼬리·입·자세 재설계 금지.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "경종 사냥개",
+    "role": "attack",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경종사냥개_Attack.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Normal_경종사냥개.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_경종사냥개.asset",
+    "currentSha256": "81235e7048060457859a1b053a7c337e733664bf739d280ef54bf5378ed3656e",
+    "canvas": [
+      1247,
+      1133
+    ],
+    "alpha16Bounds": [
+      4,
+      4,
+      1242,
+      1129
+    ],
+    "contactSheet": "Current-AllPoses-03.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 116.286,
+      "p85SRGBLuma": 161.7096,
+      "opaqueFractionAbove180": 0.07256022604260316,
+      "medianSaturation": 0.1111111111111111,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "몸 전체의 연한 회녹색 털과 큰 노랑 눈/목의 종이 동시에 밝다. Attack/Dead를 포함해 등·얼굴·다리 면이 방에 비해 고르게 드러난다.",
+    "constraints": "넓은 털 비조명 면과 금속 중간값을 낮추고 기존 눈/종 초점은 유지. 머리·귀·꼬리·입·자세 재설계 금지.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "경종 사냥개",
+    "role": "dead",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경종사냥개_Dead.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Normal_경종사냥개.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_경종사냥개.asset",
+    "currentSha256": "dd30fde7ce378732ecc00ec20e2a5562ebb62c1d7df8eecb117740f61d56e474",
+    "canvas": [
+      1247,
+      681
+    ],
+    "alpha16Bounds": [
+      16,
+      4,
+      1229,
+      677
+    ],
+    "contactSheet": "Current-AllPoses-03.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 118.929,
+      "p85SRGBLuma": 152.0666,
+      "opaqueFractionAbove180": 0.04699995723388787,
+      "medianSaturation": 0.09740259740259741,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "몸 전체의 연한 회녹색 털과 큰 노랑 눈/목의 종이 동시에 밝다. Attack/Dead를 포함해 등·얼굴·다리 면이 방에 비해 고르게 드러난다.",
+    "constraints": "넓은 털 비조명 면과 금속 중간값을 낮추고 기존 눈/종 초점은 유지. 머리·귀·꼬리·입·자세 재설계 금지.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "경종 사냥개",
+    "role": "stunned",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경종사냥개_Stunned.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Normal_경종사냥개.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_경종사냥개.asset",
+    "currentSha256": "9dec864ca16e6cea66d648100d3c21c0af36efaaa39ab19b7c2699158a5d5c75",
+    "canvas": [
+      1226,
+      995
+    ],
+    "alpha16Bounds": [
+      3,
+      3,
+      1223,
+      992
+    ],
+    "contactSheet": "Current-AllPoses-03.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 103.21379999999999,
+      "p85SRGBLuma": 142.7044,
+      "opaqueFractionAbove180": 0.04282065666706035,
+      "medianSaturation": 0.09929078014184398,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "몸 전체의 연한 회녹색 털과 큰 노랑 눈/목의 종이 동시에 밝다. Attack/Dead를 포함해 등·얼굴·다리 면이 방에 비해 고르게 드러난다.",
+    "constraints": "넓은 털 비조명 면과 금속 중간값을 낮추고 기존 눈/종 초점은 유지. 머리·귀·꼬리·입·자세 재설계 금지.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "겨울의 일각수",
+    "role": "portrait",
+    "target": "Assets/Art/Enemies/Portraits/Catalog/T_Sprite_Monster_겨울의일각수_Portrait.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Boss_겨울의일각수.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_겨울의일각수.asset",
+    "currentSha256": "1883910d3f84b4a2433865de22e7221c797b8db44fae65fd3dd549241237eb41",
+    "canvas": [
+      492,
+      492
+    ],
+    "alpha16Bounds": [
+      0,
+      8,
+      478,
+      492
+    ],
+    "contactSheet": "Current-AllPoses-05.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 84.5382,
+      "p85SRGBLuma": 161.5392,
+      "opaqueFractionAbove180": 0.03601049244900211,
+      "medianSaturation": 0.25961538461538464,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "연한 lilac 몸·cream 얼굴·흰 붕대가 넓고 눈에 띄며, 차가운 새 B2에서도 붕대가 자발광처럼 밝게 남는다.",
+    "constraints": "몸/붕대의 비조명 면을 낮추고 제한된 밝은 면만 유지. 붕대 의미/뿔/갈기/발 위치를 바꾸지 않음.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "겨울의 일각수",
+    "role": "dead",
+    "target": "Assets/Art/Monsters/겨울의일각수/T_Sprite_Monster_겨울의일각수_Idle.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Boss_겨울의일각수.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_겨울의일각수.asset",
+    "currentSha256": "1feb14b534a045bd1e69c113e4dc2f2db957a658a43dade7e2dc5e6ac3310ec8",
+    "canvas": [
+      548,
+      698
+    ],
+    "alpha16Bounds": [
+      11,
+      10,
+      538,
+      687
+    ],
+    "contactSheet": "Current-AllPoses-05.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 86.2508,
+      "p85SRGBLuma": 175.82,
+      "opaqueFractionAbove180": 0.12300698981223446,
+      "medianSaturation": 0.15217391304347827,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "연한 lilac 몸·cream 얼굴·흰 붕대가 넓고 눈에 띄며, 차가운 새 B2에서도 붕대가 자발광처럼 밝게 남는다.",
+    "constraints": "몸/붕대의 비조명 면을 낮추고 제한된 밝은 면만 유지. 붕대 의미/뿔/갈기/발 위치를 바꾸지 않음.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "겨울의 일각수",
+    "role": "ready",
+    "target": "Assets/Art/Monsters/겨울의일각수/T_Sprite_Monster_겨울의일각수_Ready.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Boss_겨울의일각수.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_겨울의일각수.asset",
+    "currentSha256": "a502b96e2b9f0c89c8c2737cba4abc3e579860792785b2e8f3ec4acc1cdae6c5",
+    "canvas": [
+      628,
+      579
+    ],
+    "alpha16Bounds": [
+      10,
+      11,
+      617,
+      568
+    ],
+    "contactSheet": "Current-AllPoses-05.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 82.0408,
+      "p85SRGBLuma": 172.89219999999997,
+      "opaqueFractionAbove180": 0.12095735647244732,
+      "medianSaturation": 0.16022099447513813,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "연한 lilac 몸·cream 얼굴·흰 붕대가 넓고 눈에 띄며, 차가운 새 B2에서도 붕대가 자발광처럼 밝게 남는다.",
+    "constraints": "몸/붕대의 비조명 면을 낮추고 제한된 밝은 면만 유지. 붕대 의미/뿔/갈기/발 위치를 바꾸지 않음.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "겨울의 일각수",
+    "role": "attack",
+    "target": "Assets/Art/Monsters/겨울의일각수/T_Sprite_Monster_겨울의일각수_Attack.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Boss_겨울의일각수.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_겨울의일각수.asset",
+    "currentSha256": "f9831a32333ded4768d9c90129dbc6807c25e4b6070b2c42930a8bcbe83d8e33",
+    "canvas": [
+      568,
+      554
+    ],
+    "alpha16Bounds": [
+      11,
+      11,
+      558,
+      543
+    ],
+    "contactSheet": "Current-AllPoses-05.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 76.56439999999999,
+      "p85SRGBLuma": 166.177,
+      "opaqueFractionAbove180": 0.0910234094233353,
+      "medianSaturation": 0.15730337078651685,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "연한 lilac 몸·cream 얼굴·흰 붕대가 넓고 눈에 띄며, 차가운 새 B2에서도 붕대가 자발광처럼 밝게 남는다.",
+    "constraints": "몸/붕대의 비조명 면을 낮추고 제한된 밝은 면만 유지. 붕대 의미/뿔/갈기/발 위치를 바꾸지 않음.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "겨울의 일각수",
+    "role": "stunned",
+    "target": "Assets/Art/Monsters/겨울의일각수/T_Sprite_Monster_겨울의일각수_Stunned.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Boss_겨울의일각수.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_겨울의일각수.asset",
+    "currentSha256": "cba571fb3cb00e4f428a27b7003b64c8b60b4bdf6ded6f6b10463c7e9874e574",
+    "canvas": [
+      568,
+      495
+    ],
+    "alpha16Bounds": [
+      11,
+      11,
+      558,
+      484
+    ],
+    "contactSheet": "Current-AllPoses-05.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 82.6878,
+      "p85SRGBLuma": 168.1048,
+      "opaqueFractionAbove180": 0.12236886434545695,
+      "medianSaturation": 0.16201117318435754,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "연한 lilac 몸·cream 얼굴·흰 붕대가 넓고 눈에 띄며, 차가운 새 B2에서도 붕대가 자발광처럼 밝게 남는다.",
+    "constraints": "몸/붕대의 비조명 면을 낮추고 제한된 밝은 면만 유지. 붕대 의미/뿔/갈기/발 위치를 바꾸지 않음.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "폭풍 해파리",
+    "role": "portrait",
+    "target": "Assets/Art/Enemies/Portraits/Catalog/T_Sprite_Monster_폭풍해파리_Portrait.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Boss_폭풍해파리.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_폭풍해파리.asset",
+    "currentSha256": "1cc920f70a44cf114736b74f013f053483497b6dcc215758e8b327c5b22de9c0",
+    "canvas": [
+      756,
+      756
+    ],
+    "alpha16Bounds": [
+      0,
+      0,
+      756,
+      756
+    ],
+    "contactSheet": "Current-AllPoses-06.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 105.172,
+      "p85SRGBLuma": 168.5366,
+      "opaqueFractionAbove180": 0.06194839140576548,
+      "medianSaturation": 0.1590909090909091,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "hat/촉수의 넓은 푸른 중간값이 거의 균일하고, 밝은 번개 띠와 cyan 눈까지 함께 떠 있다. Dead도 푸른 몸이 계속 밝다.",
+    "constraints": "이미 있는 촉수/hat 면의 비조명 값을 낮추고 작은 눈/기호 광원만 남김. 촉수 경로/수/외곽 유지.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "폭풍 해파리",
+    "role": "idle",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_폭풍해파리_Idle.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Boss_폭풍해파리.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_폭풍해파리.asset",
+    "currentSha256": "e5ea882973bf398f3a17e2b1e58c8cf0f3d5650fedb6f4b308364d99d63b9125",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      107,
+      31,
+      1166,
+      1229
+    ],
+    "contactSheet": "Current-AllPoses-06.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 103.0316,
+      "p85SRGBLuma": 168.32399999999998,
+      "opaqueFractionAbove180": 0.047473674659892086,
+      "medianSaturation": 0.17054263565891473,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "hat/촉수의 넓은 푸른 중간값이 거의 균일하고, 밝은 번개 띠와 cyan 눈까지 함께 떠 있다. Dead도 푸른 몸이 계속 밝다.",
+    "constraints": "이미 있는 촉수/hat 면의 비조명 값을 낮추고 작은 눈/기호 광원만 남김. 촉수 경로/수/외곽 유지.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "폭풍 해파리",
+    "role": "ready",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_폭풍해파리_Ready.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Boss_폭풍해파리.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_폭풍해파리.asset",
+    "currentSha256": "737d575b1316f42dc3d7a41fa606fb7c4dbab05ba0d7ebefed9cafaf4998b21d",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      100,
+      70,
+      1165,
+      1226
+    ],
+    "contactSheet": "Current-AllPoses-06.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 118.25339999999998,
+      "p85SRGBLuma": 175.39620000000002,
+      "opaqueFractionAbove180": 0.05124558824573738,
+      "medianSaturation": 0.17054263565891473,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "hat/촉수의 넓은 푸른 중간값이 거의 균일하고, 밝은 번개 띠와 cyan 눈까지 함께 떠 있다. Dead도 푸른 몸이 계속 밝다.",
+    "constraints": "이미 있는 촉수/hat 면의 비조명 값을 낮추고 작은 눈/기호 광원만 남김. 촉수 경로/수/외곽 유지.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "폭풍 해파리",
+    "role": "attack",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_폭풍해파리_Attack.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Boss_폭풍해파리.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_폭풍해파리.asset",
+    "currentSha256": "acdbef3f395b480c02e38728a8ff51765d74ca49e6fd47e034b375e40cad4117",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      34,
+      43,
+      1229,
+      1215
+    ],
+    "contactSheet": "Current-AllPoses-06.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 100.38799999999999,
+      "p85SRGBLuma": 168.1744,
+      "opaqueFractionAbove180": 0.049654395885428505,
+      "medianSaturation": 0.16030534351145037,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "hat/촉수의 넓은 푸른 중간값이 거의 균일하고, 밝은 번개 띠와 cyan 눈까지 함께 떠 있다. Dead도 푸른 몸이 계속 밝다.",
+    "constraints": "이미 있는 촉수/hat 면의 비조명 값을 낮추고 작은 눈/기호 광원만 남김. 촉수 경로/수/외곽 유지.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "폭풍 해파리",
+    "role": "dead",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_폭풍해파리_Dead.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Boss_폭풍해파리.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_폭풍해파리.asset",
+    "currentSha256": "7d442d4971b584b0359963f2ddfe37af0003cc14e7867d6c8bb7daff567442c2",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      72,
+      425,
+      1202,
+      1220
+    ],
+    "contactSheet": "Current-AllPoses-06.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 117.3256,
+      "p85SRGBLuma": 180.82659999999998,
+      "opaqueFractionAbove180": 0.15972749246568432,
+      "medianSaturation": 0.17006802721088435,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "hat/촉수의 넓은 푸른 중간값이 거의 균일하고, 밝은 번개 띠와 cyan 눈까지 함께 떠 있다. Dead도 푸른 몸이 계속 밝다.",
+    "constraints": "이미 있는 촉수/hat 면의 비조명 값을 낮추고 작은 눈/기호 광원만 남김. 촉수 경로/수/외곽 유지.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "거울나방",
+    "role": "portrait",
+    "target": "Assets/Art/Enemies/Portraits/Catalog/T_Sprite_Monster_거울나방_Portrait.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Elite_거울나방.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_거울나방.asset",
+    "currentSha256": "2486faa6edc3bff606c7cc784bcb56c4a354b205832fb08fb2a93bfef24e0a59",
+    "canvas": [
+      617,
+      618
+    ],
+    "alpha16Bounds": [
+      0,
+      0,
+      617,
+      618
+    ],
+    "contactSheet": "Current-AllPoses-06.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 137.9868,
+      "p85SRGBLuma": 228.6098,
+      "opaqueFractionAbove180": 0.38254290233656724,
+      "medianSaturation": 0.12844036697247707,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "cream 앞털·큰 흰 날개 무늬·밝은 팔이 동시에 넓어 새 B2 위에서 밝은 캐릭터 배지처럼 읽힌다.",
+    "constraints": "기존 cream 재료의 비조명 면과 무늬의 노출을 낮추되 무늬 형상/갈래/팔·다리 자세는 유지.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "거울나방",
+    "role": "idle",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거울나방_Idle.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Elite_거울나방.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_거울나방.asset",
+    "currentSha256": "d714a302742b95c0ebc9b3c9b8709f3d61c380e9e655305d64952678ba6c4611",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      34,
+      23,
+      1237,
+      1242
+    ],
+    "contactSheet": "Current-AllPoses-06.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 87.69459999999998,
+      "p85SRGBLuma": 229.2528,
+      "opaqueFractionAbove180": 0.2893373238773653,
+      "medianSaturation": 0.14166666666666666,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "cream 앞털·큰 흰 날개 무늬·밝은 팔이 동시에 넓어 새 B2 위에서 밝은 캐릭터 배지처럼 읽힌다.",
+    "constraints": "기존 cream 재료의 비조명 면과 무늬의 노출을 낮추되 무늬 형상/갈래/팔·다리 자세는 유지.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "거울나방",
+    "role": "ready",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거울나방_Ready.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Elite_거울나방.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_거울나방.asset",
+    "currentSha256": "f1f531ea5adfe69254d0267d0e25b3f38acecfcf8af80cf44d934983d65b02cb",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      12,
+      31,
+      1246,
+      1229
+    ],
+    "contactSheet": "Current-AllPoses-06.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 88.5582,
+      "p85SRGBLuma": 234.1766,
+      "opaqueFractionAbove180": 0.3211994948967005,
+      "medianSaturation": 0.15447154471544716,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "cream 앞털·큰 흰 날개 무늬·밝은 팔이 동시에 넓어 새 B2 위에서 밝은 캐릭터 배지처럼 읽힌다.",
+    "constraints": "기존 cream 재료의 비조명 면과 무늬의 노출을 낮추되 무늬 형상/갈래/팔·다리 자세는 유지.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "거울나방",
+    "role": "attack",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거울나방_Attack.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Elite_거울나방.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_거울나방.asset",
+    "currentSha256": "118596dc38cf75a73a2163d8e22bc2266b8980201dce9381465cd9de6f7f27bd",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      0,
+      5,
+      1254,
+      1253
+    ],
+    "contactSheet": "Current-AllPoses-06.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 87.48199999999999,
+      "p85SRGBLuma": 228.67399999999998,
+      "opaqueFractionAbove180": 0.318509881408263,
+      "medianSaturation": 0.14285714285714285,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "cream 앞털·큰 흰 날개 무늬·밝은 팔이 동시에 넓어 새 B2 위에서 밝은 캐릭터 배지처럼 읽힌다.",
+    "constraints": "기존 cream 재료의 비조명 면과 무늬의 노출을 낮추되 무늬 형상/갈래/팔·다리 자세는 유지.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "거울나방",
+    "role": "dead",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거울나방_Dead.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Elite_거울나방.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_거울나방.asset",
+    "currentSha256": "f090d01831a9d0595493a31bfbe7186482d62baf335a9135e27318030ff356a9",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      12,
+      223,
+      1239,
+      1156
+    ],
+    "contactSheet": "Current-AllPoses-06.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 86.2012,
+      "p85SRGBLuma": 232.4654,
+      "opaqueFractionAbove180": 0.2840454644400908,
+      "medianSaturation": 0.16666666666666666,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "cream 앞털·큰 흰 날개 무늬·밝은 팔이 동시에 넓어 새 B2 위에서 밝은 캐릭터 배지처럼 읽힌다.",
+    "constraints": "기존 cream 재료의 비조명 면과 무늬의 노출을 낮추되 무늬 형상/갈래/팔·다리 자세는 유지.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "종토끼",
+    "role": "portrait",
+    "target": "Assets/Art/Enemies/Portraits/Catalog/T_Sprite_Monster_종토끼_Portrait.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_종토끼.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_종토끼.asset",
+    "currentSha256": "47eb2c68f602089408bd8173f3d2b2074196955d79bab6f53d28204e6ea72ec9",
+    "canvas": [
+      505,
+      504
+    ],
+    "alpha16Bounds": [
+      0,
+      0,
+      505,
+      504
+    ],
+    "contactSheet": "Current-AllPoses-08.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 164.4842,
+      "p85SRGBLuma": 231.68599999999998,
+      "opaqueFractionAbove180": 0.30066631979993624,
+      "medianSaturation": 0.1115702479338843,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "전신 cream-white 털이 넓고 밝아 가장 먼저 시선을 독점한다. Idle/Ready/Attack/Dead와 Portrait 모두 같은 흰 값 우세이며 금색 종도 깨끗하게 빛난다.",
+    "constraints": "형태·귀·눈·표정·털 수는 고정. white의 그늘 중간값과 종의 비조명 면을 낮추고 국부 밝은 털만 남기는 색/명암 편집 우선.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "종토끼",
+    "role": "idle",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_종토끼_Idle.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_종토끼.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_종토끼.asset",
+    "currentSha256": "95abb9ca294f45d0c5ca39c4b3e19555435d3d13118dbd228f106c46b2b1ad89",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      209,
+      6,
+      1179,
+      1245
+    ],
+    "contactSheet": "Current-AllPoses-08.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 165.4842,
+      "p85SRGBLuma": 231.6138,
+      "opaqueFractionAbove180": 0.370339890260676,
+      "medianSaturation": 0.10330578512396695,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "전신 cream-white 털이 넓고 밝아 가장 먼저 시선을 독점한다. Idle/Ready/Attack/Dead와 Portrait 모두 같은 흰 값 우세이며 금색 종도 깨끗하게 빛난다.",
+    "constraints": "형태·귀·눈·표정·털 수는 고정. white의 그늘 중간값과 종의 비조명 면을 낮추고 국부 밝은 털만 남기는 색/명암 편집 우선.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "종토끼",
+    "role": "ready",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_종토끼_Ready.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_종토끼.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_종토끼.asset",
+    "currentSha256": "f9b4ca6e520cdbad9b0fb7628ee789033b441b78dbf4b334e5113692057f5ce0",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      114,
+      284,
+      1232,
+      1243
+    ],
+    "contactSheet": "Current-AllPoses-08.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 166.6246,
+      "p85SRGBLuma": 232.9668,
+      "opaqueFractionAbove180": 0.3482966361067547,
+      "medianSaturation": 0.11065573770491803,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "전신 cream-white 털이 넓고 밝아 가장 먼저 시선을 독점한다. Idle/Ready/Attack/Dead와 Portrait 모두 같은 흰 값 우세이며 금색 종도 깨끗하게 빛난다.",
+    "constraints": "형태·귀·눈·표정·털 수는 고정. white의 그늘 중간값과 종의 비조명 면을 낮추고 국부 밝은 털만 남기는 색/명암 편집 우선.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "종토끼",
+    "role": "attack",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_종토끼_Attack.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_종토끼.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_종토끼.asset",
+    "currentSha256": "9fb9e9370fd3c73386779b0650095998b89af06d411923368fb6179aead7cf9a",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      56,
+      9,
+      1226,
+      1243
+    ],
+    "contactSheet": "Current-AllPoses-08.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 174.41199999999998,
+      "p85SRGBLuma": 234.7542,
+      "opaqueFractionAbove180": 0.4322362556403415,
+      "medianSaturation": 0.10245901639344263,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "전신 cream-white 털이 넓고 밝아 가장 먼저 시선을 독점한다. Idle/Ready/Attack/Dead와 Portrait 모두 같은 흰 값 우세이며 금색 종도 깨끗하게 빛난다.",
+    "constraints": "형태·귀·눈·표정·털 수는 고정. white의 그늘 중간값과 종의 비조명 면을 낮추고 국부 밝은 털만 남기는 색/명암 편집 우선.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "종토끼",
+    "role": "dead",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_종토끼_Dead.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_종토끼.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_종토끼.asset",
+    "currentSha256": "0bada39de3f6403aa5ee5b85a3fd3fe4c6072bb0d134ae5cdbdc979d22424943",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      24,
+      293,
+      1241,
+      1151
+    ],
+    "contactSheet": "Current-AllPoses-08.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 168.6246,
+      "p85SRGBLuma": 231.9628,
+      "opaqueFractionAbove180": 0.3561968692731838,
+      "medianSaturation": 0.12757201646090535,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "전신 cream-white 털이 넓고 밝아 가장 먼저 시선을 독점한다. Idle/Ready/Attack/Dead와 Portrait 모두 같은 흰 값 우세이며 금색 종도 깨끗하게 빛난다.",
+    "constraints": "형태·귀·눈·표정·털 수는 고정. white의 그늘 중간값과 종의 비조명 면을 낮추고 국부 밝은 털만 남기는 색/명암 편집 우선.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "일식의 키메라",
+    "role": "portrait",
+    "target": "Assets/Art/Enemies/Portraits/Catalog/T_Sprite_Monster_일식의키메라_Portrait.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Boss_일식의키메라.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_일식의키메라.asset",
+    "currentSha256": "0f1d73ae8fdcd38d68c039853788dc788096791e800528090ac01df34d6dc765",
+    "canvas": [
+      655,
+      655
+    ],
+    "alpha16Bounds": [
+      0,
+      0,
+      655,
+      655
+    ],
+    "contactSheet": "Current-AllPoses-09.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 121.4267,
+      "p85SRGBLuma": 172.0494,
+      "opaqueFractionAbove180": 0.0343140355214664,
+      "medianSaturation": 0.2,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "노랑 갈기·붉은 뿔·밝은 olive 피부가 동시에 크게 보인다. 새 B3에서 밝고 다채로운 몸의 비중이 커 화려한 몬스터처럼 뜬다.",
+    "constraints": "갈기/뿔/피부의 큰 중간값과 채도를 낮추고 각 소재의 차이를 보존. 머리/뿔/날개/팔 형태는 그대로.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "일식의 키메라",
+    "role": "idle",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_일식의키메라_Idle.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Boss_일식의키메라.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_일식의키메라.asset",
+    "currentSha256": "ec11d220c4cdec64bbe3e782d48ea5fd5744c121cd636a12e1d08b560fe5aeea",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      35,
+      8,
+      1240,
+      1248
+    ],
+    "contactSheet": "Current-AllPoses-09.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 90.22579999999999,
+      "p85SRGBLuma": 171.46439999999998,
+      "opaqueFractionAbove180": 0.019074293521074592,
+      "medianSaturation": 0.11764705882352941,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "노랑 갈기·붉은 뿔·밝은 olive 피부가 동시에 크게 보인다. 새 B3에서 밝고 다채로운 몸의 비중이 커 화려한 몬스터처럼 뜬다.",
+    "constraints": "갈기/뿔/피부의 큰 중간값과 채도를 낮추고 각 소재의 차이를 보존. 머리/뿔/날개/팔 형태는 그대로.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "일식의 키메라",
+    "role": "ready",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_일식의키메라_Ready.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Boss_일식의키메라.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_일식의키메라.asset",
+    "currentSha256": "6abbcfd5a7e517a799d0745b404754556f3b315e8c7fb23aabee3294ad5a15a2",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      20,
+      7,
+      1243,
+      1248
+    ],
+    "contactSheet": "Current-AllPoses-09.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 88.29279999999999,
+      "p85SRGBLuma": 173.387,
+      "opaqueFractionAbove180": 0.02313511958808236,
+      "medianSaturation": 0.12429378531073447,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "노랑 갈기·붉은 뿔·밝은 olive 피부가 동시에 크게 보인다. 새 B3에서 밝고 다채로운 몸의 비중이 커 화려한 몬스터처럼 뜬다.",
+    "constraints": "갈기/뿔/피부의 큰 중간값과 채도를 낮추고 각 소재의 차이를 보존. 머리/뿔/날개/팔 형태는 그대로.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "일식의 키메라",
+    "role": "attack",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_일식의키메라_Attack.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Boss_일식의키메라.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_일식의키메라.asset",
+    "currentSha256": "64864bc82bb2b8a5932b8eea57119e511b3908cb4cf038c54875819b5f2b1e02",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      35,
+      17,
+      1245,
+      1247
+    ],
+    "contactSheet": "Current-AllPoses-09.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 95.1484,
+      "p85SRGBLuma": 175.40640000000002,
+      "opaqueFractionAbove180": 0.03454644199450564,
+      "medianSaturation": 0.13186813186813187,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "노랑 갈기·붉은 뿔·밝은 olive 피부가 동시에 크게 보인다. 새 B3에서 밝고 다채로운 몸의 비중이 커 화려한 몬스터처럼 뜬다.",
+    "constraints": "갈기/뿔/피부의 큰 중간값과 채도를 낮추고 각 소재의 차이를 보존. 머리/뿔/날개/팔 형태는 그대로.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "일식의 키메라",
+    "role": "dead",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_일식의키메라_Dead.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Boss_일식의키메라.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_일식의키메라.asset",
+    "currentSha256": "2c189dd778915e84ac53d9d4cc0b8c9ccd17e8f8d6b4737122c5a16c0ca710b9",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      19,
+      338,
+      1254,
+      1148
+    ],
+    "contactSheet": "Current-AllPoses-09.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 118.22059999999999,
+      "p85SRGBLuma": 181.04939999999996,
+      "opaqueFractionAbove180": 0.1607070160114147,
+      "medianSaturation": 0.14054054054054055,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "노랑 갈기·붉은 뿔·밝은 olive 피부가 동시에 크게 보인다. 새 B3에서 밝고 다채로운 몸의 비중이 커 화려한 몬스터처럼 뜬다.",
+    "constraints": "갈기/뿔/피부의 큰 중간값과 채도를 낮추고 각 소재의 차이를 보존. 머리/뿔/날개/팔 형태는 그대로.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "해 우상",
+    "role": "portrait",
+    "target": "Assets/Art/Enemies/Portraits/Catalog/T_Sprite_Monster_해우상_Portrait.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Boss_해우상.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_해우상.asset",
+    "currentSha256": "bad3bf96b6ff5f9d8cf3df988316d6da4e233eada57e0bc80689ee0464f04371",
+    "canvas": [
+      642,
+      643
+    ],
+    "alpha16Bounds": [
+      0,
+      0,
+      642,
+      643
+    ],
+    "contactSheet": "Current-AllPoses-10.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 149.3544,
+      "p85SRGBLuma": 184.8988,
+      "opaqueFractionAbove180": 0.15709540230977012,
+      "medianSaturation": 0.3333333333333333,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "몸 대부분의 gold-yellow와 아래 흰 천이 모든 자세에서 높은 값으로 표시돼 어두운 B3 위에서 명백히 떠 있다. Dead도 계속 bright gold다.",
+    "constraints": "금속은 더 낮은 muted bronze/charcoal 음영으로, 흰 천의 비조명 값도 낮춤. 원래 태양 원형/뿔/구멍/천 경로 보존.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "해 우상",
+    "role": "idle",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해우상_Idle.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Boss_해우상.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_해우상.asset",
+    "currentSha256": "c6251dae90511f23fbad50567016c5075795e7dd39b3f127c478571547c71ca4",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      59,
+      6,
+      1201,
+      1244
+    ],
+    "contactSheet": "Current-AllPoses-10.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 149.6432,
+      "p85SRGBLuma": 203.33017999999996,
+      "opaqueFractionAbove180": 0.19731201714678737,
+      "medianSaturation": 0.26595744680851063,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "몸 대부분의 gold-yellow와 아래 흰 천이 모든 자세에서 높은 값으로 표시돼 어두운 B3 위에서 명백히 떠 있다. Dead도 계속 bright gold다.",
+    "constraints": "금속은 더 낮은 muted bronze/charcoal 음영으로, 흰 천의 비조명 값도 낮춤. 원래 태양 원형/뿔/구멍/천 경로 보존.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "해 우상",
+    "role": "ready",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해우상_Ready.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Boss_해우상.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_해우상.asset",
+    "currentSha256": "c6251dae90511f23fbad50567016c5075795e7dd39b3f127c478571547c71ca4",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      59,
+      6,
+      1201,
+      1244
+    ],
+    "contactSheet": "Current-AllPoses-10.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 149.6432,
+      "p85SRGBLuma": 203.33017999999996,
+      "opaqueFractionAbove180": 0.19731201714678737,
+      "medianSaturation": 0.26595744680851063,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "몸 대부분의 gold-yellow와 아래 흰 천이 모든 자세에서 높은 값으로 표시돼 어두운 B3 위에서 명백히 떠 있다. Dead도 계속 bright gold다.",
+    "constraints": "금속은 더 낮은 muted bronze/charcoal 음영으로, 흰 천의 비조명 값도 낮춤. 원래 태양 원형/뿔/구멍/천 경로 보존.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "해 우상",
+    "role": "attack",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해우상_Attack.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Boss_해우상.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_해우상.asset",
+    "currentSha256": "5fa25e11d0b4e134fd39c678c7962e218733f1e4fdb81c362a2fd3e8e81ac7dd",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      31,
+      6,
+      1223,
+      1240
+    ],
+    "contactSheet": "Current-AllPoses-10.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 153.3544,
+      "p85SRGBLuma": 216.7332,
+      "opaqueFractionAbove180": 0.2187414638830165,
+      "medianSaturation": 0.25,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "몸 대부분의 gold-yellow와 아래 흰 천이 모든 자세에서 높은 값으로 표시돼 어두운 B3 위에서 명백히 떠 있다. Dead도 계속 bright gold다.",
+    "constraints": "금속은 더 낮은 muted bronze/charcoal 음영으로, 흰 천의 비조명 값도 낮춤. 원래 태양 원형/뿔/구멍/천 경로 보존.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "해 우상",
+    "role": "dead",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해우상_Dead.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Boss_해우상.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_해우상.asset",
+    "currentSha256": "a3467750e4ccab6d935deeb47ea0c92be9a0ae26178288812acf2c486fa95a83",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      70,
+      431,
+      1235,
+      1226
+    ],
+    "contactSheet": "Current-AllPoses-10.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 156.64319999999998,
+      "p85SRGBLuma": 214.73319999999998,
+      "opaqueFractionAbove180": 0.21213023299423375,
+      "medianSaturation": 0.26666666666666666,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "몸 대부분의 gold-yellow와 아래 흰 천이 모든 자세에서 높은 값으로 표시돼 어두운 B3 위에서 명백히 떠 있다. Dead도 계속 bright gold다.",
+    "constraints": "금속은 더 낮은 muted bronze/charcoal 음영으로, 흰 천의 비조명 값도 낮춤. 원래 태양 원형/뿔/구멍/천 경로 보존.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "뱀 수문장",
+    "role": "portrait",
+    "target": "Assets/Art/Enemies/Portraits/Catalog/T_Sprite_Monster_뱀수문장_Portrait.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_뱀수문장.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_뱀수문장.asset",
+    "currentSha256": "2396b276a199d079eae9c2e727c6aa81c8cc0449c7706b1c046ca0cd18c1502b",
+    "canvas": [
+      530,
+      530
+    ],
+    "alpha16Bounds": [
+      0,
+      13,
+      530,
+      530
+    ],
+    "contactSheet": "Current-AllPoses-12.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 100.4264,
+      "p85SRGBLuma": 178.11419999999998,
+      "opaqueFractionAbove180": 0.14400046858858986,
+      "medianSaturation": 0.15841584158415842,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "cream/light-olive 몸과 큰 금테가 거의 전신을 덮으며 새B3에서 높은 명도 영역이 지나치게 넓다. 모든 자세가 동일한 값 우세다.",
+    "constraints": "몸의 비조명 큰 면과 금속 중간값을 낮추기. 배쪽색/등줄무늬/마스크/코일/창 형태 보존.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "뱀 수문장",
+    "role": "idle",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_뱀수문장_Idle.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_뱀수문장.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_뱀수문장.asset",
+    "currentSha256": "432bee2bfc15ac7c8c3612b28dc338751cce88001407f77c8ea8d8fd285bd7a4",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      52,
+      24,
+      1201,
+      1239
+    ],
+    "contactSheet": "Current-AllPoses-12.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 128.04819999999998,
+      "p85SRGBLuma": 187.8236,
+      "opaqueFractionAbove180": 0.19040134628818187,
+      "medianSaturation": 0.1625,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "cream/light-olive 몸과 큰 금테가 거의 전신을 덮으며 새B3에서 높은 명도 영역이 지나치게 넓다. 모든 자세가 동일한 값 우세다.",
+    "constraints": "몸의 비조명 큰 면과 금속 중간값을 낮추기. 배쪽색/등줄무늬/마스크/코일/창 형태 보존.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "뱀 수문장",
+    "role": "ready",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_뱀수문장_Ready.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_뱀수문장.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_뱀수문장.asset",
+    "currentSha256": "7cc2a84307d0a69621c04c55de76f2181e20588247e1e40231512371aef03034",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      18,
+      58,
+      1233,
+      1220
+    ],
+    "contactSheet": "Current-AllPoses-12.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 127.61439999999999,
+      "p85SRGBLuma": 189.82359999999997,
+      "opaqueFractionAbove180": 0.2134353036642134,
+      "medianSaturation": 0.16585365853658537,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "cream/light-olive 몸과 큰 금테가 거의 전신을 덮으며 새B3에서 높은 명도 영역이 지나치게 넓다. 모든 자세가 동일한 값 우세다.",
+    "constraints": "몸의 비조명 큰 면과 금속 중간값을 낮추기. 배쪽색/등줄무늬/마스크/코일/창 형태 보존.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "뱀 수문장",
+    "role": "attack",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_뱀수문장_Attack.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_뱀수문장.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_뱀수문장.asset",
+    "currentSha256": "bdd2b8f10cabdf6bfbca53306484c41b16313821a9fce339d57d1e414d0eb6af",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      24,
+      83,
+      1244,
+      1235
+    ],
+    "contactSheet": "Current-AllPoses-12.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 122.26079999999999,
+      "p85SRGBLuma": 193.11239999999998,
+      "opaqueFractionAbove180": 0.20234658570165415,
+      "medianSaturation": 0.1477832512315271,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "cream/light-olive 몸과 큰 금테가 거의 전신을 덮으며 새B3에서 높은 명도 영역이 지나치게 넓다. 모든 자세가 동일한 값 우세다.",
+    "constraints": "몸의 비조명 큰 면과 금속 중간값을 낮추기. 배쪽색/등줄무늬/마스크/코일/창 형태 보존.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "뱀 수문장",
+    "role": "dead",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_뱀수문장_Dead.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_뱀수문장.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_뱀수문장.asset",
+    "currentSha256": "e41453181bc199ed2aa29e81c4bb8cd26bb89002b9e0711ffd8d795cb9b8c2e4",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      43,
+      410,
+      1208,
+      1230
+    ],
+    "contactSheet": "Current-AllPoses-12.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 120.3416,
+      "p85SRGBLuma": 192.1084,
+      "opaqueFractionAbove180": 0.19004647229717592,
+      "medianSaturation": 0.15384615384615385,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "cream/light-olive 몸과 큰 금테가 거의 전신을 덮으며 새B3에서 높은 명도 영역이 지나치게 넓다. 모든 자세가 동일한 값 우세다.",
+    "constraints": "몸의 비조명 큰 면과 금속 중간값을 낮추기. 배쪽색/등줄무늬/마스크/코일/창 형태 보존.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "재 가고일",
+    "role": "portrait",
+    "target": "Assets/Art/Enemies/Portraits/Catalog/T_Sprite_Monster_재가고일_Portrait.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_재가고일.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_재가고일.asset",
+    "currentSha256": "fb4d15ec4f647238a7572e324bb188f429b29cf50d34431b70ba17de9e264b72",
+    "canvas": [
+      605,
+      605
+    ],
+    "alpha16Bounds": [
+      0,
+      0,
+      605,
+      605
+    ],
+    "contactSheet": "Current-AllPoses-12.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 114.00119999999998,
+      "p85SRGBLuma": 166.2568,
+      "opaqueFractionAbove180": 0.04591095830902704,
+      "medianSaturation": 0.11764705882352941,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "밝은 olive-gray 석재 상면이 몸통·팔·다리·뿔까지 넓게 퍼져 새B3보다 고르게 밝다. Dead에도 같은 광량이 유지된다.",
+    "constraints": "기존 큰 석재 면들의 무광 중간값을 낮추되 면 경계/돌 선/뿔/날개/손 자세를 보존.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "재 가고일",
+    "role": "idle",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재가고일_Idle.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_재가고일.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_재가고일.asset",
+    "currentSha256": "4b70d7f5b6175094569f48a1f54e0f2b54e35dc5b5aba970fc8283ac8fb8b9d1",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      68,
+      31,
+      1220,
+      1236
+    ],
+    "contactSheet": "Current-AllPoses-12.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 113.49859999999998,
+      "p85SRGBLuma": 165.83679999999998,
+      "opaqueFractionAbove180": 0.026163936448892814,
+      "medianSaturation": 0.11834319526627218,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "밝은 olive-gray 석재 상면이 몸통·팔·다리·뿔까지 넓게 퍼져 새B3보다 고르게 밝다. Dead에도 같은 광량이 유지된다.",
+    "constraints": "기존 큰 석재 면들의 무광 중간값을 낮추되 면 경계/돌 선/뿔/날개/손 자세를 보존.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "재 가고일",
+    "role": "ready",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재가고일_Ready.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_재가고일.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_재가고일.asset",
+    "currentSha256": "b8c8e081977070071a335ccc51d9c6d28a3eb8a60f590851a18293f92054dd5b",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      17,
+      9,
+      1254,
+      1238
+    ],
+    "contactSheet": "Current-AllPoses-12.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 120.643,
+      "p85SRGBLuma": 178.4076,
+      "opaqueFractionAbove180": 0.069925304328073,
+      "medianSaturation": 0.12087912087912088,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "밝은 olive-gray 석재 상면이 몸통·팔·다리·뿔까지 넓게 퍼져 새B3보다 고르게 밝다. Dead에도 같은 광량이 유지된다.",
+    "constraints": "기존 큰 석재 면들의 무광 중간값을 낮추되 면 경계/돌 선/뿔/날개/손 자세를 보존.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "재 가고일",
+    "role": "attack",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재가고일_Attack.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_재가고일.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_재가고일.asset",
+    "currentSha256": "d5e9e86c9020bc980219207dc4ad98522c4dd941dcf91d2323564a5b9fbe6a7e",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      31,
+      19,
+      1243,
+      1229
+    ],
+    "contactSheet": "Current-AllPoses-12.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 116.639,
+      "p85SRGBLuma": 170.1216,
+      "opaqueFractionAbove180": 0.04072617344543925,
+      "medianSaturation": 0.0989010989010989,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "밝은 olive-gray 석재 상면이 몸통·팔·다리·뿔까지 넓게 퍼져 새B3보다 고르게 밝다. Dead에도 같은 광량이 유지된다.",
+    "constraints": "기존 큰 석재 면들의 무광 중간값을 낮추되 면 경계/돌 선/뿔/날개/손 자세를 보존.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "재 가고일",
+    "role": "dead",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재가고일_Dead.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_재가고일.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_재가고일.asset",
+    "currentSha256": "a956749715b4dcf2453ddd87326e6481c12c19a3723ac2c0b69fb1a1f139b5ae",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      14,
+      398,
+      1246,
+      1193
+    ],
+    "contactSheet": "Current-AllPoses-12.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 113.64299999999999,
+      "p85SRGBLuma": 170.8368,
+      "opaqueFractionAbove180": 0.03649809199559653,
+      "medianSaturation": 0.1232876712328767,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "밝은 olive-gray 석재 상면이 몸통·팔·다리·뿔까지 넓게 퍼져 새B3보다 고르게 밝다. Dead에도 같은 광량이 유지된다.",
+    "constraints": "기존 큰 석재 면들의 무광 중간값을 낮추되 면 경계/돌 선/뿔/날개/손 자세를 보존.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "왕관 거신",
+    "role": "portrait",
+    "target": "Assets/Art/Enemies/Portraits/Catalog/T_Sprite_Monster_왕관거신_Portrait.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_Special_왕관거신.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_왕관거신.asset",
+    "currentSha256": "61f28481ce08995519a8766910d3573258fb7ea88f56528c1adad8899447c505",
+    "canvas": [
+      467,
+      467
+    ],
+    "alpha16Bounds": [
+      0,
+      23,
+      467,
+      467
+    ],
+    "contactSheet": "Current-AllPoses-14.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 159.0632,
+      "p85SRGBLuma": 176.55319999999998,
+      "opaqueFractionAbove180": 0.061203404978164275,
+      "medianSaturation": 0.14772727272727273,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "밝은 pale-green gray armor가 어깨·가슴·팔·다리에 고르게 퍼지고 gold helmet/가슴표식까지 밝다. 새B3 위에서 가장 큰 밝은 몸 덩어리 중 하나다.",
+    "constraints": "갑주의 큰 비조명 면을 charcoal쪽 낮은 값으로, gold는 제한된 무광중간값. species 크기·주먹/팔/갑주plate/왕관 형상 보존.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "왕관 거신",
+    "role": "idle",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_왕관거신_Idle.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_Special_왕관거신.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_왕관거신.asset",
+    "currentSha256": "e916d2200b2354018bab6451c6f5db766ea76cc064b797fae9a84284fa37f915",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      45,
+      34,
+      1237,
+      1238
+    ],
+    "contactSheet": "Current-AllPoses-14.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 104.43039999999999,
+      "p85SRGBLuma": 170.9102,
+      "opaqueFractionAbove180": 0.05935273936580901,
+      "medianSaturation": 0.11290322580645161,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "밝은 pale-green gray armor가 어깨·가슴·팔·다리에 고르게 퍼지고 gold helmet/가슴표식까지 밝다. 새B3 위에서 가장 큰 밝은 몸 덩어리 중 하나다.",
+    "constraints": "갑주의 큰 비조명 면을 charcoal쪽 낮은 값으로, gold는 제한된 무광중간값. species 크기·주먹/팔/갑주plate/왕관 형상 보존.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "왕관 거신",
+    "role": "ready",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_왕관거신_Ready.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_Special_왕관거신.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_왕관거신.asset",
+    "currentSha256": "8d8ea7146a1aba61ae78d87aa416c57a13a9d0fc63bfd873cb2774d7a898b581",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      46,
+      39,
+      1212,
+      1227
+    ],
+    "contactSheet": "Current-AllPoses-14.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 116.0654,
+      "p85SRGBLuma": 179.7606,
+      "opaqueFractionAbove180": 0.14950236563618216,
+      "medianSaturation": 0.11764705882352941,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "밝은 pale-green gray armor가 어깨·가슴·팔·다리에 고르게 퍼지고 gold helmet/가슴표식까지 밝다. 새B3 위에서 가장 큰 밝은 몸 덩어리 중 하나다.",
+    "constraints": "갑주의 큰 비조명 면을 charcoal쪽 낮은 값으로, gold는 제한된 무광중간값. species 크기·주먹/팔/갑주plate/왕관 형상 보존.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "왕관 거신",
+    "role": "attack",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_왕관거신_Attack.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_Special_왕관거신.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_왕관거신.asset",
+    "currentSha256": "d766238cedff1077b4139f5bff002001864cf7f119f6e31c60658d0aad6d272f",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      59,
+      22,
+      1237,
+      1237
+    ],
+    "contactSheet": "Current-AllPoses-14.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 116.7164,
+      "p85SRGBLuma": 177.12279999999998,
+      "opaqueFractionAbove180": 0.11543802511563783,
+      "medianSaturation": 0.08527131782945736,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "밝은 pale-green gray armor가 어깨·가슴·팔·다리에 고르게 퍼지고 gold helmet/가슴표식까지 밝다. 새B3 위에서 가장 큰 밝은 몸 덩어리 중 하나다.",
+    "constraints": "갑주의 큰 비조명 면을 charcoal쪽 낮은 값으로, gold는 제한된 무광중간값. species 크기·주먹/팔/갑주plate/왕관 형상 보존.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "왕관 거신",
+    "role": "dead",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_왕관거신_Dead.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_Special_왕관거신.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_왕관거신.asset",
+    "currentSha256": "0e8e8bb3b58de6a3faeeeddd11c1cbaf366d554140b9ef774099f57c2b5f7e07",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      11,
+      392,
+      1245,
+      1185
+    ],
+    "contactSheet": "Current-AllPoses-14.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 108.9972,
+      "p85SRGBLuma": 171.195,
+      "opaqueFractionAbove180": 0.09074292200452447,
+      "medianSaturation": 0.1048951048951049,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "밝은 pale-green gray armor가 어깨·가슴·팔·다리에 고르게 퍼지고 gold helmet/가슴표식까지 밝다. 새B3 위에서 가장 큰 밝은 몸 덩어리 중 하나다.",
+    "constraints": "갑주의 큰 비조명 면을 charcoal쪽 낮은 값으로, gold는 제한된 무광중간값. species 크기·주먹/팔/갑주plate/왕관 형상 보존.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "철니 미믹",
+    "role": "portrait",
+    "target": "Assets/Art/Enemies/Portraits/Catalog/T_Sprite_Monster_철니미믹_Portrait.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_Special_철니미믹.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_철니미믹.asset",
+    "currentSha256": "33bd17a2aeb4ac444f92d8fed1f21035c4998dc904fb460be070cc426d4d1ce6",
+    "canvas": [
+      843,
+      843
+    ],
+    "alpha16Bounds": [
+      0,
+      0,
+      843,
+      843
+    ],
+    "contactSheet": "Current-AllPoses-15.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 84.2308,
+      "p85SRGBLuma": 162.379,
+      "opaqueFractionAbove180": 0.11267368391501398,
+      "medianSaturation": 0.3888888888888889,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "깨끗한 gold strap/눈테와 분홍 혀가 낡은 brown 상체보다 눈에 먼저 들어온다. 새B1 방에서 고급 상자 배지 같은 높은 금색 면이 넓다.",
+    "constraints": "ordinary chest가 정해질 때 동일 재료 범위의 낮은 금속/목재/혀 값으로 맞출 후보. strap/자물쇠 형태·입·사지·혀경로를 변경하지 않음.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "철니 미믹",
+    "role": "idle",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철니미믹_Idle.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_Special_철니미믹.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_철니미믹.asset",
+    "currentSha256": "0701ce371c33bc445cac04b8b2303d4c269e37a30e079e9d352e48abaade28ee",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      11,
+      89,
+      1245,
+      1211
+    ],
+    "contactSheet": "Current-AllPoses-15.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 85.4434,
+      "p85SRGBLuma": 181.031,
+      "opaqueFractionAbove180": 0.15265478860053275,
+      "medianSaturation": 0.36,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "깨끗한 gold strap/눈테와 분홍 혀가 낡은 brown 상체보다 눈에 먼저 들어온다. 새B1 방에서 고급 상자 배지 같은 높은 금색 면이 넓다.",
+    "constraints": "ordinary chest가 정해질 때 동일 재료 범위의 낮은 금속/목재/혀 값으로 맞출 후보. strap/자물쇠 형태·입·사지·혀경로를 변경하지 않음.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "철니 미믹",
+    "role": "ready",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철니미믹_Ready.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_Special_철니미믹.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_철니미믹.asset",
+    "currentSha256": "dcdc6b17dbcefac6fb71bebd47b8ddb35785803fdc867ad6b2e0fbd45178fc77",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      33,
+      152,
+      1238,
+      1213
+    ],
+    "contactSheet": "Current-AllPoses-15.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 83.66,
+      "p85SRGBLuma": 190.03900000000002,
+      "opaqueFractionAbove180": 0.16892712636583204,
+      "medianSaturation": 0.3541666666666667,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "깨끗한 gold strap/눈테와 분홍 혀가 낡은 brown 상체보다 눈에 먼저 들어온다. 새B1 방에서 고급 상자 배지 같은 높은 금색 면이 넓다.",
+    "constraints": "ordinary chest가 정해질 때 동일 재료 범위의 낮은 금속/목재/혀 값으로 맞출 후보. strap/자물쇠 형태·입·사지·혀경로를 변경하지 않음.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "철니 미믹",
+    "role": "attack",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철니미믹_Attack.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_Special_철니미믹.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_철니미믹.asset",
+    "currentSha256": "4594d67da2be928eb7a8b8d1f3769367c88964b3257bb5c652116e8bef4f096b",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      7,
+      85,
+      1247,
+      1210
+    ],
+    "contactSheet": "Current-AllPoses-15.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 90.6508,
+      "p85SRGBLuma": 190.8616,
+      "opaqueFractionAbove180": 0.1576511925834968,
+      "medianSaturation": 0.37168141592920356,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "깨끗한 gold strap/눈테와 분홍 혀가 낡은 brown 상체보다 눈에 먼저 들어온다. 새B1 방에서 고급 상자 배지 같은 높은 금색 면이 넓다.",
+    "constraints": "ordinary chest가 정해질 때 동일 재료 범위의 낮은 금속/목재/혀 값으로 맞출 후보. strap/자물쇠 형태·입·사지·혀경로를 변경하지 않음.",
+    "action": "Color/value-only candidate after background runtime check"
+  },
+  {
+    "monster": "철니 미믹",
+    "role": "dead",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철니미믹_Dead.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_Special_철니미믹.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_철니미믹.asset",
+    "currentSha256": "e92f26a21017249d4ca2adf583b77f2d9aafe842ec838eed39b3f4c58b31be32",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      2,
+      419,
+      1254,
+      1201
+    ],
+    "contactSheet": "Current-AllPoses-15.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 94.08019999999999,
+      "p85SRGBLuma": 191.1754,
+      "opaqueFractionAbove180": 0.16035909919699604,
+      "medianSaturation": 0.38285714285714284,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "P1-color",
+    "finding": "깨끗한 gold strap/눈테와 분홍 혀가 낡은 brown 상체보다 눈에 먼저 들어온다. 새B1 방에서 고급 상자 배지 같은 높은 금색 면이 넓다.",
+    "constraints": "ordinary chest가 정해질 때 동일 재료 범위의 낮은 금속/목재/혀 값으로 맞출 후보. strap/자물쇠 형태·입·사지·혀경로를 변경하지 않음.",
+    "action": "Color/value-only candidate after background runtime check"
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "species": "잿불의용",
+  "generationMode": "built-in image_gen",
+  "source": "C:/Users/user/.codex/generated_images/01a1a7ac-acf5-7472-ad38-882419eee974/exec-125c09f7-9f2c-4cd5-a8e1-5fae7ea852ff.png",
+  "prompt": "Style-transfer of original state sheet: preserve each original frontal 3/4 player-facing dragon pose, gaze, horns/wings/four legs, limb positions, foreshortening, original Attack fire breath down-right and upright original Dead. Actual DD Crocodilian/Gargoyle used for selective organic hand ink, connected black occlusion and broad muted matte planes only. Final precise edit: keep all five original poses exactly; remove white/gray alpha paper, fog, ground shadows completely; make outside alpha zero and retain interior opaque black ink; remove fur-like tiny triangular skin points and scratch speckles into broad quiet reptilian hide planes. 1536x1024 3x2 sheet, five complete separated silhouettes and empty sixth.",
+  "sourceReady": true,
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/잿불의용/OriginalStates.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-crocodile.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-gargoyle.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ]
+  },
+  "crops": [],
+  "originalPoseReview": {
+    "passed": true,
+    "notes": "Five original PNG/contact sheet compared: raised-neck 3/4 frontal Idle; forward braced open-mouth Ready; original forward/right fire-breath Attack; down-right head Stunned; original repeated upright Idle Dead retained. No new side corpse/action."
+  },
+  "review": {
+    "drawing": "Organic hand ink and broad hide planes, actual Crocodilian/Gargoyle line and connected blacks; fur-like little shadow teeth reduced in final edit.",
+    "design": "Original charcoal/ivory/orange dragon identity and front-directed original states retained.",
+    "palette": "Restrained charcoal hide, ivory throat/horns, original local amber-orange ember/fire focal areas.",
+    "geometry": "Whole connected four legs/two wings/two horns/tail/breath in separate cells, unwarped original stance; final alpha corners0, empty center0, no paper backdrop.",
+    "runtime": "pending"
+  },
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/잿불의용-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  }
+}

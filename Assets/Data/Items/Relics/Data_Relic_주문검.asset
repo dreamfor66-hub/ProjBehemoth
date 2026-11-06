@@ -51,6 +51,20 @@ MonoBehaviour:
     target: 0
     effects:
     - effectType: 12
+      hit:
+        hitId: 0
+        damage:
+          basis: 0
+          amount: 0
+          variables: []
+          count: 1
+          maximum: 0
+          multiplyByBuffStacks: 0
+          scale: 0
+          scaleRatio: 0
+          guardAmount: -1
+        hitFxType: 1
+        hitApplyBuff: []
       effectMagnitude: 0
       effectCount: 1
       effectAngle: 0
@@ -102,6 +116,20 @@ MonoBehaviour:
     target: 2
     effects:
     - effectType: 11
+      hit:
+        hitId: 0
+        damage:
+          basis: 0
+          amount: 0
+          variables: []
+          count: 1
+          maximum: 0
+          multiplyByBuffStacks: 0
+          scale: 0
+          scaleRatio: 0
+          guardAmount: -1
+        hitFxType: 1
+        hitApplyBuff: []
       effectMagnitude: 0.25
       effectCount: 1
       effectAngle: 0
@@ -115,7 +143,7 @@ MonoBehaviour:
       status: 0
       statusDamage: 0
       statusCap: 0
-      rule: 9
+      rule: 8
       spell: {fileID: 0}
       buff: {fileID: 0}
       buffTag: {fileID: 0}
@@ -153,6 +181,20 @@ MonoBehaviour:
     target: 0
     effects:
     - effectType: 18
+      hit:
+        hitId: 0
+        damage:
+          basis: 0
+          amount: 0
+          variables: []
+          count: 1
+          maximum: 0
+          multiplyByBuffStacks: 0
+          scale: 0
+          scaleRatio: 0
+          guardAmount: -1
+        hitFxType: 1
+        hitApplyBuff: []
       effectMagnitude: 1
       effectCount: 1
       effectAngle: 0
@@ -203,6 +245,20 @@ MonoBehaviour:
   targetType: 0
   effect:
     effectType: 2
+    hit:
+      hitId: 0
+      damage:
+        basis: 0
+        amount: 0
+        variables: []
+        count: 1
+        maximum: 0
+        multiplyByBuffStacks: 0
+        scale: 0
+        scaleRatio: 0
+        guardAmount: -1
+      hitFxType: 1
+      hitApplyBuff: []
     effectMagnitude: 0
     effectCount: 1
     effectAngle: 0

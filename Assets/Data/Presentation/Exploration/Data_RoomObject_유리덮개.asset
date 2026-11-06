@@ -18,33 +18,44 @@ MonoBehaviour:
   wallMounted: 1
   fitsDoorway: 0
   includesDoorframe: 0
+  doorLeafRegion:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
   wallSuspended: 0
+  wallRelief: 1
   facePlayerOnFirstEncounter: 0
+  gazePaintedLeft: 0
+  sideGazePaintedLeft: 0
+  rearGazePaintedLeft: 0
+  sidePaintedForRightWall: 1
   rearApproach: {fileID: 0}
   roomInterior: 0
   usedForm: {fileID: 0}
-  front: {fileID: 21300000, guid: 9c61f1f0b6c57cf4081a2d1aa2017dd8, type: 3}
+  front: {fileID: 21300000, guid: c646bb05b9be6e449bc51a1d8b366fdd, type: 3}
   side: {fileID: 21300000, guid: bdc480cbc396bcd4fb60b9567c5da2b6, type: 3}
   rear: {fileID: 21300000, guid: 718ca5eb0ef43ba4a88ab5e878aeae1d, type: 3}
-  usedFront: {fileID: 21300000, guid: 9416b6fbc2a413349aa6e523b67b3a19, type: 3}
+  usedFront: {fileID: 21300000, guid: 8db5ba7979044c64cba5a4afae527f2b, type: 3}
   usedSide: {fileID: 21300000, guid: 09eab9de4af15fe488ef857e375b0da5, type: 3}
   usedRear: {fileID: 21300000, guid: a14afda19965b9b42b407c5811abadea, type: 3}
   displayHeight: 400
   hitPadding: 20
   geometry:
-  - sprite: {fileID: 21300000, guid: 9c61f1f0b6c57cf4081a2d1aa2017dd8, type: 3}
+  - sprite: {fileID: 21300000, guid: c646bb05b9be6e449bc51a1d8b366fdd, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.0107421875
-      y: 0.029947916
-      width: 0.9785156
-      height: 0.96549475
+      x: 0.030273438
+      y: 0.0078125
+      width: 0.95410156
+      height: 0.9889323
     footprint:
       serializedVersion: 2
-      x: 0.021484375
-      y: 0.033203125
-      width: 0.89160156
-      height: 0.21226563
+      x: 0.055664062
+      y: 0.017578125
+      width: 0.9091797
+      height: 0.21742187
   - sprite: {fileID: 21300000, guid: bdc480cbc396bcd4fb60b9567c5da2b6, type: 3}
     bounds:
       serializedVersion: 2
@@ -71,19 +82,19 @@ MonoBehaviour:
       y: 0.028645834
       width: 0.9560547
       height: 0.213125
-  - sprite: {fileID: 21300000, guid: 9416b6fbc2a413349aa6e523b67b3a19, type: 3}
+  - sprite: {fileID: 21300000, guid: 8db5ba7979044c64cba5a4afae527f2b, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.01171875
-      y: 0.027994791
-      width: 0.98046875
-      height: 0.9667969
+      x: 0.030273438
+      y: 0.0065104165
+      width: 0.95410156
+      height: 0.9908854
     footprint:
       serializedVersion: 2
-      x: 0.025390625
-      y: 0.032552082
-      width: 0.9550781
-      height: 0.21255209
+      x: 0.055664062
+      y: 0.017578125
+      width: 0.91015625
+      height: 0.21785156
   - sprite: {fileID: 21300000, guid: 09eab9de4af15fe488ef857e375b0da5, type: 3}
     bounds:
       serializedVersion: 2

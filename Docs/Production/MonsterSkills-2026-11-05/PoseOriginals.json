@@ -1,0 +1,1444 @@
+{
+  "monsters": [
+    {
+      "species": "납골당의종",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B1_Boss_납골당의종.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\납골당의종\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_납골당의종_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Before\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_납골당의종_Idle.png",
+          "sha256": "c38170dc1dc760f693301f977136e7e0c4e306f63f804d534cfe54b9936fa0d4"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\납골당의종\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_납골당의종_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Before\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_납골당의종_Ready.png",
+          "sha256": "dd597991b08cf34414b790825a6162d9b256ff23abe5da233c642b9b15890f6b"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\납골당의종\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_납골당의종_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Before\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_납골당의종_Attack.png",
+          "sha256": "9053475850ebfda39ee342850682509a225d708821049d1d48344d84cb979608"
+        },
+        "stunned": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\납골당의종\\Stunned.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_납골당의종_Stunned.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_납골당의종_Stunned.png",
+          "sha256": "9af85c9750cc4684a0961fd24cdb43744ea42272b56a2d16c24d014cf8eba4a3"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\납골당의종\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_납골당의종_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_납골당의종_Dead.png",
+          "sha256": "0c03f9b07ac2c232c94a22a4741289028bef56594d5cf66c9da6e31690d869a5"
+        }
+      }
+    },
+    {
+      "species": "미궁스핑크스",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B1_Boss_미궁스핑크스.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\미궁스핑크스\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_미궁스핑크스_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_미궁스핑크스_Idle.png",
+          "sha256": "434512113609460c0818c0a976b65524b296c88122ea48c9e87b13e4bfb3048f"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\미궁스핑크스\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_미궁스핑크스_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_미궁스핑크스_Ready.png",
+          "sha256": "62b4cf5651bdd55a826ced70ba42114d2f42b7f5fa44dffbb4e66491a53df662"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\미궁스핑크스\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_미궁스핑크스_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_미궁스핑크스_Attack.png",
+          "sha256": "8dcfac5e628b973c8f3a8cfd3dc45002fbfa5b2762920a8db8b928fb4b70479a"
+        },
+        "stunned": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\미궁스핑크스\\Stunned.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_미궁스핑크스_Stunned.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_미궁스핑크스_Stunned.png",
+          "sha256": "3f79e5777c53347d60fc5b313dbdc89ca16e862446e9fe9a2023853ada65ce78"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\미궁스핑크스\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_미궁스핑크스_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_미궁스핑크스_Dead.png",
+          "sha256": "434512113609460c0818c0a976b65524b296c88122ea48c9e87b13e4bfb3048f"
+        }
+      }
+    },
+    {
+      "species": "실인형",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B1_Boss_실인형.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\실인형\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실인형_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_실인형_Idle.png",
+          "sha256": "26631fd31b0e09b4cc05159868d18f8dfa4ce1a213849235f9415e9529829535"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\실인형\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실인형_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_실인형_Ready.png",
+          "sha256": "0db39a480b60ce9d97cdf81d6e56d3bd3655f84ff1b23af43a6200b41f40b116"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\실인형\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실인형_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_실인형_Attack.png",
+          "sha256": "844c04c1eba032517799805fba4cdab009c5cdc4abd7da1869b117882cc559a4"
+        },
+        "stunned": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\실인형\\Stunned.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실인형_Stunned.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_실인형_Stunned.png",
+          "sha256": "b299f05aa91160f7ad85c092203bf470e2a6f90dc829dcc6d616988ff01545dc"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\실인형\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실인형_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_실인형_Dead.png",
+          "sha256": "cdfbda83658618b81db99aa74edbeaaa6f347febf51eaa78a1a3c2c0fb756e6f"
+        }
+      }
+    },
+    {
+      "species": "실짜는공작부인",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B1_Boss_실짜는공작부인.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\실짜는공작부인\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실짜는공작부인_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_실짜는공작부인_Idle.png",
+          "sha256": "c33661751bf13ded3c849dab85de232427b97586e70d8e9e18b518a7a59a2a15"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\실짜는공작부인\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실짜는공작부인_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_실짜는공작부인_Ready.png",
+          "sha256": "4ac35bbf49196b21d8d62fc83197683ff42e3c7ed90b7450fdc0710a7d66f00f"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\실짜는공작부인\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실짜는공작부인_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_실짜는공작부인_Attack.png",
+          "sha256": "755e5f68133a40d84e07a0c5b15ef7d2ae78825bb420c3fcf04430ca34c75d73"
+        },
+        "stunned": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\실짜는공작부인\\Stunned.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실짜는공작부인_Stunned.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_실짜는공작부인_Stunned.png",
+          "sha256": "57e1cb952ee8780b77cb784c9db03593765ee0248f0da197b011c6333a0e53f5"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\실짜는공작부인\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실짜는공작부인_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_실짜는공작부인_Dead.png",
+          "sha256": "ac23f20a3dd147326abfe33d8fa28b927299eabd9d3856f43efbfbe640a81791"
+        }
+      }
+    },
+    {
+      "species": "쌍두문지기",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B1_Elite_쌍두문지기.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\쌍두문지기\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍두문지기_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_쌍두문지기_Idle.png",
+          "sha256": "2b14d6860dc60634cc2684cea45988d84fe7ff34daa42001d82127aebf428c95"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\쌍두문지기\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍두문지기_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_쌍두문지기_Ready.png",
+          "sha256": "74b9549f45c1014d8898c76891d3318d0ec6affe769be4693f22b7a0b363e710"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\쌍두문지기\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍두문지기_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_쌍두문지기_Attack.png",
+          "sha256": "750a125cffaabb1d6c8aed9ee484a41f8ca3857850b3bcd5116452806d5c66a0"
+        },
+        "stunned": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\쌍두문지기\\Stunned.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍두문지기_Stunned.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_쌍두문지기_Stunned.png",
+          "sha256": "aa40e27a066454ed7896a0d31c56624e14be2d24e033a67480171565e6a6a4fc"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\쌍두문지기\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍두문지기_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_쌍두문지기_Dead.png",
+          "sha256": "1e42f4f117516a85c3f713f8cb46f64fd49a9048bcbf1adc9ac02c9d1e754632"
+        }
+      }
+    },
+    {
+      "species": "움직이는갑옷",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B1_Elite_움직이는갑옷.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\움직이는갑옷\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_움직이는갑옷_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_움직이는갑옷_Idle.png",
+          "sha256": "334c3d6c7c63f8c48275039f3ba59d98d41bc68eca20d01937ced7d0e61b04f4"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\움직이는갑옷\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_움직이는갑옷_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_움직이는갑옷_Ready.png",
+          "sha256": "671280d668297d3ed9ea05bc1145a60964b84011fb6c9a776bfd6ae7684adf89"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\움직이는갑옷\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_움직이는갑옷_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_움직이는갑옷_Attack.png",
+          "sha256": "e17bdfb79cf490f9ae9e50cd75bb8f9e33e72f3329276e88359f43ae6552a138"
+        },
+        "stunned": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\움직이는갑옷\\Stunned.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_움직이는갑옷_Stunned.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_움직이는갑옷_Stunned.png",
+          "sha256": "dd16de6c29874b496ead488ccfa68b23a631aa691dd4d33144184860e0ab493d"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\움직이는갑옷\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_움직이는갑옷_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_움직이는갑옷_Dead.png",
+          "sha256": "c5dbf7bef8e1fc2d7ffd74d51e6efb4478c7fe9d2158d931a54c0d8cf3fdbdee"
+        }
+      }
+    },
+    {
+      "species": "철갑사마귀",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B1_Elite_철갑사마귀.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\철갑사마귀\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철갑사마귀_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_철갑사마귀_Idle.png",
+          "sha256": "1de0673b47b402dba50d50db69a69c6a3dff4dd45517799f4d4446f19990ab85"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\철갑사마귀\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철갑사마귀_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_철갑사마귀_Ready.png",
+          "sha256": "0bdcc3b953d31f321c38501eb07ccd25b930df5e34c0ce686d6a0f6bd036bc09"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\철갑사마귀\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철갑사마귀_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_철갑사마귀_Attack.png",
+          "sha256": "f60135592da034374dd98e971467a7659f98d7bcfe4da9a62de92926bc802ea0"
+        },
+        "stunned": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\철갑사마귀\\Stunned.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철갑사마귀_Stunned.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_철갑사마귀_Stunned.png",
+          "sha256": "5ca29c502f0cca5942ba375230d56bf67735d8b6cee1e89c5929d827aa8c23bd"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\철갑사마귀\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철갑사마귀_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_철갑사마귀_Dead.png",
+          "sha256": "f48829cd5e92fdf5fe97acdd5c8a67a374b28cd3d85d486b529ac4d5ee567e9d"
+        }
+      }
+    },
+    {
+      "species": "거미",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B1_Normal_거미.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\거미\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거미_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_거미_Idle.png",
+          "sha256": "34484ef191acd32a1e4f64f909c33e00f9f81e342303eadff9995dcd1b09af0b"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\거미\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거미_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_거미_Ready.png",
+          "sha256": "c21bc92202c31edbe233ada0e8ef9384176162ef3c10252f1a6db6cd6770efdb"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\거미\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거미_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_거미_Attack.png",
+          "sha256": "d56eaace250c76a0f1ecbfb2b399bcebe1c776cb49aaef60cf7783adc741087f"
+        },
+        "stunned": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\거미\\Stunned.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거미_Stunned.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_거미_Stunned.png",
+          "sha256": "83d01da8d25ce068ddca8f8967759b95d8a28d0e8d34eb1ba16b09e9dcac14c6"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\거미\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거미_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_거미_Dead.png",
+          "sha256": "be56ee065f47d9b108ef3987a7affc1d49d345fbb99f68c17530a53bf8f0dbfb"
+        }
+      }
+    },
+    {
+      "species": "경종사냥개",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B1_Normal_경종사냥개.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\경종사냥개\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경종사냥개_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_경종사냥개_Idle.png",
+          "sha256": "a7b5dd9577f68c0dd6001458a8b69226c3efbd418bca7a8f630a9853f9bda794"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\경종사냥개\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경종사냥개_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_경종사냥개_Ready.png",
+          "sha256": "53bbef9d86a1fd649aa514acc6e57ea65fba3f018541295069313289543749f9"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\경종사냥개\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경종사냥개_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_경종사냥개_Attack.png",
+          "sha256": "0e53bcd42d03cbdfd9aa3943dbd8c90d47b2779fd658fb8d4b1aafa319cd3e84"
+        },
+        "stunned": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\경종사냥개\\Stunned.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경종사냥개_Stunned.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_경종사냥개_Stunned.png",
+          "sha256": "9dec864ca16e6cea66d648100d3c21c0af36efaaa39ab19b7c2699158a5d5c75"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\경종사냥개\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경종사냥개_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_경종사냥개_Dead.png",
+          "sha256": "6d2bf9fa0069d424ba1cd5fa7293f0dea1eec93117afa9abfc04a37fddc53edc"
+        }
+      }
+    },
+    {
+      "species": "고블린사냥꾼",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B1_Normal_고블린사냥꾼.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\고블린사냥꾼\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_고블린사냥꾼_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_고블린사냥꾼_Idle.png",
+          "sha256": "050e13424e0d8c6c43a1a31a5f15fceedd7016c0aa60eb8878ae93dff4f6c50c"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\고블린사냥꾼\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_고블린사냥꾼_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_고블린사냥꾼_Ready.png",
+          "sha256": "5f195bd87ecc9b061add5e6b6f6990dce972b66f7e3e0afd86af078a34468b80"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\고블린사냥꾼\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_고블린사냥꾼_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_고블린사냥꾼_Attack.png",
+          "sha256": "71996a8293080b7424067ca308e8396df53033ec9292877bee85ab93298e0d67"
+        },
+        "stunned": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\고블린사냥꾼\\Stunned.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_고블린사냥꾼_Stunned.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_고블린사냥꾼_Stunned.png",
+          "sha256": "52223a3b55052c5c87a7f6577b9fe62328bafa72930bf789d9b2a08e61066e86"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\고블린사냥꾼\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_고블린사냥꾼_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_고블린사냥꾼_Dead.png",
+          "sha256": "66bff5f9fd88f9890b16a9b74ffc2a6baa4248b475d3d3f0d3d6a54b1068d16c"
+        }
+      }
+    },
+    {
+      "species": "해골전사",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B1_Normal_해골전사.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\해골전사\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해골전사_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Before\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_해골전사_Idle.png",
+          "sha256": "8da99230bf135541b1ccbb912cde5c3581ba6bab889025cc01435724fbbe3103"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\해골전사\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해골전사_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Before\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_해골전사_Ready.png",
+          "sha256": "508eff646dfbfb2c2c1e3f252fdcdccb7edad327a456b3891d525aff8c9188c4"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\해골전사\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해골전사_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Before\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_해골전사_Attack.png",
+          "sha256": "56bb2bbd77710b1994c06e5af85dfdc14f1895deb2062ae3af6689ed6fbc8917"
+        },
+        "stunned": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\해골전사\\Stunned.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해골전사_Stunned.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Before\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_해골전사_Stunned.png",
+          "sha256": "3e79c12c508349116837f8735256f4da7d24d7a39505340d0ae5c167be5dcbf1"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\해골전사\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해골전사_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Before\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_해골전사_Dead.png",
+          "sha256": "b3693f54515713cbed222170f0943e801dcd83d257db585a26bccc2055985090"
+        }
+      }
+    },
+    {
+      "species": "흡혈박쥐",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B1_Normal_흡혈박쥐.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\흡혈박쥐\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_흡혈박쥐_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_흡혈박쥐_Idle.png",
+          "sha256": "43c5d29d867fc395b15cb38b6aba7f3bfed5d57de16105ba8cabf368ad7b3111"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\흡혈박쥐\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_흡혈박쥐_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_흡혈박쥐_Ready.png",
+          "sha256": "5237dc990e2f1273070b7bf35d939ba266b906c6272722dc6f8a2d793bebda37"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\흡혈박쥐\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_흡혈박쥐_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_흡혈박쥐_Attack.png",
+          "sha256": "357d7267376a012f4b769449433e746d0ca5c7a86634c2bfc28cde665aaf8da7"
+        },
+        "stunned": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\흡혈박쥐\\Stunned.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_흡혈박쥐_Stunned.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_흡혈박쥐_Stunned.png",
+          "sha256": "a71de69db8a9e1e3dd93aeb99ae533980d0ed0be535fef97d138dac751d771dc"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\흡혈박쥐\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_흡혈박쥐_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_흡혈박쥐_Dead.png",
+          "sha256": "7e909d57fd23e8d1ff9303acebf286164e736b53b854cae14318f1cc7073a1c2"
+        }
+      }
+    },
+    {
+      "species": "겨울의일각수",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B2_Boss_겨울의일각수.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\겨울의일각수\\Idle.png",
+          "production": "Assets/Art/Monsters/겨울의일각수/T_Sprite_Monster_겨울의일각수_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Monsters\\겨울의일각수\\T_Sprite_Monster_겨울의일각수_Idle.png",
+          "sha256": "1feb14b534a045bd1e69c113e4dc2f2db957a658a43dade7e2dc5e6ac3310ec8"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\겨울의일각수\\Ready.png",
+          "production": "Assets/Art/Monsters/겨울의일각수/T_Sprite_Monster_겨울의일각수_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Monsters\\겨울의일각수\\T_Sprite_Monster_겨울의일각수_Ready.png",
+          "sha256": "a502b96e2b9f0c89c8c2737cba4abc3e579860792785b2e8f3ec4acc1cdae6c5"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\겨울의일각수\\Attack.png",
+          "production": "Assets/Art/Monsters/겨울의일각수/T_Sprite_Monster_겨울의일각수_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Monsters\\겨울의일각수\\T_Sprite_Monster_겨울의일각수_Attack.png",
+          "sha256": "f9831a32333ded4768d9c90129dbc6807c25e4b6070b2c42930a8bcbe83d8e33"
+        },
+        "stunned": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\겨울의일각수\\Stunned.png",
+          "production": "Assets/Art/Monsters/겨울의일각수/T_Sprite_Monster_겨울의일각수_Stunned.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Monsters\\겨울의일각수\\T_Sprite_Monster_겨울의일각수_Stunned.png",
+          "sha256": "cba571fb3cb00e4f428a27b7003b64c8b60b4bdf6ded6f6b10463c7e9874e574"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\겨울의일각수\\Dead.png",
+          "production": "Assets/Art/Monsters/겨울의일각수/T_Sprite_Monster_겨울의일각수_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Monsters\\겨울의일각수\\T_Sprite_Monster_겨울의일각수_Idle.png",
+          "sha256": "1feb14b534a045bd1e69c113e4dc2f2db957a658a43dade7e2dc5e6ac3310ec8"
+        }
+      }
+    },
+    {
+      "species": "수정등딱지",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B2_Boss_수정등딱지.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\수정등딱지\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_수정등딱지_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_수정등딱지_Idle.png",
+          "sha256": "5eb7a3abe795e0cc19cf3697f12f74ab92b92803aa7394195f5e7f12c01710c3"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\수정등딱지\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_수정등딱지_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_수정등딱지_Ready.png",
+          "sha256": "bb1602d89dffe56549f6085e1a698956c7b333655608bd73a1b70da137281416"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\수정등딱지\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_수정등딱지_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_수정등딱지_Attack.png",
+          "sha256": "9f1f19b76d1679498539050e941e28729c4a3b3ab2b11416e6544f67e56fbf08"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\수정등딱지\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_수정등딱지_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_수정등딱지_Dead.png",
+          "sha256": "cb3fc68b5b53c181b721027271850ba66a452d78e0dc71f2d7acf2f757c8c0ad"
+        }
+      }
+    },
+    {
+      "species": "폭풍의대붕",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B2_Boss_폭풍의대붕.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\폭풍의대붕\\Idle.png",
+          "production": "Assets/Art/Monsters/폭풍의대붕/T_Sprite_Monster_폭풍의대붕_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Monsters\\폭풍의대붕\\T_Sprite_Monster_폭풍의대붕_Idle.png",
+          "sha256": "09bc422b8b26e5f3a70d6c8ddcdb60307e5b0e5737c3ea7d515f527ac12d41a5"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\폭풍의대붕\\Ready.png",
+          "production": "Assets/Art/Monsters/폭풍의대붕/T_Sprite_Monster_폭풍의대붕_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Monsters\\폭풍의대붕\\T_Sprite_Monster_폭풍의대붕_Ready.png",
+          "sha256": "d80d841689c6a49287972cdf8b6ca401ae569dd8785f16cb39005d79cb36918d"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\폭풍의대붕\\Attack.png",
+          "production": "Assets/Art/Monsters/폭풍의대붕/T_Sprite_Monster_폭풍의대붕_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Monsters\\폭풍의대붕\\T_Sprite_Monster_폭풍의대붕_Attack.png",
+          "sha256": "6bf39522e936518cc436893692c119b94e71101b4b3f6deaa5e5667b2f1deaac"
+        },
+        "stunned": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\폭풍의대붕\\Stunned.png",
+          "production": "Assets/Art/Monsters/폭풍의대붕/T_Sprite_Monster_폭풍의대붕_Stunned.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Monsters\\폭풍의대붕\\T_Sprite_Monster_폭풍의대붕_Stunned.png",
+          "sha256": "863b8a048ec785a34d8d95b29d500680e7c57227863eee18b1b07c010ad0cf7d"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\폭풍의대붕\\Dead.png",
+          "production": "Assets/Art/Monsters/폭풍의대붕/T_Sprite_Monster_폭풍의대붕_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Monsters\\폭풍의대붕\\T_Sprite_Monster_폭풍의대붕_Idle.png",
+          "sha256": "09bc422b8b26e5f3a70d6c8ddcdb60307e5b0e5737c3ea7d515f527ac12d41a5"
+        }
+      }
+    },
+    {
+      "species": "폭풍해파리",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B2_Boss_폭풍해파리.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\폭풍해파리\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_폭풍해파리_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Before\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_폭풍해파리_Idle.png",
+          "sha256": "e5ea882973bf398f3a17e2b1e58c8cf0f3d5650fedb6f4b308364d99d63b9125"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\폭풍해파리\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_폭풍해파리_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Before\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_폭풍해파리_Ready.png",
+          "sha256": "737d575b1316f42dc3d7a41fa606fb7c4dbab05ba0d7ebefed9cafaf4998b21d"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\폭풍해파리\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_폭풍해파리_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Before\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_폭풍해파리_Attack.png",
+          "sha256": "acdbef3f395b480c02e38728a8ff51765d74ca49e6fd47e034b375e40cad4117"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\폭풍해파리\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_폭풍해파리_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Before\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_폭풍해파리_Dead.png",
+          "sha256": "7d442d4971b584b0359963f2ddfe37af0003cc14e7867d6c8bb7daff567442c2"
+        }
+      }
+    },
+    {
+      "species": "가면성가수",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B2_Elite_가면성가수.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\가면성가수\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가면성가수_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_가면성가수_Idle.png",
+          "sha256": "628f05098e454cdbe42bf20805fe6aff8e0a609afdae049a6550d4a473e986be"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\가면성가수\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가면성가수_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_가면성가수_Ready.png",
+          "sha256": "21716ccfb285a430b4858481ee394b0f27fdb71773acbb2e726577c2600fbb28"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\가면성가수\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가면성가수_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_가면성가수_Attack.png",
+          "sha256": "49cc415f4993e8447422b67ab85072fe791c490f3d818bd38ab8167651a3fe48"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\가면성가수\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가면성가수_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_가면성가수_Dead.png",
+          "sha256": "fa5c9967dfbe60ffab8dcdb452d76990418e1943aa7bd6c0bff5631351076b89"
+        }
+      }
+    },
+    {
+      "species": "거울나방",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B2_Elite_거울나방.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\거울나방\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거울나방_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_거울나방_Idle.png",
+          "sha256": "d714a302742b95c0ebc9b3c9b8709f3d61c380e9e655305d64952678ba6c4611"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\거울나방\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거울나방_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_거울나방_Ready.png",
+          "sha256": "f1f531ea5adfe69254d0267d0e25b3f38acecfcf8af80cf44d934983d65b02cb"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\거울나방\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거울나방_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_거울나방_Attack.png",
+          "sha256": "118596dc38cf75a73a2163d8e22bc2266b8980201dce9381465cd9de6f7f27bd"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\거울나방\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거울나방_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_거울나방_Dead.png",
+          "sha256": "f090d01831a9d0595493a31bfbe7186482d62baf335a9135e27318030ff356a9"
+        }
+      }
+    },
+    {
+      "species": "쌍각파수꾼",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B2_Elite_쌍각파수꾼.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\쌍각파수꾼\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍각파수꾼_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_쌍각파수꾼_Idle.png",
+          "sha256": "b4e0170f511f57b37b9cdcbf3184ed1b310def3ee1a7c94f4ca63031648f2946"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\쌍각파수꾼\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍각파수꾼_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_쌍각파수꾼_Ready.png",
+          "sha256": "aadb516486a441f65f2cbcff7b355227921919ae76e46a0c0f83a10353f49b70"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\쌍각파수꾼\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍각파수꾼_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_쌍각파수꾼_Attack.png",
+          "sha256": "feea5a3e09ad452b279425ddc8fd3a26c3bc0f85c1688f9e06b64f77329f1bac"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\쌍각파수꾼\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍각파수꾼_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_쌍각파수꾼_Dead.png",
+          "sha256": "b5f00f3e11890705dda31b228b9a8fe071f4f3f79ad5b8a4203f986280c09d45"
+        }
+      }
+    },
+    {
+      "species": "결정성게",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_결정성게.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\결정성게\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_결정성게_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_결정성게_Idle.png",
+          "sha256": "f9ade8f40a1b4a0cc04101ef5cba019f8f64a9cd5b591b915f53f641e3d435c1"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\결정성게\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_결정성게_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_결정성게_Ready.png",
+          "sha256": "fdd5b4599e374f2302450ad232c49186abd221ce03408cb54a632bed76e2e876"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\결정성게\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_결정성게_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_결정성게_Attack.png",
+          "sha256": "4af887dace5a320b19bc9f9d7dd3312611f12c1eb36167ba7da4618f5e3fab5a"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\결정성게\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_결정성게_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_결정성게_Dead.png",
+          "sha256": "2f6bc36b58f5b8037ad071f43061440a12584ac886f9955dfc2cdede103d19f6"
+        }
+      }
+    },
+    {
+      "species": "깃바늘정령",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_깃바늘정령.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\깃바늘정령\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_깃바늘정령_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_깃바늘정령_Idle.png",
+          "sha256": "667d7f79a627cb26c3868cf1bf13d0fa56db166770ef883ccbe7a69b5404e3c5"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\깃바늘정령\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_깃바늘정령_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_깃바늘정령_Ready.png",
+          "sha256": "2cd1c325c15c244870b44f0b335bac018bfc0d99c83d2d54bf9e5b2388292b80"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\깃바늘정령\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_깃바늘정령_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_깃바늘정령_Attack.png",
+          "sha256": "f5be1838a488998143ff7cbb82a6c236409d5dc551c5cbf481fdc71f84650bbd"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\깃바늘정령\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_깃바늘정령_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_깃바늘정령_Dead.png",
+          "sha256": "273884093b7863c60dd1057b15a4fc9fa2a123abd329632d64499eaafa8b6025"
+        }
+      }
+    },
+    {
+      "species": "엄니순례자",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_엄니순례자.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\엄니순례자\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_엄니순례자_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_엄니순례자_Idle.png",
+          "sha256": "cbeb108c4d932b721729e893a8d28b0cec7e5385f1a962ffb4920123c3c34a1f"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\엄니순례자\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_엄니순례자_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_엄니순례자_Ready.png",
+          "sha256": "ceb506c917540ce5c9e5b836fee38c3756be67ff7dc267b3ad0072681cb7269f"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\엄니순례자\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_엄니순례자_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_엄니순례자_Attack.png",
+          "sha256": "e36f3d7fdcdcf8818699d54523e94694dbc4f846e3d67795dbdee241d8cd87d0"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\엄니순례자\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_엄니순례자_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_엄니순례자_Dead.png",
+          "sha256": "16dcfe7e6b4b8d18770b01e450e194e65b74a571662638ac75d1f5dd87f34e8b"
+        }
+      }
+    },
+    {
+      "species": "장막예언자",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_장막예언자.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\장막예언자\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_장막예언자_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_장막예언자_Idle.png",
+          "sha256": "814b1ebbe43e4d962567d451f2784c978e261bffdae43cc0450580b05c376413"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\장막예언자\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_장막예언자_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_장막예언자_Ready.png",
+          "sha256": "c3dae12be4a9919b7b3cf89fd61c2222e8ad5afaf94c295a2f7c832a9ded2a66"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\장막예언자\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_장막예언자_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_장막예언자_Attack.png",
+          "sha256": "ca4cfa43ce12542149f0ff757a14ed0944cf1a38278f47db1ca29be8f552d7a0"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\장막예언자\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_장막예언자_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_장막예언자_Dead.png",
+          "sha256": "e3f1f72344df1db6cc15b29e045ccaf21ba6aa83d067c000e48db63c6c77f03c"
+        }
+      }
+    },
+    {
+      "species": "종토끼",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_종토끼.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\종토끼\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_종토끼_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_종토끼_Idle.png",
+          "sha256": "275a4bcd43b791f414a4c256bc604f4a32622adb93868e218ee8c7d663ea2eb4"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\종토끼\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_종토끼_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_종토끼_Ready.png",
+          "sha256": "d8b63e5a46dd395a8b7aa45ce4c6d14ac3fc8d13f322ad57229037632c9317f6"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\종토끼\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_종토끼_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_종토끼_Attack.png",
+          "sha256": "067956241a59efab70d9d6afb3becf5f830247efb07936220cf80efda6780987"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\종토끼\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_종토끼_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_종토끼_Dead.png",
+          "sha256": "3fead7c1f475cf6ac1c9bc9eeccd442dddecb3626de3a2cac95dd51be4a95a45"
+        }
+      }
+    },
+    {
+      "species": "달우상",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B3_Boss_달우상.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\달우상\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_달우상_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_달우상_Idle.png",
+          "sha256": "5a80d029f8ee9f718a17cd065011f19ae95b130a0766dc5a4d3c85e385ab6fb7"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\달우상\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_달우상_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_달우상_Ready.png",
+          "sha256": "5a80d029f8ee9f718a17cd065011f19ae95b130a0766dc5a4d3c85e385ab6fb7"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\달우상\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_달우상_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_달우상_Attack.png",
+          "sha256": "1c9c8ece7e6e49de710f24864ec5907f45b8d0f9648ea01c0aa25e8cc8ed1f51"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\달우상\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_달우상_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_달우상_Dead.png",
+          "sha256": "d6593acc99de5b618514b04a4315e6ad421d3b891e4dcfdb72c2220c938c1380"
+        }
+      }
+    },
+    {
+      "species": "일식의키메라",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B3_Boss_일식의키메라.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\일식의키메라\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_일식의키메라_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_일식의키메라_Idle.png",
+          "sha256": "ec11d220c4cdec64bbe3e782d48ea5fd5744c121cd636a12e1d08b560fe5aeea"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\일식의키메라\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_일식의키메라_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_일식의키메라_Ready.png",
+          "sha256": "6abbcfd5a7e517a799d0745b404754556f3b315e8c7fb23aabee3294ad5a15a2"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\일식의키메라\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_일식의키메라_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_일식의키메라_Attack.png",
+          "sha256": "64864bc82bb2b8a5932b8eea57119e511b3908cb4cf038c54875819b5f2b1e02"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\일식의키메라\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_일식의키메라_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_일식의키메라_Dead.png",
+          "sha256": "2c189dd778915e84ac53d9d4cc0b8c9ccd17e8f8d6b4737122c5a16c0ca710b9"
+        }
+      }
+    },
+    {
+      "species": "잿불왕",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B3_Boss_잿불왕.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\잿불왕\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_잿불왕_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_잿불왕_Idle.png",
+          "sha256": "a2a3a25c499782d2e0ae78e683344c7935491e70a1c5cefbedd864837f8b1b1d"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\잿불왕\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_잿불왕_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_잿불왕_Ready.png",
+          "sha256": "3c601116a1cf6c7e2aad79ab588453a411bdeabba879a18c6557d8be0f8d5e00"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\잿불왕\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_잿불왕_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_잿불왕_Attack.png",
+          "sha256": "872706c90593f241f263a5374d689d77c274ffae8865a4c3d67231d8df1380b2"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\잿불왕\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_잿불왕_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_잿불왕_Dead.png",
+          "sha256": "f64fffdf63947e267f1686008c8a58be34b5927c563cd6b336a8c7467b8a3f61"
+        }
+      }
+    },
+    {
+      "species": "잿불의용",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B3_Boss_잿불의용.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\잿불의용\\Idle.png",
+          "production": "Assets/Art/Monsters/잿불의용/T_Sprite_Monster_잿불의용_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Monsters\\잿불의용\\T_Sprite_Monster_잿불의용_Idle.png",
+          "sha256": "cbdc4f28103675943fe6d51103113facec673ad3dfe0513c217fce11f0805beb"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\잿불의용\\Ready.png",
+          "production": "Assets/Art/Monsters/잿불의용/T_Sprite_Monster_잿불의용_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Monsters\\잿불의용\\T_Sprite_Monster_잿불의용_Ready.png",
+          "sha256": "c72c5ad809bef0789bb30180a7d83b096ad761753b9f43ccff0cfb8500c3805d"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\잿불의용\\Attack.png",
+          "production": "Assets/Art/Monsters/잿불의용/T_Sprite_Monster_잿불의용_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Monsters\\잿불의용\\T_Sprite_Monster_잿불의용_Attack.png",
+          "sha256": "5e12cccd33fc5e5b270ce4afd4329890aebbf7773432ddc49887abc835b7c385"
+        },
+        "stunned": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\잿불의용\\Stunned.png",
+          "production": "Assets/Art/Monsters/잿불의용/T_Sprite_Monster_잿불의용_Stunned.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Monsters\\잿불의용\\T_Sprite_Monster_잿불의용_Stunned.png",
+          "sha256": "87ae35395b0ec02eeaf810646d22d47969390d73fabb7e7d34a7fdba23e02ea3"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\잿불의용\\Dead.png",
+          "production": "Assets/Art/Monsters/잿불의용/T_Sprite_Monster_잿불의용_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Monsters\\잿불의용\\T_Sprite_Monster_잿불의용_Idle.png",
+          "sha256": "cbdc4f28103675943fe6d51103113facec673ad3dfe0513c217fce11f0805beb"
+        }
+      }
+    },
+    {
+      "species": "해우상",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B3_Boss_해우상.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\해우상\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해우상_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_해우상_Idle.png",
+          "sha256": "2a3634fe87df69df5fdf633fe228df62a3d97038afae2a905451930d25ca7b17"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\해우상\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해우상_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_해우상_Ready.png",
+          "sha256": "2a3634fe87df69df5fdf633fe228df62a3d97038afae2a905451930d25ca7b17"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\해우상\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해우상_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_해우상_Attack.png",
+          "sha256": "6066bfe6a7b83bce6a8100ebb6cd7b73466fe4eccb08b9befba066df074d0f24"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\해우상\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해우상_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_해우상_Dead.png",
+          "sha256": "2b2ee155baeea09b108e5bd4925510c1ca0a6cb56c9519ae5ebee56cc331b761"
+        }
+      }
+    },
+    {
+      "species": "재의대사제",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B3_Elite_재의대사제.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\재의대사제\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재의대사제_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_재의대사제_Idle.png",
+          "sha256": "a9164d9eec707014b3b38a25e79f32b12bd362eaa08247644e317d86290c9f25"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\재의대사제\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재의대사제_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_재의대사제_Ready.png",
+          "sha256": "9c2d6c7d10a7f4a04433cd3a623f2d6b8605ff9ab003aae38741969c59555b6e"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\재의대사제\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재의대사제_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_재의대사제_Attack.png",
+          "sha256": "17900c958ea32f2be0e42e6371ace1b4ffb78b3566e334d75e9dab76d8c2cc55"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\재의대사제\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재의대사제_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_재의대사제_Dead.png",
+          "sha256": "700bd7ccfa55ecafa09a9d60677a39405e91a42592270930368c1a16a22f3fcc"
+        }
+      }
+    },
+    {
+      "species": "파계기마수",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B3_Elite_파계기마수.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\파계기마수\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_파계기마수_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_파계기마수_Idle.png",
+          "sha256": "c53d403d584475f38995db9327d02798534396a65c2e44d30b1b86014b6e3cbb"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\파계기마수\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_파계기마수_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_파계기마수_Ready.png",
+          "sha256": "5dcfe7165a99863e35691aa8d78e1a299ada4093efbdc8324398dce7a1044ffa"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\파계기마수\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_파계기마수_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_파계기마수_Attack.png",
+          "sha256": "5623d5455252f2b455481b3fe28770d412c19c67ccf89d241ef7838e8b99eb0c"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\파계기마수\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_파계기마수_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_파계기마수_Dead.png",
+          "sha256": "65a357cde5e531b160e18ea319dff2cc2e9549a70dbbd768c31057b668e15729"
+        }
+      }
+    },
+    {
+      "species": "핏빛백작",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B3_Elite_핏빛백작.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\핏빛백작\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_핏빛백작_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_핏빛백작_Idle.png",
+          "sha256": "95ce6e9b8932b6dd3d2e6c5be6f88e3943f6cf5956d9a07b01a0fb1a6936222b"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\핏빛백작\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_핏빛백작_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_핏빛백작_Ready.png",
+          "sha256": "8fd68dff6efed7bb673cfed47ddf541f8bc79051bde010eb75cd67d3bd83f939"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\핏빛백작\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_핏빛백작_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_핏빛백작_Attack.png",
+          "sha256": "0a0b17acab733febb3effcb578a2bc254a729876a1f0e08ad5deeac037da6958"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\핏빛백작\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_핏빛백작_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_핏빛백작_Dead.png",
+          "sha256": "5829cc08bbc4facb6c1d7482063a6c944f508c88a3c293fa50703074176c56fd"
+        }
+      }
+    },
+    {
+      "species": "공허의눈",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_공허의눈.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\공허의눈\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_공허의눈_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_공허의눈_Idle.png",
+          "sha256": "3eecb854c3cc490c621bb5a66dc28f915fa202c4090c3cc6672619ab35466923"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\공허의눈\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_공허의눈_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_공허의눈_Ready.png",
+          "sha256": "7144a231458e3bc4d7550cdc8ab6d55aeaf1f249449e9fc4df06bacfd1195bd0"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\공허의눈\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_공허의눈_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_공허의눈_Attack.png",
+          "sha256": "2fd8a3840e8b48128884d800e9db6dd5a9b34b77947e8cabbcefdf256240b56b"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\공허의눈\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_공허의눈_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_공허의눈_Dead.png",
+          "sha256": "5832c416fcb49ee5ccaf0e659e59e702eaa9abb2453d622499a5916bfaabb215"
+        }
+      }
+    },
+    {
+      "species": "뱀수문장",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_뱀수문장.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\뱀수문장\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_뱀수문장_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_뱀수문장_Idle.png",
+          "sha256": "bb66cf22d9e0d0cac9dd1c1273bb5a849faf092458b1ace0c9feb2100d6c1862"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\뱀수문장\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_뱀수문장_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_뱀수문장_Ready.png",
+          "sha256": "ba6cd8f05d84b3267a470be7108d2538a19ec98555a2bef4d24bff42a8fe73e6"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\뱀수문장\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_뱀수문장_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_뱀수문장_Attack.png",
+          "sha256": "0ceef9f658e7fe2fa73fc1bbf102637780801b38f79ac7526ab2dbd4f727fac9"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\뱀수문장\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_뱀수문장_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_뱀수문장_Dead.png",
+          "sha256": "2f5c0edd419c4b8074f8f0be6cb744e514a3a2fdf69bc911c61a2cda5bb2a60a"
+        }
+      }
+    },
+    {
+      "species": "숯불도롱뇽",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_숯불도롱뇽.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\숯불도롱뇽\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_숯불도롱뇽_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_숯불도롱뇽_Idle.png",
+          "sha256": "c8cf0ecd2d9d88e85cb4bfca29e11c322385c200ea5e8c475e2e9c7b2b000cd4"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\숯불도롱뇽\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_숯불도롱뇽_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_숯불도롱뇽_Ready.png",
+          "sha256": "0221acc367e6bba12033b504d40615abaef501d50b4fd5c759a7dcc8eb66cbea"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\숯불도롱뇽\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_숯불도롱뇽_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_숯불도롱뇽_Attack.png",
+          "sha256": "17eb09f13becb371edc5330c0b14d465a647f618e568e5d75aedc7b478466da1"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\숯불도롱뇽\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_숯불도롱뇽_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_숯불도롱뇽_Dead.png",
+          "sha256": "a53e00332b69cc75e1eb90a5eb0a5e7c6fd1bf92fb6634904e6c48c3388899f4"
+        }
+      }
+    },
+    {
+      "species": "재가고일",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_재가고일.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\재가고일\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재가고일_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_재가고일_Idle.png",
+          "sha256": "a5aa2de3efe032a33a4f7d8701a55c372b92cef78c8b05580aa5dbe12fe3712c"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\재가고일\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재가고일_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_재가고일_Ready.png",
+          "sha256": "4232fe7b0037f5cd22946edb6a807f5d6b3532b39fffcd24c1e66da121071b82"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\재가고일\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재가고일_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_재가고일_Attack.png",
+          "sha256": "bde6606c65ffa23a62ec8b7dd8da9a205f95b790e5c51fd556e7942fc108d367"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\재가고일\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재가고일_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_재가고일_Dead.png",
+          "sha256": "59b07e55fd9232b4064e3bb3036f2fcb3674d0c52e1d5998698472fb371594f9"
+        }
+      }
+    },
+    {
+      "species": "향로망령",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_향로망령.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\향로망령\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_향로망령_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_향로망령_Idle.png",
+          "sha256": "22e5b2bdbcd3387e1414cb6e627750431ff552227e972adda946dc952b423da8"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\향로망령\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_향로망령_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_향로망령_Ready.png",
+          "sha256": "8cfad40fd948a8b96547a7d2baf64e42452935e0f0091b072cd5dd84d0a4393e"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\향로망령\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_향로망령_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_향로망령_Attack.png",
+          "sha256": "95ab3365502e4a4a6124f532a7bd4e0109ab945a8bbb3c2d22a9877b6e21a2bb"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\향로망령\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_향로망령_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_향로망령_Dead.png",
+          "sha256": "bede9ae9cf897a5187b560709ab67b3ac5eeb58c0824be394356fdca439bf600"
+        }
+      }
+    },
+    {
+      "species": "가시등시련수",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_Special_가시등시련수.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\가시등시련수\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가시등시련수_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_가시등시련수_Idle.png",
+          "sha256": "b38af2671d25b71e11339b52ed0d3351688e6118d0825f14903508eb42a36da4"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\가시등시련수\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가시등시련수_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_가시등시련수_Ready.png",
+          "sha256": "3465aad33d4f9908134102a4288de781f6eeb68e1fde989d7490c1071852d488"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\가시등시련수\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가시등시련수_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_가시등시련수_Attack.png",
+          "sha256": "ac73b64a1f3ceafae7533c3085da2cb9203b749952055a4dbf01b94b27890e0e"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\가시등시련수\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가시등시련수_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_가시등시련수_Dead.png",
+          "sha256": "db02e80a14c0e9fde5372dc23bc73a672271fa7ec30c06aace3f20166f8aebb6"
+        }
+      }
+    },
+    {
+      "species": "경량훈련인형",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_Special_경량훈련인형.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\경량훈련인형\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경량훈련인형_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_경량훈련인형_Idle.png",
+          "sha256": "28da2e945b0505b3327e5900772d7d87144bbbe5a34f6114bf2e5abc79c82dfb"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\경량훈련인형\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경량훈련인형_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_경량훈련인형_Ready.png",
+          "sha256": "416c1850dc74930e76c6050b751cf47dff4e4105862bb3e92f1f1936bf114ab2"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\경량훈련인형\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경량훈련인형_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_경량훈련인형_Attack.png",
+          "sha256": "7343ac29257b9e3e1139c2d56fa6607ade8e74a311a84e476f19b960d6d7951c"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\경량훈련인형\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경량훈련인형_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_경량훈련인형_Dead.png",
+          "sha256": "4d129c44b50552f78372d89734ddb45aa6978f1db5eea6e1ffcdc2e9612d7792"
+        }
+      }
+    },
+    {
+      "species": "균형훈련인형",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_Special_균형훈련인형.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\균형훈련인형\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_균형훈련인형_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_균형훈련인형_Idle.png",
+          "sha256": "28da2e945b0505b3327e5900772d7d87144bbbe5a34f6114bf2e5abc79c82dfb"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\균형훈련인형\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_균형훈련인형_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_균형훈련인형_Ready.png",
+          "sha256": "416c1850dc74930e76c6050b751cf47dff4e4105862bb3e92f1f1936bf114ab2"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\균형훈련인형\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_균형훈련인형_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_균형훈련인형_Attack.png",
+          "sha256": "7343ac29257b9e3e1139c2d56fa6607ade8e74a311a84e476f19b960d6d7951c"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\균형훈련인형\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_균형훈련인형_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_균형훈련인형_Dead.png",
+          "sha256": "4d129c44b50552f78372d89734ddb45aa6978f1db5eea6e1ffcdc2e9612d7792"
+        }
+      }
+    },
+    {
+      "species": "금먹는두꺼비",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_Special_금먹는두꺼비.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\금먹는두꺼비\\Idle.png",
+          "production": "Assets/Art/Combat/Lore01/T_Sprite_Monster_후드행상변이_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\Lore01\\T_Sprite_Monster_후드행상변이_Idle.png",
+          "sha256": "d424642879d8fa364cc99eff3888febe7d849f510246826d718d1c7e25eab3c3"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\금먹는두꺼비\\Ready.png",
+          "production": "Assets/Art/Combat/Lore01/T_Sprite_Monster_후드행상변이_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\Lore01\\T_Sprite_Monster_후드행상변이_Ready.png",
+          "sha256": "ec2ca56c724083f3154014c7dad92c65d16c5448d135580fb8743c63dbaf80ef"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\금먹는두꺼비\\Attack.png",
+          "production": "Assets/Art/Combat/Lore01/T_Sprite_Monster_후드행상변이_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\Lore01\\T_Sprite_Monster_후드행상변이_Attack.png",
+          "sha256": "83ce52047a9391e8e98dce48dcc47022f7c600f369c7c66748ddcf823905e7db"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\금먹는두꺼비\\Dead.png",
+          "production": "Assets/Art/Combat/Lore01/T_Sprite_Monster_후드행상변이_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\Lore01\\T_Sprite_Monster_후드행상변이_Dead.png",
+          "sha256": "b561d7bf0ce5407e8e80fb725f21eb73b1ae8699f3b43340710dce14565aa9dd"
+        }
+      }
+    },
+    {
+      "species": "왕관거신",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_Special_왕관거신.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\왕관거신\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_왕관거신_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_왕관거신_Idle.png",
+          "sha256": "55343b75345580ba9493622db6a587bedd48795b48e286f4091f903bea354c4c"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\왕관거신\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_왕관거신_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_왕관거신_Ready.png",
+          "sha256": "233766905f37713f836bf8e1aa85e2c982fbf19a6a9a09d9ae96b3d00edffcf4"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\왕관거신\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_왕관거신_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_왕관거신_Attack.png",
+          "sha256": "850983470681414e528809768ea4701710c8cbc852811745f8e510ef79d88c3b"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\왕관거신\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_왕관거신_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_왕관거신_Dead.png",
+          "sha256": "0c73be2a3869c4731a915554ac812c25a8d8e7b2a1a28127fa034c1b311e7722"
+        }
+      }
+    },
+    {
+      "species": "중량훈련인형",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_Special_중량훈련인형.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\중량훈련인형\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_중량훈련인형_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_중량훈련인형_Idle.png",
+          "sha256": "28da2e945b0505b3327e5900772d7d87144bbbe5a34f6114bf2e5abc79c82dfb"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\중량훈련인형\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_중량훈련인형_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_중량훈련인형_Ready.png",
+          "sha256": "416c1850dc74930e76c6050b751cf47dff4e4105862bb3e92f1f1936bf114ab2"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\중량훈련인형\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_중량훈련인형_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_중량훈련인형_Attack.png",
+          "sha256": "7343ac29257b9e3e1139c2d56fa6607ade8e74a311a84e476f19b960d6d7951c"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\중량훈련인형\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_중량훈련인형_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_중량훈련인형_Dead.png",
+          "sha256": "4d129c44b50552f78372d89734ddb45aa6978f1db5eea6e1ffcdc2e9612d7792"
+        }
+      }
+    },
+    {
+      "species": "철니미믹",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_Special_철니미믹.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\철니미믹\\Idle.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철니미믹_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_철니미믹_Idle.png",
+          "sha256": "0701ce371c33bc445cac04b8b2303d4c269e37a30e079e9d352e48abaade28ee"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\철니미믹\\Ready.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철니미믹_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_철니미믹_Ready.png",
+          "sha256": "dcdc6b17dbcefac6fb71bebd47b8ddb35785803fdc867ad6b2e0fbd45178fc77"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\철니미믹\\Attack.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철니미믹_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_철니미믹_Attack.png",
+          "sha256": "4594d67da2be928eb7a8b8d1f3769367c88964b3257bb5c652116e8bef4f096b"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\철니미믹\\Dead.png",
+          "production": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철니미믹_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_철니미믹_Dead.png",
+          "sha256": "e92f26a21017249d4ca2adf583b77f2d9aafe842ec838eed39b3f4c58b31be32"
+        }
+      }
+    },
+    {
+      "species": "회수꾼도적",
+      "monster": "Assets/Data/Combat/Monsters/Data_Monster_Special_회수꾼도적.asset",
+      "frames": {
+        "idle": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\회수꾼도적\\Idle.png",
+          "production": "Assets/Art/Combat/Lore01/T_Sprite_Monster_회수꾼도적_Idle.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\Lore01\\T_Sprite_Monster_회수꾼도적_Idle.png",
+          "sha256": "ee5df48471f02f0cdc4cc44263b3a79507ffb9ef5466e1c1cdc5da30bcd67903"
+        },
+        "ready": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\회수꾼도적\\Ready.png",
+          "production": "Assets/Art/Combat/Lore01/T_Sprite_Monster_회수꾼도적_Ready.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\Lore01\\T_Sprite_Monster_회수꾼도적_Ready.png",
+          "sha256": "5f97ff2cefd0f0f277671d2e5929e883bdf61ab3c0ac93aa16376a4b777a0532"
+        },
+        "attack": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\회수꾼도적\\Attack.png",
+          "production": "Assets/Art/Combat/Lore01/T_Sprite_Monster_회수꾼도적_Attack.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\Lore01\\T_Sprite_Monster_회수꾼도적_Attack.png",
+          "sha256": "2dff8fe59c8b56b1e505aeb4af3bf7a7ee7024bddd17edfc920cbf6eb27308de"
+        },
+        "dead": {
+          "input": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\PoseOriginals\\회수꾼도적\\Dead.png",
+          "production": "Assets/Art/Combat/Lore01/T_Sprite_Monster_회수꾼도적_Dead.png",
+          "source": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\Lore01\\T_Sprite_Monster_회수꾼도적_Dead.png",
+          "sha256": "5f6aa9706c8458c4cb9cefa4ef422365d408797d594ed8abdc974201a9f157c1"
+        }
+      }
+    }
+  ]
+}

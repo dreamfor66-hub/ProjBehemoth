@@ -12,11 +12,11 @@ namespace DungeonSlash
         ActionDamageBonus = 10, ActionExtraHits = 11, BuffDurationBonus = 12, PerfectGuardWindow = 13,
         BuffStackGainBonus = 14, BuffStackDrainReduction = 15, DeferredDamageSeconds = 18,
         AttackBuffExtraHits = 19, AttackBuffGuardFraction = 20, BuffExtraUses = 21, BuffPotencyBonus = 22, IgnoreDirectionalGuard = 23,
-        BlockBuff = 24, HorizontalCooldownPerHit = 25, HorizontalCooldownCap = 26, SpellChainTargets = 27, SlowDurationBonus = 28,
+        BlockBuff = 24, HorizontalCooldownPerHit = 25, HorizontalCooldownCap = 26, SlowDurationBonus = 28,
         FlatWeaponDamage = 30, DamageReduction = 31, GuardRecoveryPerSecond = 32, DamageMultiplier = 33, CooldownMultiplier = 34, WeaponBaseMultiplier = 35,
-        EncounterConcealment = 36, DetectionChancePerAction = 37, DrawReachBonus = 38
+        EncounterConcealment = 36, DetectionChancePerAction = 37, DrawReachBonus = 38, ActionSpeedBonus = 39
     }
-    public enum AbilityConditionKind { Always = 0, Enraged = 1, Sheathed = 2, HpBelowFraction = 3, TargetStunned = 4, FirstWeaponHit = 5, HasActionBuff = 6, ActionBuffIs = 7, DirectionIs = 8, DirectionIsNot = 9, Horizontal = 10, ElementIs = 11, TargetPoisoned = 12, HasSpell = 13, GuardHeld = 14, ActionHasTag = 15, OwnerHasBuff = 16, TargetHasBuff = 17, BuffStack = 19, Rule = 20, OwnerConcealed = 21, EncounterActions = 22, FirstWeaponAction = 23, TargetPreparing = 24, MpFraction = 25, PreviousSpellElementSame = 26, NextDistinctElements = 27, PreviousAttackBuffSame = 28, NextDistinctTechniques = 29, SinceActionTag = 30, ContextBuffIs = 31, OwnerBuffElapsed = 32, OwnerBuffRemainingUses = 33, ActionHitCount = 34 }
+    public enum AbilityConditionKind { Always = 0, Enraged = 1, Sheathed = 2, HpBelowFraction = 3, TargetStunned = 4, FirstWeaponHit = 5, HasActionBuff = 6, ActionBuffIs = 7, DirectionIs = 8, DirectionIsNot = 9, Horizontal = 10, ElementIs = 11, TargetPoisoned = 12, HasSpell = 13, GuardHeld = 14, ActionHasTag = 15, OwnerHasBuff = 16, TargetHasBuff = 17, BuffStack = 19, Rule = 20, OwnerConcealed = 21, EncounterActions = 22, FirstWeaponAction = 23, TargetPreparing = 24, MpFraction = 25, PreviousSpellElementSame = 26, NextDistinctElements = 27, PreviousAttackBuffSame = 28, NextDistinctTechniques = 29, SinceActionTag = 30, ContextBuffIs = 31, OwnerBuffElapsed = 32, OwnerBuffRemainingUses = 33, ActionHitCount = 34, BuffRootIsOwner = 35 }
     public enum EffectScale { Flat = 0, NormalWeapon = 1, ChargeWeapon = 2, DamageDealt = 3, GuardMaximum = 4, GuardCurrent = 5, Level = 7, PoisonStacks = 8, TargetMaxHp = 9, EnemyCount = 10, GuardDamage = 11, SheathTime = 12, BuffStacks = 13, BuffElapsed = 14, Rule = 16, BuffValue = 17, ActionStartBuffElapsed = 18, ActionStartBuffStacks = 19 }
     public enum AbilityTarget { ContextTarget, AllEnemies, LowestHp, RandomEnemy, OtherEnemies }
     public enum StatusKind { Poison, Slow, LightningRod, Burn }
@@ -36,6 +36,7 @@ namespace DungeonSlash
             var player = run?.Player;
             var result = kind switch {
                 AbilityConditionKind.Always => true,
+                AbilityConditionKind.BuffRootIsOwner => context.Buff?.RootActor == run.Buffs,
                 AbilityConditionKind.HpBelowFraction => context.Buff?.Manager.Monster != null ? context.Buff.Manager.Monster.CurrentHp < context.Buff.Manager.Monster.MaxHp * threshold : player != null && player.CurrentHp < player.MaxHp * threshold,
                 AbilityConditionKind.TargetStunned => context.Target != null ? context.Target.IsStunned : context.EnemyStunned,
                 AbilityConditionKind.FirstWeaponHit => context.Target != null && !context.Target.HasTakenDirectHit,

@@ -1,0 +1,15 @@
+# Barbarian: installed color correction, 2026-11-01
+
+Eight production PNGs have been replaced: four independently authored rear combat poses, WorldPortrait, character card, selection illustration and HUD. The seven imagegen outputs in `Selected.json` were recovered from the interrupted work; none was regenerated or substituted with an older rejected mood painting. Full prompts and actual input image paths remain in `Rear-Prompts.json` and `Front-Prompts.json`.
+
+Reviewed original/corrected images beside actual DD01/DD03 and the current B1/B2/B3 runtime background captures. The original bear hood, fierce face, large muscular proportions, leather trousers and connected axe/grip directions remain readable. Fur strands, contour teeth, scratches, shading facets and ink density have not been increased to make the picture dark. Ginger fur is now subdued ash brown, peach skin is lower in exposure, steel is dull neutral grey; the original large planes remain quiet. The selection keeps its approved wilderness, low camera and shoulder-carried axe relationship, with the broad golden sky reduced to dusk and warmth concentrated around the existing sun.
+
+All four poses were compared on each of the current three act backgrounds using identical source composition placement for before/after. These boards are explicitly source compositions, **not Unity GameView acceptance**. The skin, pelt and steel separate from one another without the old bright orange/white actor contrast. WorldPortrait/card/HUD were reviewed at their saved crop; eyes, fighting grin and bear muzzle remain readable.
+
+`Installed.json` records source/before/after hashes, original canvas sizes, alpha diagnostics and unchanged meta hashes. Final verification: 8/8 production hashes match the prepared files; 8/8 original `.meta` hashes remain unchanged. There were no code, data, native Sprite geometry, importer or Unity changes in this subtask. HUD is the exact authoritative crop `(195,20,375,375)` from the corrected 640x640 WorldPortrait, retaining its original 375x375 canvas.
+
+Mechanical handling was uniform framing/padding/cropping only. Idle source framing differs slightly: maximum alpha-bound displacement is 1.84% of the original canvas height (24 px of 1304), alpha180 IoU .923. Ready/Attack displacement is at most .14%, Guard zero. These are diagnostics rather than a claim of pixel-identical generation. Direct comparison did not show a material change to the pose, hand/shaft contact or body mass. Root should verify the actual Idle/pose transition framing in Unity; runtime pose, HUD and outgame checks remain pending there.
+
+Nonblack opaque median linear-sRGB Y decreased from approximately .099 to .034 (Idle), .098 to .040 (Ready), .103 to .037 (Attack), .088 to .034 (Guard), .137 to .047 (Portrait), .141 to .042 (Card), and .110 to .022 (Selection). These summarize the value shift; they are not universal DD matching thresholds and do not replace the visual composition review.
+
+Evidence: `Review/*-Prepared-Compare.jpg`, `Review/*-3Act-SourceComposition.jpg`, `Review/HUD-Prepared-Compare.jpg`. Actual Unity verification is owned by the root task.

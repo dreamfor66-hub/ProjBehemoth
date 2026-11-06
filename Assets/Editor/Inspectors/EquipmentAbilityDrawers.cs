@@ -96,10 +96,19 @@ internal sealed class EquipmentEffectOdinDrawer : OdinValueDrawer<EquipmentEffec
         BuffUnitData unit=null;for(var parent=Property.Parent;parent!=null;parent=parent.Parent)if(parent.ValueEntry?.WeakSmartValue is BuffUnitData found){unit=found;break;}
         var selected=BuffInspectorLayout.Choice(value.effectType,type=>Allowed(type,unit?.target??TargetType.Owner));
         if(selected!=value.effectType){value.effectType=selected;ValueEntry.SmartValue=value;}var type=value.effectType;
+        if(value.IsAttack)
+        {
+            BuffInspectorLayout.Draw(Property,"hit","HitData");
+            BuffInspectorLayout.Draw(Property,"targets","대상 선택");
+            if(type==EffectType.ExtraAttack){BuffInspectorLayout.Draw(Property,"effectCount","횟수");BuffInspectorLayout.Draw(Property,"effectAngle","각도");}
+            if(type==EffectType.DetonateBuff)BuffInspectorLayout.Draw(Property,"buff");
+            if(type==EffectType.ElementDamage)BuffInspectorLayout.Draw(Property,"element");
+            return;
+        }
         if(type==EffectType.LearnSpell){BuffInspectorLayout.Draw(Property,"spell");return;}
         if(type==EffectType.UnlockBuff){BuffInspectorLayout.Draw(Property,"buff");return;}
         if(type==EffectType.SummonCompanion){BuffInspectorLayout.Draw(Property,"companion");return;}
-        if(type is EffectType.AddBuff or EffectType.RemoveBuff or EffectType.ChangeBuffStack or EffectType.SetBuffStack)BuffInspectorLayout.Draw(Property,"buff");
+        if(type is EffectType.AddBuff or EffectType.RemoveBuff or EffectType.ChangeBuffStack or EffectType.SetBuffStack or EffectType.DetonateBuff)BuffInspectorLayout.Draw(Property,"buff");
         if(type is EffectType.RemoveBuff or EffectType.EmitSignal or EffectType.MarkAction)BuffInspectorLayout.Draw(Property,"buffTag",type==EffectType.EmitSignal?"신호":"태그");
         if(type is EffectType.ResetAttackCooldown or EffectType.RemoveBuff or EffectType.ActionCharge or EffectType.EmitSignal or EffectType.PayDeferredDamage or EffectType.ClearDeferredDamage or EffectType.MarkAction)return;
         BuffInspectorLayout.Draw(Property,"effectMagnitude","기본 값");BuffInspectorLayout.Draw(Property,"valueVariables","값 변수 (기본 값에 합산)");
@@ -110,7 +119,7 @@ internal sealed class EquipmentEffectOdinDrawer : OdinValueDrawer<EquipmentEffec
         if(type==EffectType.StatIncrease)BuffInspectorLayout.Draw(Property,"effectStatType");
         if(type==EffectType.ExtraAttack){BuffInspectorLayout.Draw(Property,"effectCount","횟수");BuffInspectorLayout.Draw(Property,"effectAngle","각도");}
         if(unit?.target==TargetType.Enemy && type is EffectType.Damage or EffectType.AddBuff or EffectType.SpreadStatus or EffectType.Interrupt)BuffInspectorLayout.Draw(Property,"targets","적 선택 규칙");
-        if(unit?.target==TargetType.Enemy && type==EffectType.Damage)BuffInspectorLayout.Draw(Property,"element");
+        if(unit?.target==TargetType.Enemy && type is EffectType.Damage or EffectType.ElementDamage or EffectType.DetonateBuff)BuffInspectorLayout.Draw(Property,"element");
         if(type==EffectType.EchoSpell)BuffInspectorLayout.Draw(Property,"effectTime","지연 (초)");
         if(type==EffectType.ApplyStatus)EditorGUILayout.HelpBox("이전 형식입니다. AddBuff와 BuffData로 작성하세요.",MessageType.Warning);
     }

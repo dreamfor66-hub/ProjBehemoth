@@ -1,0 +1,8 @@
+System.IO.InvalidDataException: No aperture interior in B1-Forward
+  at ExplorationArtPreparation.Contour (UnityEngine.Sprite sprite, UnityEngine.Rect placement, UnityEngine.Sprite walls) [0x00690] in E:\Github\Proj_Behemoth\Assets\Editor\Presentation\ExplorationArtPreparation.cs:201 
+  at ExplorationArtPreparation+<>c__DisplayClass7_0.<Poll>b__16 (UnityEngine.Sprite s, System.Int32 i) [0x00000] in E:\Github\Proj_Behemoth\Assets\Editor\Presentation\ExplorationArtPreparation.cs:69 
+  at System.Linq.Enumerable+<SelectIterator>d__154`2[TSource,TResult].MoveNext () [0x0005a] in <9f5692804bed4122b102b53a993bfd3f>:0 
+  at System.Collections.Generic.LargeArrayBuilder`1[T].AddRange (System.Collections.Generic.IEnumerable`1[T] items) [0x0003d] in <9f5692804bed4122b102b53a993bfd3f>:0 
+  at System.Collections.Generic.EnumerableHelpers.ToArray[T] (System.Collections.Generic.IEnumerable`1[T] source) [0x00033] in <9f5692804bed4122b102b53a993bfd3f>:0 
+  at System.Linq.Enumerable.ToArray[TSource] (System.Collections.Generic.IEnumerable`1[T] source) [0x00018] in <9f5692804bed4122b102b53a993bfd3f>:0 
+  at ExplorationArtPreparation.Poll () [0x005b5] in E:\Github\Proj_Behemoth\Assets\Editor\Presentation\ExplorationArtPreparation.cs:69 

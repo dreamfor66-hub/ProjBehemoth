@@ -1,0 +1,82 @@
+{
+  "species": "향로망령",
+  "sourceReady": true,
+  "status": "original_pose_source_and_scoped_runtime_visual_pass",
+  "date": "2026-11-05",
+  "mode": "built-in image_gen",
+  "sheet": "Sheets/향로망령.png",
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  "references": [
+    {
+      "path": "PoseOriginals/향로망령/OriginalStates.png",
+      "role": "immutable original camera/per-state pose/gaze/framing authority"
+    },
+    {
+      "path": "References/dd-collector.png",
+      "url": "https://bogleech.com/vgmonsters/dd-collector.png",
+      "search": "darkestDungeon collector monster sprite",
+      "role": "actual related DD robed undead, DRAWING STYLE ONLY, opened"
+    }
+  ],
+  "prompts": [
+    "Exact POSE-LOCKED style-transfer repaint of image1 ORIGINAL Censer Wraith sheet. Image1 controls all original camera/framing/gaze/gesture/weapon structure. Keep top Idle/Ready/Attack and bottom-middle Dead EXACT original poses, all heads staring OUT at player in frontal3quarter camera, not sideways. Idle free claw low and censer hangs; Ready original free claw lifted beside shoulder and censer arm drawn back with fist at chest; Attack original open claw reaches FORESHORTENED TOWARD CAMERA and the chain/censer swings OUT TOWARD CAMERA at image-right, NOT a profile horizontal arm sweep. Dead exactly original crouched-forward closed-eye sag with both hands/feet near floor and censer beside, not newly invented prone side corpse. Preserve long open mouth shape, hood, fanlike bone ear fins, original body proportions/silhouette, dark robe/claret sash, pale bony hands/feet and brass censer geometry. Bottom-left blank originalStunned slot: add separate minimal same-frontal-Idle head/shoulder droop, no new camera. Image2 ACTUAL Darkest Dungeon Collector is related robed undead DRAWING STYLE ONLY; do not borrow head cage/extra skulls or its anatomy/pose. Apply selective forceful hand-ink contours, huge connected opaque black robe/hood shadows, few broad quiet dim-violet-gray cloth planes, little dull brass light and pallid face/hands. No smooth triangular vector cloth facets, shiny gold, photoreal modeling, speckles, repeated tiny tears or clutter. Five complete faithful authored paintings in exact3x2 equal invisible cells1536x1024. True alpha ZERO outside opaque art, including empty sixthcell, no smoke from censer/fog/halo/aura/ground/drop shadow/paper/text/grid."
+  ],
+  "originalPoseReview": {
+    "passed": true,
+    "notes": "Reopened all4 individual source states. Same camera-facing hood/open mouth/white eyes, original ear fins and robe silhouette. Ready lifted claw and drawn-back chain hand; Attack foreshortened outward-camera open hand and large swinging censer with chain curve as original, no profile sweep. Dead retains original crouched-forward closed-eye hands/feet arrangement with censer at side. New Stunned minimal same-camera head/shoulder droop.",
+    "states": {
+      "Idle": true,
+      "Ready": true,
+      "Attack": true,
+      "Dead": true,
+      "Stunned": "new minimal same-frontal-Idle droop; original absent"
+    }
+  },
+  "review": {
+    "drawing": "Selective variable hand ink and broad connected black robe/hood areas compared to actual Collector. Dim cloth is partly revealed with purposeful irregular fold marks rather than evenly shaded vector facets.",
+    "design": "Original wraith skull/open mouth/ear fins/chain censer preserved; no Collector skull array/head cage or camera adoption.",
+    "palette": "Deep gray-violet cloth, subdued claret sash, aged brass censer and localized pale hands/face; no ambient glow.",
+    "geometry": "Correct chain route from closed fist to censer, intact original foreshortened claw/perspective and original crouched dead geometry; no clipping.",
+    "alpha": {
+      "zeroFraction": 0.5723781586,
+      "cornerAlpha": 0,
+      "emptyRegionMax": 1
+    },
+    "limits": "Scoped actual Unity visual capture review passed; physical input/hit dispatch and DPS/balance are not claimed by this art inspection."
+  },
+  "history": "Prior invented side-sweep sheet preserved in History/B3PriorPose/향로망령.*",
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/향로망령-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  },
+  "runtimeReview": {
+    "passed": true,
+    "report": "B3-RuntimeVisualReview.json",
+    "scope": "Actual existing Unity capture Idle/Ready/Attack/Stunned/Dead and all authored weak/body-circle screenshots compared with immutable original states and related actual DD references at gameplay size. Visual geometry review, not input-hit resolution or DPS/balance testing.",
+    "notes": "Original frontal white-eye head, raised claw/held chain Ready, near claw and forward censer Attack, low crouch/floor hands/censer Dead retained. Connected purple-black robe and pale focal face/hand read with quiet materials. Weak centers overlay lower robe; body circle central lower-body core, head/raised arms outside authored core.",
+    "captureFiles": [
+      "Screens/향로망령-Ready.png",
+      "Screens/향로망령-Attack.png",
+      "Screens/향로망령-Dead.png",
+      "Screens/향로망령-Idle.png",
+      "Screens/향로망령-Stunned.png"
+    ],
+    "followUp": null
+  }
+}

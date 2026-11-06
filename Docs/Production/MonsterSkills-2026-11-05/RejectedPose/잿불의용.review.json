@@ -1,0 +1,95 @@
+{
+  "species": "잿불의용",
+  "sourceReady": false,
+  "status": "rejected_latest_user_camera_pose_preservation",
+  "date": "2026-11-05",
+  "mode": "built-in image_gen",
+  "sheet": "Sheets/잿불의용.png",
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  "references": [
+    {
+      "path": "References/dd-crocodile.png",
+      "url": "https://bogleech.com/vgmonsters/dd-crocodile.png",
+      "search": "darkestDungeon crocodilian monster sprite",
+      "role": "actual related DD large reptilian boss, FIRST primary anatomy/drawing/design reference, opened"
+    },
+    {
+      "path": "References/dd-gargoyle.png",
+      "url": "https://bogleech.com/vgmonsters/dd-gargoyle.png",
+      "role": "actual related DD horned winged monster, opened second primary reference"
+    },
+    {
+      "path": "Assets/Art/Monsters/잿불의용/T_Sprite_Monster_잿불의용_Idle.png",
+      "role": "actual installed identity source as last input, opened"
+    }
+  ],
+  "prompts": [
+    "Primary image1 ACTUAL DD Crocodilian and image2 ACTUAL DD Gargoyle give specific related creature anatomy, heavy drawn black shadow and mature monster character. Paint an original colossal Ember Dragon boss as if drawn for that same Darkest Dungeon sequel world. Image3 project dragon gives ONLY identity cues: huge broad-chested charcoal-black dragon on four muscular clawed feet, TWO large curved pale bone horns and a few short crest points, folded dark batlike wings, heavy curved tail, pale dirty-bone throat/ventral neck, small amber eyes and restrained orange embers along inner wing/neck/tail. Preserve substantial on-screen body volume and close imposing mass; not a skinny serpent, not a cute/chibi fantasy pet or toy. Redesign head/anatomy as adult vicious reptile informed by Crocodilian, horns/wing weight informed by Gargoyle. Wide brutal jaws, sunken eyes, thick neck muscles visible only selectively. Hand pen/brush contours with huge connected irregular black shadow masses, 4-6 quiet broad charcoal planes, dirty-bone patches and tiny localized ember orange. No neat polygon scale tiles, repetitive triangular spikes, shiny plastic, tiny texture/pits or surface distress; most hide stays black and unspoken. Five separately drawn FULL BODY poses on exact3x2 landscape1536x1024 equal invisible cells: top Idle (grounded low powerful pose, wings folded), Ready (forelimbs bent and head pulled back, chest gathers breath), Attack (head/chest forward with roaring open jaws and foreclaw drives down, no painted fire breath/effects), bottom Stunned (head low and wings sag, still substantial), Dead (entire slack side-collapsed body with folded torn wings/tail, no gore), sixth EMPTY. Complete horns/wings/tail/feet inside respective cells40px margin, identical body proportions not image scaling. True alpha ZERO outside opaque character; no smoke/fog/halo/drop shadow/ground/paper/text/grid.",
+    "Edit target image1 Ember Dragon full5-pose sheet. Actual DD Crocodilian image2 is drawing and mature reptile reference. Preserve the imposing adult dragon design, exact5 poses, horns/wings/four legs/tail and strong connected opaque black shadows. Fix excessive tiny serration: dragon is scaly hide NOT a furry beast; eliminate 75% of the little triangular black/gray teeth along neck/arms/body. Use 4-6 broad quiet muscular charcoal hide planes with a few irregular hand-ink silhouette bends and large shadow cuts. Keep TWO horns and just3 large dorsal crest shapes; wing membranes broad and intact with at most2 large edge tears. Dirty bone throat is a single major plane with2-3 broad shading breaks, not feather tufts. Do not convert to clean low-poly facets, cute pet, plastic render or remove weight-variable pen character. Orange patches reduce to small local ember marks (no glow). Every character/extremity safely within own cell with20px gap; preserve full body volume. Set all non-character background pixels alpha ZERO, no gray fog or shadows. Same1536x1024 3x2 layout, no text.",
+    "Edit ONLY top-middle Ready and bottom-middle Dead in image1 Ember Dragon sheet. Preserve other3 paintings exactly and keep identical creature anatomy/style/material. Actual DD Crocodilian image2 remains primary drawing reference. Ready needs clear pre-strike tension: NEW authored deep crouch, both massive forelegs bent with claws gripping, head pulls back low toward chest, wings draw up behind shoulders and mouth just cracks as breath gathers. Clearly distinct from upright Idle; no transform/squash of existing pose. Dead should have eye fully CLOSED/dark, no bright amber pupil, jaw and tongue slack lifeless, maintain fully collapsed massive body. Do not add scales/noise/spikes. Everything remains same3x2 layout1536x1024, whole wings/horns/tail in cell; true alpha ZERO beyond art, no background/halo/ground shadow."
+  ],
+  "review": {
+    "drawing": "Full mature reptile anatomy hand-ink compared with Crocodilian and Gargoyle. Initial excessive serrated scale/fur-like teeth removed in revision; large quiet muscular charcoal planes and connected black underside retained.",
+    "design": "Massive broad chest/thick neck/adult predatory jaw; original two bone horns, dark wings, heavy tail and local orange ember identity preserved, not a pet/skinny serpent.",
+    "palette": "Large near-black hide, limited dirty-bone throat/horns and local ember orange; selective muscular light replaces original uniformly lit polygon scale facets.",
+    "geometry": "Four connected massive legs and wings rooted at shoulders; all5 distinct authored paintings. Ready explicitly redrawn into deep crouch with lifted wings; Dead eyes dark and slack body/tongue. Custom crops avoid neighboring cells clipping wings/tail.",
+    "limits": "Boss on-screen volume and actual battle composition/runtime must be checked by root after preserving native framing.",
+    "alpha": {
+      "cornerAlpha": 0,
+      "zeroFraction": 0.52419916789,
+      "emptyRegionMax": 1,
+      "note": "Final pose edit failed transparency; corrected using built-in imagegen extraction edit."
+    }
+  },
+  "crops": [
+    {
+      "state": "Idle",
+      "x": 0,
+      "y": 0,
+      "width": 470,
+      "height": 512
+    },
+    {
+      "state": "Ready",
+      "x": 470,
+      "y": 0,
+      "width": 520,
+      "height": 512
+    },
+    {
+      "state": "Attack",
+      "x": 990,
+      "y": 0,
+      "width": 546,
+      "height": 512
+    },
+    {
+      "state": "Stunned",
+      "x": 0,
+      "y": 512,
+      "width": 485,
+      "height": 512
+    },
+    {
+      "state": "Dead",
+      "x": 485,
+      "y": 512,
+      "width": 625,
+      "height": 512
+    }
+  ],
+  "latestUserCorrection": "DD is drawing style only; preserve original front-facing camera, gaze and authored per-state pose. Prior generation invented poses / side views and cannot be installed."
+}

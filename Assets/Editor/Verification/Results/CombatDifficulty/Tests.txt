@@ -1,0 +1,34 @@
+Scoped guard, class guard, growth and navigation tests.
+DungeonSlash.Tests.BehemothExpansionTests.AllClasses_GuardHasNoChip_OrdinaryGuardConsumesGauge: Failed
+  Expected: 5
+  But was:  0.0f
+
+DungeonSlash.Tests.CombatDifficultyTests.ActualGuardPerksBuyAnotherHit_AndFasterRecoveryFromBreak: Passed
+
+DungeonSlash.Tests.CombatDifficultyTests.GuardBreakOnlyPassesTheUnabsorbedFractionToHealth(35,24,0): Passed
+
+DungeonSlash.Tests.CombatDifficultyTests.GuardBreakOnlyPassesTheUnabsorbedFractionToHealth(12,24,15): Passed
+
+DungeonSlash.Tests.CombatDifficultyTests.GuardBreakOnlyPassesTheUnabsorbedFractionToHealth(1,24,28.75f): Passed
+
+DungeonSlash.Tests.CombatDifficultyTests.GuardBreakOnlyPassesTheUnabsorbedFractionToHealth(24,24,0): Passed
+
+DungeonSlash.Tests.CombatDifficultyTests.GuardBreakOnlyPassesTheUnabsorbedFractionToHealth(1,0,0): Passed
+
+DungeonSlash.Tests.CombatDifficultyTests.WarriorHasNoAutomaticGuardRelic_AndOnlyRecoversWhenGuardIsReleased: Passed
+
+DungeonSlash.Tests.DungeonSlashCoreTests.Guard_ExactCapacityBreaksWithoutOverflow_AndMustFullyRecover: Passed
+
+DungeonSlash.Tests.DungeonSlashCoreTests.KeyboardGuard_IsActiveOnlyWhileHeldAndDoesNotClearAnExistingGestureGuard: Passed
+
+DungeonSlash.Tests.DungeonSlashCoreTests.Shield_IsFullyRestoredAndGuardReadyWhenReturningToNavigation: Passed
+
+DungeonSlash.Tests.GrowthPacingTests.EligibleNormalEncounters_CannotCrossTwoLevelBoundariesFromAnyValidRemainder: Passed
+
+DungeonSlash.Tests.GrowthPacingTests.GeneratedVolumeAndElites_AreAuthoredPerAct: Passed
+
+DungeonSlash.Tests.GrowthPacingTests.InstalledProgression_PreservesIncreasingRequirements_SeparatesShrineAndLoot: Passed
+
+DungeonSlash.Tests.GrowthPacingTests.NormalPools_ContainMixedPairsAndSameSpeciesPairsAndTriples: Passed
+
+COMPLETE passed=14, failed=1, skipped=0

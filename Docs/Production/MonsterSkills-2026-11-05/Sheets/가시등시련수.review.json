@@ -1,0 +1,74 @@
+{
+  "species": "가시등시련수",
+  "file": "Sheets/가시등시련수.png",
+  "sourceReady": true,
+  "generationMode": "built-in image_gen; transparent_background=true; original per-state pose-preserving style transfer",
+  "prompt": "Use case: precise style-transfer of FOUR EXISTING POSE PAINTINGS, NOT new pose or concept design.\nINPUT ROLES: image1 actual Darkest Dungeon creature is DRAWING TECHNIQUE ONLY, never camera/pose/identity. Images2,3,4,5 are immutable project originals Idle,Ready,Attack,Dead in that order. Transfer the selective irregular hand ink, large connected shadow masses, quiet matte broad local-color planes and mature severe rendering from1 onto EXACT poses in2-5. No pixel art; paint clean high-resolution brush/ink art. Preserve ALL original identities, body proportions, camera yaw/pitch, head/gaze, limbs and equipment positions, attack direction, foreshortening, original silhouette and overlap. Absolutely do not turn screen-facing attacks into lateral DD combat poses. Do not use DD1 pose as reference. No facet tessellation or triangles tiled across every surface; keep organic broad material forms and few contour cuts. No added scratches/noise/grunge/detail. Same palette families and local costume colors, deeper selective occlusion as DD drawing requires, not uniformly darkening.\nOUTPUT 1536x1024 transparent sheet,3cols x2rows,512px cells. top=exact Idle/Ready/Attack from images2/3/4. bottom=Stunned / exact Dead from image5 / EMPTY. Each original whole source composition is uniformly fitted to its cell without rotating/mirroring/recomposing. Transparent gutters; no pose crossing cell bounds; no labels/grid/ground shadow/fog/halo. True alpha0 in background. Stunned has no authored original: add only slight front-facing bent-knee recoil consistent with original Idle camera, never substitute or change any existing state. DEAD MUST PRESERVE original death arrangement (even if seated/frontal/unchanged), do not invent a side fall. Geometry must remain undistorted and hands genuinely grip the same weapons.\nSpecific original-pose locks: Spined hardshell trial beast. Preserve huge hunched bluegrey plated back and few pale ivory spikes, little bony skull face at rightfront, long massively thick forearms and squat hindlegs. Idle hunched nearFRONT3quarter, right claw low screenLEFT foreground, leftclaw lowright. Ready right forearm extends OUT horizontally toward screenLEFT at shoulder level with curved claws open downward, torso/head bends lower toward viewer, other hand planted screenRIGHT; NOT raised curled fist beside head. Attack giant open right claw thrust toward viewer at SCREENLEFT foreground with very large pale claws and foreshortened arm, head roars from rightcenter facingcamera; NOT ground punch. Dead exactly original low belly-down FRONT collapse, both foreclaws splayed foregroundleft/right, intact high shell behind and dropped face lowright between claws; never full lateral corpse. Gargoyle1 is ink/material style only, no wings/horns copied.\nCRITICAL SHEET SPACING: keep every complete figure within a centered 440x440px box of its own 512x512 cell, with minimum36px of genuine empty alpha on ALL FOUR cell edges. Uniform fitting down is allowed, pose/perspective/proportion changes are forbidden. No painted pixel in the 36px cell-edge gutters. TOP figures finish above y=476, BOTTOM figures start below y=548; Stunned ends before x=476, Dead starts after x=548 and ends before x=988. Dead may remain wide and low, uniformly scale its whole original. All five pictures fully separate with a visible wide transparent gap; bodyparts never touch another cell. Do not fill canvas or cells with large characters. No added cracks or facet clusters, few broad hand-ink shadows.",
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-gargoyle.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/가시등시련수/Idle.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/가시등시련수/Ready.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/가시등시련수/Attack.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/가시등시련수/Dead.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "originalPoseReview": {
+    "passed": true,
+    "notes": {
+      "Idle": "Original hunch, right-front skull face, long forearms and back-spine silhouette retained.",
+      "Ready": "Original right claw lifted outward screen-left with lowered forward skull and other claw grounded screen-right retained.",
+      "Attack": "Original giant foreshortened open claw at screen-left thrust toward camera retained; no ground slam.",
+      "Dead": "Original belly-down frontal shell-backed collapse, two foreground claws and low-right face retained."
+    },
+    "Stunned": "No authored Stunned original exists. Newly painted small recoil retaining Idle camera is new-state work, not a preservation claim."
+  },
+  "review": {
+    "drawing": "Compared full output with actual related DD creature: broad selective irregular hand ink and connected black occlusion, restrained broad material planes; original broad plates retained without added tiny facets.",
+    "design": "Original monster identity and per-state action/camera retained; no DD lateral battle pose substituted.",
+    "palette": "Original local material colors retained with deeper selective shadows and limited focal light.",
+    "geometry": "Original silhouette, limb overlap, foreshortening and equipment positions directly compared for all four original states.",
+    "limits": "Source-art inspection only. Installed composition/scale and actual Charge weakpoint review remain root runtime work."
+  },
+  "crops": [],
+  "previousRejectedPose": "RejectedPose/가시등시련수.png",
+  "alphaAnalysis": {
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "zeroFraction": 0.5853869120279948,
+    "sixthCellVisiblePixels_gt16": 0
+  },
+  "referenceSha256": {
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-gargoyle.png": "a128c6ef37ed68fa55ea924fa23024ea853645d94587b4586a84e85e7729c8de",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/가시등시련수/Idle.png": "b38af2671d25b71e11339b52ed0d3351688e6118d0825f14903508eb42a36da4",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/가시등시련수/Ready.png": "3465aad33d4f9908134102a4288de781f6eeb68e1fde989d7490c1071852d488",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/가시등시련수/Attack.png": "ac73b64a1f3ceafae7533c3085da2cb9203b749952055a4dbf01b94b27890e0e",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/가시등시련수/Dead.png": "db02e80a14c0e9fde5372dc23bc73a672271fa7ec30c06aace3f20166f8aebb6"
+  },
+  "cropReview": "Spacing re-output reviewed: all five bodies now separate within their cells, without changing four original poses.",
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/가시등시련수-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  }
+}

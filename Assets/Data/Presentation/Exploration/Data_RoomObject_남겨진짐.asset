@@ -18,8 +18,19 @@ MonoBehaviour:
   wallMounted: 0
   fitsDoorway: 0
   includesDoorframe: 0
+  doorLeafRegion:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
   wallSuspended: 0
+  wallRelief: 0
   facePlayerOnFirstEncounter: 0
+  gazePaintedLeft: 0
+  sideGazePaintedLeft: 0
+  rearGazePaintedLeft: 0
+  sidePaintedForRightWall: 0
   rearApproach: {fileID: 0}
   roomInterior: 0
   usedForm: {fileID: 0}
@@ -35,39 +46,39 @@ MonoBehaviour:
   - sprite: {fileID: 21300000, guid: d7fb25e350731d74caaa6363d7040e94, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.071117565
+      x: 0.09288824
       y: 0.07537248
-      width: 0.8766328
+      width: 0.83236575
       height: 0.809816
     footprint:
       serializedVersion: 2
-      x: 0.12191582
-      y: 0.094653815
-      width: 0.7830189
-      height: 0.17796668
+      x: 0.12699565
+      y: 0.08939527
+      width: 0.78519595
+      height: 0.1779667
   - sprite: {fileID: 21300000, guid: 8e0e934005ceaa64dae0d66105f515d8, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.05878084
+      x: 0.0616836
       y: 0.043782838
-      width: 0.89985484
+      width: 0.89404935
       height: 0.86777586
     footprint:
       serializedVersion: 2
-      x: 0.18650217
-      y: 0.05691769
-      width: 0.7590711
-      height: 0.19071802
+      x: 0.17634253
+      y: 0.05604203
+      width: 0.7692307
+      height: 0.19071804
   - sprite: {fileID: 21300000, guid: 122f850c7baf569419a742ffa1c66b1c, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.06095791
+      x: 0.060232222
       y: 0.06742557
-      width: 0.8780842
+      width: 0.87953556
       height: 0.8432575
     footprint:
       serializedVersion: 2
-      x: 0.14949201
-      y: 0.081436075
-      width: 0.7743106
-      height: 0.18532401
+      x: 0.1582003
+      y: 0.084938705
+      width: 0.7685051
+      height: 0.18532398

@@ -1,0 +1,97 @@
+{
+  "method": "Actual black mask maxRGB<16/alpha>240,9x9 erosion, largest connected aperture component; no alignment or deformation.",
+  "samples": [
+    {
+      "y": 350,
+      "beforeLeftRight": [
+        313,
+        362
+      ],
+      "afterLeftRight": [
+        313,
+        363
+      ],
+      "deltaLeftRight": [
+        0,
+        1
+      ]
+    },
+    {
+      "y": 400,
+      "beforeLeftRight": [
+        311,
+        373
+      ],
+      "afterLeftRight": [
+        312,
+        375
+      ],
+      "deltaLeftRight": [
+        1,
+        2
+      ]
+    },
+    {
+      "y": 500,
+      "beforeLeftRight": [
+        309,
+        371
+      ],
+      "afterLeftRight": [
+        308,
+        373
+      ],
+      "deltaLeftRight": [
+        -1,
+        2
+      ]
+    },
+    {
+      "y": 600,
+      "beforeLeftRight": [
+        329,
+        369
+      ],
+      "afterLeftRight": [
+        329,
+        371
+      ],
+      "deltaLeftRight": [
+        0,
+        2
+      ]
+    },
+    {
+      "y": 700,
+      "beforeLeftRight": [
+        330,
+        343
+      ],
+      "afterLeftRight": [
+        330,
+        348
+      ],
+      "deltaLeftRight": [
+        0,
+        5
+      ]
+    }
+  ],
+  "commonRows": 388,
+  "medianEdgeShiftPx": 1.0,
+  "maxEdgeShiftPx": 7,
+  "sourceOpeningRows": [
+    315,
+    702
+  ],
+  "afterOpeningRows": [
+    313,
+    703
+  ],
+  "currentRuntimeThreshold38Diagnostic": {
+    "medianEdgeShiftPx": 25.0,
+    "maxEdgeShiftPx": 44,
+    "cause": "Dark neutral jamb material now falls below38; the runtime mask absorbs it into aperture. This is color-classification ambiguity, not evidence that the actual black doorway shape moved by that amount."
+  },
+  "limitation": "Opening color-dependent erosion is only a diagnostic. Gable outline, material edge and actual Unity mounting/ground must still be visually inspected."
+}

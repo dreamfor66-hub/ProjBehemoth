@@ -24,6 +24,7 @@ namespace DungeonSlash
         private CombatSpriteAnimator animator;
         private float attackUntil;
         private MonsterData boundData;
+        private MonsterRuntime boundRuntime;
         private float authoredNameWidth,authoredTimeWidth;
         private RectTransform captionOverlay;
         private void OnDisable(){if(captionOverlay!=null)captionOverlay.gameObject.SetActive(false);}
@@ -38,6 +39,7 @@ namespace DungeonSlash
         }
 
         public RectTransform Root => root;
+        public Image Painting => body;
 
         public void Configure(RectTransform newRoot, Image newBody, TextMeshProUGUI newStateLabel)
         {
@@ -67,6 +69,7 @@ namespace DungeonSlash
         {
             if (runtime == null || runtime.Data == null) return;
             boundData=runtime.Data;
+            boundRuntime=runtime;
             // Species size affects the body and hitboxes; captions keep a readable shared screen size.
             var uiScale=1f/Mathf.Max(.1f,runtime.VisualScale);
             foreach(var label in new[]{stateLabel,attackNameLabel,chargeTimeLabel,directionalGuardLabel})
@@ -105,17 +108,21 @@ namespace DungeonSlash
                 Animate(runtime.Data, pose);
             }
             var cropped = library != null && library.tightPoseFrames;
-            var bounds = runtime.Data.ArtworkBounds;
-            if (cropped && library != null)
-                foreach (var frame in new[] { library.idle, library.ready, library.attack })
+            // Native Sprite meshes can retain old vertex bounds. The painting is
+            // actually drawn from rect/pivot/PPU above, so its labels use the same
+            // geometry instead of putting HP/name through a repainted head.
+            var bounds = sprite!=null?PaintingBounds(sprite):runtime.Data.ArtworkBounds;
+            if (library != null)
+                foreach (var frame in new[] { library.idle, library.ready, library.attack, library.stunned })
                     if (frame != null)
                     {
-                        var b = MonsterData.ArtworkBoundsOf(frame);
+                        var b = PaintingBounds(frame);
                         bounds.yMax = Mathf.Max(bounds.yMax, b.yMax);
                         bounds.xMin = Mathf.Min(bounds.xMin, b.xMin);
                         bounds.xMax = Mathf.Max(bounds.xMax, b.xMax);
                     }
-            var top = bounds.yMax + (cropped ? 36 : 65);
+            var visualScale=Mathf.Max(.1f,runtime.VisualScale);
+            var top = bounds.yMax + (cropped ? 54 : 65)/visualScale;
             var scene = GetComponentInParent<CombatSceneView>();
             if(scene!=null&&scene.monsterCaptionRoot!=null)
             {
@@ -131,7 +138,9 @@ namespace DungeonSlash
                 captionOverlay.anchoredPosition=(Vector2)scene.LogicalArea.InverseTransformPoint(root.position);
                 captionOverlay.localScale=Vector3.one*runtime.VisualScale;captionOverlay.sizeDelta=root.sizeDelta;
             }
-            if (cropped && scene != null)
+            // Every artwork layout shares the HUD boundary; native pose frames
+            // can be just as tall as tightly cropped illustrated paintings.
+            if (scene != null)
                 top = Mathf.Min(top, (scene.MonsterSafeBounds.yMax - 24 - scene.LogicalArea.InverseTransformPoint(root.position).y)/runtime.VisualScale);
             if (stateLabel != null)
             {
@@ -145,27 +154,19 @@ namespace DungeonSlash
                 }
             }
             if (hpFill != null && hpFill.transform.parent is RectTransform bar)
-                bar.anchoredPosition = new Vector2(0, top - (cropped ? 38 : library != null && library.UsesIllustratedLayout ? 43 : 52));
-            if (cropped && directionalGuardLabel != null)
+                bar.anchoredPosition = new Vector2(0, top - (cropped ? 38 : library != null && library.UsesIllustratedLayout ? 43 : 52)/visualScale);
+            if (directionalGuardLabel != null)
             {
-                directionalGuardLabel.rectTransform.anchoredPosition = new Vector2(0, top - 73);
+                // Reserve the space beside the health header; an authored
+                // fixed offset can land on the face of a newly drawn creature.
+                directionalGuardLabel.rectTransform.anchoredPosition = new Vector2(240/visualScale, top - 20/visualScale);
                 directionalGuardLabel.rectTransform.sizeDelta = new Vector2(310, 32);
                 directionalGuardLabel.fontSize = 22;
                 directionalGuardLabel.outlineColor = Color.black;
                 directionalGuardLabel.outlineWidth = .18f;
             }
-            if (cropped && directionalGuardFill != null && directionalGuardFill.transform.parent is RectTransform guardBar)
-                guardBar.anchoredPosition = new Vector2(0, top - 98);
-            if (cropped && scene != null && bounds.width > scene.LogicalArea.rect.width * .6f)
-            {
-                var origin=(Vector2)scene.LogicalArea.InverseTransformPoint(root.position);
-                var actionPosition = (new Vector2(500,190)-origin)/runtime.VisualScale;
-                var timerPosition = (new Vector2(500,125)-origin)/runtime.VisualScale;
-                if (attackNameLabel != null) { attackNameLabel.rectTransform.anchoredPosition = actionPosition; attackNameLabel.rectTransform.sizeDelta = new Vector2(350, 50); attackNameLabel.fontSize = 30; }
-                if (attackNameBackdrop != null) { attackNameBackdrop.rectTransform.anchoredPosition = actionPosition; attackNameBackdrop.rectTransform.sizeDelta = new Vector2(370, 54); }
-                if (chargeTimeLabel != null) { chargeTimeLabel.rectTransform.anchoredPosition = timerPosition; chargeTimeLabel.rectTransform.sizeDelta = new Vector2(240, 56); chargeTimeLabel.fontSize = 40; }
-                if (chargeTimeBackdrop != null) { chargeTimeBackdrop.rectTransform.anchoredPosition = timerPosition; chargeTimeBackdrop.rectTransform.sizeDelta = new Vector2(260, 60); }
-            }
+            if (directionalGuardFill != null && directionalGuardFill.transform.parent is RectTransform guardBar)
+                guardBar.anchoredPosition = new Vector2(240/visualScale, top - 45/visualScale);
             if (stateLabel != null)
             {
                 stateLabel.text = (runtime.IsUnaware ? GameText.Get("ui.stealth.unaware")
@@ -190,7 +191,7 @@ namespace DungeonSlash
             }
             else SetVisible(chargeTimeBackdrop, false);
 
-            var showDirectionalGuard = runtime.HasDirectionalGuard;
+            var showDirectionalGuard = runtime.IsAlive && runtime.HasDirectionalGuard;
             SetGauge(directionalGuardFill, runtime.DirectionalGuardMax <= 0f ? 0f : runtime.DirectionalGuardCurrent / runtime.DirectionalGuardMax);
             if (directionalGuardFill != null)
                 directionalGuardFill.color = runtime.IsDirectionalGuardActive ? new Color(.3f, .88f, 1f) : new Color(.32f, .52f, .65f);
@@ -206,6 +207,43 @@ namespace DungeonSlash
             {
                 attackNameLabel.enabled = false;
                 SetVisible(attackNameBackdrop, false);
+            }
+            if(scene!=null)
+            {
+                var origin=(Vector2)scene.LogicalArea.InverseTransformPoint(root.position);var scale=Mathf.Max(.1f,runtime.VisualScale);
+                var safe=scene.MonsterSafeBounds;
+                void ClampCaption(RectTransform caption)
+                {if(caption==null)return;var p=caption.anchoredPosition;var x=origin.x+p.x*scale;var half=caption.rect.width*.5f;x=Mathf.Clamp(x,safe.xMin+half+4,safe.xMax-half-4);p.x=(x-origin.x)/scale;var y=origin.y+p.y*scale;y=Mathf.Clamp(y,safe.yMin+4+caption.rect.height*.5f,safe.yMax-4-caption.rect.height*.5f);p.y=(y-origin.y)/scale;caption.anchoredPosition=p;}
+                ClampCaption(stateLabel?.rectTransform);ClampCaption(hpFill!=null?hpFill.transform.parent as RectTransform:null);
+                ClampCaption(directionalGuardLabel?.rectTransform);ClampCaption(directionalGuardFill!=null?directionalGuardFill.transform.parent as RectTransform:null);
+                LayoutAttackCaptions(scene,runtime);
+            }
+        }
+
+        private static Rect PaintingBounds(Sprite sprite)
+        {
+            var units=MonsterData.ArtworkUnitsPerWorldUnit/sprite.pixelsPerUnit;
+            var min=-sprite.pivot*units;
+            return new Rect(min,sprite.rect.size*units);
+        }
+
+        private void LayoutAttackCaptions(CombatSceneView scene,MonsterRuntime runtime)
+        {
+            var cropped=runtime.Data.combatAnimation!=null&&runtime.Data.combatAnimation.tightPoseFrames;
+            var library=runtime.Data.combatAnimation;
+            var bounds=runtime.Data.ArtworkBounds;
+            if(cropped&&library!=null)
+                foreach(var frame in new[]{library.idle,library.ready,library.attack})
+                    if(frame!=null){var b=MonsterData.ArtworkBoundsOf(frame);bounds.yMax=Mathf.Max(bounds.yMax,b.yMax);bounds.xMin=Mathf.Min(bounds.xMin,b.xMin);bounds.xMax=Mathf.Max(bounds.xMax,b.xMax);}
+            if (cropped && scene != null && bounds.width > scene.LogicalArea.rect.width * .6f)
+            {
+                var origin=(Vector2)scene.LogicalArea.InverseTransformPoint(root.position);
+                var actionPosition = (new Vector2(500,190)-origin)/runtime.VisualScale;
+                var timerPosition = (new Vector2(500,125)-origin)/runtime.VisualScale;
+                if (attackNameLabel != null) { attackNameLabel.rectTransform.anchoredPosition = actionPosition; attackNameLabel.rectTransform.sizeDelta = new Vector2(350, 50); attackNameLabel.fontSize = 30; }
+                if (attackNameBackdrop != null) { attackNameBackdrop.rectTransform.anchoredPosition = actionPosition; attackNameBackdrop.rectTransform.sizeDelta = new Vector2(370, 54); }
+                if (chargeTimeLabel != null) { chargeTimeLabel.rectTransform.anchoredPosition = timerPosition; chargeTimeLabel.rectTransform.sizeDelta = new Vector2(240, 56); chargeTimeLabel.fontSize = 40; }
+                if (chargeTimeBackdrop != null) { chargeTimeBackdrop.rectTransform.anchoredPosition = timerPosition; chargeTimeBackdrop.rectTransform.sizeDelta = new Vector2(260, 60); }
             }
             FitAttackCaption();
             if(scene!=null)

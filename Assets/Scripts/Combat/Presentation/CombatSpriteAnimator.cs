@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.UI;
 
 namespace DungeonSlash
@@ -29,34 +29,37 @@ namespace DungeonSlash
             target.enabled=sprite!=null;
             target.SetVerticesDirty();
         }
-        public override void ModifyMesh(VertexHelper vertices)
+        public Vector2 FramePoint(Vector2 point, bool inverse = false)
         {
-            if(!IsActive()||!Available)return;
-            // Constant transparent-canvas compensation only. All poses use the same
-            // scale; attack/ready/guard never rotate, move, squash or tween the mesh.
+            FrameTransform(out var center, out var scale, out var offset);
+            return inverse ? (Vector2)center + (point - (Vector2)center - (Vector2)offset) / Mathf.Max(.0001f, scale)
+                : (Vector2)center + (point - (Vector2)center) * scale + (Vector2)offset;
+        }
+        private void FrameTransform(out Vector3 center, out float scale, out Vector3 offset)
+        {
             var rect=((RectTransform)transform).rect;
-            var center=(Vector3)rect.center;
-            var scale=library.canvasScale;
-            var offset=Vector3.zero;
+            center=rect.center; scale=Available?library.canvasScale:1; offset=Vector3.zero;
+            if(!Available)return;
             var padding=library.canvasPaddingPixels;
             target=target!=null?target:GetComponent<Image>();
             if(target.sprite!=null && padding!=Vector4.zero)
             {
                 var expanded=target.sprite.rect.size;
                 var original=expanded-new Vector2(padding.x+padding.z,padding.y+padding.w);
-                if(original.x>0 && original.y>0 && rect.width>0 && rect.height>0)
+                if(original.x>0 && original.y>0 && rect.width>0 && rect.height>0 && target.preserveAspect)
                 {
-                    // Image.preserveAspect fits the expanded PNG. Restore the old pixel
-                    // scale, then undo the center shift caused by asymmetric top padding.
-                    var oldPixelScale=target.preserveAspect?Mathf.Min(rect.width/original.x,rect.height/original.y):1f;
-                    var newPixelScale=target.preserveAspect?Mathf.Min(rect.width/expanded.x,rect.height/expanded.y):1f;
-                    if(target.preserveAspect)
-                    {
-                        scale*=oldPixelScale/newPixelScale;
-                        offset=new Vector3(padding.z-padding.x,padding.w-padding.y,0)*(.5f*oldPixelScale*library.canvasScale);
-                    }
+                    var oldPixelScale=Mathf.Min(rect.width/original.x,rect.height/original.y);
+                    var newPixelScale=Mathf.Min(rect.width/expanded.x,rect.height/expanded.y);
+                    scale*=oldPixelScale/newPixelScale;
+                    offset=new Vector3(padding.z-padding.x,padding.w-padding.y,0)*(.5f*oldPixelScale*library.canvasScale);
                 }
             }
+        }
+        public override void ModifyMesh(VertexHelper vertices)
+        {
+            if(!IsActive()||!Available)return;
+            // The same constant framing transform drives drawing and actor selection.
+            FrameTransform(out var center, out var scale, out var offset);
             if(Mathf.Approximately(scale,1f)&&offset==Vector3.zero)return;
             var vertex=new UIVertex();
             for(var i=0;i<vertices.currentVertCount;i++)

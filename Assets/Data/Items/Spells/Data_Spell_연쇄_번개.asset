@@ -11,38 +11,50 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 526f8821b35880c4995327257ee3bced, type: 3}
   m_Name: "Data_Spell_\uC5F0\uC1C4_\uBC88\uAC1C"
-  m_EditorClassIdentifier: 
+  m_EditorClassIdentifier: null
   textKeys:
   - propertyPath: displayName
     key: data.spelldata.chainlightning.displayname
     lastText: "\uC5F0\uC1C4 \uBC88\uAC1C"
   - propertyPath: description
     key: data.spelldata.chainlightning.description
-    lastText: "\uAE0B\uAE30\uB97C \uB05D\uB0B8 \uC9C0\uC810\uC5D0 \uBC88\uAC1C\uB97C
-      \uB5A8\uC5B4\uB728\uB9AC\uACE0 \uAC00\uAE4C\uC6B4 \uC801\uC73C\uB85C \uCD5C\uB300
-      3\uD68C \uC5F0\uACB0\uD55C\uB2E4."
+    lastText: "\uC9C0\uC815\uD55C \uC6D0\uD615 \uBC94\uC704\uC5D0 \uBC88\uAC1C\uB97C
+      \uBC29\uCD9C\uD574 \uBC88\uAC1C \uD53C\uD574 14\uB97C \uC90D\uB2C8\uB2E4."
   textOwnerGuid: 060a7c4da674b5442a38b2ac8f7b179e
   id: ChainLightning
   displayName: "\uC5F0\uC1C4 \uBC88\uAC1C"
-  description: "\uAE0B\uAE30\uB97C \uB05D\uB0B8 \uC9C0\uC810\uC5D0 \uBC88\uAC1C\uB97C
-    \uB5A8\uC5B4\uB728\uB9AC\uACE0 \uAC00\uAE4C\uC6B4 \uC801\uC73C\uB85C \uCD5C\uB300
-    3\uD68C \uC5F0\uACB0\uD55C\uB2E4."
-  icon: {fileID: 21300000, guid: 70ea983c12ad5b5f8a4132f69628d36a, type: 3}
-  mpCost: 8
+  description: "\uC9C0\uC815\uD55C \uC6D0\uD615 \uBC94\uC704\uC5D0 \uBC88\uAC1C\uB97C
+    \uBC29\uCD9C\uD574 \uBC88\uAC1C \uD53C\uD574 14\uB97C \uC90D\uB2C8\uB2E4."
+  icon: {fileID: 21300000, guid: e45866f768a887440b93a9ed4175c615, type: 3}
   tier: 0
-  abilities: []
-  duration: 0
-  pulseInterval: 1
-  pulses: 1
   element: 2
-  shape: 2
-  targeting: 2
-  defaultSlot: 1
-  castingSeconds: 0.4
+  mpCost: 8
   cooldownSeconds: 10
-  openingCooldownSeconds: 0
-  damage: 14
-  width: 25
-  radius: 280
-  chainTargets: 3
-  slowSeconds: 0
+  allowedCharacters: 
+  aimMode: 0
+  allegiance: 0
+  readyPose: 0
+  castPose: 0
+  actorTargets: 4
+  hitInterval: 0.12
+  indicators:
+  - type: 0
+    startPos: {x: -0, y: -1200}
+    endPos: {x: 0, y: 1200}
+    radius: 280
+    offset: {x: 0, y: 0}
+    hitId: 0
+  hits:
+  - hitId: 0
+    damage:
+      basis: 0
+      amount: 14
+      variables: []
+      count: 1
+      maximum: 0
+      multiplyByBuffStacks: 0
+      scale: 0
+      scaleRatio: 0
+      guardAmount: -1
+    hitFxType: 6
+    hitApplyBuff: []

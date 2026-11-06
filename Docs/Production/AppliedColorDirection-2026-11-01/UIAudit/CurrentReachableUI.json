@@ -1,0 +1,4995 @@
+{
+  "roots": [
+    "Assets/Scenes/MainGameScene.unity",
+    "Assets/Scenes/OutGameScene.unity",
+    "Assets/Data/Data_GameContent_게임_콘텐츠_목록.asset"
+  ],
+  "reachableAssets": 1626,
+  "uiPngs": 190,
+  "images": [
+    {
+      "path": "Assets/Art/UI/Events/T_UI_Event_Mirror.png",
+      "canvas": [
+        1086,
+        1448
+      ],
+      "mode": "RGB",
+      "alphaBounds": [
+        0,
+        0,
+        1086,
+        1448
+      ],
+      "sha256": "065a5af1d8906aa6396c6c9b8f854824c31f7e5c9878a50c5a048e0c7dcf2340",
+      "metaSHA256": "c40637dee38de00586be401552ce6c5edd609e660f906ccf98e609184a2594f5",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "246da3c3eed9a9741a32ab73ff16c65d",
+      "serializedConsumers": [
+        "Assets/Data/Dungeon/Events/Data_Event_날이_아니라_버릇을_간다.asset",
+        "Assets/Data/Dungeon/Events/Data_Event_내일의_한숨.asset",
+        "Assets/Data/Dungeon/Events/Data_Event_두_번째_맥박.asset",
+        "Assets/Data/Dungeon/Events/Data_Event_소리_나는_쪽을_받쳐라.asset"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Events/T_UI_Event_Pilgrim.png",
+      "canvas": [
+        1086,
+        1448
+      ],
+      "mode": "RGB",
+      "alphaBounds": [
+        0,
+        0,
+        1086,
+        1448
+      ],
+      "sha256": "0285b03bf72bdf74934182a889b078faa083071de1bf0b077e9386a1e5e77046",
+      "metaSHA256": "785a16169514a93dfce0dff666fbed60775992fac85a9a2c2dd884b4ed23f481",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "e7272535203f832448964fc03bcbd541",
+      "serializedConsumers": [
+        "Assets/Data/Dungeon/Events/Data_Event_문이_이름을_틀리게_부른다.asset"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Icons/Items/T_UI_Icon_Claw.png",
+      "canvas": [
+        190,
+        152
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        24,
+        3,
+        185,
+        150
+      ],
+      "sha256": "04f1a55d188ab708c73a91bfae0afb8d6ebbf4ebee60b891f2ef571a33903a20",
+      "metaSHA256": "642db238a567d98bfce0f343a94f8189bc0d617c7e9ad0f1748703cf8fb6d414",
+      "spriteMode": "1",
+      "filterMode": "0",
+      "maxTextureSize": "32",
+      "pixelsToUnits": "100",
+      "guid": "fdbbce684ca95348b8396d38181a6bd6",
+      "serializedConsumers": [
+        "Assets/Scenes/OutGameScene.unity"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Icons/Items/T_UI_Icon_EnchantFire.png",
+      "canvas": [
+        187,
+        149
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        19,
+        5,
+        169,
+        147
+      ],
+      "sha256": "695005f3b69ade8afec4414a0a7174e5c707903ff8572430419372ec673ca6b3",
+      "metaSHA256": "69a410658ed0d4978f5c69262b96770885ab6b286396c565b9aee02436a81a22",
+      "spriteMode": "1",
+      "filterMode": "0",
+      "maxTextureSize": "32",
+      "pixelsToUnits": "100",
+      "guid": "eb0c821400dc576085aad47ed42ccaf6",
+      "serializedConsumers": [
+        "Assets/Data/Items/Spells/Data_Spell_인챈트_아이스.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Icons/Items/T_UI_Icon_EnchantIce.png",
+      "canvas": [
+        175,
+        140
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        11,
+        2,
+        166,
+        138
+      ],
+      "sha256": "15d9f4621b5b0484a7b6e77fe423950620c2b031f078364d9bad41f2d42958ad",
+      "metaSHA256": "61ca0ef1afd44a78609f4908788b48fd73c1cca0678e8446ef47929b0aac2ca7",
+      "spriteMode": "1",
+      "filterMode": "0",
+      "maxTextureSize": "32",
+      "pixelsToUnits": "100",
+      "guid": "f990c8d299fc541a960973d0c48e92df",
+      "serializedConsumers": [
+        "Assets/Data/Items/Spells/Data_Spell_인챈트_라이트닝.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Icons/Items/T_UI_Icon_EnchantLightning.png",
+      "canvas": [
+        184,
+        147
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        2,
+        2,
+        168,
+        145
+      ],
+      "sha256": "e35650e9c0a1e85e48da3d6be043c8c757b2f27a8bec03fa71cecc6fbd097e42",
+      "metaSHA256": "2937ed7488fb271f7bcb47952d1d4054ddd053f4114ce9563a083d1d4f566906",
+      "spriteMode": "1",
+      "filterMode": "0",
+      "maxTextureSize": "32",
+      "pixelsToUnits": "100",
+      "guid": "80b2f1b9212859a48016024da57d641e",
+      "serializedConsumers": [
+        "Assets/Data/Items/Spells/Data_Spell_정화.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Icons/Items/T_UI_Icon_EnergyBolt.png",
+      "canvas": [
+        175,
+        140
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        17,
+        10,
+        167,
+        138
+      ],
+      "sha256": "79b3564d19180f95271eab230ce6af782927d85d9a9855cda2ee2144599e0fae",
+      "metaSHA256": "6586c9413f889a20e1451fb406f317d06a63a85665d8ee56483d6c8f6621086a",
+      "spriteMode": "1",
+      "filterMode": "0",
+      "maxTextureSize": "32",
+      "pixelsToUnits": "100",
+      "guid": "8c5ba2c8189b50b3977e91970470febc",
+      "serializedConsumers": [
+        "Assets/Data/Items/Spells/Data_Spell_에너지_볼트.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Icons/Items/T_UI_Icon_FireBloom.png",
+      "canvas": [
+        175,
+        140
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        2,
+        5,
+        171,
+        138
+      ],
+      "sha256": "bfc31eb602f0b319a288bd6a0aacb488f43e3d1a29c086b29ab01870a27ea72f",
+      "metaSHA256": "c0ba7259b5bcd5263745fbc60e8d7badd1299af16f654a3163582682d6cf2f3f",
+      "spriteMode": "1",
+      "filterMode": "0",
+      "maxTextureSize": "32",
+      "pixelsToUnits": "100",
+      "guid": "f1bfef2cda655fe4b83239c2ec7bb29f",
+      "serializedConsumers": [
+        "Assets/Data/Items/Spells/Data_Spell_화염폭발.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Icons/Items/T_UI_Icon_Firebolt.png",
+      "canvas": [
+        175,
+        140
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        29,
+        13,
+        173,
+        132
+      ],
+      "sha256": "d85373d2012ca4317adab5b0ffd28f3871d50d82cac52321abef5ccb8bf2b161",
+      "metaSHA256": "69d1fb1f2e6cac03a597159a7826f021d95d7af7b3255def66db65c3e65a8abc",
+      "spriteMode": "1",
+      "filterMode": "0",
+      "maxTextureSize": "32",
+      "pixelsToUnits": "100",
+      "guid": "6d0ae3efd0365ad09b6f9452cb06cb1a",
+      "serializedConsumers": [
+        "Assets/Data/Items/Spells/Data_Spell_파이어볼트.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Icons/Items/T_UI_Icon_FlameWall.png",
+      "canvas": [
+        176,
+        141
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        6,
+        2,
+        162,
+        139
+      ],
+      "sha256": "f4b516063de08c7089678b1fa0414c3b278768fe455d89696c19fe92ee1d2fa7",
+      "metaSHA256": "9215bc077cc529dfe4b42ff5d1021e098e3308cea99b19519bd36de035f73f53",
+      "spriteMode": "1",
+      "filterMode": "0",
+      "maxTextureSize": "32",
+      "pixelsToUnits": "100",
+      "guid": "7a6b6fd379fc57e98c1415eb073ad724",
+      "serializedConsumers": [
+        "Assets/Data/Items/Spells/Data_Spell_아이시클_샤워.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Icons/Items/T_UI_Icon_FrostRing.png",
+      "canvas": [
+        175,
+        140
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        2,
+        6,
+        159,
+        138
+      ],
+      "sha256": "490ac45f65fb2626eae2b26a090ae016689d6a0163851a81d46bb3da306bb20a",
+      "metaSHA256": "b90d610eeeda88b52e5b1d5028203b4156769625424d3bd7b5ad2ea0c9e5d41d",
+      "spriteMode": "1",
+      "filterMode": "0",
+      "maxTextureSize": "32",
+      "pixelsToUnits": "100",
+      "guid": "152be7a9047752fbbb8838518c5f6cd8",
+      "serializedConsumers": [
+        "Assets/Data/Items/Spells/Data_Spell_서리_파동.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Icons/Items/T_UI_Icon_IcicleShower.png",
+      "canvas": [
+        175,
+        140
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        5,
+        2,
+        168,
+        138
+      ],
+      "sha256": "8784543d37a4c9ad833db1eca4da91b906cd3c255032290ecc34da39163e21d7",
+      "metaSHA256": "00044f86d7fcb6d87a4ca0320981b67704385cc40ee4ed6ab5b59538d512a395",
+      "spriteMode": "1",
+      "filterMode": "0",
+      "maxTextureSize": "32",
+      "pixelsToUnits": "100",
+      "guid": "291a4118da78562cb25c1120bc5ce212",
+      "serializedConsumers": [
+        "Assets/Data/Items/Spells/Data_Spell_볼텍스_라이트닝.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Icons/Items/T_UI_Icon_Leaf.png",
+      "canvas": [
+        175,
+        140
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        5,
+        2,
+        139,
+        138
+      ],
+      "sha256": "7914ed786f104c747febdf5aae4c4c66a9d2f24396b3d3f4d985fabc4a06df08",
+      "metaSHA256": "e3f3a117b867667d362914824c44386e68afd3d7780f06e7efe67e474868f84c",
+      "spriteMode": "1",
+      "filterMode": "0",
+      "maxTextureSize": "32",
+      "pixelsToUnits": "100",
+      "guid": "5123e05abc335ebeb4391d5151fe787c",
+      "serializedConsumers": [
+        "Assets/Data/Items/Spells/Data_Spell_인챈트_파이어.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Icons/Items/T_UI_Icon_LightningMark.png",
+      "canvas": [
+        176,
+        141
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        15,
+        2,
+        133,
+        139
+      ],
+      "sha256": "eac674f13d5d88baae9f2e8937eafcf7f1c9f68d48b5ce00b13fa32f27a88780",
+      "metaSHA256": "3e53681cad1fa3a32e451c231eabe4ffd29e49f78dba815b1987187744312006",
+      "spriteMode": "1",
+      "filterMode": "0",
+      "maxTextureSize": "32",
+      "pixelsToUnits": "100",
+      "guid": "e5991cca41345bc1a0adb246490a7b8c",
+      "serializedConsumers": [
+        "Assets/Data/Items/Spells/Data_Spell_홍염.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Icons/Items/T_UI_Icon_LightningStrike.png",
+      "canvas": [
+        190,
+        152
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        2,
+        12,
+        176,
+        150
+      ],
+      "sha256": "999f20ab378d7a2323f78be87d6eda72a0cb9cbed114e33cf30df1c0829c8c55",
+      "metaSHA256": "a9167d496b512c57133a14cb2f5b88ef0179a06aa38994cfb9a74f30da75945f",
+      "spriteMode": "1",
+      "filterMode": "0",
+      "maxTextureSize": "32",
+      "pixelsToUnits": "100",
+      "guid": "70ea983c12ad5b5f8a4132f69628d36a",
+      "serializedConsumers": [
+        "Assets/Data/Items/Spells/Data_Spell_연쇄_번개.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Icons/Items/T_UI_Icon_Meteor.png",
+      "canvas": [
+        175,
+        140
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        3,
+        2,
+        143,
+        138
+      ],
+      "sha256": "d49b807432b201dba8c716cac1f15f121343cdf532ab477d43744b4459617f37",
+      "metaSHA256": "9facfc8ef3c2ec825ae95a99037da3f99c45f3a8bec557e9897789669aa54e93",
+      "spriteMode": "1",
+      "filterMode": "0",
+      "maxTextureSize": "32",
+      "pixelsToUnits": "100",
+      "guid": "2baed48bf800538d9493505e83d85c54",
+      "serializedConsumers": [
+        "Assets/Data/Items/Spells/Data_Spell_벼락표식.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Icons/Items/T_UI_Icon_PoisonMist.png",
+      "canvas": [
+        175,
+        140
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        6,
+        5,
+        159,
+        138
+      ],
+      "sha256": "7e839f50122517626475308355dccbf3123aba87a9fb0504e429416a52c63917",
+      "metaSHA256": "ea21ef84d6db1ea1b8ee7e67628733c5152c9013996013e00b05037bd3a1cf76",
+      "spriteMode": "1",
+      "filterMode": "0",
+      "maxTextureSize": "32",
+      "pixelsToUnits": "100",
+      "guid": "e2fc12e66c6055fc99a74cae2c69b04b",
+      "serializedConsumers": [
+        "Assets/Data/Items/Spells/Data_Spell_독안개.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Icons/Items/T_UI_Icon_Spark.png",
+      "canvas": [
+        175,
+        140
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        17,
+        3,
+        168,
+        138
+      ],
+      "sha256": "4df1b20005f4a09fda2a0be9edcea102d8c3f0743678308cb5b5e643f84e635a",
+      "metaSHA256": "d8090adf7547011bbc1c425369e3eb5ed933cb59ea5c3cbc33f4ac5e44f304a5",
+      "spriteMode": "1",
+      "filterMode": "0",
+      "maxTextureSize": "32",
+      "pixelsToUnits": "100",
+      "guid": "95415e0a92995a8398202a473f3c0cd0",
+      "serializedConsumers": [
+        "Assets/Data/Items/Spells/Data_Spell_스파크.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Icons/Items/T_UI_Icon_Vortex.png",
+      "canvas": [
+        175,
+        140
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        3,
+        2,
+        151,
+        138
+      ],
+      "sha256": "b516aaf1578a7ca776f4de8d8876cfd402f8686a83eed2186a7d99031327b6ac",
+      "metaSHA256": "6e5cf9354801e92b1af9dfe7e1dc3eee77528357f2651cfb3f75e609ad5afe80",
+      "spriteMode": "1",
+      "filterMode": "0",
+      "maxTextureSize": "32",
+      "pixelsToUnits": "100",
+      "guid": "fe835e51ee815df69773b46363d59cd6",
+      "serializedConsumers": [
+        "Assets/Data/Items/Spells/Data_Spell_메테오.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Icons/T_UI_Icon_NavBack.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        223,
+        119,
+        1030,
+        1151
+      ],
+      "sha256": "ce274a75dcaa4a9dc9e352d23cdf801a691e3fe6d48db0200936829e0f826171",
+      "metaSHA256": "14be60991be0b5388de5c4428677152a70d689ab0ebe5a11c7225f641b2208c1",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "738c01e69ce8f4641a317b92d2b7940b",
+      "serializedConsumers": [
+        "Assets/Prefabs/UI/RoomChoiceButton.prefab"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Icons/T_UI_Icon_NavForward.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        253,
+        78,
+        999,
+        1197
+      ],
+      "sha256": "fe3c4df080b89a2e9f50857c5d44e62e775c60ba56d787e1b2c995e9a3e2f038",
+      "metaSHA256": "b6248dd855f43333a71c1481c1cfe7c2a3346581ec11592871167d83a7fefa32",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "e60c0d181604b444fbcb70fa25a0e995",
+      "serializedConsumers": [
+        "Assets/Prefabs/UI/RoomChoiceButton.prefab"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Icons/T_UI_Icon_NavSide.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        175,
+        245,
+        1152,
+        1014
+      ],
+      "sha256": "917378a3e99dc8c7be5ff79e0c0eefc3bc8df03071f4c353a6a1b8de83d81ac3",
+      "metaSHA256": "d0cb658b4d5299a1f3c3bfa031e3efd5531242347906424a4609cfd20949efb5",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "342382b3be4a4734e892d9b8230ad959",
+      "serializedConsumers": [
+        "Assets/Prefabs/UI/RoomChoiceButton.prefab"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Icons/T_UI_Icon_TargetSpot.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        193,
+        127,
+        1060,
+        1089
+      ],
+      "sha256": "b85865cbb5cfa7a0f1fc5ddaf7cc68422bda05f64ac12fc5149a3f3236c5ef21",
+      "metaSHA256": "6ad80bf479baa5a1b4f8c2f2691cd9542cfac272184fd017ad0224fef7acb98f",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "9e7eadb492ab3b147b01d41dbe6ec94a",
+      "serializedConsumers": [
+        "Assets/Prefabs/Combat/WeakPointView.prefab"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Icons/T_UI_Icon_반격태엽.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        1,
+        512,
+        512
+      ],
+      "sha256": "14f5391b3a909f7bd6c74b3711e1927c34c95a74b29e3c5912f98b75c8b7af15",
+      "metaSHA256": "7453d782da884bfc50a1ba265bc0d3238a94489dd044a8d4854128929f17d9b7",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "10acd0ae3739bd94e981e06e1d576797",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_반격_태엽.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Icons/T_UI_Icon_혈근의씨.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        55,
+        1232,
+        1191
+      ],
+      "sha256": "ab2dfbfdf1e3e670b984aa7832b497242c5b03158bafb4fbe88efecfdac99df7",
+      "metaSHA256": "3e139890a805f2ab03a304f82cd2bf928d381fed0c0b19deee0d33baff9cb58d",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "cac0688dba32c1444aab952c8db6f1a2",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_혈근의_씨.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Icons/T_UI_Icon_회수견.png",
+      "canvas": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        0,
+        483,
+        512
+      ],
+      "sha256": "888432062e4ad98d8baa229e5eb9f38bc218d510465c05529ff7c98a57900016",
+      "metaSHA256": "35ea4092f6443b1e2a15274f6e93d29c62a18ac8a0bddf81db5e5018028ae88f",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "3d26fdcfa8e8dc446adaa4eab35f59c2",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_회수견의_목줄.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_Assassination.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        57,
+        22,
+        1206,
+        1207
+      ],
+      "sha256": "ac1067a0872442b299c969b5c576d4fc16d9f14ade2857b6f309d1d15d275566",
+      "metaSHA256": "1c93c9b46b4ded6b89a6a58245df376b8974f7db52bd8de16e728f1b988fe8f1",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "1e7140fd02a1de44db12221586a68fc6",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_암살.asset",
+        "Assets/Data/Items/Perks/Data_Perk_암살.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_BoilingBlood.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        73,
+        46,
+        1123,
+        1208
+      ],
+      "sha256": "a1a5e6f6c296e32811d2002d118e67c31f79cf16dffd8360ee966621cb539e2b",
+      "metaSHA256": "16732a1654de922455cfb09c256dfa51b6b83e922c35aae7f0b790d0a2d0ae3b",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "f2db04d04bb2fa841b481769960d5d25",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_끓는_피.asset",
+        "Assets/Data/Items/Perks/Data_Perk_끓는_피.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_ChangingForms.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        53,
+        1234,
+        1254
+      ],
+      "sha256": "b484853d7ec00f98091962b415a38ef36eaad098b2adb644b4b8b1932df845c0",
+      "metaSHA256": "5f78ab97b2f8c60ea7053b957342adc71564a50003c5eecdffe1bc34fe4a0af2",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "21291915aede61a478fae8e849e337c6",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_변초.asset",
+        "Assets/Data/Items/Perks/Data_Perk_변초.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_ConcentratedVenom.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        65,
+        71,
+        1192,
+        1226
+      ],
+      "sha256": "fa110ff429a4cb3f40d9dbdcf13658b4d2d00aa288e10f450b74fa228c89d6f6",
+      "metaSHA256": "481d01dc3323b99ffb18038830b0e61e720df76cb58f0ede2d9ee20b6c77fdb5",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "2ef3e0b8bf080474fb569185a1f29ec6",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_농축_독액.asset",
+        "Assets/Data/Items/Perks/Data_Perk_농축_독액.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_ConversionImpact.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        20,
+        1232,
+        1230
+      ],
+      "sha256": "3840c9331574d34c638115d18e49b60ed16cb34dd5ad5a12a357e538c29592c7",
+      "metaSHA256": "a447c50b6ec73ce3634d81d9f42151f04beab3e0b09f407e0dfc7ec4c495b422",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "2e08cb14fd7c47c409ba4502c055571f",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_전환_충격.asset",
+        "Assets/Data/Items/Perks/Data_Perk_전환_충격.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_Counter.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        25,
+        55,
+        1218,
+        1222
+      ],
+      "sha256": "9fdae8996bfa483a42ac4eb6e4ce39398b9c4f45d0aba440acc261016c571852",
+      "metaSHA256": "f7ed7f024bfd74897df18a58fb49ef5ea7769a2430a0d6cc98b328b9ac85786d",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "c1e93dcad137a414bbed49601611c322",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_받아치기.asset",
+        "Assets/Data/Items/Perks/Data_Perk_받아치기.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_DecisiveBlow.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        37,
+        1248,
+        1212
+      ],
+      "sha256": "61a3a503cde372d4ae91310cd1263308a4dc978cc334941d313ee0f5e15a9425",
+      "metaSHA256": "c1d0d99e4bc4ebf164497024d1a1b5887ebc82e8acfd777a37bafc3d94123fe0",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "51e730a50d7519f4298ff54bff6e9016",
+      "serializedConsumers": [
+        "Assets/Data/Items/Perks/Data_Perk_결정타.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_DeepInjection.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        60,
+        45,
+        1206,
+        1230
+      ],
+      "sha256": "e26937340856c930d6bf154b10bcb9cb1f0dd1b524ee4d5f633e4005ea191296",
+      "metaSHA256": "4f09c15d489b599aceb44bd8d04eb46234f32dac418f7e6a84dce81c0fa56b53",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "053511f8d1f31f34c8dac0f8549014dd",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_깊은_주입.asset",
+        "Assets/Data/Items/Perks/Data_Perk_깊은_주입.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_ElementFocus.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        117,
+        39,
+        1248,
+        1254
+      ],
+      "sha256": "206ae854520068a02d0f8c6850981f5734dce686780867ca4713056ecdb84123",
+      "metaSHA256": "deaa3c295ff0abbb1c0dfc07ca8d3d122ed6734224fd2910673347f1e9947449",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "fba7c183fffc5944fbe5931b76c421b5",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_원소_집중.asset",
+        "Assets/Data/Items/Perks/Data_Perk_원소_집중.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_Embers.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        49,
+        39,
+        1212,
+        1237
+      ],
+      "sha256": "fc140bae759f050bdfe393f42ef568cf5c77bd559175b8b7158412fe44a2c4e3",
+      "metaSHA256": "723ba7fd5e12600930951da5523d31ec26d6e165dacf40cf9d17eab48eee77c3",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "fe1859cc6c363744fae898f9f3d6a95e",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_잔불.asset",
+        "Assets/Data/Items/Perks/Data_Perk_잔불.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_Exploit.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        20,
+        49,
+        1248,
+        1230
+      ],
+      "sha256": "1296536dd08f4a6a5b5bdab20f3cba80c3e3f9133f79a1b9637466541f534c7d",
+      "metaSHA256": "09a804c980a97869f316d3672ee8c09dee0bd0420a66388dbdb4720e5e96be1f",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "adeac8328699beb45a1b3922d500d59a",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_빈틈_공략.asset",
+        "Assets/Data/Items/Perks/Data_Perk_빈틈_공략.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_FireMastery.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        39,
+        35,
+        1235,
+        1214
+      ],
+      "sha256": "018977c98755a751463b054cf4a6734a9599ea95c8b0707c811c5e6b8cb60fc0",
+      "metaSHA256": "f4d7d81076dad30483eb676878fcabc27c0ff7dd5587e52808c1833f9204b6c3",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "f373833942dbf874880c60e8c0cd8825",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_화염_숙련.asset",
+        "Assets/Data/Items/Perks/Data_Perk_화염_숙련.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_FlowFinish.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        53,
+        65,
+        1224,
+        1226
+      ],
+      "sha256": "1570c9ba2db9a790e9d373d122935e03e13f68634781eb7b0fff09e5857d8846",
+      "metaSHA256": "a862f43f63ac431b337939a76ed3b62618db3cbc5940e334d410cc4d33329182",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "6afc440196659814d8a0c59999f47384",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_연환의_끝.asset",
+        "Assets/Data/Items/Perks/Data_Perk_연환의_끝.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_ForwardGuard.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        162,
+        45,
+        1144,
+        1220
+      ],
+      "sha256": "499243f0963b286a620245425e02964abc48407850d83d5c8cb100c30ea21b5d",
+      "metaSHA256": "98472603ea2b4d0c7c520cc94ae0033a3d7b129c9b836612f2a313e17426f1ed",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "ebd8b32313100df4d8edeae2ba864963",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_전진_방어.asset",
+        "Assets/Data/Items/Perks/Data_Perk_전진_방어.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_FrenziedFist.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        75,
+        73,
+        1234,
+        1188
+      ],
+      "sha256": "74c00c9f940e1aaa53e9a286a25655eeca2444c892743e219b40fad40b7bb82d",
+      "metaSHA256": "f3bbf6c110cb32c9b882bff33225c04724ff816104aa94d5dc8d3a52f61d8adb",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "d5e3391dc00efd74c912cd05d61c9ac8",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_광폭한_주먹.asset",
+        "Assets/Data/Items/Perks/Data_Perk_광폭한_주먹.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_HeavyWeapon.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        21,
+        1229,
+        1226
+      ],
+      "sha256": "81636e7bcb10a7d8df32a73939c17d908156ef7f14479a240af74c446274e950",
+      "metaSHA256": "cc286d220a1f140bef53e9be7448d7878e251ba6aa45f71cd5fb380ae3127b10",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "ff378e4a3c12a154baa59677f223e980",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_묵직한_무기.asset",
+        "Assets/Data/Items/Perks/Data_Perk_묵직한_무기.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_IceMastery.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        27,
+        71,
+        1200,
+        1232
+      ],
+      "sha256": "9c11ee543649a9c05401f563c904c7b3df841126dcc10b71c47b1eb5caef9692",
+      "metaSHA256": "ac677ede5f39e582c7ad3ff7ffdc3205086478eda567cbdd30cb1dfa35b01488",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "981200175db35824b9e8ab686e829dd2",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_냉기_숙련.asset",
+        "Assets/Data/Items/Perks/Data_Perk_냉기_숙련.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_InnerStrength.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        4,
+        1251,
+        1254
+      ],
+      "sha256": "67fe7f26b3f4fa0e67dc32311bfb76f7cd2e3dbf52001122aa6f74dc68a9302d",
+      "metaSHA256": "790b1a4e1cb6c9b295c8e97f05fd069a1bacd2b68d718e195cb4e6c4551c1838",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "432cda68f9d56a84d98ed2322e9474d0",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_내공.asset",
+        "Assets/Data/Items/Perks/Data_Perk_내공.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_KeenInstinct.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        70,
+        142,
+        1186,
+        1156
+      ],
+      "sha256": "9dd37a9c5c62deece875bd0c1fe8ffdd8a9581446cbdfe249851d90efc9f57a0",
+      "metaSHA256": "81a730bdba2b0e084d2125e0df1055306c46f38eb919bbffaaf1e4b5ad5dfce7",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "f1f20fe054f5e7042a8c2fc934fbd24b",
+      "serializedConsumers": [
+        "Assets/Data/Items/Perks/Data_Perk_예리한_감각.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_LightningMastery.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        49,
+        37,
+        1220,
+        1218
+      ],
+      "sha256": "e38ece69e01dd909059a3e4008c3e42f8df04330dbaef48c8939b70f79fb2b3e",
+      "metaSHA256": "ac2f2973ce901c932e0a1688cc60d5881162c29f8f96956aff62c020aaae948b",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "868c2d28c7f187b4b87508526d79b54b",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_번개_숙련.asset",
+        "Assets/Data/Items/Perks/Data_Perk_번개_숙련.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_LongBlade.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        19,
+        1240,
+        1220
+      ],
+      "sha256": "ec899fb3f9b995dcce07660115582c784cc69c4a6f75ee55595fb85139446ce1",
+      "metaSHA256": "06e78f2713b43591cffab4f68575e597085964eb187338d0f5188940e8d9c402",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "bc432de89221110448bb363b17121263",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_긴_칼날.asset",
+        "Assets/Data/Items/Perks/Data_Perk_긴_칼날.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_ManaBurn.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        33,
+        65,
+        1226,
+        1229
+      ],
+      "sha256": "35a34259e498ebdd5d50b8ff4240405a2df5a736164110367323b90cdc13960e",
+      "metaSHA256": "bc74c851e3f30cd95f4968f0d1d0060845a9db2f7bd4e1399c2673b34d218d39",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "5d2c785c41c91e14ab3671c7716c71b6",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_마력_연소.asset",
+        "Assets/Data/Items/Perks/Data_Perk_마력_연소.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_ManaFlow.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        17,
+        9,
+        1206,
+        1254
+      ],
+      "sha256": "47ded859e611d4b1736ea814a3f27eb309bcbdfd9e59e6b053b43423f9bdcc3c",
+      "metaSHA256": "52af071f64ca81c2d6f0709c5a4f3e5805889e31c44ba437a4b17c768b4384e8",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "aad312ba3eb28694cbb933638b91b235",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_마력_순환.asset",
+        "Assets/Data/Items/Perks/Data_Perk_마력_순환.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_ManaVessel.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        81,
+        37,
+        1208,
+        1254
+      ],
+      "sha256": "214af633bf1dcfe86939400610bbd3329c74aa7c87a8b3f5376c480f6da2ce9f",
+      "metaSHA256": "a439b4cd531ba0b3f2741b7352a4309b312e3472e99a0ab2b9c08d1ca0fd1f5b",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "9a222a94072ea584da47fe03cd8d26c9",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_마력_그릇.asset",
+        "Assets/Data/Items/Perks/Data_Perk_마력_그릇.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_OneSchool.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        21,
+        1238,
+        1236
+      ],
+      "sha256": "ad8434f33148f99ff83b0e0f41a93961566dc7fff0034717dfd58597e0c59bb9",
+      "metaSHA256": "571d81580852c5fe8232be5b23988b35efb048ed4631a1dd8cbf8864f9f45bb8",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "af70c7abdfc4a9d42a9ed62bd8bf30f2",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_일문전수.asset",
+        "Assets/Data/Items/Perks/Data_Perk_일문전수.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_ParryEcho.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        39,
+        1226,
+        1223
+      ],
+      "sha256": "dc54614eaee7d380b7a60d484ba97df6376828e0b103f3e5fb8a9b677cf49967",
+      "metaSHA256": "66a5119737c4de6110bee5ecff268bc6b0bf853eedb61f42bef133456bf53da7",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "ae04e4b91157e4347bf57ae3e2573804",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_패리_잔격.asset",
+        "Assets/Data/Items/Perks/Data_Perk_패리_잔격.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_PatientDraw.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        76,
+        23,
+        1200,
+        1238
+      ],
+      "sha256": "b3fa4418fe559729e9769e293a28c59f3e949159aa343a7ee17490f7b9e250fc",
+      "metaSHA256": "96c9a0f357eb3ec3329302efc0745cde7407519dd79348cf76cf6ebbb0ae7ee9",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "c84c387a26af2094ba8854f3da5ead82",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_축적_일섬.asset",
+        "Assets/Data/Items/Perks/Data_Perk_축적_일섬.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_PoisonBlade.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        45,
+        78,
+        1216,
+        1230
+      ],
+      "sha256": "9435c8ffbd89af3ca26119a06f3e045f411d6bf42ab6a4e29a056c55c19e8095",
+      "metaSHA256": "309e165eff1defca61fc6ddc050a122415ab296a9341ebdd88d345ed93ab7d52",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "f8589811cb1d309498ee2dbb03f0ac03",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_독_바른_칼.asset",
+        "Assets/Data/Items/Perks/Data_Perk_독_바른_칼.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_Pressure.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        33,
+        1240,
+        1216
+      ],
+      "sha256": "66954f7e4fba746710c7a211b0f647124b49f6bac6f16b2514561089bba48f1c",
+      "metaSHA256": "98984d55eda2cb338403c41f1fcbef588cd9d302fd972e5f9c9d0f333e9e4cb5",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "70caaccbc21dc5440a7399fda4fab92a",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_압박.asset",
+        "Assets/Data/Items/Perks/Data_Perk_압박.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_RageWeight.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        17,
+        101,
+        1231,
+        1159
+      ],
+      "sha256": "39dd5c03704bdc43cb794a6a16e2dc9068087e39903a6e6be9740caa11a5837c",
+      "metaSHA256": "f5ac6cef12fe7a93afc3e90d50645a5d547dfc82169e8692a38ad083c5a4b80d",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "1d41e713ee4f9984fb2a8792cdf4b5bc",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_분노의_무게.asset",
+        "Assets/Data/Items/Perks/Data_Perk_분노의_무게.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_RapidDraw.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        34,
+        74,
+        1246,
+        1221
+      ],
+      "sha256": "8fe4a24ae9b943e2a2ae0ea124a28473699f2ad3b497b210c157b643e2c828fb",
+      "metaSHA256": "6e08ff73f25da8bfa3447d6a9711d72c84c7f1c7a8ff919b444d9f5ce84c67a3",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "6f79085a34b09104e800be96fc1ae428",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_연속_발도.asset",
+        "Assets/Data/Items/Perks/Data_Perk_연속_발도.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_Reform.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        36,
+        39,
+        1222,
+        1190
+      ],
+      "sha256": "379818a05ea820a00faf9b42ce61feb96d4ff59d67f7dcd6180f1b553541f5cc",
+      "metaSHA256": "1f35b40dd4be19d02728e3da1758869412d69eb2953dfdd90817d66c45d785b3",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "2ae578555747e1e43857c76b9376d024",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_재정비.asset",
+        "Assets/Data/Items/Perks/Data_Perk_재정비.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_SharpWeapon.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        65,
+        1211,
+        1218
+      ],
+      "sha256": "6a6bc4ba91f07df31e4582d97a6888c5fc091906bd2a82874f7a99d85bf73121",
+      "metaSHA256": "e84e7c6ba87ffbe41325f2cf1c885258e2aa23645c4e8041805c7408f949a54d",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "22855ddae8699d64b92b99f6afcbddac",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_날_선_무기.asset",
+        "Assets/Data/Items/Perks/Data_Perk_날_선_무기.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_ShelterCounter.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        75,
+        1182,
+        1222
+      ],
+      "sha256": "20165729983838d3765b51a2b8e9544830e931ef00eb15da27238e9fe4757014",
+      "metaSHA256": "649557cee026a2cc8eb0c2f7727d13d4b608eb312fdf5af5b995598f98d88e2d",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "a24256bdd5dee324dbf564c8c178ed8c",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_호신경.asset",
+        "Assets/Data/Items/Perks/Data_Perk_호신경.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_ShieldImpact.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        23,
+        51,
+        1214,
+        1182
+      ],
+      "sha256": "40acb6a72f5a820c747217d514d98f95db51bb5b50c9cd8f7f02cd2589d8ed20",
+      "metaSHA256": "0159f3516e6f9bea25a9a2a4a8c4c6bd2f7671fd152e1051ed1b18162d709146",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "eff301206579f6f45bcc48531a194cff",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_방패_중격.asset",
+        "Assets/Data/Items/Perks/Data_Perk_방패_중격.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_ShortIncantation.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        65,
+        47,
+        1182,
+        1182
+      ],
+      "sha256": "4ecd73f03d110bc8cb4906f1db7eeb5a0684cc0e213a99c16e18e9a5b9694646",
+      "metaSHA256": "1d1afe39a9be36c21c54359a79d4d4d9214e0353973beb9ce0a689fa0bbca9da",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "d21f132af1540494496f7fa117462c70",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_축약_영창.asset",
+        "Assets/Data/Items/Perks/Data_Perk_축약_영창.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_Spellblade.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        67,
+        1208,
+        1232
+      ],
+      "sha256": "4cb82d0735dd0ddf4ca05c252e76a68becffe4d0187155a4a2bdf9f152fdcf6b",
+      "metaSHA256": "3f55ebe75286175c1d3b8a139b09418bdd6e2c6dc304dd9276107ca10f40a4e9",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "6f1694c7491f07744b35818434cf98e9",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_마검_방출.asset",
+        "Assets/Data/Items/Perks/Data_Perk_마검_방출.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_SwordRecovery.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        0,
+        1231,
+        1254
+      ],
+      "sha256": "0ced494819cbe5e450a2e28eb088eccf3c7a43026cebaa2f6f8cbacdf4cfc027",
+      "metaSHA256": "4cebbb7b8fcba7781ca763d39fa1d09ea3f7ffc7d5ae3130280aa4f0bfbd00fe",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "1fd8e1313a406654baf28eec72f12166",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_검세_회수.asset",
+        "Assets/Data/Items/Perks/Data_Perk_검세_회수.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_ThreeElements.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        19,
+        1236,
+        1203
+      ],
+      "sha256": "be87fadc08dfa9d9d6f96408607b5e6070ecfc041ac3ab84ad751c66c70f91f0",
+      "metaSHA256": "e4b42c782134dfd5814540b78abdfe10570f0564a1ef88319d2d2beef999f095",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "e6fdd0b73be39a24baa461b7a0014422",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_삼원_공명.asset",
+        "Assets/Data/Items/Perks/Data_Perk_삼원_공명.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_VenomStrike.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        26,
+        1223,
+        1246
+      ],
+      "sha256": "b0c38190c4e1323d308b6875daae0f447d456d903f4bca51a2c66b980057429c",
+      "metaSHA256": "29bd19181e07f18030fed4dc6272af9471e9f1d83dd6f9222a2bb08d4ff183ac",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "e63c95689dc5662478b579e9ad6e6060",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_독살자의_일격.asset",
+        "Assets/Data/Items/Perks/Data_Perk_독살자의_일격.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Perks/T_UI_Icon_Vitality.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        97,
+        55,
+        1126,
+        1125
+      ],
+      "sha256": "3afeaf4b8ad4a757df383f501e4a77858fbb96e7e73922feb9cbea74304a0703",
+      "metaSHA256": "5e2b41cbf5a199e152c458b58d12de842f6e558104ee9086d6c637f24e17e692",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "3bc8f87382f5de44688b7e194713e68f",
+      "serializedConsumers": [
+        "Assets/Data/Items/PerkAbilities/Data_PerkAbility_활력.asset",
+        "Assets/Data/Items/Perks/Data_Perk_활력.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Potions/T_UI_Icon_FatiguePotion.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        41,
+        65,
+        1194,
+        1174
+      ],
+      "sha256": "88161f16e9d427f171619753d1f4c1aa8aa3849106f9eb36c569857c23ad0690",
+      "metaSHA256": "0d6a40ab69c97699dce90d06812d882f915794bbf8debb7844587fbc9f04cff4",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "cb7a0222c72d7ff449c624bb6735ca71",
+      "serializedConsumers": [
+        "Assets/Data/Items/Potions/Data_Potion_기운_회복_포션.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Potions/T_UI_Icon_HealingPotion.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        49,
+        23,
+        1226,
+        1223
+      ],
+      "sha256": "3f88fff5a4a49936035deb5b41990a4de480d73b431a8fa7fc0cec97621db769",
+      "metaSHA256": "4fa8e2a05f5976cfe861678ae10595db42a4c741413dda29eaf86355c48f7f94",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "51b87f4fadb5e76468fc70b93c52026b",
+      "serializedConsumers": [
+        "Assets/Data/Items/Potions/Data_Potion_생명의_포션.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Potions/T_UI_Icon_OpeningRockPotion.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        91,
+        19,
+        1190,
+        1246
+      ],
+      "sha256": "dfcc8b8e4641112f395e0a201cfb18967f6604c79f8e4afbc4c9502186c01ad7",
+      "metaSHA256": "6df09159a2bdfd962163ce5dd7fc541075a1f50913450a14726954b81dbe03c2",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "a6753fbc209cab2428e97e0fd3cf563f",
+      "serializedConsumers": [
+        "Assets/Data/Items/Potions/Data_Potion_돌팔매_포션.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Potions/T_UI_Icon_PoisonPotion.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        55,
+        23,
+        1240,
+        1210
+      ],
+      "sha256": "fb051d393b2f759d477925c20391d6db96424d8fd4e911522654383d0067035d",
+      "metaSHA256": "bcf3af747b604c66522eedeed0fbb5201a8186256e9587fc72db32e0f00454d5",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "3605656a4ad607d439eb2bd432da6325",
+      "serializedConsumers": [
+        "Assets/Data/Items/Potions/Data_Potion_독_포션.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Potions/T_UI_Icon_RagePotion.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        35,
+        1186,
+        1228
+      ],
+      "sha256": "0339366050696689442886069c8d7fad990f0f69fdb143200a22ba29136dbf51",
+      "metaSHA256": "29cd3a20169ece7917d81013948d5ccbd7ae70512999a69e1dd0b15accd39a94",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "dc08bb377cf34c14a80a771a95bef5ee",
+      "serializedConsumers": [
+        "Assets/Data/Items/Potions/Data_Potion_격노의_포션.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Potions/T_UI_Icon_RevivalPotion.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        31,
+        8,
+        1210,
+        1231
+      ],
+      "sha256": "f0921ba3043e339d0653f7fd4eb9f4de5bb86757abfa717d17085d895443abf1",
+      "metaSHA256": "44b1a6ce51898b766a2576bbb00f0458ccb4ab3ce3cabf3008a461edc1abf716",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "207a2c7fc0de14747a55e3f3ebef8377",
+      "serializedConsumers": [
+        "Assets/Data/Items/Potions/Data_Potion_살아남은_불씨.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Potions/T_UI_Icon_StoneSkinPotion.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        49,
+        33,
+        1166,
+        1231
+      ],
+      "sha256": "9301f9538604e2eb8ab122e6d82d0bdbc11057b6064763fe52881ee78b5743c6",
+      "metaSHA256": "76c30f0c36bccadca5a1329cd88829354eb0bd54c214da302aa3993bd16898aa",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "721bd31d6d30fa64da34318786179765",
+      "serializedConsumers": [
+        "Assets/Data/Items/Potions/Data_Potion_돌갑옷_포션.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_AegisBattery.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        71,
+        48,
+        1196,
+        1214
+      ],
+      "sha256": "55e6f4737b66391486690b2c237c9d5b494e972091d955dcaee70fdac6bd4286",
+      "metaSHA256": "c4afb5bf5978106e2e2885aa92dcf2a5cbd4abb7508a77953e7331b88f53d063",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "f9da84ce49ee73746bf78075d37594d7",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_이지스_배터리.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_ArcaneGuard.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        49,
+        1210,
+        1202
+      ],
+      "sha256": "1f1228b408b4f3d88c3c37d73bbee8a0eb11ac9dc11bc4fbbec172037a33051f",
+      "metaSHA256": "2b5ec62f724fca6584e7c5048fd8fa7b1556c65a8ad0e0a07e3ab837d227f1de",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "b87143ce1ccaa574cbff997513e95923",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_비전_방벽.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_AzureTalon.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        23,
+        37,
+        1240,
+        1254
+      ],
+      "sha256": "e36f1d473ec9ff2ec4ddbb49ff120ce3c0e3b24c452cd8e355cf9ea985471d06",
+      "metaSHA256": "98d0ddfa18de83e3d521c2ecc881683d02e87a30942f5026638d28cb47abbde3",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "e62258e46a6d7b84fa3225e59e2f7473",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_청색_매의_발톱.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_BloodContract.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        23,
+        1232,
+        1254
+      ],
+      "sha256": "4e675c8e1b5bdd62d8102ae68f3d13c15b8891660d9c36b28a914be1cfa09a20",
+      "metaSHA256": "035ec0b276920bde8f8586cde765d11ffbb8d2a08fd2245da2d51c819845a940",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "defdd0a2e7b9727428d6c024b001f109",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_붉은_계약서.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_BloodFrenzy.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        49,
+        3,
+        1212,
+        1226
+      ],
+      "sha256": "d6c5a03130b663df3102b678419b2962e64c5660edda05747d54e09cc28243b2",
+      "metaSHA256": "c7ee94f52120cf393277b4ff6e7bdd0ce438396253adf727443e887d68d6e7e2",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "2ab3dcf176e572c46814f49f27286ce9",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_피로_지핀_불꽃.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_BloodlessDraw.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        9,
+        0,
+        1244,
+        1254
+      ],
+      "sha256": "fecae5fc7f3854c007639f42ccc6f3ea5fe46b38390255a331357ef9e994ca9e",
+      "metaSHA256": "528019ef5b0fbd4cb050f259810715ee63372e3d88962e57e92802ef12bf5239",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "8da7d8439eeefbf4984db2bf6e165e8a",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_피를_거두는_칼집.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_ChainMaster.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        33,
+        1236,
+        1254
+      ],
+      "sha256": "64b5c852b12f8053b6b71045f08a9dc4c5798aed83e6d73ddf6fe604541f79db",
+      "metaSHA256": "8ada0c947e52ddf3531f6c38363a3ccd5cb852bbff7ec266a03b012614c9e492",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "b2d6cae80f09d4440834db36e251d2d3",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_뻗어나가는_폭풍.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_ChargeCoil.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        71,
+        23,
+        1244,
+        1184
+      ],
+      "sha256": "065fb39bbc9d27ccc4ca19c6f4824b96a3a2e5eceaf4f1eec94a68f987a8bfc7",
+      "metaSHA256": "1de8f1658e451031e47a996c4d1aa5062a07ac475101f7dcc03fb1bb83bc5052",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "0573a9a6641d12346bc5bd132286f84f",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_차지_코일.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_ChargeWard.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        41,
+        21,
+        1194,
+        1174
+      ],
+      "sha256": "35c50b70c75b452fcb0533de1be687508ee4e9ac4921118e8aa507342e2a1deb",
+      "metaSHA256": "be1b126762df49ff6542e9a00149a882e83c979b1438c5662f9376d41464e3c4",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "613c6515dd8b6d043a0b61bc8ef9ee99",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_검의_방패.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_ComboLeech.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        37,
+        1236,
+        1254
+      ],
+      "sha256": "3eece2175b1b66539a235ca4534709b1f53262aab6d2f654206d424c34ad5778",
+      "metaSHA256": "abb6cc750a3e04a11baaf2b088277f6c1791087b8df4f420b34f8e8bf51a3ebc",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "81ef9e4b658807d4caefbde4ea9393eb",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_생명의_초식.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_CorePrism.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        57,
+        19,
+        1232,
+        1254
+      ],
+      "sha256": "83bb12a67cae651a9c1edf049c55079452d2dfc932f0c1fc3df63a250997aead",
+      "metaSHA256": "7f42cf178e3584674acce7069f929dc7d4b26ee1534709fe0191438d2d0846c5",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "e47d04f575ed22e47ad6b0c3b00064b9",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_핵심_프리즘.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_CrosswindCharm.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        31,
+        14,
+        1236,
+        1230
+      ],
+      "sha256": "e64d0312d76fc053c5e5507156aa520b79914eb65fa60058c98618fb71740c8e",
+      "metaSHA256": "337046c9aeabb7e1704b60f8d93d575f54b8c02c9af3a6bd9ede864d31645123",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "8c39d0888cc833f4ba9e8a333236e897",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_가로바람_호신부.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_DeadlyDose.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        47,
+        1240,
+        1254
+      ],
+      "sha256": "5db3918c256d9c8676381b6ff36e2c605148619d09d956f681429b28b0da826b",
+      "metaSHA256": "bdcfc696836aff6cc44e4ad7ee82b31d9fa32100a2bebab6869ef2362d27521a",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "facc4176cca09b148beb3344a538ab82",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_치사량.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_DeferredPain.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        57,
+        13,
+        1234,
+        1223
+      ],
+      "sha256": "927bc2fa3550021a5d9ab9e6be5874924dee94ead885489acf7ae6cb21aaafa7",
+      "metaSHA256": "18fb7a60b834ffa597e96997f430e1afebf9fdb1d13a98a6d88e1fcc79800238",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "4a32f60b016c19d4d902b80f691372bf",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_늦게_찾아오는_고통.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_DistanceMomentum.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        37,
+        1184,
+        1254
+      ],
+      "sha256": "510a1ea9dbff5f0499b6f4d5d7e68ee454838d5a8a7ead25c2696be9c5f615c8",
+      "metaSHA256": "14eeb084065c2bf770e042310c2b7904b43ea2c7035f75f385e5c1196cc7ebbe",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "0d07cb31d193d2844a830c6c9ef9d51d",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_장거리_잔상.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_DoubleCharge.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        23,
+        1225,
+        1254
+      ],
+      "sha256": "a0670d64da9d2fa5f9b4c731446f742d37172aa65688b50f74e5a2a5f1e762ba",
+      "metaSHA256": "d7583e22b3459c40e8574114d9ebd2b2fc6e64c6c44da545ae7988bac1274cb8",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "2dcbf3e4f1f1f6c43998ff7053ccadb4",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_이중_박동기.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_DoubleDraw.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        121,
+        2,
+        1248,
+        1198
+      ],
+      "sha256": "9c189ef6bdc56ce962e693edc12b97b2940429bf96c6afd38581ca89632f4bd6",
+      "metaSHA256": "831c1b429a8a1611a9a3299104272bad4f3161dbeadb905d5e819bad7f9a15c2",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "b63b2696eaa720e4da695228a00a8243",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_이중_발도.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_DrawMastery.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        39,
+        1198,
+        1204
+      ],
+      "sha256": "550964df618ac777e99292278778f0d401e8aaa13e57e030d34d0f194b1dd0a5",
+      "metaSHA256": "ebe62f3b715212b3542b37a206cc3e3420ff023ac05c5d0cc6a40d77a0325997",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "7f0dd66ef4120c441a37b11a002c024e",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_일섬.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_EchoSpur.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        25,
+        69,
+        1222,
+        1254
+      ],
+      "sha256": "084b66e6c3c584ce8cb1e7a89bda660b20057f5b0797cbd47c76d1fcbccd31d9",
+      "metaSHA256": "9cbdf77f7dc786b158bf5c7dbcafafbb1f2e619fe0c5a7889e8515e8906587c1",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "254b15f03c77fc5439cadd5260d1777e",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_울림의_발뒤축.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_EdgeCharm.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        46,
+        1212,
+        1222
+      ],
+      "sha256": "5ea95518c2969d8381d4d6a906f75956a27c7b3a78f0dbacfd95e0b8417ae7ea",
+      "metaSHA256": "8c525ce348212cad57062667f0026c8df338878a80a5895746d738173d3ce453",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "c9730472167ef32428eb41266f728bb7",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_날_선_부적.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_EmberMaster.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        25,
+        38,
+        1216,
+        1254
+      ],
+      "sha256": "752c658f3c126d1d475ec26cb419a6e1d92fdb76a084ff08860a0a6e42f0406b",
+      "metaSHA256": "61873d517559986b5cf102ab593f243df74d85e85c209f1eb5a59d0478fcb687",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "f49ce1b24e85fb84ca528c8ddbb8b823",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_잿불의_왕관.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_ExecuteRage.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        19,
+        1216,
+        1236
+      ],
+      "sha256": "5e81b0d1000b4a34a17b8a47987ace8d22a4d6c1bf8f65043f057a9b639c8270",
+      "metaSHA256": "8bf97acf1ec3752fb704f64ccc2c007a2ac93dae06166e96414e4f477e9cf053",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "903ea411177b2794bb20f3a220d00e7a",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_사냥은_계속된다.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_Executioner.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        28,
+        25,
+        1253,
+        1254
+      ],
+      "sha256": "73b26659021bc2bc5581c2a251423c261e292ff06f282cb953f0f93ea92e3e81",
+      "metaSHA256": "fd2bbf270f4e7e9986bcfb3222dbb7cb549aad0fece30d6669fe67c850b1bea4",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "f7ee9c05cd71dd04f91955cf5cd4b4a4",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_숨통_끊기.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_FirstStrike.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        27,
+        17,
+        1236,
+        1202
+      ],
+      "sha256": "86254279e8eced8371e4c6f8371404fb6210ca862acab207ce292a0ac1f3cd1e",
+      "metaSHA256": "1d55d6af0e46491a2777e148643fe958b065761eb6b1a127a8f33285ee768574",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "68a301f5c8e94d04d805bf1901e37cf4",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_단_한_번의_암살.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_FlowMaster.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        49,
+        61,
+        1234,
+        1220
+      ],
+      "sha256": "33f98daac490a92d56c1ec0b78384b5848874bae9aeb62b5e3847a39d78243a4",
+      "metaSHA256": "44d4c1795f29cd0012b119987b4cd4f756ce181743ccf8121a3e9654c0f7694b",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "360f4e28f258acc42a575026cc6fcb86",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_끊기지_않는_연환.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_GoldenTooth.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        91,
+        21,
+        1238,
+        1203
+      ],
+      "sha256": "9dd843a34a09543e989f0c495f43b2cd65f92ba3880871ebb36f033f9f7afb86",
+      "metaSHA256": "e371ddea430886d5cdc975396f77a16851b2460647ac83dccfb7473fa60b081d",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "0f2b75cac4a634b41827d1e5a8ef8a45",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_금빛_이빨.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_GuardianBell.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        21,
+        32,
+        1233,
+        1236
+      ],
+      "sha256": "58cecd7edd9dbed33af742a21bbcc26fd901670611c1d085fdcbb9267725fa00",
+      "metaSHA256": "db5534ea4cd3f9c0106a79d5c0df298d93953a51fb667c8b800bbcdb2b39ed06",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "86c677d0d609fb3439f7a640f559ab8e",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_수호의_종.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_GuardNova.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        19,
+        1240,
+        1230
+      ],
+      "sha256": "722258d63dadb632a5bbad98aa7f70f1aec256275982b760adeaab31fd0e6393",
+      "metaSHA256": "9523c5173c2ad7f1f5aac6e4f1bf0b4b66c8459d78ca478f60574ac9b94c1f8d",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "f47fe20c7f3e7884a8d5a32c987a3c31",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_수호의_파동.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_GuidingWisp.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        56,
+        30,
+        1232,
+        1230
+      ],
+      "sha256": "a793de5e145c7c88ec80bb154f39d6e84d9b1df6dff136a38440be7a6bccaf72",
+      "metaSHA256": "2f8ba89d95c81326962ea25d3649d4eb4e9583b8fca084d5eaf71f3966e4a08d",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "07660f1d8fb3f7442b8c7b8d2be657b7",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_길잡이의_등불.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_Hammer.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        23,
+        1238,
+        1254
+      ],
+      "sha256": "ad45005b75e2a87e7e37466e7143187b86fb7e01a11d6545d243459d58faa90c",
+      "metaSHA256": "905f2629bc5f2c5d163c4567bced8520a89c93f4bd775031bf646023cc45e1b4",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "5d44090f3460eab449b332e4127dcae1",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_철퇴의_가호.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_Hourglass.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        51,
+        45,
+        1230,
+        1228
+      ],
+      "sha256": "cbf2c004a24f2d976fbd689307bcf03819f9ecb35873cdf1a63fe66b4d5c17d1",
+      "metaSHA256": "c898f9b0014910546bedfad1fc4086aca9c871db56a5ab94b1242d34fa6e7ebe",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "ae5b8c9ecf340c84a9b24e0668f9e7b8",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_깨어진_모래시계.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_HundredFists.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        49,
+        1228,
+        1212
+      ],
+      "sha256": "d4cec9f7ccb73734b349f9e12d0bb356cf122d36f1a595bc1ec92d9b0882fb86",
+      "metaSHA256": "b6a0520f29d2b0a81427d12b1071b480b6d380537c85221e7325e6e97ff43edf",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "4f6c03d7c0bdf6544bc25ab781d92e95",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_백렬의_극의.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_HunterLantern.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        49,
+        1244,
+        1238
+      ],
+      "sha256": "28abd4f057417500fadec76ef808dd5d24cfef87e8b9e7ee32c0a92bd5853bcf",
+      "metaSHA256": "df1a6777a77c98adc9043c297edc56b4d42a3806d44495f3eaa0f91d37f4020d",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "2fa63753fac0b3645a1e3e50c99c38d2",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_사냥꾼의_등불.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_IceFocus.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        55,
+        105,
+        1234,
+        1173
+      ],
+      "sha256": "2cc6a5c1e017d91888d6f044e63a0bd6b7e9af51fec7e2d5b656c3af9e0b54ec",
+      "metaSHA256": "62ab4fe0b32758fd4ccfdc7836f28b496c96135339555f660302ee9814f887a0",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "f173df4dc5436e44fbc065e2c32330f5",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_겨울의_시선.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_IronFortress.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        27,
+        1234,
+        1220
+      ],
+      "sha256": "9b81792f4df970e37b5045b44469869d2fcab1d3b28e9fd097e026e79d2c35dc",
+      "metaSHA256": "b10bae8e952c5bc775ecc0496580ffb13ba0ed02c807c6516c9e36252624625d",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "3a28028f828cce043a8ed770b9cfa605",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_불굴의_성채.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_LightningRod.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        35,
+        19,
+        1242,
+        1254
+      ],
+      "sha256": "120e5a274d95f2f773ed7758a61a5e3e179ca7a5afcc65b74e7591e21796dc5a",
+      "metaSHA256": "1bf356896515d8f991dc052ddd48cc60ffa83acdd5e3fe6ff762507738b891bf",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "c659db28582902142be71aed7d2609c1",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_피뢰침_지팡이.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_LongDragon.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        27,
+        1238,
+        1254
+      ],
+      "sha256": "e9aea20200900b382749a3ad825abf6ca26d7d9afd152e1ddb7884abfff09176",
+      "metaSHA256": "0b7e642c9a70c381c4590a7220bf08e9a7fb91f08746797bbc090008b656700b",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "b7c4e6a74fee46e43886fefdf0221fa8",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_유룡의_두루마리.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_LongRage.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        9,
+        1214,
+        1254
+      ],
+      "sha256": "835e797386fec167af261811281398e2c48ae844f9696fcaa0c6a4cca47cc5f7",
+      "metaSHA256": "c59bcce6fbfe71d1b236f6457df935700bac61268face6c015b2d6a3e60932bd",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "66f20d4f2d3452c40be51fb62543f840",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_끝나지_않는_격노.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_LongTiger.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        27,
+        47,
+        1240,
+        1254
+      ],
+      "sha256": "541f1c7c68956e3ae61c2133cf0f651183205060dafcd52a4385f585f0df2193",
+      "metaSHA256": "eb2358a7c0861e6af3ff98cec5f8e65d066ae32637c08cd5d1e5ae2a78eb61c6",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "617a4099cc14a054884f46a9a856caa0",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_맹호의_두루마리.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_MindfulGuard.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        49,
+        1224,
+        1254
+      ],
+      "sha256": "78704d96167dba48843ee421d6504b4331a2217a1665c79917a528907d133515",
+      "metaSHA256": "8037994dbb2427a58ce3e016dafe4d7a1481e05f4fc6b2d8ff6b6adeaa8ada46",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "ed49ab0cb83eef74d83b8117050c11ec",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_주문을_잇는_호흡.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_PainFrenzy.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        21,
+        1230,
+        1254
+      ],
+      "sha256": "8ac4151326fb76f1d9d9a8f3d0b9c901c8712b51f50b869dc30d05b0340df361",
+      "metaSHA256": "0270ae79aa086477225aaa70c13fe366f9da47f345708344c95d4cae68d89637",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "f1b009400fcc9d748853a05efb58fb2a",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_피의_각성.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_Paladin.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        25,
+        28,
+        1234,
+        1234
+      ],
+      "sha256": "8b01c89ee98e298225b3947bd76f72a09f78e2603a17a5a2920a61d015b50495",
+      "metaSHA256": "ae233b173f8e064eb4538b38b19acc455d888de712a09df991723936df1ba3dc",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "2c8eb1ec596c0fe4c9254bae0e08e4a2",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_성기사의_길.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_Parasite.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        84,
+        35,
+        1198,
+        1238
+      ],
+      "sha256": "d2e1aff705ed47a6e71f5ef12983e7fa3b7919aa1223ef231fff7986c39ac8f9",
+      "metaSHA256": "be0c4646bdbdfb9b03f18efbfe2daa59d9d721a7765361db5b31178708c1f111",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "91d2756d3120a014e808e7269885c3f0",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_공생하는_씨앗.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_ParryRecovery.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        39,
+        19,
+        1228,
+        1230
+      ],
+      "sha256": "46fc30aee1577690a42f24a1f7e7fbca3914b5023a65624aee869f16e1398610",
+      "metaSHA256": "1287b8dadb869d23bcff858d7cdb90e2214e332c3be8853caf4950f6dfa3bbe7",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "79c80f8b84647a649815aac32da76cd4",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_틈을_베다.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_PatientSheath.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        31,
+        1240,
+        1254
+      ],
+      "sha256": "688aa23c1692c1081904e04bace359b7a03cedc88a2482d12e787eda373d8704",
+      "metaSHA256": "7327a94af3dbebd8432c5cdea59cca8b4a545e6d908c01bfe2a295b2e6a401b0",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "0766494dab6c15648a6233529f000927",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_기다림의_칼.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_PerfectMending.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        35,
+        1188,
+        1221
+      ],
+      "sha256": "6180b41a173a1a1c656edbcca35ab6ab41a6d6af7cb7f3455b74f53820c2a7ed",
+      "metaSHA256": "39d5d7b88113feb0be38c18c1b5271f1103b178e37cee334fb1ddfe4711418f9",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "8157b7e584dc98d43aa69cc58f5e1b78",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_완벽한_수호.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_PerfectRiposte.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        53,
+        1241,
+        1220
+      ],
+      "sha256": "2317067b694de6999d73bc74b67ef8131d25aff42950af43f422bb9042f6c5a5",
+      "metaSHA256": "534ede9ef48866c6dd610836fb5566e18eb4a23b0202ca124eca30bc24ef07c3",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "8bab739c7465c844ca027a49f398ac82",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_되비치는_검광.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_PilgrimOath.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        49,
+        111,
+        1221,
+        1228
+      ],
+      "sha256": "bd30523c14767dfc644ce1805091a502dccf9a1a240ffc34a3a33190a66210f5",
+      "metaSHA256": "2865ecc9235cbe816d8cc66f347db48812f45ee664c0e1782ee3b22c98f0cc0e",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "8da466e35cf8d8f438d2442283145c26",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_순례자의_서약.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_PoisonLeech.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        37,
+        1216,
+        1238
+      ],
+      "sha256": "b396e63b93ca40a4ae9d360cc668fa7111effef8611ef3db3c3c6d728c0e5687",
+      "metaSHA256": "647051b2971acbcc2c546952d94ae4284c09390f6097b16fd92ba334c4d8f4eb",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "64a79fd5c626bf14bb0b99a4393b08c7",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_맹독의_생명줄.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_PressurePoint.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        9,
+        1234,
+        1226
+      ],
+      "sha256": "4598cd0b5de66df01bc9ce97258fda1c2d42ef9210b5d6f766f54de8760e7680",
+      "metaSHA256": "01538c927e0fbf666c0c9ca6818d31ee97a2c33f1d7df61cdf780af41d14d582",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "c5b6d153022787f449a9d88f64c34baa",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_기혈_파쇄.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_QuickCasting.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        23,
+        1222,
+        1238
+      ],
+      "sha256": "ddc1f21a8d5bd5c56b536848eb10313a4d85a7edb1832f65d6f485029a569af1",
+      "metaSHA256": "1ddc2ca6147bd563cdb4fd47b73e156659ff33317f96ae486c1bfee3cb513795",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "33aaa0cb56e57504f884de9682294dbe",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_축약_영창.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_RageCharge.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        37,
+        18,
+        1234,
+        1254
+      ],
+      "sha256": "e66e976194c20bab18aa942ff63ba7e0a15d772baac8b0b941413af9e90b077b",
+      "metaSHA256": "c7164c352997b9a9b384efcc81df6ad9bddd6970d64e8a50b4e272247ce17485",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "5e1853ef09fc91b428bf7ae1f1abf6f2",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_분노의_일격.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_RageLeech.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        19,
+        1236,
+        1236
+      ],
+      "sha256": "099bc9f97f15e55eb0011d5db9ee3ea12c4fefdce77a46904242a64d1bd19e65",
+      "metaSHA256": "a4df8b7acef4251ed537c18cb4060f2eaa28708fe4937110bedff693115dffec",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "bbdd3301b7fc0b44ab90f3f0581fca8c",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_피의_연회.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_RaggedBanner.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        39,
+        32,
+        1226,
+        1237
+      ],
+      "sha256": "dcf6da4e0c8386799dac2c101417e95c32a768239adf39c63d19c3a75b73dce7",
+      "metaSHA256": "60f53883589b6a0b627317ea7ccb6f09342567a8167139d6c744edf39aad3def",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "fd262f9e3542076449a53fe3edcbdc3a",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_이름_없는_깃발.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_ShadowCounter.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        27,
+        39,
+        1194,
+        1190
+      ],
+      "sha256": "50864bb1fdddc1672432b4d81f2e153f63682c486929dd948d67afb9e5e4d4e2",
+      "metaSHA256": "695ca21e935013a0fe37a28c621479de8275d814f09e8e37409b95428702d464",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "a9b9f7350a7100f469a8ae239da6c70d",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_독을_읽는_주문서.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_ShadowSheath.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        39,
+        1248,
+        1230
+      ],
+      "sha256": "2ac2b17028884a33fd342ad7a941e4fb2eadc46fff5c83d5c888bcf9b0a13915",
+      "metaSHA256": "43153285143d4506d1da4b95d2bf390129cd96ac88626fd0090d7f86aba75b51",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "862e45a8bc6e0b84899410f2f500d39f",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_찰나의_잔영.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_ShelterMaster.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        41,
+        82,
+        1222,
+        1186
+      ],
+      "sha256": "635dfd655784554d2d9531cdda5fc9425c064ad3c22ade84b19aa79fb5725b43",
+      "metaSHA256": "4f8fa6b52e75672bcf90ae0529cb9582def304a5fea1ae01a04c22032f35abfe",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "02198b596dad0ed41870a7d119452dd3",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_금강_호신.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_ShieldBash.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        23,
+        1228,
+        1222
+      ],
+      "sha256": "4753c35a0b8093587140c132ab80b184d0c3a49e484fdf6d618f0af458d040b8",
+      "metaSHA256": "dc866fa40ea50e3d520d32bbed3762f61e7ffc69c22a47824a1e009f3f05454f",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "9b960101b675e1c4c8227aaea4b8c811",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_신성검의_서약.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_ShieldEdge.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        47,
+        1206,
+        1216
+      ],
+      "sha256": "7f802dcebe838fcb20fd0f87fc77618a59898e3e166e4cc602e5aa9525c1f409",
+      "metaSHA256": "ee512e8e84466f2e6e79795a75d0ed1b4041b7bd4a9aa8259cd45c38273284a1",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "1dd534aa46f24824a8bb1609351e63a0",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_방패의_칼날.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_Spear.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        63,
+        9,
+        1251,
+        1241
+      ],
+      "sha256": "b15d3402c8528de3125eb12b11874ba84b04ae671c2439c4540cfd0643fa328c",
+      "metaSHA256": "4b46e3fc07f2d42ad3980a72d12a1233e25dbfd804f60cc936347dcb549ce56c",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "b699451493af1be46950be87b0253218",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_천공창.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_SpellBlade.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        33,
+        23,
+        1242,
+        1222
+      ],
+      "sha256": "64601bcddeda41f4475113d3877521c8735fd1805f77ddb57bd56d8186d9f417",
+      "metaSHA256": "ce44abc96e9c8927795fd574220edfaf741969fad12a09523a311f5f62e661a3",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "c7be88df859ff8e4da4b2beca4f1ab8f",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_주문검.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_SpellEcho.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        17,
+        1224,
+        1230
+      ],
+      "sha256": "8a5c621202951026ad9dc82b79581baa1b51d93007b74570c770c40eab136fbb",
+      "metaSHA256": "bab1c4e8028cd846ea1ca19881cdfd86e637f1f9280d3210ab129c4313c4fc0a",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "74192e23a35b0594290487f54d9b74d1",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_주문의_잔향.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_StaffConduit.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        33,
+        17,
+        1223,
+        1254
+      ],
+      "sha256": "319ece967f02667cb5cc944deb9fccc2e0e7e5cf14d186f773e628d07ea46e8e",
+      "metaSHA256": "0f8b530678bc42066f00b8fcadb59a262352e816aacfae73e7430949df7886f5",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "09d6d59bc6c6c834bb0aa1d07897c928",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_지팡이와_주문_사이.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_StarterBarbarian.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        113,
+        19,
+        1158,
+        1240
+      ],
+      "sha256": "1dbc28d863f5fbd5fab4cf37d9e6e5a2186025cc087ea38f96881b043504feba",
+      "metaSHA256": "0b7aecb732288b411a26cd7e6263cea63a43bbd4c4b3090041e671f0efe27b4f",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "af2a35a681f56b242855c6f8cf11975c",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_격노의_심장.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_StarterMonk.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        41,
+        71,
+        1234,
+        1212
+      ],
+      "sha256": "f11086418b55c8ea928257e5b1d1f8b03956098a4ae87ed68e04c641b98ebd38",
+      "metaSHA256": "60eaea5699ac1779812a67f72be9d321d9f8f047424265b3c3c8b087e4297010",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "b3cf4e64ae4450a41a5b1e1f6597b368",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_초식의_두루마리.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_StarterRogue.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        20,
+        1227,
+        1238
+      ],
+      "sha256": "898e87deb55b69cc8f4dde58d5e089a13da09c0f9c828ce685190711c7acee11",
+      "metaSHA256": "35865cc69b75386a1224f7b0b36512c68426f1374667106d198614bb24978902",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "aeaad1c68e35b1d4f85f81284a4f96e7",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_그림자_망토.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_StarterSamurai.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        71,
+        1226,
+        1254
+      ],
+      "sha256": "a3f01a56c47e3afd6d8baa5a0d2716d1f7280290d2c108552635f3295a337a75",
+      "metaSHA256": "ef86627c4bff51992d7ac046b578564dc437d009a426616fd43bf3aba97c46bf",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "7386bf47559f1fe498ede0ad99935172",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_고요한_칼집.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_StarterWarrior.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        71,
+        9,
+        1210,
+        1232
+      ],
+      "sha256": "313c21cdf0807847274df0c7d47f9d94fe720aafe403a8a6792888da210cb162",
+      "metaSHA256": "2639394f9701dd29180e4e10f1712a0d6a7c4ae75ed742233974fcc50287c89d",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "4b4f3b4e4e01c6f47b39ce5f78acc774",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_수호자의_방패.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_StarterWizard.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        49,
+        47,
+        1234,
+        1244
+      ],
+      "sha256": "54377243b941eaec2ce05507e8b4e4ad6e2dec5e4ff076230499658b64046d76",
+      "metaSHA256": "b851c91b6f10e1af3dd50d1df94b8b390e364acef1daf545dc708a911856f3ac",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "14c84f627a3424041b4c1586bbc7cb88",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_집중의_수정.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_StormBottle.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        78,
+        1218,
+        1230
+      ],
+      "sha256": "770c86b33cb367d61df585b5111ae9a2a179cda444bd398b113659562c343749",
+      "metaSHA256": "1ce58ef150ad955f3a307afe0b73639d0acd3971389cb14b1e7031f473b4c964",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "c6b2547c5bc5851439f3639b91bb6e1e",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_병_속의_폭풍.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_TechniqueCoreHarvest.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        39,
+        92,
+        1226,
+        1188
+      ],
+      "sha256": "0a4f5ef7890bcec64a3bd2841183141fead7242b28032accb47df9cff4f4f778",
+      "metaSHA256": "76eb8853f8868992eb622681676dd39180374e48d4af6c97cafd2348acb869ba",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "3593903cc7469ad4a9a5daa8dab1f13a",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_핵심_회수.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_TechniqueHarvest.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        109,
+        51,
+        1216,
+        1254
+      ],
+      "sha256": "618af7e2a42e03812c7c3233ae2125c1f265407a153184964e20d3de3db4f4ef",
+      "metaSHA256": "fe3acbb333e525e6d1322b6b56b3f614f2f01197a0b3074b8e16e954c314706e",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "9ca37cc8dc0a9a141b5ac5bcc7d97901",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_생명_수확.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_TechniqueImpactShield.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        63,
+        19,
+        1216,
+        1212
+      ],
+      "sha256": "669d957d7e4e7cd853821e9402c32ac30f94b0ac59432b5e8c9a3b645785ca4f",
+      "metaSHA256": "f2c823ea311cd6e51e8862cbcdcf32a66a4f9ecfade5b7b90f70886954527ac8",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "ec26e9ce9b10944429f3f87e23e12398",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_충격_방패.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_ThornBulwark.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        49,
+        33,
+        1240,
+        1212
+      ],
+      "sha256": "f5d60f4f1683cad7bfb89e174355b40d35ba8700899a6342de23eb807d9766df",
+      "metaSHA256": "cdf1fd41e28398174185e9bf87cded16e65cd0b93555f5e4f200157cdd74dfd6",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "a19850e331367784fbd0abcac3c5d230",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_가시_성벽.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_ThunderousCharge.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        39,
+        32,
+        1225,
+        1222
+      ],
+      "sha256": "a5290c10c020c0bbc15fc5257662ce91ce69230a39591e6ebbec0d494f301d41",
+      "metaSHA256": "93e2b49b605ec626310629cd10d71c92d90996b19241d66253ddba4a4811d37f",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "f2a9ce8b991fa9b4fa0f604c6eb8b791",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_뇌성의_대검.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_ThunderWire.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        19,
+        1248,
+        1254
+      ],
+      "sha256": "e3c9317983fcc4b941b2b2f5313810922976aeb0cb1b1210fef8f6e4a4ec3d65",
+      "metaSHA256": "c22b089c5cee4ba06b8f7144dcea049338724dd2878a68ae752ccdd5d22e160e",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "6216916c7ef10184db823d9e0b46880f",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_번개_심줄.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_TomeChainLightning.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        26,
+        1214,
+        1236
+      ],
+      "sha256": "655c7a12dafad34ab061b94f5d321b08e16e33c38cbe8f773dd3a2f5c84a1492",
+      "metaSHA256": "8b85b8b4bf0cf39ff9b7d8edb67a4f217997b2084ff082fd560aee7a9e129b72",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "d92ee7d7cb6ac9d4989d206d9e6fdc9d",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_연쇄_번개의_마도서.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_TomeCleanse.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        57,
+        69,
+        1187,
+        1218
+      ],
+      "sha256": "84e4d21bfa1931d78fa21b1078752b02b38f6d81d4213736d9e8fe9ef313af26",
+      "metaSHA256": "34cb8be0ad33b08389f596ad30c6a3017feb66b9e09d6816f7e518d13bca3edc",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "879f6591224ba3f468ce12ea7e5c3360",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_정화의_마도서.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_TomeEmber.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        55,
+        1202,
+        1224
+      ],
+      "sha256": "28cc6a2bacfd5ba048b0a08f68a2ba44bcf2d3d0e79c14b2b4208351d652907a",
+      "metaSHA256": "5955c85939f1f68b64ae38d79c59c9f97d679f891da32630c0b46f3f9827624f",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "b8a3acd98d5e65a409612da5ed934a7d",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_잿불_화살의_마도서.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_TomeEnchantFire.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        53,
+        22,
+        1230,
+        1228
+      ],
+      "sha256": "473f52802205651ba4ec490ac72c1df000b59c89e9adc8a2a5be27a80fb758a1",
+      "metaSHA256": "4eb651fbf5a113d233f748ed3418ff656426182cbafe709ab88019da2316e1a8",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "f52c7fd6c18287843b1e4bf68ff5a4d4",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_인챈트_파이어의_마도서.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_TomeEnchantIce.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        31,
+        67,
+        1208,
+        1238
+      ],
+      "sha256": "419842cf1b96e45cbf89710f63cb304c7d06948b926ca5131c91b0afb59e6b66",
+      "metaSHA256": "65f508fffc8ea022b226f73c492c8169798e1f47ab1305f45403053e95a189b6",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "9587f6b14629ff247ba204e6bc52d9f9",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_인챈트_아이스의_마도서.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_TomeEnchantLightning.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        39,
+        1234,
+        1207
+      ],
+      "sha256": "e7df885012b5648c54acb2defc052fd775032498d624b4d2e47c808dc4e74f86",
+      "metaSHA256": "a851351750492523edd8737bb88e117bcee73b53d3951efc88c738183518a237",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "80c92585530ca354bb280b23ef957746",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_인챈트_라이트닝의_마도서.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_TomeEnergyBolt.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        67,
+        1236,
+        1185
+      ],
+      "sha256": "a17ebdd654269d116e8451045d9be93edc2f519effbc53146ac5376e57c1712d",
+      "metaSHA256": "4150bab7e0f3b242cb6c77d03157d20331db4ed6625ff2006e08d8f765efe5f1",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "9044fe4a63af0c441b9c639729613d02",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_에너지_볼트의_마도서.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_TomeFireBloom.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        21,
+        1231,
+        1230
+      ],
+      "sha256": "eddbed271eef4849d3c9971eea465a88d82c2e5dd1b32be00b6518f64166a8aa",
+      "metaSHA256": "99cc21b69639bd8aa2aa4ea70084e725b866610f3ee725b30a25ce7430b40695",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "9787a8cc199acec4199a927fa0e1ff55",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_화염_개화의_마도서.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_TomeFrostRing.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        86,
+        1229,
+        1238
+      ],
+      "sha256": "c08cf76ec3cc7f313bc4df1c5628d099fe5fdd612228fd93c3ff4d8c57423cbb",
+      "metaSHA256": "021bcd36a06a32beb08bf4718a96971bf84ea04b88e6177193e6f089a9fb9ed7",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "3a7401f989357ce469a5359538423484",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_서리_파동의_마도서.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_TomeLightningMark.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        33,
+        1226,
+        1214
+      ],
+      "sha256": "756a717796a3bc25e38a74b1ea7bdfb8ae7ecf3ad648b24d5c561bdaf4062c8d",
+      "metaSHA256": "77c2cbc1324d535a6f7e9d2a37f668bf2571e3ee71896caefa132f3a3a29a83a",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "d363550a48d737f47818c664403a56dd",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_벼락표식의_마도서.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_TomePoisonMist.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        23,
+        41,
+        1238,
+        1254
+      ],
+      "sha256": "38147a9185f5f895b2e0bb7b29c2e6a1409e5a94c025e24e118e9b07de5c42ba",
+      "metaSHA256": "d6937776cb14e27476d415e567283fd44853640e5685c668e16827f3c8f23fde",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "2e48e9e4660e3284f81e20e42be954ba",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_독안개의_마도서.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_TomeSpark.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        33,
+        1228,
+        1230
+      ],
+      "sha256": "d983c6f5e3795db9b89787feb8fa648625b9efbea210aaa00b131221e117305b",
+      "metaSHA256": "3aa4977db7d11a95e81cfb5531fbc4d3cf44d50d2b0b4d4e66c932d87d01c678",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "b2700496aadbc874aacf36f932197728",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_스파크의_마도서.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_TwinDaggers.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        67,
+        1226,
+        1228
+      ],
+      "sha256": "c1c8f9ae2807e37b811e2284af21faacb2ea3097538d42f803cda7594efef354",
+      "metaSHA256": "bc8864afcd1c8346436bc3cda25c93599b0380022cda8c8c59f67c730d7c4a49",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "cfab229ccafb06a4d882d043f01e1d67",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_쌍단도.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_Unstoppable.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        38,
+        87,
+        1239,
+        1165
+      ],
+      "sha256": "68becc4f9ec3db5d8adadb4af9b48dd39c96913b2a58f731ab233a97f70aeea8",
+      "metaSHA256": "5c4237f59781a7c115bbce57cd17c3126e0d17b77f176b56f9a92900b0ac6453",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "c2064718d3a812e4b8fa0465debd8e1d",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_방어_분쇄.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_VenomSpread.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        49,
+        1230,
+        1254
+      ],
+      "sha256": "6a39bf7fb2fe8174c8bbc7613cbbd95a672e5815970d01bbac68054a55dbb8df",
+      "metaSHA256": "083c9250fce687f59e455756de38d6b3e7e46f32dc834676991f99fd006c0ac2",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "0bc83746c258e6444b2637e05043edc7",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_번지는_맹독.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_ViperFang.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        45,
+        17,
+        1218,
+        1254
+      ],
+      "sha256": "f7ffdeca4054ce6dadea0a71956c4484e2fbdc284ffaa9d617b64b3cd7da08e0",
+      "metaSHA256": "84bc512736284bfd6aa741403efa45f3f8506d0f96d2d041a631ccd49a66df44",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "6f8c1477ed5e7af4ba25337a0eb49b65",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_독사의_송곳니.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Items2D/Relics/T_UI_Icon_WellCurse.png",
+      "canvas": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        41,
+        33,
+        1202,
+        1254
+      ],
+      "sha256": "201aaa8b37badb343b0537e5de5ccc86312b4956bc8766f4ce6cad46e9f30593",
+      "metaSHA256": "9ff37b8b3f7ce97ab6409f38930258369baf0b6df7d8348a01f23cd79ea14352",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "32233b2c8be6f5a459b554ad4c9fae2f",
+      "serializedConsumers": [
+        "Assets/Data/Items/Relics/Data_Relic_우물_밑의_무게.asset"
+      ],
+      "catalogIcon": true,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Outgame/T_UI_CharacterButton_Barbarian.png",
+      "canvas": [
+        630,
+        630
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        20,
+        630,
+        630
+      ],
+      "sha256": "ae458a0590b61a2b21a1fd2cdb215ea101bb320a1949ed2234d5234ec0b8c6a1",
+      "metaSHA256": "e2e022640bfaf6b516a88067063581899a18e27cb5b402631161123ed0cc2ef0",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "94572fab540a5af489598f2eaf545e27",
+      "serializedConsumers": [
+        "Assets/Scenes/OutGameScene.unity"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Outgame/T_UI_CharacterButton_Monk.png",
+      "canvas": [
+        600,
+        600
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        23,
+        600,
+        600
+      ],
+      "sha256": "7d24ed0b61a6208c0441b2ab4eb1e5e4971b71bb43f19105cd6664fc16419316",
+      "metaSHA256": "a2a3dee4bcaa2ca39115decc431646db99b076d85d7cfa531bafbe4ccf2e8d0e",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "b6c05279790b2b64289d1d4b791d9900",
+      "serializedConsumers": [
+        "Assets/Scenes/OutGameScene.unity"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Outgame/T_UI_CharacterButton_Rogue.png",
+      "canvas": [
+        600,
+        600
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        14,
+        582,
+        600
+      ],
+      "sha256": "342c3fbcd392fb28e5ada9d537c890da9e78fd6aace886399f03905bcfab8abf",
+      "metaSHA256": "4cbc1ddab71c5141bfd8e0f328fc1f139e16be04a18138d9c66e910f6dcc7d10",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "ed7c1ed72a03c874183a5df0d62b1398",
+      "serializedConsumers": [
+        "Assets/Scenes/OutGameScene.unity"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Outgame/T_UI_CharacterButton_Samurai.png",
+      "canvas": [
+        600,
+        600
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        39,
+        585,
+        600
+      ],
+      "sha256": "e7d87a9503bf281cc6b6d1453e53ffb5cf437bdeec78eac167196ec5e9e8ce29",
+      "metaSHA256": "e1ed99140d6a4f4da6d25d28ec2654a763b81a2b555542cd5014db7634b3b393",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "6e3bcc0e5c41d1848ab4276c0c2a6639",
+      "serializedConsumers": [
+        "Assets/Scenes/OutGameScene.unity"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Outgame/T_UI_CharacterButton_Warrior.png",
+      "canvas": [
+        600,
+        600
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        14,
+        600,
+        600
+      ],
+      "sha256": "d74441ed9fff1c51f99f29a57a8131a13c7bdca3cd093e8821c5164624e03785",
+      "metaSHA256": "93274fa7e041df68fe0a4b636f3cec9a559dd4407e2a59155ea8af5f3078fa2a",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "1e0d3e9e111c6054ca8af132946ddf81",
+      "serializedConsumers": [
+        "Assets/Scenes/OutGameScene.unity"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Outgame/T_UI_CharacterButton_Wizard.png",
+      "canvas": [
+        600,
+        600
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        0,
+        600,
+        600
+      ],
+      "sha256": "0f3895ba077735a106e1edb4c97446f6b03304aac94dd4fb8a2e730a0914b918",
+      "metaSHA256": "736ed1f4c865308ed852c1bfd417f6b4977bc45295a19dfaf67b121ce967d887",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "f2fe3335fc20d164f8676d32e5f416b9",
+      "serializedConsumers": [
+        "Assets/Scenes/OutGameScene.unity"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Outgame/T_UI_CharacterSelection_Barbarian.png",
+      "canvas": [
+        1672,
+        941
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "sha256": "2ed2846c2b4acca5ea97205d2268a4e85d8307d4f356d72e2bfee650b215d16b",
+      "metaSHA256": "fe46af8a87d6478a3b1eee7bf0c0d0a870ac0d86018c5651b09eeecce3bc054b",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "d08b962c0a5ee1a4db818cb4d7046b6d",
+      "serializedConsumers": [
+        "Assets/Data/Characters/Data_Character_바바리안.asset"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Outgame/T_UI_CharacterSelection_Monk.png",
+      "canvas": [
+        1672,
+        941
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "sha256": "b5ea7e0e18dd61b9fab3ef6a1fca756c0ad7326f79db05e64705c0cc066dc311",
+      "metaSHA256": "e255d88e40ba8fc97a9d87ac928a0075c6c165aed3b060f20b6f4c7d8db78539",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "901a463a4207b774ea58135757027c74",
+      "serializedConsumers": [
+        "Assets/Data/Characters/Data_Character_몽크.asset"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Outgame/T_UI_CharacterSelection_Rogue.png",
+      "canvas": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "alphaBounds": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "sha256": "00f31755f859563debd3211279e4b83b4995f532660bb835a76ab4a0aa9ffebb",
+      "metaSHA256": "27398b1f5b993e600806ab298e1aef3d7af704713555822f494715e160dff9b7",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "987801446e682ee46b870dafc0b39838",
+      "serializedConsumers": [
+        "Assets/Data/Characters/Data_Character_로그.asset"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Outgame/T_UI_CharacterSelection_Samurai.png",
+      "canvas": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "alphaBounds": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "sha256": "29bac71b5714b8d3f2f1564fb49f63182bb15aa3359657bef7c8e552e3761a07",
+      "metaSHA256": "185acd5a4140905e5bf6e1817fce5a2483d9abb15db2e104fed25e70f3cdc910",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "8f0b8ae3501179e4f803001e2ade7be2",
+      "serializedConsumers": [
+        "Assets/Data/Characters/Data_Character_사무라이.asset"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Outgame/T_UI_CharacterSelection_Warrior.png",
+      "canvas": [
+        1672,
+        941
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "sha256": "2de70433e1da91b560fc90a7d995701849a0183bf3e266b2e87e6796830987fc",
+      "metaSHA256": "4ac80ddc62a34ac812a8013a35e5e5f7dc382bc65bab3abb807d1300e286a711",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "224ebaf6f72bf554298225d3fe635aa3",
+      "serializedConsumers": [
+        "Assets/Data/Characters/Data_Character_워리어.asset",
+        "Assets/Scenes/OutGameScene.unity"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Outgame/T_UI_CharacterSelection_Wizard.png",
+      "canvas": [
+        1672,
+        941
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "sha256": "0abaa9109bcc9183ead098396b1f4fef47a75a432c939230eb7a168241031167",
+      "metaSHA256": "4c6f8515b25bde23e6a016dd4fab70c6ae058b2ba0d74ba36efbcfffaf599f00",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "bf6cdef38a306a141a6e62bd8f1ee187",
+      "serializedConsumers": [
+        "Assets/Data/Characters/Data_Character_위자드.asset"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Outgame/T_UI_Title_Backdrop.png",
+      "canvas": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "alphaBounds": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "sha256": "42f6b89bf0ed26de8572bb27e0a7e5a4276d72b47bd99af8fca15e95e19241f3",
+      "metaSHA256": "4b31bdf7706911dc60d8577232280463c5e47b0f6a170c9be78db67ecc9d9532",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "026f3370aafad85489fb1a9052314e68",
+      "serializedConsumers": [
+        "Assets/Scenes/OutGameScene.unity"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Outgame/T_UI_Title_Logo.png",
+      "canvas": [
+        1536,
+        1024
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        21,
+        1507,
+        1024
+      ],
+      "sha256": "b26f0cab4fd6f5bc43046aa1c6523c6a6afeb27947e0ab5347eaacacfb28f363",
+      "metaSHA256": "d0f948ce528daeae202b4a6a375ecd250ce82b071086eb7d9db91f3ce4a735e1",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "39ba61c4bfb60bc4f950648fd1957811",
+      "serializedConsumers": [
+        "Assets/Scenes/OutGameScene.unity"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Portraits/Angular/T_UI_Portrait_Barbarian.png",
+      "canvas": [
+        375,
+        375
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        0,
+        375,
+        375
+      ],
+      "sha256": "e382d5c6a94d82ddbcec5dafc7db4f730a46afd1852c1c6d389db381737a255c",
+      "metaSHA256": "eaf52993d5de7411bd8bf94c92616bcdaad20290430c824d65cfe6c7de332a0a",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "c54a754ea1aea394a96237742b7e504f",
+      "serializedConsumers": [
+        "Assets/Data/Presentation/Angular/HeroFaces.asset"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Portraits/Angular/T_UI_Portrait_Monk.png",
+      "canvas": [
+        370,
+        370
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        7,
+        370,
+        370
+      ],
+      "sha256": "8cc545e3be301a68313f9dcdff60f019d5d9bbf6e61e0b22576f6e261519e8d9",
+      "metaSHA256": "ca9b8edd6942f84f39136703c438b07b72ce9868805f7b06addf29cfcbc1d09e",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "a7f1b4db4b22a5943a42435229997c80",
+      "serializedConsumers": [
+        "Assets/Data/Presentation/Angular/HeroFaces.asset"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Portraits/Angular/T_UI_Portrait_Rogue.png",
+      "canvas": [
+        360,
+        360
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        7,
+        360,
+        360
+      ],
+      "sha256": "8307f3a113a3afdb82add99aba5760b115678a47a4e7d22c7a0c28f4c8cec424",
+      "metaSHA256": "d836bcb27510673bfa364f4d6c03a107157636a0c7a5e9c0c205144e61b2aced",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "9622667c701b2444683f02edae774fe4",
+      "serializedConsumers": [
+        "Assets/Data/Presentation/Angular/HeroFaces.asset"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Portraits/Angular/T_UI_Portrait_Samurai.png",
+      "canvas": [
+        370,
+        370
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        0,
+        370,
+        370
+      ],
+      "sha256": "3030cf028928581dd145312500ced7d1debc459396436b83b1fb4baada01661c",
+      "metaSHA256": "6a9012ce0c5f0e44d0c820f0fa38a49ac441f39057a05e79e87a41cb41970f11",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "22afae91b0d48a14dbf3b8e7d4d2777b",
+      "serializedConsumers": [
+        "Assets/Data/Presentation/Angular/HeroFaces.asset"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Portraits/Angular/T_UI_Portrait_Warrior.png",
+      "canvas": [
+        420,
+        420
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        9,
+        420,
+        420
+      ],
+      "sha256": "5833c13e0a938b9649701f66870124e35ab019e38a221ec3bbedcf80b7658d65",
+      "metaSHA256": "5cd298619dec6f372c2d27f9e296271453a598dbf495c5ed9d463c2a809d4079",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "424b4f9e81b8a8746b93ae1fe3fd5cba",
+      "serializedConsumers": [
+        "Assets/Data/Presentation/Angular/HeroFaces.asset",
+        "Assets/Scenes/MainGameScene.unity"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Portraits/Angular/T_UI_Portrait_Wizard.png",
+      "canvas": [
+        370,
+        370
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        9,
+        370,
+        370
+      ],
+      "sha256": "38400512368c538f3cc2336931d5e53766cdf8a0ff12df429c280560d255c2aa",
+      "metaSHA256": "0cb8c8fd40e47a776a2018a7629997b1f6612c6b59bad14d80e070d6cee859e5",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "559b9df076bc9fc489bdc918df543923",
+      "serializedConsumers": [
+        "Assets/Data/Presentation/Angular/HeroFaces.asset"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/T_UI_Common_PotionBag.png",
+      "canvas": [
+        750,
+        2097
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        24,
+        25,
+        728,
+        2009
+      ],
+      "sha256": "2243486829d54bf5813369d0b8900dfb040f4ece48b84bb7cbb60171e752aa3c",
+      "metaSHA256": "bbefbeec3d4c562818daddc8c6a571b2c38c84d049c98d5bf452e0a9090f530b",
+      "spriteMode": "1",
+      "filterMode": "1",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "6a37954af8d644f48969fde7c553bea6",
+      "serializedConsumers": [
+        "Assets/Scenes/MainGameScene.unity"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Title/T_UI_Title_DungeonMortalisLogo.png",
+      "canvas": [
+        1536,
+        1024
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        64,
+        272,
+        1472,
+        752
+      ],
+      "sha256": "4d21faf72028795179dbaa8fc419fa2f2aac8a33da1b4fa6bf66ec612d0a69fa",
+      "metaSHA256": "c36fb28f4dd42f4937fa23d5c238abbda11d8297552c27a4aa0202ef3baadf7e",
+      "spriteMode": "2",
+      "filterMode": "0",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "093770c91fc77894394246be02fa4a62",
+      "serializedConsumers": [
+        "Assets/Scenes/OutGameScene.unity"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    },
+    {
+      "path": "Assets/Art/UI/Title/T_UI_Title_GrimheartLogo.png",
+      "canvas": [
+        1642,
+        958
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        23,
+        1642,
+        958
+      ],
+      "sha256": "605022884f086d9c8c3b97f350131357106155e41dd32199265b37ecfc879690",
+      "metaSHA256": "7bf8aa66b443bcd59e08a58b9c9ab755f511ba02e3b590aa1d6c79d2e56c4355",
+      "spriteMode": "1",
+      "filterMode": "0",
+      "maxTextureSize": "2048",
+      "pixelsToUnits": "100",
+      "guid": "ec04d6ce66e914f42b5a03e17cb363bf",
+      "serializedConsumers": [
+        "Assets/Scenes/OutGameScene.unity"
+      ],
+      "catalogIcon": false,
+      "visibilityCaveat": "Serialized reachability includes inactive legacy UI. Inspect current UI consumer hierarchy before declaring player-visible."
+    }
+  ]
+}

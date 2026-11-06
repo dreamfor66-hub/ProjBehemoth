@@ -18,8 +18,19 @@ MonoBehaviour:
   wallMounted: 0
   fitsDoorway: 0
   includesDoorframe: 0
+  doorLeafRegion:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
   wallSuspended: 0
+  wallRelief: 0
   facePlayerOnFirstEncounter: 1
+  gazePaintedLeft: 0
+  sideGazePaintedLeft: 0
+  rearGazePaintedLeft: 0
+  sidePaintedForRightWall: 0
   rearApproach: {fileID: 0}
   roomInterior: 0
   usedForm: {fileID: 0}
@@ -35,39 +46,39 @@ MonoBehaviour:
   - sprite: {fileID: 21300000, guid: 2186e1d7e97b38040a6cfa57f6efd9f0, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.001669449
-      y: 0.11529934
-      width: 0.96494156
-      height: 0.7638581
+      x: 0.004892368
+      y: 0.08576998
+      width: 0.97162426
+      height: 0.777128
     footprint:
       serializedVersion: 2
-      x: 0.01836394
-      y: 0.12638581
-      width: 0.9232053
-      height: 0.16780487
+      x: 0.020547945
+      y: 0.096816115
+      width: 0.92857146
+      height: 0.17082521
   - sprite: {fileID: 21300000, guid: 6af9cf5ce23d69149aa09e1f4f126093, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.042276423
-      y: 0.14498141
-      width: 0.9252032
-      height: 0.83147454
+      x: 0.030136986
+      y: 0.09324983
+      width: 0.9415525
+      height: 0.8524704
     footprint:
       serializedVersion: 2
-      x: 0.0601626
-      y: 0.15613383
-      width: 0.8796748
-      height: 0.18265179
+      x: 0.05022831
+      y: 0.10438413
+      width: 0.9004566
+      height: 0.18739042
   - sprite: {fileID: 21300000, guid: 1ca8cfb5346951b42ae69a48ff9a9ed4, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.037383176
-      y: 0.14285715
-      width: 0.95327103
-      height: 0.8058608
+      x: 0.03751234
+      y: 0.0901481
+      width: 0.95360315
+      height: 0.79523504
     footprint:
       serializedVersion: 2
-      x: 0.057943925
-      y: 0.15262516
-      width: 0.89158875
-      height: 0.17702074
+      x: 0.05923001
+      y: 0.10173857
+      width: 0.8894373
+      height: 0.17481005

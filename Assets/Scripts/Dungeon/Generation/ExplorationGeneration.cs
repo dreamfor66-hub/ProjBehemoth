@@ -50,7 +50,7 @@ namespace DungeonSlash
                         annex.Type = terminal ? (random.NextDouble() < settings.annexEventChance ? RoomEncounterType.Event : RoomEncounterType.Chest)
                             : random.NextDouble() < settings.annexCombatChance ? RoomEncounterType.Combat : RoomEncounterType.Empty;
                         annex.ChestContent = floor >= 2 && random.NextDouble() < settings.annexCombatChance ? ChestContent.Mimic
-                            : random.NextDouble() < .55 ? ChestContent.Gold : ChestContent.Relic;
+                            : random.NextDouble() < 1 - settings.annexRelicChance ? ChestContent.Gold : ChestContent.Relic;
                         graph.Connect(previous, annex); previous = annex; entrance ??= annex;
                     }
                     graph.Passages.Add(new DungeonPassage(origin, entrance, hidden, !hidden, random.Next()));

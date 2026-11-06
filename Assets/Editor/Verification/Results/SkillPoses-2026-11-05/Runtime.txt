@@ -1,0 +1,21 @@
+Existing Editor; scoped production skill contact and pose checks. Runtime practice clones only. No DPS/balance suite.
+PASS 열참 saved Ready/Cast uses TopToBottom
+PASS 열참 right hold displays authored TopToBottom Ready
+PASS moving skill pointer retains authored Ready direction
+PASS 열참 release casts once with matching downward Attack
+PASS ordinary spell uses General Ready during weapon recovery
+PASS canceled spell clears Ready and preserves MP
+PASS shield bash is Warrior-only with saved Guard Ready/Cast
+PASS shield collision includes broad shoulder and excludes tapered lower corner
+PASS shield edge includes exact tangent and rejects outside circle
+PASS shield bash aim uses Guard painting without granting guard state
+PASS shield bash release applies damage while retaining Guard painting
+PASS canceling skill retains independent held weapon contact
+PASS sustained guard survives skill overlap/lift/repress 0
+PASS sustained guard survives skill overlap/lift/repress 1
+PASS sustained guard survives skill overlap/lift/repress 2
+PASS last guard release restores Idle
+PASS all skill poses retain fixed actor transforms
+PASS directional Ready can be assigned without directional Attack
+PASS missing selected Ready safely falls back to Idle instead of a white Image
+COMPLETE failures=0; real touch device remains untested; artwork requires separate visual review.

@@ -1,0 +1,39 @@
+Existing Editor; production input Begin/Move/End across live frames. Practice clones only. No DPS/balance suite.
+PASS serialized 열참 is a fixed vertical line
+PASS hold displays the live serialized aim indicator
+PASS pointer movement and traversal while held neither attack nor spend resources
+PASS full-height vertical path is invariant to vertical origin movement
+PASS release attacks only the final fixed path and charges MP once
+PASS duplicate release cannot cast twice
+PASS canceled contact is free
+PASS release outside combat cancels
+PASS cancel clears preview and prevents a later release cast
+PASS release preserves five authored hits with one MP payment
+PASS bolt circle shares its radius and two-axis origin with collision
+PASS meteor previews and resolves its authored column width
+PASS enchant's authored ten-second duration and cooldown are preserved
+PASS valid hovered enemy has a recipient and visible outline
+PASS targeted enchant applies only to the selected enemy
+PASS enchanted enemy's outgoing hit gains enchant damage against the player
+SELF (0.00, -532.00) target=
+FAIL self is a selectable enchant recipient
+FAIL self enchant augments an ordinary attack through the shared outgoing-hit event
+FAIL companion painting remains selectable through its navigation button
+FAIL companion has an independent enchant instance
+FAIL companion's own attack receives its enchant damage
+PASS coordinate offense cannot affect allies even when its area covers everyone
+PASS coordinate support cannot affect enemies even when its area covers everyone
+PASS actor cast with no eligible target spends no MP or cooldown
+PASS insufficient MP does not consume cooldown
+PASS cooldown rejection does not cast or spend MP
+PASS guard overrides and cancels an aimed skill
+PASS ordinary left-button swipe still attacks
+PASS sustained second contact survives aim lift/repress cycle 1
+PASS sustained second contact survives aim lift/repress cycle 2
+PASS sustained second contact survives aim lift/repress cycle 3
+PASS held normal contact continues charging through independent skill contacts
+PASS held charge releases its original charged attack
+PASS all production skills have saved aim configuration
+PASS actor-target eligibility rejects a faction excluded by authored data
+PASS dead actors cannot remain valid targets or receive a cast
+COMPLETE failures=5

@@ -40,21 +40,36 @@ MonoBehaviour:
   combatAnimation: {fileID: 11400000, guid: 8d1a00d02fbf1a543a6376cbf02ee21a, type: 2}
   gameVariables: {fileID: 11400000, guid: 2fe27ee98c8752542a22371a023b3043, type: 2}
   startingRelic: {fileID: 11400000, guid: 0fe44b539e1a6604aa354582f4b1c385, type: 2}
-  startingSpells: []
+  startingSpells:
+  - {fileID: 11400000, guid: e8337f10b7dabc346a3c5f6eb9ab0da1, type: 2}
   startingSupplies:
   - supply: {fileID: 11400000, guid: 97f4049024e9f274293dffbb2f06bd02, type: 2}
     count: 1
   attackBuffs: []
   maxHp: 120
   maxMp: 30
-  mpRegen: 0.1
+  mpRegen: 0.4
   shieldMax: 20
   guardDamageReduction: 1
-  normalShieldRegen: 0
+  normalShieldRegen: 1
   brokenShieldRegen: 5
   criticalChance: 0
   criticalDamageMultiplier: 1.5
-  baseAttackDamage: 14.5
-  baseChargeDamage: 31
+  normalHit:
+    hitId: 0
+    damage:
+      basis: 0
+      amount: 14.5
+      guardAmount: -1
+    hitFxType: 0
+    hitApplyBuff: []
+  chargeHit:
+    hitId: 0
+    damage:
+      basis: 0
+      amount: 31.0
+      guardAmount: -1
+    hitFxType: 0
+    hitApplyBuff: []
   attackCooldown: 1.15
   chargeDuration: 0.95

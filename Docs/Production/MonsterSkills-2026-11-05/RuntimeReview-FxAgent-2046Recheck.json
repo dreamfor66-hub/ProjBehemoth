@@ -1,0 +1,460 @@
+{
+  "scope": "Read-only re-review of root 20:46 targeted capture after production UI/collision/weakpoint corrections. No Unity, art/code/data mutation by reviewer.",
+  "runtimeLog": "Live.txt COMPLETE failures=0; root executed.",
+  "reviewer": "fx_runtime",
+  "species": {
+    "가시등시련수": {
+      "observation": "Complete jaw, right planted arm and raised opposite claw are now visible in Ready/charge; caption moved out of actor body.",
+      "status": "visual-pass-in-reviewed-captures",
+      "captures": {
+        "Idle": {
+          "modifiedLocal": "2026-11-05T20:46:46",
+          "sha256": "eae72d6cdfc65ee0520f5f38cd5dd95e9906cdce18b3d66a9387c9957e87c698"
+        },
+        "Ready": {
+          "modifiedLocal": "2026-11-05T20:46:46",
+          "sha256": "5398118fa2f93ae8d80323077cb1780d007d030b0ec8f710c6c326d569294e81"
+        },
+        "Attack": {
+          "modifiedLocal": "2026-11-05T20:46:47",
+          "sha256": "f0437de2ca5811f790e14130067200c15eb8f12b2c880c3a3a7a83d7f5c2738c"
+        },
+        "Stunned": {
+          "modifiedLocal": "2026-11-05T20:46:47",
+          "sha256": "837c6776fe3244af59a3d7f933a4d55c805433ff5a237430e2e2e80df80a6762"
+        },
+        "Dead": {
+          "modifiedLocal": "2026-11-05T20:46:47",
+          "sha256": "2b0acfc281f47553cec22f6570c7801179b1b06bc056012024adb4de7f86780a"
+        },
+        "WeakPoints-0": {
+          "modifiedLocal": "2026-11-05T20:46:46",
+          "sha256": "a3db4238d8a80dfd5ac4d577f02347faa48a811dea89e31bee56961351ddd849"
+        }
+      }
+    },
+    "경량훈련인형": {
+      "observation": "Name and HP now clear the raised sword and head; no chest/arm overlap across all five states.",
+      "status": "visual-pass-in-reviewed-captures",
+      "captures": {
+        "Idle": {
+          "modifiedLocal": "2026-11-05T20:46:47",
+          "sha256": "fab2a309054944e12bb2cc11800b5d47c3d45c3a7a94891385dfb234a6a8283b"
+        },
+        "Ready": {
+          "modifiedLocal": "2026-11-05T20:46:47",
+          "sha256": "3f52f461603c0d842fe0716bba0f21d3c07636872e982595a44448e9668fc33c"
+        },
+        "Attack": {
+          "modifiedLocal": "2026-11-05T20:46:48",
+          "sha256": "f8879ba3025da1a7a46b6ab0a846c89db4aa9a8bd98134fe27d1fbcc2274a40f"
+        },
+        "Stunned": {
+          "modifiedLocal": "2026-11-05T20:46:48",
+          "sha256": "cb6cfa3c00ece2c49fa60c2cb39969c103029c278d0a2dfaf256f37bbb1468be"
+        },
+        "Dead": {
+          "modifiedLocal": "2026-11-05T20:46:48",
+          "sha256": "a5c93789c81fca320477177afa991036c41bfd8414c0c164dd008a99091c6bbc"
+        },
+        "WeakPoints-0": {
+          "modifiedLocal": "2026-11-05T20:46:48",
+          "sha256": "39a5ca37a50ad5bf6c143726e299b8813a326c5e76bf72d360c7242d15647ff7"
+        }
+      }
+    },
+    "균형훈련인형": {
+      "observation": "Name and HP now clear head/raised sword; whole body and round shield unobstructed across five states.",
+      "status": "visual-pass-in-reviewed-captures",
+      "captures": {
+        "Idle": {
+          "modifiedLocal": "2026-11-05T20:46:49",
+          "sha256": "1bc5f3bba2a08606602f3b97dcc89e754bc14fe56258f7fb1e64ef1f645bd077"
+        },
+        "Ready": {
+          "modifiedLocal": "2026-11-05T20:46:49",
+          "sha256": "b8c537be6f577ebfa9139913df223e4b125e83696c9222cb438b9b1e3b87ea90"
+        },
+        "Attack": {
+          "modifiedLocal": "2026-11-05T20:46:49",
+          "sha256": "2accf356844951c9abae0994c0e265db867b080d216429bf8403962dff621d4e"
+        },
+        "Stunned": {
+          "modifiedLocal": "2026-11-05T20:46:50",
+          "sha256": "359dbfeefe57cb009bca4413b0cfc048ddfcb98f11c224ddd6d71750340c4548"
+        },
+        "Dead": {
+          "modifiedLocal": "2026-11-05T20:46:50",
+          "sha256": "cd61eb73c5c97158574b27713f22b812ff54ba63d9fad7a834620a1eeb32fe68"
+        },
+        "WeakPoints-0": {
+          "modifiedLocal": "2026-11-05T20:46:49",
+          "sha256": "28d8632d6339e29f8f862121c4d6ebb99a6ae4730dcb095c541e05665a49926c"
+        }
+      }
+    },
+    "중량훈련인형": {
+      "observation": "Name and HP now clear head/raised sword; torso and arm remain unobstructed across all states.",
+      "status": "visual-pass-in-reviewed-captures",
+      "captures": {
+        "Idle": {
+          "modifiedLocal": "2026-11-05T20:46:53",
+          "sha256": "f99d8c03c7747308b8c6a00d39b7fdf25bd707926c540c5b638dc03661393358"
+        },
+        "Ready": {
+          "modifiedLocal": "2026-11-05T20:46:53",
+          "sha256": "7371f1552955c3ee7d866998a10ec451836a683308dc93da30a4d61e224e3ebe"
+        },
+        "Attack": {
+          "modifiedLocal": "2026-11-05T20:46:54",
+          "sha256": "fc9e2856f8eb66342f016092af78e9098ef5c79becd6a8c22301340d54153a8a"
+        },
+        "Stunned": {
+          "modifiedLocal": "2026-11-05T20:46:54",
+          "sha256": "266bf7c81a4cee72f512d07bfcceacf86914fb833dd5ae3d4118c51469df0b74"
+        },
+        "Dead": {
+          "modifiedLocal": "2026-11-05T20:46:54",
+          "sha256": "20d0a8be9fa47e519c7a9d5c42e189f044808ffd67cabdb03e7ed458547a6b3d"
+        },
+        "WeakPoints-0": {
+          "modifiedLocal": "2026-11-05T20:46:53",
+          "sha256": "d88c5a10790ca07e436a34b7e9d2478c3f48dbf313850e2cdd2b48e7b46ac323"
+        }
+      }
+    },
+    "금먹는두꺼비": {
+      "observation": "Third focus now lies on actual screen-right upper forearm instead of the air above hood/shoulder. Other two remain raised bag/wrist and mouth/chest. Exact original hooded poses retained.",
+      "status": "visual-pass-in-reviewed-captures",
+      "captures": {
+        "Idle": {
+          "modifiedLocal": "2026-11-05T20:46:50",
+          "sha256": "e923b03186c7ab902d6cd8e3cf35e774dd474f5a03cb3bae7db1a2a252ccedf6"
+        },
+        "Ready": {
+          "modifiedLocal": "2026-11-05T20:46:50",
+          "sha256": "9201b5de56ec48df6f3c74490661ae8c6fb4b7700fb3f3d266d9320d588fddc3"
+        },
+        "Attack": {
+          "modifiedLocal": "2026-11-05T20:46:51",
+          "sha256": "e299365a6352b8f4d12f27f14180153c85c0ba357181e08eb608dc3d44a84a7d"
+        },
+        "Stunned": {
+          "modifiedLocal": "2026-11-05T20:46:51",
+          "sha256": "636f72db11dee7f02c0828bce1eb46bb2a1b9afc1b614033638fd3b284235ba9"
+        },
+        "Dead": {
+          "modifiedLocal": "2026-11-05T20:46:51",
+          "sha256": "424fb4a1d4f123af38112b52d4ca4334697159cb232ccd736fad2c11db5d9d20"
+        },
+        "WeakPoints-0": {
+          "modifiedLocal": "2026-11-05T20:46:51",
+          "sha256": "19e8c4cd8f756bcef174df3d3063c1ba54a8c7c8bd651dcec4a2c89c17f736ea"
+        }
+      }
+    },
+    "왕관거신": {
+      "observation": "Ready right fist and forearm now clear of caption; name/HP clear raised shoulder and crown.",
+      "status": "visual-pass-in-reviewed-captures",
+      "captures": {
+        "Idle": {
+          "modifiedLocal": "2026-11-05T20:46:52",
+          "sha256": "6a228b9ba2a07e6c5fe953be6a3233718a637db72bd6c6b418f9f3b3b2d5f275"
+        },
+        "Ready": {
+          "modifiedLocal": "2026-11-05T20:46:52",
+          "sha256": "617fdcda4a9f3a5b8d5397bb1e716d8ce9a648f55af8a15116cdb89ad1366fde"
+        },
+        "Attack": {
+          "modifiedLocal": "2026-11-05T20:46:52",
+          "sha256": "80bdbd2af1b02ed36b33d057ee31475306db2e8f43b0ccda480e7a6bd7df9c8c"
+        },
+        "Stunned": {
+          "modifiedLocal": "2026-11-05T20:46:52",
+          "sha256": "34e92dcb3124c1af99e63efdb18c7570cd40b35538d823d964345fee538aa8d7"
+        },
+        "Dead": {
+          "modifiedLocal": "2026-11-05T20:46:53",
+          "sha256": "0260656d3918578e94432cb6aa2fbcf5388667d1b2b6553e1a5b6ed13e8c455b"
+        },
+        "WeakPoints-0": {
+          "modifiedLocal": "2026-11-05T20:46:52",
+          "sha256": "33cc0548661723dfda04e841d28a4bd5cfaaf44efca51aea544ba75ff974d7d3"
+        }
+      }
+    },
+    "결정성게": {
+      "observation": "Whole right spike/face edge now visible in Ready/charge, caption is outside painting.",
+      "status": "visual-pass-in-reviewed-captures",
+      "captures": {
+        "Idle": {
+          "modifiedLocal": "2026-11-05T20:46:38",
+          "sha256": "6a8aace4a9044830da14784ef720e475115671dcbd560e776a2d545c67bc8298"
+        },
+        "Ready": {
+          "modifiedLocal": "2026-11-05T20:46:38",
+          "sha256": "0498fce3ca73825e876a827a5c90b23089e379a2ef998c5b4a73934795b06277"
+        },
+        "Attack": {
+          "modifiedLocal": "2026-11-05T20:46:38",
+          "sha256": "5bc2fdd4fc36fa84de8245c69ea06beb0f40fde6b5440fc0ff47d70595aea532"
+        },
+        "Stunned": {
+          "modifiedLocal": "2026-11-05T20:46:39",
+          "sha256": "40b9fe12151acff928a930f17887025f9f307655957fea18406ddfa92c494e07"
+        },
+        "Dead": {
+          "modifiedLocal": "2026-11-05T20:46:39",
+          "sha256": "f54cf07af3372dbfb127bb8ee8f083083dd97d71dc080a4610ddec5e0ea1ccfe"
+        },
+        "WeakPoints-0": {
+          "modifiedLocal": "2026-11-05T20:46:38",
+          "sha256": "2e4c7b24e7f6cc9bb8986de8d2bc98af6c73c75e5a688b4704f0ae57de6a2959"
+        }
+      }
+    },
+    "깃바늘정령": {
+      "observation": "Complete high right wing and face now visible in Ready/charge; no banner over feather mass.",
+      "status": "visual-pass-in-reviewed-captures",
+      "captures": {
+        "Idle": {
+          "modifiedLocal": "2026-11-05T20:46:39",
+          "sha256": "0be744dbf92a25c3f1032ae8a76a4e7c9f391d37e1c41c69f0b80c26c9e11572"
+        },
+        "Ready": {
+          "modifiedLocal": "2026-11-05T20:46:39",
+          "sha256": "ad4dc591527fcf672497b0bbf5978b93b05f0f77d257ef09a62112b9dc2df53f"
+        },
+        "Attack": {
+          "modifiedLocal": "2026-11-05T20:46:40",
+          "sha256": "2940e6eb00fa4431c920fa59faa1a0c9d1791b10c93e96ca40135d7539521c41"
+        },
+        "Stunned": {
+          "modifiedLocal": "2026-11-05T20:46:40",
+          "sha256": "e6530f0ba5f5654d0a456666b4a914ffe25dc9ab16620cff730019838aa18139"
+        },
+        "Dead": {
+          "modifiedLocal": "2026-11-05T20:46:40",
+          "sha256": "03b3db278980e41147fe818c80366e0e847949bcffca6a2c7895a930354d5142"
+        },
+        "WeakPoints-0": {
+          "modifiedLocal": "2026-11-05T20:46:40",
+          "sha256": "4f683fe42312dd225fb987d91c2f7cc1f9f0ee8aa613cdd362e0566069dac0d0"
+        }
+      }
+    },
+    "종토끼": {
+      "observation": "Ready far fist/ear/face edge now visible, with original front crouch retained.",
+      "status": "visual-pass-in-reviewed-captures",
+      "captures": {
+        "Idle": {
+          "modifiedLocal": "2026-11-05T20:46:40",
+          "sha256": "08b23bc1fa0fb7c15febfffaabe879cf1cd8089f35f52f0b9b29db1ae4ae4cdb"
+        },
+        "Ready": {
+          "modifiedLocal": "2026-11-05T20:46:41",
+          "sha256": "128156aeffd1f7eed114c3599a0cddbdb62f560b6eccb3fcc50208053a99e3c4"
+        },
+        "Attack": {
+          "modifiedLocal": "2026-11-05T20:46:41",
+          "sha256": "ee6b2fe55f2970fdaf9598a0599d61e2e3ad115b41096a5df136362c688db67c"
+        },
+        "Stunned": {
+          "modifiedLocal": "2026-11-05T20:46:41",
+          "sha256": "8b843519885c669edc0ebafc2faa761c1e39336c00b0834cdc4002a83e3a69ea"
+        },
+        "Dead": {
+          "modifiedLocal": "2026-11-05T20:46:41",
+          "sha256": "9b7af2c2c3e235ea3312e78ea3c5b4ab1519efed2bb98b68c07bc4e82ac3223f"
+        },
+        "WeakPoints-0": {
+          "modifiedLocal": "2026-11-05T20:46:41",
+          "sha256": "a6272c0e8b2f82bb498ebff616c2104c7e03517e3a5696278d76d2abf764ce53"
+        }
+      }
+    },
+    "겨울의일각수": {
+      "observation": "All five states and three anatomical foci unchanged; group retains full large horse body with two small birds.",
+      "status": "visual-pass-in-reviewed-captures",
+      "captures": {
+        "Idle": {
+          "modifiedLocal": "2026-11-05T20:46:31",
+          "sha256": "71f6f639f33d8741fa6542105123a40cb3f42221a7cf86d77b2b645a444e5a0e"
+        },
+        "Ready": {
+          "modifiedLocal": "2026-11-05T20:46:31",
+          "sha256": "9bf6aae0f2b10694853ed54e03971e98481d1bb7830004dbf4da55da162d6fe2"
+        },
+        "Attack": {
+          "modifiedLocal": "2026-11-05T20:46:32",
+          "sha256": "b1c9ea40b1ec366a272b1c96fe48fe92f645031ab48404615a23ada5c24e5ac5"
+        },
+        "Stunned": {
+          "modifiedLocal": "2026-11-05T20:46:32",
+          "sha256": "b47c883cf8b6bf6d7d3cf810e9d12dc636d84aa5f9225680642276f1927ed2f8"
+        },
+        "Dead": {
+          "modifiedLocal": "2026-11-05T20:46:32",
+          "sha256": "14dc9aa4553be1b3d1b6688cc0963fa8626fd5b8c431015d30e1c52f188ca7f6"
+        },
+        "WeakPoints-0": {
+          "modifiedLocal": "2026-11-05T20:46:32",
+          "sha256": "ae75a1b53d41c56b0f8caa005257cca8a1b14ed8c13f6ea3e632f4b357b2e440"
+        }
+      }
+    },
+    "수정등딱지": {
+      "observation": "Barrier label/bar is visibly present at top-right of full raw Idle/Ready captures, separately stacked below active caption, and no longer covers shell or eyes.",
+      "status": "visual-pass-in-reviewed-captures",
+      "captures": {
+        "Idle": {
+          "modifiedLocal": "2026-11-05T20:46:33",
+          "sha256": "00c1fea60547f241b5b957f80e37849485a295297f45d892e5704b54ddf8b8ca"
+        },
+        "Ready": {
+          "modifiedLocal": "2026-11-05T20:46:33",
+          "sha256": "69a42fd407ea8a7b3932c29172554726859a2d56663a0165025b1031b154c832"
+        },
+        "Attack": {
+          "modifiedLocal": "2026-11-05T20:46:33",
+          "sha256": "acdc55807a90db65a78697530b17162f446daad0774029c253fa61de20b329f7"
+        },
+        "Stunned": {
+          "modifiedLocal": "2026-11-05T20:46:33",
+          "sha256": "201967e8cb759dc770c432b443b0418dac75a772b80555aa564f981757e5a543"
+        },
+        "Dead": {
+          "modifiedLocal": "2026-11-05T20:46:34",
+          "sha256": "daef2c56cba345d12f682749b175dc16297a98eb07b891f167c367a1bd01ab59"
+        },
+        "WeakPoints-0": {
+          "modifiedLocal": "2026-11-05T20:46:33",
+          "sha256": "00e2c9a1d8992db251cdf8200cf77624f746df39a7051477ccd09094125bfeb7"
+        }
+      }
+    },
+    "폭풍의대붕": {
+      "observation": "Ready/charge lower beak/chest clear of caption; full lunge still intact. Tiny group UI overlap remains at far wing/lightning edge, approximately 20-30px under right jelly HP bar.",
+      "status": "visual-pass-with-minor-group-ui-caution",
+      "captures": {
+        "Idle": {
+          "modifiedLocal": "2026-11-05T20:46:34",
+          "sha256": "43357cfe6c7afa549b8e252a67197e68cada8002eb7ba1124293ee39b700998f"
+        },
+        "Ready": {
+          "modifiedLocal": "2026-11-05T20:46:34",
+          "sha256": "d5395becc72dfb659199b68c952351ce6bd52442e848cba690c3a10740b8c044"
+        },
+        "Attack": {
+          "modifiedLocal": "2026-11-05T20:46:34",
+          "sha256": "cedc9d47f7fc124b637e4203df9bf20220b5ef2b5f25d328540d758ca744c125"
+        },
+        "Stunned": {
+          "modifiedLocal": "2026-11-05T20:46:35",
+          "sha256": "f6b43774198c86b79ae56a121ac18f59cfa90fe574d7067bf41c07a99211348a"
+        },
+        "Dead": {
+          "modifiedLocal": "2026-11-05T20:46:35",
+          "sha256": "2e14bf55279550001b79cc92eab90c8c7ecd81ce9c4fb06ed31a9057fe60827a"
+        },
+        "WeakPoints-0": {
+          "modifiedLocal": "2026-11-05T20:46:34",
+          "sha256": "190539154d884ab36f4f5f092fcc01e56d356194d515ae8d58bd5c3dfaae0362"
+        }
+      }
+    },
+    "거울나방": {
+      "observation": "Face/upper torso and all four wing motifs are now unobstructed; barrier UI no longer crosses them in five-state/charge screen.",
+      "status": "visual-pass-in-reviewed-captures",
+      "captures": {
+        "Idle": {
+          "modifiedLocal": "2026-11-05T20:46:35",
+          "sha256": "9593e95d8ce1c0a17c0c71ba80859f2e275533d59f8869f554a9013d71ddb560"
+        },
+        "Ready": {
+          "modifiedLocal": "2026-11-05T20:46:35",
+          "sha256": "0a8dc4e7090c5898ea99918c2033a3428a2925f663046a15c43ea2a3e97eaf54"
+        },
+        "Attack": {
+          "modifiedLocal": "2026-11-05T20:46:36",
+          "sha256": "5f6168fbf3c250a33e24762918b518ca2cc4977c085b29c8f6d82e6dff7bf597"
+        },
+        "Stunned": {
+          "modifiedLocal": "2026-11-05T20:46:36",
+          "sha256": "87dd05b9e2a97963583a5330470a8007040758ba07dc1baa40bc2efd1b6e6608"
+        },
+        "Dead": {
+          "modifiedLocal": "2026-11-05T20:46:36",
+          "sha256": "196ff73aca1559e1fae5e7bdedb363346f570c46a078688fd1b52d36568d1d6f"
+        },
+        "WeakPoints-0": {
+          "modifiedLocal": "2026-11-05T20:46:36",
+          "sha256": "01cb30335c792ea98b4b8f13d31724bb62600bba8547ee875914d56b50edb322"
+        }
+      }
+    },
+    "쌍각파수꾼": {
+      "observation": "Forehead/antlers/muzzle now unobstructed by barrier UI; right Ready body/foreleg clear of caption.",
+      "status": "visual-pass-in-reviewed-captures",
+      "captures": {
+        "Idle": {
+          "modifiedLocal": "2026-11-05T20:46:37",
+          "sha256": "e70c3466ccb20b22530e9b45980f5188d526e752335a0828d56e697525fec400"
+        },
+        "Ready": {
+          "modifiedLocal": "2026-11-05T20:46:37",
+          "sha256": "0a00c1e481a46cdb9d834b1d9768c699276da683527d954ad4f0c0029c5df4fc"
+        },
+        "Attack": {
+          "modifiedLocal": "2026-11-05T20:46:37",
+          "sha256": "55d82a7b64382f7c1004b48e168acea43924d0c5f5600ee60734cb4ef00f56bc"
+        },
+        "Stunned": {
+          "modifiedLocal": "2026-11-05T20:46:37",
+          "sha256": "21a324bae8a45a8c177e3d6daa44e57163f2acd4c48f3d5f0681f555a4e7f66c"
+        },
+        "Dead": {
+          "modifiedLocal": "2026-11-05T20:46:38",
+          "sha256": "cf2240d8d4abcd314504d66c66076998801cc12df3b647f6d703b781dea20430"
+        },
+        "WeakPoints-0": {
+          "modifiedLocal": "2026-11-05T20:46:37",
+          "sha256": "849a61e836e7cd9d895e07031ac05023ce28920eac3ca12ae9dabf66470ddca0"
+        }
+      }
+    },
+    "흡혈박쥐": {
+      "observation": "New two red focus centers lie inside brighter raised left/right wing membranes rather than lower inner-wing edge/gaps. Small authored species size and five original poses remain unchanged.",
+      "status": "visual-pass-in-reviewed-captures",
+      "captures": {
+        "Idle": {
+          "modifiedLocal": "2026-11-05T20:46:30",
+          "sha256": "8db2aab18506519e83c289b17ca8a662a01ae84a8412d4e71baa213e927d00ef"
+        },
+        "Ready": {
+          "modifiedLocal": "2026-11-05T20:46:30",
+          "sha256": "35891dab8cf6ede1cbc402cf5ef4bc400b25ccccad767be8942bd724a5ce66ed"
+        },
+        "Attack": {
+          "modifiedLocal": "2026-11-05T20:46:30",
+          "sha256": "835268de4094ec3fc499ede30f4ac18da933a11e5b655b7a47856f44ef1d8e85"
+        },
+        "Stunned": {
+          "modifiedLocal": "2026-11-05T20:46:31",
+          "sha256": "a5cb295e43cb886ba7520355af24c0eae8a08cd4f1cc315a3a0f048ce561d8fc"
+        },
+        "Dead": {
+          "modifiedLocal": "2026-11-05T20:46:31",
+          "sha256": "b22f9e3522d45b8ce1ed4e2261529772568411a619315eebd7319460e6aedb03"
+        },
+        "WeakPoints-0": {
+          "modifiedLocal": "2026-11-05T20:46:30",
+          "sha256": "191052cfc8b91082faf6359ad464b8431010c9207bc71d95ea4f224d94af2382"
+        }
+      }
+    }
+  },
+  "captionGroup": "Full Caption-ThreeCharges.png opened: three distinct current attack labels/timers stack at top-right without mutual overlap or crossing any of the three painted actors.",
+  "remainingMinorObservation": "Giant eagle Attack far wing/lightning tip has a small overlap from right-side jelly HP bar; no body/weapon missing or PNG cut edge.",
+  "sourceReview": "Relevant actual DD creatures reopened alongside whole new runtime boards. Original source art/identity/pose authority unchanged from preceding original-by-state comparison."
+}

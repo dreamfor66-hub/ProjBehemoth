@@ -1,0 +1,45 @@
+{
+  "species": "실짜는공작부인",
+  "file": "Sheets/실짜는공작부인.png",
+  "generationMode": "built-in image_gen; transparent_background=true",
+  "prompt": "Create NEW production paintings from the subject description below, using the FIRST actual Darkest Dungeon sprite as the PRIMARY pictorial authority for BOTH hand drawing technique and mature character design. This must look as if Chris Bourassa's Darkest Dungeon production team painted a new sequel enemy, not a clean angular cartoon repainted darker. Draw irregular selective brush-ink contours, broad connected black shadow shapes swallowing parts of the anatomy, simple organically curving local-color silhouettes, quiet softly brushed middle tone and scarce sharp warm highlights. Bold expressive anatomy and credible sinister gravity; never a toy, chibi mascot, vector icon, cel-shaded 3D or geometric low-poly monster. Absolutely NO patchwork triangle/quadrilateral bevel facets, no little polygon highlights tiled over every limb. Vary line thickness naturally, use rounded anatomical masses where anatomy is round; don't keep the old polygon contour. Keep the same species identity described, NOT the old drawing style. The LAST input is existing project identity only; thoroughly redesign its illustration. No tracing/copying any DD enemy; create new poses of the project's creature. Draw FIVE distinct entire-body paintings on a 1536x1024 sheet with 3 columns,2 rows: top Idle/Ready/Attack, bottom Stunned/Dead/EMPTY. 512x512 equal cells, each full creature contained with transparent gutters, no labels/grid lines. Static, individually authored anticipation, exact striking instant, real hurt posture and collapsed death. All body parts stay anatomically connected; preserve same body mass/view across poses. Background is truly alpha=0 everywhere outside creature; NO gradient/halo/fog/shadow/ground/effect/panel/background paint. Characters opaque, clean anti-aliased contour. Empty bottom-right contains NOTHING. Subject: The Threadspinning Duchess, masked spider-aristocrat boss. Slender upright masked female upper torso in an olive-gray hooded mantle, long gnarled pale hands, segmented gray torso with muted maroon waist sash, attaches anatomically to a massive dark spider abdomen. Exactly TWO humanoid arms and SIX pointed articulated spider walking legs, three each side. Smooth ivory BEAK MASK with two dark narrow eye apertures and no visible human face, not powdered wig or human face of first actual Countess input. A few thin physically tensioned silk strands suspended between hooked fingers. Use actual Countess to design purposeful aristocratic spider proportions, unnerving elegance and ink-covered organic abdomen, not toy spider legs from original reference. Dramatic black robe underside/black abdomen mass, long sweeping quiet cloth, few modeled highlights. No triangular facets/tiled armor panels. Idle poised hands with silk draped, Ready draws both hands apart overhead to tension three strings, Attack one claw hand forward while the other draws threads behind, legs braced; Stunned torso thrown back/threads slack, Dead torso fallen sideways over curled spider body and folded legs. All silk/limbs contained in cell, no fan/red dress/wig/extra copied Countess tail, no web backdrop.",
+  "references": [
+    "Docs/Production/MonsterSkills-2026-11-05/References/DD-Countess.png",
+    "Assets/Art/References/DarkestDungeonVisual/Images/02-FungalWarmCombat.png",
+    "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실짜는공작부인_Idle.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "review": {
+    "drawing": "Quiet robe/abdomen brush planes with major connected blacks, no tiled polygon plate shading. Actual DD Countess compared again.",
+    "design": "Masked slender aristocrat over large spider body, elegant ominous hands and restrained silk, mature horror.",
+    "palette": "Restrained slate/olive/bone; broad black cavities and local light, no neon or global yellow tint.",
+    "geometry": "Two connected arms and six articulated spider legs; thread attachments and death-arm placement checked.",
+    "sourceVisualReview": "Source reviewed at 300-500px; ready for installation. Final in-game composition pending root.",
+    "history": "History/B1-v1 preserves earlier rejected candidate; not production style authority."
+  },
+  "crops": [],
+  "sourceReady": false,
+  "cleanupPrompt": "Correct only surface texture: remove mottled tiny rust/grain while preserving mature anatomy, organic ink contours, broad connected blacks, colors and all poses; actual DD subject reference retained as first input.",
+  "provenanceFile": "References/B1-SubjectReferences.json",
+  "originalPoseReview": {
+    "passed": false,
+    "notes": "Rejected after latest explicit user correction: all original state composition, pose and player-facing gaze must remain. Prior creative redraw is not accepted."
+  }
+}

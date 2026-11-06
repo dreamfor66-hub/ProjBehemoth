@@ -1,0 +1,46 @@
+{
+  "species": "쌍두문지기",
+  "file": "Sheets/쌍두문지기.png",
+  "generationMode": "built-in image_gen; transparent_background=true",
+  "prompt": "Use case: stylized-concept. Production hand-painted 2D game enemy animation contact sheet, Darkest Dungeon sequel art direction. First input is current game identity and view reference, not style to keep. Remaining actual Darkest Dungeon art is drawing/design/value authority. Redraw the same species in selective strong hand ink, connected near-black interior masses, matte broad material color planes, very limited warm/cold light, mature sinister appealing design, no smooth vector facets or photoreal modeling. No microtexture/noise/scattered cracks/excess contour teeth. This is a THREE COLUMNS by TWO ROWS sheet, 1536x1024, equal 512x512 cells, no lines or text. Top-left IDLE, top-middle READY anticipation, top-right ATTACK impact instant. Bottom-left STUNNED recoil still alive, bottom-middle DEAD collapsed body, bottom-right completely EMPTY TRANSPARENT. Exactly five individually drawn distinct whole-body poses of one consistent creature. No tween/squash/stretch variation. Keep same camera orientation and body mass; keep each pose entirely inside its own cell with generous transparent gutters, consistent standing/hanging baseline at y=450 within cells. All body parts fit, no adjacent-cell overlap. Genuine transparent background everywhere except the creature itself: no painted backdrop, no ground shadow, no smoke, no aura, no glow halo, no dust. Empty lower-right cell contains zero visible objects. Do not add effects; poses themselves catch anticipation/impact.  The PNG alpha must be 0 in every background pixel and all gutters. Do not paint gray atmospheric gradients, cell separators or vignette. Fully opaque creature interior; ordinary clean anti-aliasing only at contour. Subject identity: TWO-headed hulking gray-green ogre gatekeeper of first input, two distinct bald tusked heads attached to one massive chest, exactly TWO arms TWO legs. Broad brute belly/shoulders, brown leather harness with dull iron rings, plain brown loincloth and leather wraps. One massive simple dark iron-shod club held on shoulder. Preserve powerful substantial body volume, change childish caricature faces to mature threatening heavy ogre faces with black shadow sockets and one roaring mouth. Actual DD Swine Prince controls terrifying weight/ink/anatomical caricature, not pig/snouts/gore. IDLE club resting on shoulder; READY two hands grip club raised diagonally behind head with bent knees; ATTACK overhead club crush finishing forward/downward with huge shoulders bearing weight, STUNNED one head flinches and torso leans back, DEAD full massive body crumpled sideways and club fallen alongside. Clear clean solid club geometry and physically attached fingers; no extra heads/arms, no scars/dots/no ground debris.",
+  "references": [
+    "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍두문지기_Idle.png",
+    "Docs/Production/MonsterSkills-2026-11-05/References/DD-SwinePrince.png",
+    "Assets/Art/References/DarkestDungeonVisual/Images/02-FungalWarmCombat.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "review": {
+    "drawing": "Heavier selective ink and connected interior black areas; broad quiet material surfaces compared against actual DD03/Esquire/Swine Prince.",
+    "design": "Substantial two-head brute, both heads and one club retained; threatening mature faces and planted body mass.",
+    "palette": "Muted gray/olive/brown, connected black shadows, ivory/iron highlights localized; no broad yellow wash.",
+    "geometry": "All major limbs and weapon/scythes complete; no detached parts; five poses isolated from neighbors.",
+    "sourceVisualReview": "pass source inspection; final installed-size/runtime composition pending",
+    "alpha": "Numeric background/empty-cell analysis pending crop selection; hidden RGB atmospheric colors are not themselves visible alpha."
+  },
+  "crops": [
+    {
+      "state": "Dead",
+      "x": 490,
+      "y": 512,
+      "width": 540,
+      "height": 512
+    }
+  ]
+}

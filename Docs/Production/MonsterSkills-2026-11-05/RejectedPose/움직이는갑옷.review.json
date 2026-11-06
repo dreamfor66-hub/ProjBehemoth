@@ -1,0 +1,45 @@
+{
+  "species": "움직이는갑옷",
+  "file": "Sheets/움직이는갑옷.png",
+  "sourceReady": false,
+  "generationMode": "built-in image_gen; transparent_background=true",
+  "prompt": "Create NEW original production paintings from the subject description below, using the FIRST actual Darkest Dungeon sprite as the PRIMARY pictorial authority for BOTH hand drawing technique and mature character design. This must look as if Chris Bourassa's Darkest Dungeon production team painted a new sequel enemy, not a clean angular cartoon repainted darker. Draw irregular selective brush-ink contours, broad connected black shadow shapes swallowing parts of the anatomy, simple organically curving local-color silhouettes, quiet broad flat matte hand-painted middle tones and scarce sharp warm highlights; NO speckles, corrosion mottling, film grain or dry-brush noise. Bold expressive anatomy and credible sinister gravity; never a toy, chibi mascot, vector icon, cel-shaded 3D or geometric low-poly monster. Absolutely NO patchwork triangle/quadrilateral bevel facets, no little polygon highlights tiled over every limb. Vary line thickness naturally, use rounded anatomical masses where anatomy is round; don't keep the old polygon contour. Keep the same species identity described, NOT the old drawing style. The LAST input is existing project identity only; thoroughly redesign its illustration. No tracing/copying any DD enemy; create new poses of the project's creature. Draw FIVE distinct entire-body paintings on a 1536x1024 sheet with 3 columns,2 rows: top Idle/Ready/Attack, bottom Stunned/Dead/EMPTY. 512x512 equal cells, each full creature contained with transparent gutters, no labels/grid lines. Static, individually authored anticipation, exact striking instant, real hurt posture and collapsed death. All body parts stay anatomically connected; preserve same body mass/view across poses. Background is truly alpha=0 everywhere outside creature; NO gradient/halo/fog/shadow/ground/effect/panel/background paint. Characters opaque, clean anti-aliased contour. Empty bottom-right contains NOTHING. Subject: Animated Empty Armor. A tall lean sinister EMPTY suit of old full plate armor, gray-slate iron; closed modest pointed medieval helmet with dark horizontal eye slit and short vertical visor vents; plain articulated pauldrons/gauntlets/greaves, dark empty joint gaps. A plain straight longsword with clean crossguard, simple pommel, TWO gauntlets correctly closed around grip. No shield, no cape, no cloth tabard, no human head or eye glow. Actual DD Crusader first input governs PRACTICAL helmet/plate structure, threatening stooped stance, selective thick brush ink and connected black limb gaps, NOT its surcoat/sigil/cape/scroll. Preserve original empty armored statue identity but completely replace shiny polygon plate bevels and triangular tile shading with large softly curving iron surfaces, only a few rim highlights, darkened visor and body. No uniform cracked damage or dry-brush grit. IDLE sword point down and both hands at waist; READY sword lifted high behind shoulder two hands ready to cleave; ATTACK heavy two-hand diagonal downward strike with chest leaning into it at impact; STUNNED knees buckle and helmet tips away/sword lowers; DEAD collapsed full armor suit on side/knees and sword lies alongside. All sword blade+hilt axes straight, shoulder-elbow-wrist attachments correct, blade entirely inside cell, no disconnected armor parts.",
+  "references": [
+    "Assets/Art/References/DarkestDungeonVisual/WarriorKnight/01-User-Knight.webp",
+    "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_움직이는갑옷_Idle.png"
+  ],
+  "subjectReference": "Actual user-supplied DD Crusader isolated knight image 01-User-Knight.webp; practical full plate and selective metal/bone-dark anatomy authority.",
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "review": {
+    "drawing": "Broad irregular hand-ink and connected shadows; organic rounded volumes and selective curved plate/chitin highlights instead of clean triangular tiles. Compared directly actual DD subject again at 512px cells.",
+    "design": "Lean haunted hollow plate with dark visor; no human face or eye glow, two-hand sword, no added shield/tabard.",
+    "palette": "Muted gray/olive/brown materials, black cavities, selected old bone/metal light; no luminous plane wash.",
+    "geometry": "Straight blade/crossguard/grip in all five poses, jointed armor and gauntlet grip inspected. Background corrected with imagegen; empty-cell alpha max3.",
+    "result": "Source ready for installation, final installed-size/runtime composition pending root.",
+    "history": "Initial clean vector/toy result preserved under History/B1-v1 and not a style authority."
+  },
+  "crops": [],
+  "cleanupPrompt": "Background-extraction only, preserve exact five armor paintings, remove all gray-white halo, genuine alpha0 background.",
+  "provenanceFile": "References/B1-SubjectReferences.json",
+  "originalPoseReview": {
+    "passed": false,
+    "notes": "Rejected after latest explicit user correction: all original state composition, pose and player-facing gaze must remain. Prior creative redraw is not accepted."
+  }
+}

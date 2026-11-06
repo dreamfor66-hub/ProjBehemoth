@@ -400,7 +400,7 @@ namespace DungeonSlash.Tests
         }
 
         [Test]
-        public void Guard_BreaksOnlyAtZeroAndTheBreakingHitDealsNoHpDamage()
+        public void Guard_ExactCapacityBreaksWithoutOverflow_AndMustFullyRecover()
         {
             var data = ScriptableObject.CreateInstance<PlayerCombatData>();
             data.maxHp = 100f;
@@ -671,7 +671,7 @@ namespace DungeonSlash.Tests
             for (var floor = 1; floor <= 3; floor++)
             {
                 var state = generator.Generate(4100 + floor, floor);
-                Assert.That(state.Graph.Rooms.Count(room => room.Type == RoomEncounterType.Elite), Is.EqualTo(floor), $"B{floor} must contain exactly {floor} elite rooms.");
+                Assert.That(state.Graph.Rooms.Count(room => room.Type == RoomEncounterType.Elite), Is.EqualTo(floor == 1 ? 1 : 2), $"B{floor} follows elite pacing 1/2/2.");
             }
             Object.DestroyImmediate(settings);
         }

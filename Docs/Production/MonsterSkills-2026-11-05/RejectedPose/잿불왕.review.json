@@ -1,0 +1,46 @@
+{
+  "species": "잿불왕",
+  "sourceReady": false,
+  "status": "rejected_latest_user_camera_pose_preservation",
+  "date": "2026-11-05",
+  "mode": "built-in image_gen",
+  "sheet": "Sheets/잿불왕.png",
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  "references": [
+    {
+      "path": "References/dd-necromancer.png",
+      "url": "https://image.pngaaa.com/53/3896053-middle.png",
+      "search": "darkestDungeon necromancer sprite png",
+      "role": "actual related undead ritual boss DD, primary FIRST input opened"
+    },
+    {
+      "path": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_잿불왕_Idle.png",
+      "role": "identity-only last input, opened"
+    }
+  ],
+  "prompts": [
+    "Image1 ACTUAL Darkest Dungeon Necromancer is PRIMARY related-undead-caster design and drawing authority. Paint a new original boss Ash King in that game's specific cruel mature ink language. Image2 project old Ash King is ONLY identity checklist: towering crowned undead king, elongated yellowed skull in deep hood, heavy charcoal regal robe, dirty aged ivory fur mantle and two long pale stoles, faded dark-claret central undercloth, tall dark staff with a simple three-pronged head containing a SMALL opaque violet fire. Retain crown silhouette and regal substantial body mass, not old smooth polygon style, cute smiling skull, triangular cloth facets or bright white furry teeth. Reimagine a threatening emaciated monarch grown from the DD Necromancer's menace, weighted mature silhouette and purposeful vestments. True pen/brush variable contours and irregular connected black interior shadows engulf most body; sparse broad claret/ivory/gray material planes and very localized skull/crown light. Few large folds, fur is 3-4 large tufts only. No surface speckle/noise, no shards or excessive shredded hems. Five independent authored FULL BODY paintings in exact3x2 equal cells: top Idle (royal stillness, staff planted), Ready (staff lifted close, free bone hand coils upward), Attack (extends staff to pronounce curse, shoulder and hand committed), bottom Stunned (crown/head bowed, shoulder drops and staff lowered), Dead (king's full robe/body collapsed sideways, crown/staff lie coherently), sixth EMPTY. 1536x1024, all complete staff/flame/robe within respective cells35px margins, coherent closed hand on straight staff. TRUE alpha ZERO background; no fog/halo/smoke/light bloom around fire, no ground/drop shadow/white paper, no text/grid.",
+    "Edit target Ash King sheet image1. Actual DD Necromancer image2 is primary drawing/character authority. Preserve this mature skull-monarch, crown/staff identity, five authored poses, material colors and connected blacks. Correct production faults: (1) Fur mantle currently has many small spiky teeth; consolidate into4-5 broad heavy dirty-ivory tufts across shoulders. Robe lower silhouette has too many repetitive triangle shreds; replace with 3 broad weighted cloth lobes and only2 substantial hem splits. Keep lively uneven hand ink, NOT smooth geometric vector folds. Broad material interiors stay quiet/matte. (2) Remove ALL soft purple glow around flame. Fire should be a small opaque hard-edged illustrated violet flame inside/beside staff prongs, surrounding alpha exactly0. (3) Complete top-middle flame and all staff heads safely inside their cells with 30px blank margin, equally reduce figures if necessary but never shorten staff or alter body proportions. Alpha zero everywhere except actual art, no shadows/fog/ground, same3x2 layout1536x1024."
+  ],
+  "review": {
+    "drawing": "Selective ink and broad weighted robe lobes replacing old triangle plane construction. Initial repeated hem/fur teeth corrected; large connected blacks and quiet claret/ivory cloth read with DD Necromancer.",
+    "design": "Regal death monarch retains crown, heavy ivory mantle/stoles and tri-prong violet-fire staff. Mature small realistic skull out of hood, no smiling mascot face.",
+    "palette": "Large deep charcoal mass, restrained claret underrobe, dirty ivory focus and tarnished crown; violet fire small opaque drawn element.",
+    "geometry": "Five distinct articulated poses and full slack dead body; hands connect to staff, no body transforms. Complete crown/flame/staff within frame. Source fine matte grain assessed at gameplay cell size.",
+    "limits": "Root actual battle-size composition/pose acceptance still pending."
+  },
+  "latestUserCorrection": "DD is drawing style only; preserve original front-facing camera, gaze and authored per-state pose. Prior generation invented poses / side views and cannot be installed."
+}

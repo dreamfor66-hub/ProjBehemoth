@@ -12,13 +12,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1557a8205cc53304d89feb0d45d7e4e6, type: 3}
   m_Name: "Data_Exploration_\uD0D0\uD5D8"
   m_EditorClassIdentifier: 
-  presentationRevision: 615F7542ABE37B8CEDBB4CDBDCF8399BD5208C05F55E3618DB387EFA9AE03535
+  presentationRevision: 9A5945FE4F916514A520F778F8A8A4DD11226CA3DAED16F1FEF323B5B777B260
   concealedEntranceChance: 0.62
   lockedEntranceChance: 0.48
   annexEventChance: 0.3
   annexCombatChance: 0.025
+  annexRelicChance: 0.45
   maximumKeyDistance: 4
   secretWallSearches: 3
+  secretWallSearchInterval: 2.6
   roomObjects:
   - encounter: 5
     artwork: {fileID: 11400000, guid: 70bd897543c8ce640bcb879214ffc2a9, type: 2}

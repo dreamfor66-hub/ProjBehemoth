@@ -1,0 +1,12 @@
+{
+  "key": "B2-Left-v2-CeilingCleanup",
+  "target": "Assets/Art/World/Angular/Backdrops/B2-Left.png",
+  "prompt": "Use case: precise-object-edit plus color matching. Image1 is the original full-canvas B2 LEFT door overlay and its actual doorway geometry is authoritative. Image2 is the current accepted dark cool-neutral B2 wall color. Images3/4 are actual DD color references only, not line/detail references. Keep EXACTLY the actual door gable, both jambs, narrow side perspective, black doorway interior, lowest threshold and their full-canvas coordinates. Do not center or enlarge the door. CRITICAL LOCAL CLEANUP: remove ONLY the unrelated piece of copied ceiling/wall ABOVE the real door gable. The real gable's outer upper sloping edge goes approximately from (281,178) up-right to the crown around (383,110), then slopes down into the narrow right jamb. Everything above/outside that real gable that currently continues to the canvas top y0 is NOT part of the door: remove that extra copied wall/ceiling and let it be transparent. Preserve the actual gable crown, stone thickness, seams and bottom feet at exactly their original coordinates. Do not invent new masonry. Native fullcanvas1672x941, original actual jamb x~281..458, foot down to y762, remaining canvas genuinely transparent. Keep the black opening opaque. Recolor only the retained existing stones from bright blue to image2's dark neutral cold charcoal/slate, with modest edge reflections, no pale grey badge. Original simple surfaces/seams remain; NO extra scratches/cracks/chips/grunge/mottling/outline marks/protrusions. Do NOT add a wall rectangle behind it. Do NOT redraw or shrink the actual door to compensate for removing the unrelated top fragment. Output ONE isolated LEFT-side door layer, full original canvas, transparency.",
+  "referenced_image_paths": [
+    "E:/Github/Proj_Behemoth/Docs/Production/AppliedColorDirection-2026-11-01/B2/Before/Assets/Art/World/Angular/Backdrops/B2-Left.png",
+    "C:/Users/user/.codex/generated_images/01a19684-9489-7a41-ae46-d5f5ba870e29/exec-752adeeb-0313-439b-b85a-0de94e767902.png",
+    "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png",
+    "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/01-DarkDungeonCombat.jpg"
+  ],
+  "transparent_background": true
+}

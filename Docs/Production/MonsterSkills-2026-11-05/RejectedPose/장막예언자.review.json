@@ -1,0 +1,60 @@
+{
+  "species": "장막예언자",
+  "file": "Sheets/장막예언자.png",
+  "sourceReady": false,
+  "generationMode": "built-in image_gen; transparent_background=true",
+  "prompt": "Use case: style-transfer. Asset type: 2D GAME ENEMY five-pose production sprite sheet, landscape 1536x1024 exactly, TRUE transparent alpha.\nFirst input is actual Darkest Dungeon RELATED creature art controlling hand drawing, severe mature character design, ink and material simplification. Second input actual DD1 combat controls palette/value hierarchy. LAST input current game identity/silhouette/view only. Do NOT retain its vector facets or uniformly outlined cells; paint entirely in first image's selective hand ink and large black occlusions.\nRedraw same identity so context-free it belongs in a Darkest Dungeon sequel. Selective broad hand-ink outlines and large connected interior black masses, only two or three broad muted material planes. Mature menace/weight, NO smooth clean vector facets, NO 3D modeling, no micro cracks, tiny scratches, surface noise or many teeth in contours. Lit face/equipment edges local, most unlit surfaces almost black.\nLAYOUT STRICT: Three columns x two rows, equal 512x512 cells. Top row: Idle / Ready / Attack. Bottom row: Stunned / Dead / EMPTY. Exactly FIVE distinct individually drawn WHOLE BODY poses. Standing scale/camera/body proportions same in all poses; painted anticipation and painted impact rather than rotating/squashing one image. Body entirely within own cell including weapons, plenty transparent gutters, no drawing across 512/1024px divisions or horizontal512 line. No grid lines, captions, UI, no border, no ground shadows, no smoke/aura/glow/dust. All unpainted background pixels genuinely alpha0, not an opaque checkerboard. Lower-right cell wholly empty transparent.\nSubject LAST identity: VEILED PROPHET, tall floating charcoal/navy-blue hooded robe, face pure ink-black with only TWO tiny ivory eye slits, pale cloth-wrapped long hands, brown belt with one little ivory birdlike skull charm hanging at waist. No staff/weapon, no crown/halo, no exposed human face. Two arms/hand chains, robe conceals legs. Preserve broad hood, one skull charm and ragged-but-few large robe panels; replace source's triangular folded facet patchwork with real DD draped cloth masses and selective hand-ink. Related actual DD Ascended Witch is character/cloth tension authority only; do not copy its snake staff/halo/red palette. Sinister calm mature ritual character, not a geometric floating mascot. Most robe a single black silhouette, only a few broad cool dark blue-grey planes and small wrapped hand/charm highlights. IDLE hands open at mid-chest; READY both palms draw inward and upward near hood at a tense preparation instant; ATTACK one palm violently thrusts forward while other pulls toward ribs, robe pulls into authored force silhouette, NO spell VFX; STUNNED hood bends and both arms hang slack; DEAD empty robe with hood fallen on side and wrapped hands visible limp, skull charm still on belt. No smoke/aura/glow/loose bones. Whole body in each cell.",
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-ascendedwitch.png",
+    "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png",
+    "E:/Github/Proj_Behemoth/Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_장막예언자_Idle.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "review": {
+    "drawing": "Complete result compared with actual related DD image supplied FIRST. Selective hand ink and connected black interior shadow, broad limited material/fur planes, mature pose character.",
+    "design": "Preserved tall floating slate hood/robe, black face with two eye slits, wrapped hands and single skull charm; actual Ascended Witch used for deliberate ritual posture/ink, no borrowed staff/halo.",
+    "geometry": "Two arms attach within sleeves and hand-wrist axes read coherently; ready raised palms and attack front thrust are separate drawings, no pose deformation. Dead robe and hands form one collapse.",
+    "palette": "Restrained slate-grey/brown/ivory, large black masses, only small pale equipment/face exposure; no glossy bright toy surface.",
+    "sourceVisualReview": "passes source art inspection; installed-size/runtime pending root"
+  },
+  "crops": [],
+  "alphaAnalysis": {
+    "size": [
+      1536,
+      1024
+    ],
+    "zeroFraction": 0.6382522583007812,
+    "emptyCellVisiblePixelCount_gt16": 0
+  },
+  "referenceSha256": {
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-ascendedwitch.png": "1f8498e8cc10643dc658edaa6c972aa660df4e5de96b3a20db8b312098002c7f",
+    "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png": "25bdaa56efd136cb77015c3c3344387e094c92d3c26507ffe551c1da09912ff5",
+    "E:/Github/Proj_Behemoth/Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_장막예언자_Idle.png": "814b1ebbe43e4d962567d451f2784c978e261bffdae43cc0450580b05c376413"
+  },
+  "originalPoseReview": {
+    "passed": false,
+    "notes": "Rejected after direct original-vs-candidate five-state camera/gaze/pose comparison. Latest rule: DD is drawing style ONLY.",
+    "failedStates": {
+      "Idle": "Original near hand extended toward camera-left and other hand near shoulder; candidate both hands low and symmetrical.",
+      "Attack": "Original both wrapped hands face camera, left forehand large and right open; candidate lateral arm thrust with rear hand pulled in.",
+      "Dead": "Original forward collapsed seated hood/robe with both hands before body; candidate full side fall."
+    }
+  }
+}

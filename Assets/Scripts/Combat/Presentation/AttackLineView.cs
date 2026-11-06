@@ -51,6 +51,11 @@ namespace DungeonSlash
             hideAt = Time.unscaledTime + visibleSeconds;
         }
 
+        public void ShowSkill(AttackSegment segment, HitFxEntry fx)
+        {
+            ShowAdditional(new AttackSegment(segment.Start, segment.End, segment.Width * Mathf.Max(1, fx?.slashWidthMultiplier ?? 1)), fx?.heavySlash ?? false, .9f);
+        }
+
         /// <summary>Shows an additional real hit path without replacing the primary slash line.</summary>
         public void ShowAdditional(AttackSegment segment, bool charged, float alpha = .78f)
         {
@@ -142,6 +147,13 @@ namespace DungeonSlash
             var area = new GameObject("SpellImpactArea", typeof(RectTransform), typeof(CanvasRenderer), typeof(SpellAreaGraphic));
             area.transform.SetParent(line.parent, false); area.GetComponent<RectTransform>().anchoredPosition = center;
             area.GetComponent<SpellAreaGraphic>().Initialize(radius, color); Destroy(area, .45f);
+        }
+        public void ShowIndicatorArea(ResolvedIndicator indicator, Color color)
+        {
+            if (line == null || line.parent == null) return;
+            var area = new GameObject("SkillImpactArea", typeof(RectTransform), typeof(CanvasRenderer), typeof(SpellAreaGraphic));
+            area.transform.SetParent(line.parent, false); area.GetComponent<RectTransform>().anchoredPosition = indicator.Center;
+            area.GetComponent<SpellAreaGraphic>().Initialize(indicator, color); Destroy(area, .45f);
         }
         public void ShowSpell(AttackSegment segment, Color color)
         {

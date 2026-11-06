@@ -1,0 +1,9 @@
+# Independent teacher front v2 source review
+
+Read-only art QA by warrior_complete. All three original `Inputs/*-Front.png` and all three generated sources from `Selected-*-Front-v2.json` were opened directly at full source size. No generation, installation, code/data/meta changes were performed. The two head comparison JPGs are mechanical source crops only, not Unity captures; the EqualScale board corrects different source resolutions to the same visual head size.
+
+Verdict: all three v2 fronts pass source review. Current original large cloak/sleeve/trouser material planes, bold selective ink and quiet interiors are preserved. There is no new fabric grain, stain network, little fold network, outline distress or repeated new triangular tessellation across the body. Map/book/staff, connected hands, body pose and major facial character remain consistent. The pale sleeves/hair/beard/map/book are lowered toward subdued grey-ivory, cloak shifts from brighter violet to lower-value slate-violet and leather remains leather brown.
+
+The darker hair/beard causes some existing small painted facets to read more strongly; that is not the prior failed behavior of adding new little black marks throughout every material. The map interior is actually quieter than the original. At initial unnormalized display, the open-book face appeared more tired. Equal-scale head comparison confirms the original eye/brow/mouth structures and gaze remain; lower material values account for the impression. This is not a sufficient reason to regenerate the entire approved face/pose again.
+
+Source pass does not replace final composited room/runtime review. In particular, root must check if lowered sleeves/hair remain distinct at actual NPC world size against each act's room and whether the crystal remains recognizable without dominating the scene.

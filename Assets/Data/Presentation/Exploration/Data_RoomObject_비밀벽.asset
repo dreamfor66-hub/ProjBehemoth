@@ -18,8 +18,19 @@ MonoBehaviour:
   wallMounted: 1
   fitsDoorway: 1
   includesDoorframe: 0
+  doorLeafRegion:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
   wallSuspended: 0
+  wallRelief: 0
   facePlayerOnFirstEncounter: 0
+  gazePaintedLeft: 0
+  sideGazePaintedLeft: 0
+  rearGazePaintedLeft: 0
+  sidePaintedForRightWall: 0
   rearApproach: {fileID: 0}
   roomInterior: 0
   usedForm: {fileID: 0}
@@ -41,7 +52,7 @@ MonoBehaviour:
       height: 1
     footprint:
       serializedVersion: 2
-      x: 0.0005980861
-      y: 0.16684379
-      width: 0.9994019
-      height: 0.21976621
+      x: 0.11423445
+      y: 0.25185972
+      width: 0.7147129
+      height: 0.2197662

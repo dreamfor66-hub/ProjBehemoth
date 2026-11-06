@@ -18,8 +18,19 @@ MonoBehaviour:
   wallMounted: 0
   fitsDoorway: 0
   includesDoorframe: 0
+  doorLeafRegion:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
   wallSuspended: 0
+  wallRelief: 0
   facePlayerOnFirstEncounter: 1
+  gazePaintedLeft: 0
+  sideGazePaintedLeft: 0
+  rearGazePaintedLeft: 0
+  sidePaintedForRightWall: 0
   rearApproach: {fileID: 0}
   roomInterior: 0
   usedForm: {fileID: 0}
@@ -35,52 +46,52 @@ MonoBehaviour:
   - sprite: {fileID: 21300000, guid: eaa90a19765d0d841a7109170854b714, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.031847134
+      x: 0.03821656
       y: 0.019927537
-      width: 0.933121
+      width: 0.92038214
       height: 0.9601449
     footprint:
       serializedVersion: 2
       x: 0.079617836
       y: 0.028985508
-      width: 0.866242
+      width: 0.8598726
       height: 0.21083334
   - sprite: {fileID: 21300000, guid: 7355b20a4c816ff4585a0a28e57cb51e, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.042016808
+      x: 0.079831935
       y: 0.019713262
-      width: 0.9117647
+      width: 0.8319327
       height: 0.96057343
     footprint:
       serializedVersion: 2
-      x: 0.18907563
-      y: 0.02688172
-      width: 0.6470588
+      x: 0.23109244
+      y: 0.028673835
+      width: 0.6386554
       height: 0.2109319
   - sprite: {fileID: 21300000, guid: ad726cf718a97c640b46efd3b55c3156, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.03264095
+      x: 0.03560831
       y: 0.01981982
-      width: 0.93471813
+      width: 0.9317508
       height: 0.9603604
     footprint:
       serializedVersion: 2
-      x: 0.047477745
-      y: 0.027027028
-      width: 0.8071217
+      x: 0.053412464
+      y: 0.02882883
+      width: 0.82492584
       height: 0.21088289
   - sprite: {fileID: 21300000, guid: fe7de2fd6e4fe174fb958dadc110f21d, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.01791531
+      x: 0.016286645
       y: 0.037593983
-      width: 0.965798
+      width: 0.970684
       height: 0.92105263
     footprint:
       serializedVersion: 2
-      x: 0.21498372
-      y: 0.05639098
-      width: 0.44299674
-      height: 0.20180452
+      x: 0.21661238
+      y: 0.05263158
+      width: 0.4495114
+      height: 0.20180449

@@ -28,9 +28,13 @@ namespace DungeonSlash
         public BuffTagData Signal { get; }
         public IReadOnlyCollection<BuffTagData> ActionTags { get; }
         public float Potency { get; }
+        public BuffManager Actor { get; }
+        public BuffManager Recipient { get; }
+        public Vector2? CastOrigin { get; }
+        public BuffManager RootActor { get; }
         public SwipeDirection Direction => CombatController.ResolveDirection(Segment.End - Segment.Start);
 
-        public EquipmentTriggerContext(AttackSegment segment, TriggerAttackType attackType, TriggerAttackWay attackWay, bool ownerCharging, bool enemyStunned, MonsterRuntime target = null, SpellData spell = null, BuffData attackBuff = null, float damage = 0, float guardDamage = 0, bool draw = false, int enemyCount = 1, BuffInstance buff = null, ActionEffectContext mutable = null, BuffTagData signal = null, IReadOnlyCollection<BuffTagData> actionTags = null, float potency = 1)
+        public EquipmentTriggerContext(AttackSegment segment, TriggerAttackType attackType, TriggerAttackWay attackWay, bool ownerCharging, bool enemyStunned, MonsterRuntime target = null, SpellData spell = null, BuffData attackBuff = null, float damage = 0, float guardDamage = 0, bool draw = false, int enemyCount = 1, BuffInstance buff = null, ActionEffectContext mutable = null, BuffTagData signal = null, IReadOnlyCollection<BuffTagData> actionTags = null, float potency = 1, BuffManager actor = null, BuffManager recipient = null, Vector2? castOrigin = null, BuffManager rootActor = null)
         {
             Segment = segment;
             AttackType = attackType;
@@ -40,12 +44,16 @@ namespace DungeonSlash
             Target = target; Spell = spell; AttackBuff = attackBuff; Damage = damage; GuardDamage = guardDamage; Draw = draw; EnemyCount = enemyCount;
             Buff = buff; Mutable = mutable; Signal = signal;
             ActionTags=actionTags ?? mutable?.Tags;
-            Potency = potency;
+            Potency = potency; Actor = actor; Recipient = recipient; CastOrigin = castOrigin; RootActor = rootActor ?? buff?.RootActor;
         }
-        public EquipmentTriggerContext WithBuff(BuffInstance buff) => new(Segment, AttackType, AttackWay, OwnerCharging, EnemyStunned, Target, Spell, AttackBuff, Damage, GuardDamage, Draw, EnemyCount, buff, Mutable, Signal, ActionTags, Potency);
-        public EquipmentTriggerContext WithSignal(BuffTagData signal) => new(Segment, AttackType, AttackWay, OwnerCharging, EnemyStunned, Target, Spell, AttackBuff, Damage, GuardDamage, Draw, EnemyCount, Buff, Mutable, signal, ActionTags, Potency);
-        public EquipmentTriggerContext WithDamage(float damage) => new(Segment, AttackType, AttackWay, OwnerCharging, EnemyStunned, Target, Spell, AttackBuff, damage, GuardDamage, Draw, EnemyCount, Buff, Mutable, Signal, ActionTags, Potency);
-        public EquipmentTriggerContext WithPotency(float potency) => new(Segment, AttackType, AttackWay, OwnerCharging, EnemyStunned, Target, Spell, AttackBuff, Damage, GuardDamage, Draw, EnemyCount, Buff, Mutable, Signal, ActionTags, potency);
+        public EquipmentTriggerContext WithBuff(BuffInstance buff) => new(Segment, AttackType, AttackWay, OwnerCharging, EnemyStunned, Target, Spell, AttackBuff, Damage, GuardDamage, Draw, EnemyCount, buff, Mutable, Signal, ActionTags, Potency, Actor, Recipient, CastOrigin, RootActor);
+        public EquipmentTriggerContext WithSignal(BuffTagData signal) => new(Segment, AttackType, AttackWay, OwnerCharging, EnemyStunned, Target, Spell, AttackBuff, Damage, GuardDamage, Draw, EnemyCount, Buff, Mutable, signal, ActionTags, Potency, Actor, Recipient, CastOrigin, RootActor);
+        public EquipmentTriggerContext WithDamage(float damage) => new(Segment, AttackType, AttackWay, OwnerCharging, EnemyStunned, Target, Spell, AttackBuff, damage, GuardDamage, Draw, EnemyCount, Buff, Mutable, Signal, ActionTags, Potency, Actor, Recipient, CastOrigin, RootActor);
+        public EquipmentTriggerContext WithPotency(float potency) => new(Segment, AttackType, AttackWay, OwnerCharging, EnemyStunned, Target, Spell, AttackBuff, Damage, GuardDamage, Draw, EnemyCount, Buff, Mutable, Signal, ActionTags, potency, Actor, Recipient, CastOrigin, RootActor);
+
+        public EquipmentTriggerContext WithActor(BuffManager actor, BuffManager recipient) => new(Segment, AttackType, AttackWay, OwnerCharging, EnemyStunned, Target, Spell, AttackBuff, Damage, GuardDamage, Draw, EnemyCount, Buff, Mutable, Signal, ActionTags, Potency, actor, recipient, CastOrigin, RootActor);
+
+        public EquipmentTriggerContext WithRoot(BuffManager root) => new(Segment, AttackType, AttackWay, OwnerCharging, EnemyStunned, Target, Spell, AttackBuff, Damage, GuardDamage, Draw, EnemyCount, Buff, Mutable, Signal, ActionTags, Potency, Actor, Recipient, CastOrigin, root);
 
         public static EquipmentTriggerContext Simple(bool ownerCharging = false, bool enemyStunned = false) =>
             new(default, TriggerAttackType.None, TriggerAttackWay.None, ownerCharging, enemyStunned);
@@ -176,7 +184,7 @@ namespace DungeonSlash
             Player.Owner = this;
             foreach (var supply in playerData.startingSupplies) if (supply.supply != null) supplies[supply.supply] = supply.count;
             foreach (var spell in playerData.startingSpells) LearnSpell(spell);
-            RequiredExperience = balance.initialExperienceRequirement;
+            RequiredExperience = balance.RequirementForLevel(Level);
             Gold = balance.startingGold;
         }
 
@@ -188,13 +196,14 @@ namespace DungeonSlash
                 Experience -= RequiredExperience;
                 Level++;
                 PendingPerkChoices++;
-                RequiredExperience += settings.experienceRequirementGrowth;
+                RequiredExperience = settings.RequirementForLevel(Level);
             }
         }
 
         public void SpendGold(int amount) => Gold -= amount;
         public void GainGold(int amount) => Gold += Mathf.Max(0, amount);
         public void ConsumePendingPerkChoice() => PendingPerkChoices = Mathf.Max(0, PendingPerkChoices - 1);
+        public void GrantPerkChoices(int count) => PendingPerkChoices += Mathf.Max(0, count);
 
         public bool TryEquip(EquipmentData item)
         {
@@ -359,7 +368,7 @@ namespace DungeonSlash
                 if (state.TryActivate(TriggerType.OnCombatStartAfterConsume, EquipmentTriggerContext.Simple(), out var activation))
                 {
                     if (activation.Target == TargetType.Enemy && activation.Effect.effectType == EffectType.Damage)
-                        openingDamage += Mathf.Max(0f, activation.Effect.effectMagnitude) * Mathf.Max(1, activation.Effect.effectCount);
+                        openingDamage += Mathf.Max(0f, EffectValue(activation.Effect, activation.Context));
                     else
                         ApplyOwnerActivation(activation, permanent: false);
                 }
@@ -466,7 +475,7 @@ namespace DungeonSlash
     {
         private readonly List<PerkData> allPerks;
         public static bool IsAvailable(PerkData perk) => perk != null;
-        public static bool IsAvailable(PerkData perk, RunState run) => IsAvailable(perk) && (perk.scope == RelicScope.Shared || perk.exclusiveCharacter == run.Player.Data.character);
+        public static bool IsAvailable(PerkData perk, RunState run) => IsAvailable(perk) && !perk.excludedCharacters.Contains(run.Player.Data.character) && (perk.scope == RelicScope.Shared || perk.exclusiveCharacter == run.Player.Data.character);
         public PerkSystem(IEnumerable<PerkData> perks) => allPerks = perks.Where(IsAvailable).ToList();
         public IReadOnlyList<PerkData> GetChoices(RunState run, int seed)
         {

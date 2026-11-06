@@ -1,0 +1,82 @@
+{
+  "species": "재가고일",
+  "sourceReady": true,
+  "status": "original_pose_source_and_scoped_runtime_visual_pass",
+  "date": "2026-11-05",
+  "mode": "built-in image_gen",
+  "sheet": "Sheets/재가고일.png",
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  "references": [
+    {
+      "path": "PoseOriginals/재가고일/OriginalStates.png",
+      "role": "immutable original pose sheet; absolute camera, per-state pose, gaze, framing authority"
+    },
+    {
+      "path": "References/dd-gargoyle.png",
+      "url": "https://bogleech.com/vgmonsters/dd-gargoyle.png",
+      "search": "darkestDungeon gargoyle official monster sprite",
+      "role": "actual DD related creature DRAWING STYLE ONLY, opened"
+    }
+  ],
+  "prompts": [
+    "STYLE TRANSFER EDIT: image1 is an immutable ORIGINAL POSE CONTACT SHEET of the project's Ash Gargoyle. It is the ABSOLUTE CAMERA / GEOMETRY / POSE authority. Redraw EACH figure in its EXACT existing pose, same frontal three-quarter viewpoint, same HEAD YAW/PITCH and eyes staring OUT AT THE PLAYER/CAMERA. Top Idle, Ready, Attack and bottom-middle Dead must retain the original body outlines, wing/limb positions, hand gestures, original perspective/foreshortening and canvas composition. Especially Attack is a BIG CLOSED FIST PUNCH DIRECTLY TOWARD CAMERA, not a side swipe or reaching open claw. Ready has one fist pulled back while other hand opens forward as pictured. Do NOT invent a new fighting pose, turn heads in profile, change body proportions, rotate character, change facial direction or use the DD reference's sideways composition. Bottom-left empty original Stunned slot: add one separate frontal crouched/head-droop drawing retaining Idle camera/body arrangement (small droop only), keep sixth empty. image2 is ACTUAL DD Gargoyle, DRAWING STYLE ONLY, not identity/anatomy/pose redesign. Apply its selective hand-ink weight, huge joined solid black interior shadows, mature stone material and restricted cold-gray illumination. Remove smooth polygon tessellation and evenly lit vector planes; use quiet broad irregular matte stone fields and 4-6 purposeful shadow shapes, NOT little scratches/noise/extra contour teeth. Preserve original2horns/bat wings/large arms and gray material/amber eyes. Five separate faithful authored paintings on same3x2 layout, landscape1536x1024, intact complete bodies with original framing. True alpha ZERO background outside opaque figures, no paper/fog/halo/aura/ground/drop shadow, no labels/grid. This is a repaint of source poses, never a pose redesign."
+  ],
+  "originalPoseReview": {
+    "passed": true,
+    "notes": "Opened individual Idle/Ready/Attack/Dead plus original contact and compared full output. Original frontal3quarter gaze retained. Ready one drawn-back closed fist/one forward open hand; Attack retains big CLOSED fist foreshortened directly at player (previous side/open-claw candidate rejected). Dead preserves low closed-eye prone crouch and original wing layout. Stunned was absent in original data; authored minimal frontal head-droop Idle arrangement, no new camera.",
+    "states": {
+      "Idle": true,
+      "Ready": true,
+      "Attack": true,
+      "Dead": true,
+      "Stunned": "new frontal minimal head-droop; original missing"
+    }
+  },
+  "review": {
+    "drawing": "DD gray hand ink, major connected black interior masses, broad dim stone planes compared with actual DD Gargoyle. A later style edit created furry shadow teeth and opened Dead eyes, so that edit was rejected; this version retains stone anatomy and original poses.",
+    "design": "Original broad threatening gargoyle identity, not DD side-facing anatomy; muted severe face toward camera and heavy arms/wings preserved.",
+    "palette": "Cool gray stone, black torso/wing interior and tiny amber eye focus; broad limited light.",
+    "geometry": "Original body proportions and per-state gesture/foreshortening preserved; no distorted wing/hand joints or cropping.",
+    "alpha": {
+      "zeroFraction": 0.5554523468,
+      "cornerAlpha": 1,
+      "emptyRegionMax": 1
+    },
+    "limits": "Scoped actual Unity visual capture review passed; physical input/hit dispatch and DPS/balance are not claimed by this art inspection."
+  },
+  "history": "Previous sheet rejected for invented poses; archived in History/B3PriorPose/재가고일.*",
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/재가고일-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  },
+  "runtimeReview": {
+    "passed": true,
+    "report": "B3-RuntimeVisualReview.json",
+    "scope": "Actual existing Unity capture Idle/Ready/Attack/Stunned/Dead and all authored weak/body-circle screenshots compared with immutable original states and related actual DD references at gameplay size. Visual geometry review, not input-hit resolution or DPS/balance testing.",
+    "notes": "Original front-facing stern stone head, cocked fist Ready, fist foreshortened toward player Attack, low closed-eye prone Dead retained. At game size stone is quiet broad material with connected wing/body blacks. Weak-point centers overlay lower torso; cyan body circle covers central core/legs, outer wings and fists remain outside authored core.",
+    "captureFiles": [
+      "Screens/재가고일-Ready.png",
+      "Screens/재가고일-Attack.png",
+      "Screens/재가고일-Dead.png",
+      "Screens/재가고일-Idle.png",
+      "Screens/재가고일-Stunned.png"
+    ],
+    "followUp": null
+  }
+}

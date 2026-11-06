@@ -1,0 +1,48 @@
+{
+  "species": "해우상",
+  "sourceReady": false,
+  "status": "rejected_latest_user_camera_pose_preservation",
+  "date": "2026-11-05",
+  "mode": "built-in image_gen",
+  "sheet": "Sheets/해우상.png",
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  "references": [
+    {
+      "path": "References/dd-gardenguardian.png",
+      "url": "https://bogleech.com/vgmonsters/dd-gardenguardian.png",
+      "search": "darkestDungeon cultist herald altar idol deacon monster art",
+      "role": "actual related animate ritual statuary DD boss, FIRST primary reference opened"
+    },
+    {
+      "path": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해우상_Idle.png",
+      "role": "round sun plaque/three rays/bindings identity source, opened"
+    }
+  ],
+  "prompts": [
+    "Image1 is the ACTUAL Darkest Dungeon Garden Guardian animated statue, primary drawing/material and ritual emotional reference. Invent an original Sun Idol enemy for a DD sequel using this same hand-ink and light-selective stone/metal language. Image2 old game sun idol gives only identifying structure: a thick round ancient dark tarnished-bronze sun mask with THREE large rays (one up, one each side), long carved severe brow/eyes and a black gaping fanged mouth, its lower stem is wrapped in 2 broad faded ivory ceremonial cloth bands with two loose short ends. It is a small menacing animate ritual object, floating upright; NO body/arms/legs. Preserve distinct round-face and three broad ray silhouette. Discard all clean vector bevels, toy-like gold and regular polygon highlights. Show dark material with a few irregular reflected broad planes, raw selective pen marks, big solid connected black shadow cavity, grave worn ritual character; do not add tiny cracks/chips/surface speckles or spiky rubble. 5 authored full paintings in3x2 equal square invisible cells: top Idle (cold ominous half-lidded eyes, mouth slightly open), Ready (lids tighten, jaw opens and cloth draws taut), Attack (newly drawn full scream face with black maw wide, no projectile), bottom Stunned (dim eyes, jaw slack, cloth hangs), Dead (lifeless idol split into 2-3 LARGE pieces with cloth fallen, no tiny shards), sixth EMPTY. Each state retains coherent rigid mask geometry and all3 rays, no squashing/melting/transform duplicates; full icon fits its cell35px margins. 1536x1024 landscape. ALL non-art pixels true transparent alpha ZERO, no shadow/ground, no aura/glow/smoke/halo/white backdrop, no labels/text/grid.",
+    "Redesign the Sun Idol as mature Darkest Dungeon ritual statuary. Image1 ACTUAL DD Garden Guardian is primary DESIGN and hand-ink authority. Image2 current generated Sun Idol is a rejected candidate: it is a goofy angry round cartoon face with clean beveled vector geometry; do NOT preserve that face or uniform outline. Keep ONLY identity: circular heavy bronze sun plaque, one large ray above and one on either side, broad ivory bindings around lower stem. Reimagine the mask as a frightening ancient funerary human face cast in dull blackened bronze, tall worn nose, severe narrow sunken hollow eyes, deep naturalistic cheeks, long ominous black open mouth containing just 2-4 irregular blunt ritual teeth. No cute expression, smiling fang face, mascot proportions or smooth polygon bevels. Like actual DD statuary, only a few asymmetrical broad light catches reveal brow/nose/edge out of huge irregular opaque black shadow; tapering broken pen contour selectively disappears. Quiet large bronze planes, no added stipple/noise or fine cracks; keep large rays broad and intact. FIVE distinct authored rigid statuary states 3x2 sheet: Idle restrained upright face; Ready eyelids drawn taut, mouth subtly opened and bindings under tension; Attack newly sculpted gaping ritual shout, not image scaling; Stunned blank eyes and slack bindings; Dead two large broken face pieces with bindings down; EMPTY sixth cell. Entire rays/bindings in each equal cell, 1536x1024. True alpha ZERO beyond opaque art, no aura/halo/smoke/drop shadow/ground, no text/grid.",
+    "Edit target image1 Sun Idol sheet. Preserve EXACT current mature long funerary human face, large irregular black shadows, 3 broad sun rays, stern sunken eyes, bindings, five poses and sheet framing. Remove ONLY blotchy little color islands and mottled speckle inside bronze and ivory planes. Make those interiors broad quiet matte material fields. Keep major drawn contour/shadow shapes irregular hand ink and same darkness; do not replace them with clean symmetric vector bevels or brighten the mask. No fine surface texture/extra cracks. Image2 ACTUAL DD Garden Guardian remains the drawing/character authority. Keep true alpha ZERO background and full intact rays in each cell, no fog/aura/shadow, 1536x1024.",
+    "Edit image1 Sun Idol. Keep mature funerary face, sunken carved eyes, mouth/rays/bindings, hand-ink silhouette and every exact pose/layout unchanged. Image2 actual DD Garden Guardian guides MATERIAL LIGHT only: restore selective broad matte tarnished-bronze light catching top-left brow, nose ridge and a small upper-left ray edge; rest face planes sink into connected near-black shadow. Use just 3-5 broad irregular value groups with soft painterly boundary within hard ink shadow, not straight polygon facets or evenly lit outline. Current image is too uniformly flat; restore dimensional metal/stone weight while keeping quiet broad surfaces, no little mottled color islands/speckles/cracks. Ivory wraps also get one broad gray underside shadow. Do not turn into bright vector icon, do not add noise. Alpha ZERO background, no ground/halo/fog/shadow. Keep complete cells and all objects1536x1024."
+  ],
+  "review": {
+    "drawing": "Initial goofy bevel mask rejected. Funerary human mask reconstructed with broken selective ink and huge eye/cheek/maw blacks. Mottled intermediate rejected; cleanup plus broad material light restores quiet dim bronze mass without little color islands.",
+    "design": "Mature ancient animate sun idol, severe human hollow face, three broad rays and lower ivory bindings preserve creature identity while removing cartoon fang smile.",
+    "palette": "Localized dull bronze brow/nose light; deep neutral black mass and gray ivory folds. No bright gold/casual glow.",
+    "geometry": "Rigid plaque rays and coherent perspective; authored eyes/jaw/cloth shifts indicate states. Dead two large intact chunks rather than rubble. Whole rays/cloth within sheet.",
+    "limits": "No gameplay installation performed; root should judge small support-object scale and final DD composition."
+  },
+  "latestUserCorrection": "DD is drawing style only; preserve original front-facing camera, gaze and authored per-state pose. Prior generation invented poses / side views and cannot be installed."
+}

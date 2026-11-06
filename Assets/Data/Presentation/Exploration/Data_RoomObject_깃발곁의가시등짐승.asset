@@ -18,8 +18,19 @@ MonoBehaviour:
   wallMounted: 0
   fitsDoorway: 0
   includesDoorframe: 0
+  doorLeafRegion:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
   wallSuspended: 0
+  wallRelief: 0
   facePlayerOnFirstEncounter: 1
+  gazePaintedLeft: 0
+  sideGazePaintedLeft: 0
+  rearGazePaintedLeft: 1
+  sidePaintedForRightWall: 0
   rearApproach: {fileID: 0}
   roomInterior: 0
   usedForm: {fileID: 0}
@@ -35,52 +46,52 @@ MonoBehaviour:
   - sprite: {fileID: 21300000, guid: 71b1b0a9f3441914d9baa814dfaf6311, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.027415143
+      x: 0.028720627
       y: 0.036363635
-      width: 0.9464752
-      height: 0.9370629
+      width: 0.94516975
+      height: 0.9314685
     footprint:
       serializedVersion: 2
-      x: 0.032637075
-      y: 0.04055944
-      width: 0.93342036
-      height: 0.20584615
+      x: 0.037859008
+      y: 0.043356642
+      width: 0.9281984
+      height: 0.20461538
   - sprite: {fileID: 21300000, guid: 857fb0dcee453244db9c2929f599fcc0, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.045560747
+      x: 0.046728972
       y: 0.05374823
-      width: 0.9275701
+      width: 0.92640185
       height: 0.8939179
     footprint:
       serializedVersion: 2
-      x: 0.050233644
+      x: 0.05373832
       y: 0.060820367
-      width: 0.9100467
+      width: 0.9053739
       height: 0.19635078
   - sprite: {fileID: 21300000, guid: 3e481014145d8794ebf8b5c690c8004d, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.14090288
+      x: 0.13543092
       y: 0.07735584
-      width: 0.81942546
+      width: 0.83036935
       height: 0.8523207
     footprint:
       serializedVersion: 2
-      x: 0.15321477
-      y: 0.08298171
-      width: 0.8016416
-      height: 0.18720114
+      x: 0.14500684
+      y: 0.08438819
+      width: 0.81258553
+      height: 0.18720111
   - sprite: {fileID: 21300000, guid: 71da4423201a63c40839b274b667d120, type: 3}
     bounds:
       serializedVersion: 2
       x: 0.004784689
       y: 0.04784689
-      width: 0.99441785
+      width: 0.9952153
       height: 0.6419458
     footprint:
       serializedVersion: 2
       x: 0.00877193
-      y: 0.05263158
-      width: 0.9856459
+      y: 0.054226477
+      width: 0.97926635
       height: 0.14105263

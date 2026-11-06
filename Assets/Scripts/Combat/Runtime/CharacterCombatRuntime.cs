@@ -28,12 +28,12 @@ namespace DungeonSlash
         private readonly List<SwipeDirection> combo = new();
         public float Rule(AbilityRule kind, EquipmentTriggerContext? context = null) => Owner?.Rule(kind, context) ?? 0;
         private readonly Dictionary<ModifierKind, float> extraPermanentStats = new();
-        private float BuffStat(ModifierKind kind) => (extraPermanentStats.TryGetValue(kind, out var extra) ? extra : 0) + (Owner?.Stat(kind) ?? Buffs.Stat(kind));
+        public float BuffStat(ModifierKind kind) => (extraPermanentStats.TryGetValue(kind, out var extra) ? extra : 0) + (Owner?.Stat(kind) ?? Buffs.Stat(kind));
         public bool HasPower(RelicPower power) => power != RelicPower.None && Owner != null && Owner.EquippedItems.Any(item => item.power == power);
         public float EffectiveDamageReduction => Mathf.Clamp01(DamageReduction + Rule(AbilityRule.DamageReduction));
         public float SpellCooldownMultiplier => Mathf.Max(.2f, 1 - Rule(AbilityRule.SpellCooldownReduction));
         public float SpellCastingMultiplier => Mathf.Max(.15f, 1 - Rule(AbilityRule.CastTimeReduction));
-        public float SpellCooldownFor(SpellData spell) => Mathf.Max(.2f, 1 - Rule(AbilityRule.SpellCooldownReduction, new EquipmentTriggerContext(default, TriggerAttackType.None, TriggerAttackWay.None, false, false, spell: spell)));
+        public float SpellCooldownFor(SpellData spell) => Mathf.Max(.2f, 1 - BuffStat(ModifierKind.SkillCooldownReduction) - Rule(AbilityRule.SpellCooldownReduction, new EquipmentTriggerContext(default, TriggerAttackType.None, TriggerAttackWay.None, false, false, spell: spell)));
         public float SpellCastingFor(SpellData spell) => Mathf.Max(.15f, 1 - Rule(AbilityRule.CastTimeReduction, new EquipmentTriggerContext(default, TriggerAttackType.None, TriggerAttackWay.None, false, false, spell: spell)));
         private void ResetCharacter()
         { CombatTime = StoredGuardDamage = 0; GuardHitCount = 0; HoldingGuard = false; combo.Clear(); }

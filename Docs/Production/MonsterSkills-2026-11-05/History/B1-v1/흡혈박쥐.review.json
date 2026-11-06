@@ -1,0 +1,38 @@
+{
+  "species": "흡혈박쥐",
+  "file": "Sheets/흡혈박쥐.png",
+  "generationMode": "built-in image_gen; transparent_background=true",
+  "prompt": "Use case: stylized-concept. Production hand-painted 2D game enemy animation contact sheet, Darkest Dungeon sequel art direction. First input is current game identity and view reference, not style to keep. Remaining actual Darkest Dungeon art is drawing/design/value authority. Redraw the same species in selective strong hand ink, connected near-black interior masses, matte broad material color planes, very limited warm/cold light, mature sinister appealing design, no smooth vector facets or photoreal modeling. No microtexture/noise/scattered cracks/excess contour teeth. This is a THREE COLUMNS by TWO ROWS sheet, 1536x1024, equal 512x512 cells, no lines or text. Top-left IDLE, top-middle READY anticipation, top-right ATTACK impact instant. Bottom-left STUNNED recoil still alive, bottom-middle DEAD collapsed body, bottom-right completely EMPTY TRANSPARENT. Exactly five individually drawn distinct whole-body poses of one consistent creature. No tween/squash/stretch variation. Keep same camera orientation and body mass; keep each pose entirely inside its own cell with generous transparent gutters, consistent standing/hanging baseline at y=450 within cells. All body parts fit, no adjacent-cell overlap. Genuine transparent background everywhere except the creature itself: no painted backdrop, no ground shadow, no smoke, no aura, no glow halo, no dust. Empty lower-right cell contains zero visible objects. Do not add effects; poses themselves catch anticipation/impact.  The PNG alpha must be 0 in every background pixel and all gutters. Do not paint gray atmospheric gradients, cell separators or vignette. Fully opaque creature interior; ordinary clean anti-aliasing only at contour. Subject identity: original sinister charcoal vampire bat with long large ears, sharp fanged narrow snout, small sinewy torso, two long ivory fangs, dark gray-brown wing membranes and paired small grasping feet. Keep broad recognizably batlike webbed wings with correct fingers; no bird feathers/no insect wings. Actual DD reference governs ruthless ink masses and economical anatomy, not copied insect features. Front three-quarter toward viewer; full two wings fit entirely inside cells. IDLE wings lifted in asymmetric hover; READY wings draw back and mouth opens; ATTACK wings sweep forward around a diving jaw-first bite, STUNNED head thrown sideways and one wing slumps, DEAD collapsed body and folded wings on its side. Distinct fully drawn poses, preserve body volume; no translucent wing veils/no glowing eyes/no background mist.",
+  "references": [
+    "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_흡혈박쥐_Idle.png",
+    "Docs/Production/MonsterSkills-2026-11-05/References/DD-Esquire.png",
+    "Assets/Art/References/DarkestDungeonVisual/Images/02-FungalWarmCombat.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "review": {
+    "drawing": "Selective thick ink and larger connected interior masses; quiet surfaces. Compared to actual DD Webber/Brigand/DD02 after generation.",
+    "design": "Original species, equipment and body volume retained; five distinct authored poses.",
+    "palette": "Muted gray/olive/brown material planes with black shadow fields, limited ivory accents.",
+    "geometry": "Two fingered wings, paired ears/fangs/feet, folded dead anatomy.",
+    "sourceVisualReview": "pass source inspection; final installed-size/runtime composition pending",
+    "alpha": "Transparent zero background dominates; tool RGB preview carries hidden atmospheric color. See numerical alpha analysis. Residual empty-cell alpha may be <=11."
+  },
+  "crops": []
+}

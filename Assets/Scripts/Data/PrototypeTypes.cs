@@ -22,7 +22,7 @@ namespace DungeonSlash
         MonsterKillHeal, Gold,
         AllDamageMultiplier, DamageReduction, ChargeGuardEnabled, DoubleChargeEnabled, DamagePerAttackDistance,
         RevivalHealthFraction, FlatNormalDamage, FlatChargeDamage, MaxMp, MpRegen, FireDamage, IceDamage, LightningDamage, PoisonDamage,
-        CriticalChance, CriticalDamageMultiplier, HealingReceived
+        CriticalChance, CriticalDamageMultiplier, HealingReceived, SkillSlots, SkillCooldownReduction, GuardEfficiency, WeaponDamage, AttackSpeed, ChargeSpeed
     }
 
     public enum ShopItemKind { Relic, Potion }
@@ -37,7 +37,7 @@ namespace DungeonSlash
         OnCombatStartAfterConsume,
         Passive, OnCombatStart, OnTimer, OnKill, OnPoisonTick, OnSpellCast, OnSheathParry, OnPerfectGuard, OnAttackBuffUsed, OnWeakPointBreak, OnCombatWon, OnAttackResolved,
         OnBuffStart, OnBuffEnd, OnBuffStack, OnConditionMet, OnGuardStarted, OnGuardEnded, OnBeforeGuard, OnActionPreparing, OnSignal,
-        OnActionCompleted, OnEncounterRevealed, OnThrow, OnDeath
+        OnActionCompleted, OnEncounterRevealed, OnThrow, OnDeath, OnDealtHit, OnRootDamageDealt
     }
 
     [Flags]
@@ -45,9 +45,9 @@ namespace DungeonSlash
     [Flags]
     public enum TriggerAttackWayFilter { Horizontal = 1, Upward = 2, Downward = 4, All = Horizontal | Upward | Downward }
     public enum ConditionType { None, OwnerCharge, EnemyStun }
-    public enum TargetType { Owner, Enemy, OwnerStat, ThisBuff, Action, Hit }
+    public enum TargetType { Owner, Enemy, OwnerStat, ThisBuff, Action, Hit, Recipient }
     public enum EffectType { ExtraAttack = 0, Damage = 1, StatIncrease = 2, Heal = 3, RestoreGuard = 4, ApplyStatus = 5, DetonatePoison = 6, ReduceSpellCooldown = 7, ResetAttackCooldown = 8, StoreGuardDamage = 10, RuleModifier = 11, LearnSpell = 12, UnlockBuff = 13, SummonCompanion = 14, EchoSpell = 15, SpreadStatus = 16, Interrupt = 17,
-        AddBuff = 18, RemoveBuff = 19, ChangeBuffStack = 20, SetBuffStack = 21, ActionDamage = 24, ActionExtraHits = 25, ActionCharge = 26, GuardCost = 27, EmitSignal = 28, PayDeferredDamage = 29, ClearDeferredDamage = 30, MarkAction = 31, ChangeBuffValue = 32, ScaleActionDamage = 33, RestoreMp = 34, ElementDamage = 35, Cleanse = 36, RecoverFatigue = 37 }
+        AddBuff = 18, RemoveBuff = 19, ChangeBuffStack = 20, SetBuffStack = 21, ActionDamage = 24, ActionExtraHits = 25, ActionCharge = 26, GuardCost = 27, EmitSignal = 28, PayDeferredDamage = 29, ClearDeferredDamage = 30, MarkAction = 31, ChangeBuffValue = 32, ScaleActionDamage = 33, RestoreMp = 34, ElementDamage = 35, Cleanse = 36, RecoverFatigue = 37, DetonateBuff = 38 }
 
     [Serializable]
     public struct EquipmentTrigger
@@ -63,7 +63,7 @@ namespace DungeonSlash
         public bool includeAdditionalAttacks;
         [Range(0,100)] public float chancePercent;
         public BuffTagData signal;
-        public bool UsesAttackFilters => triggerType is TriggerType.OnAttack or TriggerType.OnHit or TriggerType.OnKill or TriggerType.OnAttackResolved or TriggerType.OnActionPreparing or TriggerType.OnWeakPointBreak;
+        public bool UsesAttackFilters => triggerType is TriggerType.OnAttack or TriggerType.OnHit or TriggerType.OnDealtHit or TriggerType.OnKill or TriggerType.OnAttackResolved or TriggerType.OnActionPreparing or TriggerType.OnWeakPointBreak;
     }
 
     [Serializable]
@@ -73,14 +73,20 @@ namespace DungeonSlash
     public struct EquipmentEffect
     {
         public EffectType effectType;
-        public float effectMagnitude;
+        [Sirenix.OdinInspector.ShowIf(nameof(IsAttack))] public HitData hit;
+        public bool IsAttack => IsAttackType(effectType);
+        public static bool IsAttackType(EffectType type) => type is EffectType.Damage or EffectType.ElementDamage or EffectType.ExtraAttack or EffectType.DetonateBuff or EffectType.DetonatePoison;
+        // Runtime-created legacy effects retain their value without a second
+        // resolution route. Saved production effects are migrated to authored hits.
+        public HitData AttackHit => hit ?? HitData.FromEffect(this);
+        [Sirenix.OdinInspector.HideIf(nameof(IsAttack))] public float effectMagnitude;
         [Min(1)] public int effectCount;
         public float effectAngle;
         [Min(0f)] public float effectTime;
         public ModifierKind effectStatType;
-        public EffectScale scale;
-        [Tooltip("실제 효과량 = (effectMagnitude + 참조값 × scaleRatio) × effectCount")] public float scaleRatio;
-        public float maximumMagnitude;
+        [Sirenix.OdinInspector.HideIf(nameof(IsAttack))] public EffectScale scale;
+        [Sirenix.OdinInspector.HideIf(nameof(IsAttack)), Tooltip("실제 효과량 = (effectMagnitude + 참조값 × scaleRatio) × effectCount")] public float scaleRatio;
+        [Sirenix.OdinInspector.HideIf(nameof(IsAttack))] public float maximumMagnitude;
         public SpellElement element;
         public AbilityTarget targets;
         public StatusKind status;
@@ -90,7 +96,7 @@ namespace DungeonSlash
         public SpellData spell;
         public BuffData buff;
         public BuffTagData buffTag;
-        public List<EffectValueVariable> valueVariables;
+        [Sirenix.OdinInspector.HideIf(nameof(IsAttack)), Sirenix.OdinInspector.TableList] public List<EffectValueVariable> valueVariables;
         public GuardFeedback guardFeedback;
         public bool multiplyByBuffStacks;
         public CompanionData companion;

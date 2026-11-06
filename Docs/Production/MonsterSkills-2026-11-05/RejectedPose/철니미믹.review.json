@@ -1,0 +1,63 @@
+{
+  "species": "철니미믹",
+  "file": "Sheets/철니미믹.png",
+  "generationMode": "built-in image_gen; transparent_background=true",
+  "prompt": "Use case: style-transfer. Asset type: 2D GAME ENEMY five-pose production sprite sheet, landscape 1536x1024 exactly, TRUE transparent alpha.\nFirst input is actual Darkest Dungeon RELATED creature art controlling drawn design, ink and material simplification. Second input actual DD1 combat controls palette/value hierarchy. LAST input is current game identity/silhouette/view only, DO NOT inherit its clean polygonal planes or smooth synthetic contours. Use DD's mature authored volume, deep irregular ink-black occlusion and lighting-led partial visibility, not a darkened version of last image.\nRedraw same identity so context-free it belongs in a Darkest Dungeon sequel. Selective broad hand-ink outlines and large connected interior black masses, only two or three broad muted material planes. Mature menace/weight, NO smooth clean vector facets, NO 3D modeling, no micro cracks, tiny scratches, surface noise or many teeth in contours. Lit face/equipment edges local, most unlit surfaces almost black.\nLAYOUT STRICT: Three columns x two rows, equal 512x512 cells. Top row: Idle / Ready / Attack. Bottom row: Stunned / Dead / EMPTY. Exactly FIVE distinct individually drawn WHOLE BODY poses. Standing scale/camera/body proportions same in all poses; painted anticipation and painted impact rather than rotating/squashing one image. Body entirely within own cell including weapons, plenty transparent gutters, no drawing across 512/1024px divisions or horizontal512 line. No grid lines, captions, UI, no border, no ground shadows, no smoke/aura/glow/dust. All unpainted background pixels genuinely alpha0, not an opaque checkerboard. Lower-right cell wholly empty transparent.\nSubject identity: iron-toothed living wooden treasure chest with two short sinewy claw arms and two clawed feet, open hinged lid as upper jaw and chest rim lower jaw, one small vertical yellow eye in center front gold escutcheon, broad old brass bands, dark rust-brown wooden planks, dark maroon tongue and FOUR substantial fangs top and THREE bottom. A mature ambush predator, not cute grinning mascot. Keep source chest mouth/eye anatomy, limb count and squat body. Reference DD Uca for visceral tension, broad selective ink and pinched joints only, DO NOT turn it crab/insect. Wood and brass quiet/dark, ink-black mouth cavity, focal ivory teeth selective and tarnished. IDLE chest half-open, claws braced; READY lid pulls far back and arms retract; ATTACK jaws snap forward with tongue lashing in a broad short single curve and arms reaching; STUNNED lid hangs crooked with slack tongue, legs buckled; DEAD chest lies tilted on side with mouth slack and arms limp. Do not break into pieces. Each whole chest fits in cell, no floor/coin shower/glow.",
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-UcaCrusher.png",
+    "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png",
+    "E:/Github/Proj_Behemoth/Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철니미믹_Idle.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "review": {
+    "drawing": "Selective hand-ink, major connected interior shadows, broad matte quiet planes. Compared to actual related DD creature supplied FIRST; source identity LAST. Removed old uniformly legible clean vector facet construction.",
+    "design": "Chest/eye/hinged jaw, fang counts broadly simplified, four limbs, maroon tongue, brass bands and dark wood retained. Uca body tension used only as style reference. Mature dark mouth replaces source's evenly bright toy polish.",
+    "geometry": "Lid/jaw relation, fang placement, two claw arms and two feet checked. Ready lid extension and Attack reach differ; dead chest single connected body.",
+    "palette": "Restrained grey/olive/brick-brown materials with focal pale face/equipment, deep black masses. No unmotivated yellow wash; small warm metal allowed.",
+    "sourceVisualReview": "source review pass; final installed-size/runtime pending root",
+    "alpha": "Numeric scan follows; hidden RGB background visible in tool preview is not alpha.",
+    "finalScope": "Source artwork reviewed for ink, mature design, palette hierarchy and coherent geometry. Installed size/composition remains root verification."
+  },
+  "crops": [],
+  "alphaAnalysis": {
+    "size": [
+      1536,
+      1024
+    ],
+    "zeroFraction": 0.6636842091878256,
+    "emptyCellVisiblePixelCount_gt16": 0,
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "sourceReady": false,
+  "originalPoseReview": {
+    "passed": false,
+    "notes": "Rejected after direct original-vs-candidate five-state camera/gaze/pose comparison. Latest rule: DD is drawing style ONLY.",
+    "failedStates": {
+      "Ready": "Original near-frontal chest lid moderately open and tongue pulled in; candidate gapes lid much farther back.",
+      "Attack": "Original mostly frontal open chest both claws reach toward camera; candidate lateral body lean and changed jaw view.",
+      "Dead": "Original front collapsed chest eye closed tongue forward; candidate lies on side."
+    }
+  }
+}

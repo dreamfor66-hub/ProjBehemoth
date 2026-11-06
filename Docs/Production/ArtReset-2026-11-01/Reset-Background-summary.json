@@ -1,0 +1,26 @@
+{
+  "scope": "ExistingArtMood41 plus preceding Palette6, deduplicated; two earlier Palette B1 door originals also traced. Read-only rollback plan, no production writes.",
+  "counts": {
+    "restore": 39,
+    "alreadyoriginal": 0,
+    "conflict": 2
+  },
+  "uniquePNGCount": 41,
+  "paletteOverlapCount": 6,
+  "newlyCreatedWithoutPreOriginal": [
+    "Assets/Art/World/Angular/RoomThemes/T_UI_Room_B2_서약실.png",
+    "Assets/Art/World/Angular/RoomThemes/T_UI_Room_B3_서약실.png"
+  ],
+  "placementFieldStatus": [
+    {
+      "target": "Assets/Data/Presentation/Angular/B2.asset",
+      "status": "restore"
+    },
+    {
+      "target": "Assets/Data/Presentation/Angular/B3.asset",
+      "status": "restore"
+    }
+  ],
+  "latestInstruction": "All DD art attempts and earlier foundation audits/redesign recommendations are rejected. This plan is not a proposal to reuse V1/V2/V3/V4.",
+  "mutation": "None. Root only may execute hash/field guarded rollback, preserving all gameplay and designer work."
+}

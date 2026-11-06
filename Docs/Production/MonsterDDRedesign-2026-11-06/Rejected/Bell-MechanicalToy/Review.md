@@ -1,0 +1,1 @@
+Self-rejected before installation: large ink is quiet, but the simple slit visor, regular mechanical limbs and neat symmetry read as a toy-like fantasy robot. Does not satisfy DD monster emotional/design character.

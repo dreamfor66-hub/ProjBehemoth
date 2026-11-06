@@ -1,0 +1,42 @@
+{
+  "reviewedAt": "2026-11-05T23:24:05.317170+09:00",
+  "reviewer": "root",
+  "scope": "Actual five runtime screenshots opened; exact pre-change caption restoration only. No art changed or art review issued.",
+  "reference": "git 58d7eae3 MonsterView.cs + unchanged MonsterView.prefab",
+  "referenceSourceSha256": "68142b098a820cf5c692c2f456e16b4d9594ca670c5984eb527b50e887f004a4",
+  "runtimeResult": "COMPLETE failures=0",
+  "cases": [
+    {
+      "screen": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterCaptionFix-2026-11-05\\Screens\\01-Spider-Normal.png",
+      "modifiedLocal": "2026-11-05T23:22:54.010495",
+      "sha256": "d5c783d00a5583e9597e1488cbd65123472314ca0bb11a6f460013bc780719e7",
+      "observation": "Previous large two-row presentation restored. 독니 물기 44 / timer 88 at previous actor-relative coordinates."
+    },
+    {
+      "screen": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterCaptionFix-2026-11-05\\Screens\\03-Spider-Charge.png",
+      "modifiedLocal": "2026-11-05T23:22:54.173078",
+      "sha256": "3b32f2cc223bbe4e41ae66e1f3e3ea8481d5af8659a4d0744a698a64e7333d62",
+      "observation": "Previous large two-row presentation restored. 도약 급습 and timer use the original placement and dimensions."
+    },
+    {
+      "screen": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterCaptionFix-2026-11-05\\Screens\\04-Three-Charges.png",
+      "modifiedLocal": "2026-11-05T23:22:54.542004",
+      "sha256": "d6e99361d81172ff032e40f4b83d0ed590168b1d806d535e738d7c2e29b6385d",
+      "observation": "Exact legacy geometry confirmed; inherited overlapping caption blocks remain visible. This is not an overlap/readability pass."
+    },
+    {
+      "screen": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterCaptionFix-2026-11-05\\Screens\\05-Bell-Supports.png",
+      "modifiedLocal": "2026-11-05T23:22:54.897866",
+      "sha256": "8ddec232305099c1f932b895255298c3250c3f7aff7b7de5c1f857ac99de6e91",
+      "observation": "Exact legacy geometry confirmed; inherited panel position covers part of the right support actor."
+    },
+    {
+      "screen": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterCaptionFix-2026-11-05\\Screens\\06-Guard-Crab.png",
+      "modifiedLocal": "2026-11-05T23:22:55.225710",
+      "sha256": "feb7f89329ef59832a6e3d66c96fbb24e9c78e4ffb039f604b378a5b2b8bacc2",
+      "observation": "Exact legacy attack caption geometry confirmed. Original guard label/bar remain over body; no redesigned guard block."
+    }
+  ],
+  "result": "previous_version_geometry_restored",
+  "limits": "Inherited legacy overlaps are recorded, not relabeled as readability passes. No balance/FX/whole-system suite."
+}

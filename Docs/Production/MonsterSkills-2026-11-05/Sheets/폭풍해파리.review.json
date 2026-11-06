@@ -1,0 +1,43 @@
+{
+  "species": "폭풍해파리",
+  "generationMode": "built-in image_gen",
+  "source": "C:\\Users\\user\\.codex\\generated_images\\01a1a7ac-acf5-7472-ad38-882419eee974\\exec-4a272b9e-8b09-48c8-9cbf-57f7b8998983.png",
+  "prompt": "Use case: style-transfer. First image is the game's ORIGINAL POSES contact sheet. Copy each original cell's composition EXACTLY: same camera, gaze toward player/viewer, head/body orientation, foreshortening, limbs and weapon positions, silhouette and action direction. DO NOT invent poses. DO NOT rotate to DD SIDE VIEW. Remaining actual Darkest Dungeon creature images are DRAWING STYLE ONLY: organic selective thick-to-thin hand ink, major connected interior black shadow masses, broad muted matte color under localized light, grave mature threatening character. Original design and colors remain, replace clean polygon bevels/vector planes/toy rendering, with few broad quiet forms and no added noise/shards/tiny cracks or spikes. Output TRUE alpha-transparent 3x2 sheet, top Idle/Ready/Attack, bottom Stunned/Dead/EMPTY, opaque interior black ink, complete silhouettes and generous gutters. No backdrop/fog/halo/floor/ground shadow/text. Faithful pose repaint, not redesign. Jelly creature exactly original slate triangular bell with pale lightning-shaped marking, recessed cyan eyes looking straight at viewer and four curling tentacles. Idle and Ready two near-identical original frontal paintings, preserve them. Attack tentacles flare at BOTH sides with central one down toward viewer; keep original composition, not a lateral lash. Bottom middle Dead: broad collapsed low bell and curled limp tentacles exactly original. Bottom-left original Stunned blank: add only drooping bell/tentacles still same frontal camera as Idle, no rotation. Quiet slate/cool ivory, cyan restricted to recessed eyes; no magical lightning effects. Do not copy the DD jelly's long oval anatomy, use its ink only.",
+  "stunnedEditPrompt": "Precise-object-edit. First image is a five-cell jelly creature sheet but BOTTOM LEFT is incorrectly empty. Fill ONLY the BOTTOM LEFT cell with a fifth independently drawn Stunned pose: same frontal bell, recessed eyes dimmed, a slight bowed/slack bell and four curling drooped tentacles, NO rotation or sideways gaze. Keep ALL other four painted figures pixel-composition unchanged, same existing original camera/poses, no redesign. Second input is the exact original pose reference; third is actual DD Deep Stinger drawing style ONLY. Match first image hand ink/interior black, broad matte slate with ivory bell marking/cool eyes. 3x2 sheet top Idle Ready Attack; bottom Stunned Dead EMPTY. Each entire figure in own cell with transparent margin. TRUE transparent outside, no fog/background/shadow/glow/checkerboard/text. Five nonempty figures required.",
+  "sourceReady": true,
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/폭풍해파리/OriginalStates.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-DeepStinger.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ]
+  },
+  "crops": [],
+  "originalPoseReview": {
+    "passed": true,
+    "notes": "Original frontal bell/gaze and four curling tentacles retained cell by cell. Idle/Ready original near-identical positions; Attack flared side curls/downward central tentacle, Dead compressed low original bell/tentacle arrangement. New Stunned bottom-left is same frontal body with drooping tentacles; no original Stunned existed."
+  },
+  "review": {
+    "drawing": "Organic contour and broad connected internal blacks, matte broad planes compared with actual Deep Stinger.",
+    "design": "Original slate bell, pale lightning marking, recessed cyan eyes and four tentacles retained.",
+    "palette": "Slate/cool ivory/black; original cyan eye focus, no extra luminous effect.",
+    "geometry": "Bell and tentacles connected in five separate complete figures; no background or clipped silhouettes.",
+    "runtime": "pending"
+  },
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/폭풍해파리-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  }
+}

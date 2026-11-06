@@ -26,7 +26,8 @@ namespace DungeonSlash
         {
             var graph = new DungeonGraph();
             graph.AddRoom(new DungeonPosition(0, 0));
-            var targetCount = random.Next(settings.minRooms, settings.maxRooms + 1);
+            var range = settings.RoomRange(floor);
+            var targetCount = random.Next(range.x, range.y + 1);
             var opening = floor == 1 ? Math.Min(settings.firstActOpeningCombats, targetCount - 2) : 0;
             var tip = graph.StartRoom;
             for (var step = 0; step < opening; step++)
@@ -90,7 +91,7 @@ namespace DungeonSlash
         private bool TryAssignRooms(DungeonGraph graph, Random random, int floor)
         {
             var start = graph.StartRoom;
-            if (graph.Rooms.Count < settings.minRooms) return false;
+            if (graph.Rooms.Count < settings.RoomRange(floor).x) return false;
             var distances = graph.DistancesFrom(start);
             if (distances.Count != graph.Rooms.Count) return false;
             foreach (var room in graph.Rooms) { room.Type = RoomEncounterType.Empty; room.IsMajorRoom = false; room.IsRevealed = false; room.ChestContent = ChestContent.Relic; }
@@ -114,8 +115,7 @@ namespace DungeonSlash
                 candidate.ChestContent = floor == 1 ? ChestContent.Gold : RollChestContent(random);
                 unassigned.Remove(candidate);
             }
-            // Elite routes become a meaningful map decision after B1: B1=1, B2=2, B3=3.
-            for (var i = 0; i < Math.Max(1, floor); i++)
+            for (var i = 0; i < settings.EliteCount(floor); i++)
             {
                 var candidate = unassigned.OrderByDescending(room => distances[room.RoomId]).ThenBy(_ => random.Next()).FirstOrDefault();
                 if (candidate == null) return false;
@@ -217,12 +217,10 @@ namespace DungeonSlash
             if (toxicCandidate != null) toxicCandidate.Type = RoomEncounterType.PoisonFountain;
         }
 
-        private static ChestContent RollChestContent(Random random)
+        private ChestContent RollChestContent(Random random)
         {
             var roll = random.NextDouble();
-            // Across the two floor-2+ chests, this keeps the old mix close to one gold chest and
-            // one relic-or-mimic chest, without revealing which chest carries which result.
-            return roll < .5d ? ChestContent.Gold : roll < .825d ? ChestContent.Relic : ChestContent.Mimic;
+            return roll < settings.relicChestChance ? ChestContent.Relic : roll < settings.ChestRelicChance ? ChestContent.Mimic : ChestContent.Gold;
         }
 
         // The boss occupies a dedicated chamber. Its altar/throne wall must not become
@@ -245,7 +243,8 @@ namespace DungeonSlash
             var graph = state.Graph;
             var distances = graph.DistancesFrom(graph.StartRoom);
             var baseCount = graph.Rooms.Count(r => !r.IsOptionalAnnex && !r.IsExplorationAlcove);
-            return baseCount >= settings.minRooms && baseCount <= settings.maxRooms &&
+            var range = settings.RoomRange(state.Floor);
+            return baseCount >= range.x && baseCount <= range.y &&
                    distances.Count == graph.Rooms.Count &&
                    graph.Rooms.Any(room => room.Type == RoomEncounterType.Boss && distances[room.RoomId] >= settings.minimumBossDistance) &&
                    graph.Rooms.Count(room => room.Type == RoomEncounterType.Chest) >= settings.chestRoomCount + 1;

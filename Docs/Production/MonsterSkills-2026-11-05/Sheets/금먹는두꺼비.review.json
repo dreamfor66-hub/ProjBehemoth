@@ -1,0 +1,89 @@
+{
+  "species": "금먹는두꺼비",
+  "file": "Sheets/금먹는두꺼비.png",
+  "sourceReady": true,
+  "generationMode": "built-in image_gen; transparent_background=true; original per-state pose-preserving style transfer",
+  "prompt": "Use case: precise style-transfer of FOUR EXISTING POSE PAINTINGS, NOT new pose or concept design.\nINPUT ROLES: image1 actual Darkest Dungeon creature is DRAWING TECHNIQUE ONLY, never camera/pose/identity. Images2,3,4,5 are immutable project originals Idle,Ready,Attack,Dead in that order. Transfer the selective irregular hand ink, large connected shadow masses, quiet matte broad local-color planes and mature severe rendering from1 onto EXACT poses in2-5. No pixel art; paint clean high-resolution brush/ink art. Preserve ALL original identities, body proportions, camera yaw/pitch, head/gaze, limbs and equipment positions, attack direction, foreshortening, original silhouette and overlap. Absolutely do not turn screen-facing attacks into lateral DD combat poses. Do not use DD1 pose as reference. No facet tessellation or triangles tiled across every surface; keep organic broad material forms and few contour cuts. No added scratches/noise/grunge/detail. Same palette families and local costume colors, deeper selective occlusion as DD drawing requires, not uniformly darkening.\nOUTPUT 1536x1024 transparent sheet,3cols x2rows,512px cells. top=exact Idle/Ready/Attack from images2/3/4. bottom=Stunned / exact Dead from image5 / EMPTY. Each original whole source composition is uniformly fitted to its cell without rotating/mirroring/recomposing. Transparent gutters; no pose crossing cell bounds; no labels/grid/ground shadow/fog/halo. True alpha0 in background. Stunned has no authored original: add only slight front-facing bent-knee recoil consistent with original Idle camera, never substitute or change any existing state. DEAD MUST PRESERVE original death arrangement (even if seated/frontal/unchanged), do not invent a side fall. Geometry must remain undistorted and hands genuinely grip the same weapons.\nSpecific original-pose locks: Hooded olivegrey TOAD goldthief with large haunches, dark pointed hood/cloak, dullgold shouldercloth, brown gloves, large brown rope-tied moneybag and small tan waistpurse. Preserve current actual frog identity, not obese naked toad. Idle crouched FRONT3quarter hands on large bag foregroundcenter, tan purse screenRIGHT. Ready FRONT mouthopen rightarm lifted HIGH SCREENLEFT/back above shoulder gripping LARGE brown bag, otherarm lowright with crouched widehaunches. Attack FRONTWARD lower crouched lunge, largebrown bag STILL HIGH/BACK SCREENLEFT above shoulder, free opengloved/clawed hand reaches OUT towardcamera SCREENRIGHT, mouthroarsfront, leftnearfoot atlowerleft; do not move bag toground. Dead exactly original LOW FRONTAL SLUMP leaning slightlyside, face towardcamera underhood, both hands close around LARGEbag foregroundcenter/right, tanpurse right, cloakcovering shoulders; do not lie in pureprofile corpse. Crocodilian1 gives handink, matte skin and weight styleonly: no long crocodile snout, scales, tail, openwater or pose copied.",
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-crocodile.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/금먹는두꺼비/Idle.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/금먹는두꺼비/Ready.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/금먹는두꺼비/Attack.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/금먹는두꺼비/Dead.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "originalPoseReview": {
+    "passed": true,
+    "notes": {
+      "Idle": "Original crouched hooded frontal toad with both hands on central brown moneybag retained.",
+      "Ready": "Original raised bag arm high/back screen-left, front open mouth and low opposite arm retained.",
+      "Attack": "Original frontal crouched lunge with bag high/back screen-left and open reaching hand screen-right retained.",
+      "Dead": "Original low frontal slumped cloak-covered body, forward face and moneybags held close retained; no lateral fall."
+    },
+    "Stunned": "No authored Stunned original exists. Newly painted small recoil retaining Idle camera is new-state work, not a preservation claim."
+  },
+  "review": {
+    "drawing": "Actual related DD creature reopened and compared with full result: broad selective hand ink, connected black occlusion and quiet matte color masses without extra tiny distress.",
+    "design": "Original monster identity, gaze, camera and each state's original action retained; DD used for drawing treatment only.",
+    "palette": "Original local costume/material color families retained with limited focal light and stronger selective occlusion.",
+    "geometry": "Original limb/wing/crystal overlap, silhouette and camera direction compared directly per state.",
+    "limits": "Source-art review only; actual installed composition, scale and Charge weakpoint inspection remains root runtime work."
+  },
+  "crops": [
+    {
+      "state": "Attack",
+      "x": 1007,
+      "y": 55,
+      "width": 529,
+      "height": 449
+    },
+    {
+      "state": "Dead",
+      "x": 500,
+      "y": 630,
+      "width": 546,
+      "height": 322
+    }
+  ],
+  "previousRejectedPose": "RejectedPose/금먹는두꺼비.png",
+  "alphaAnalysis": {
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "zeroFraction": 0.5552953084309896,
+    "sixthCellVisiblePixels_gt16": 624
+  },
+  "referenceSha256": {
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-crocodile.png": "6868f0d11bd405716709b0ff73d905db0c045f47a0fae2e305ccc9e34718fc50",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/금먹는두꺼비/Idle.png": "d424642879d8fa364cc99eff3888febe7d849f510246826d718d1c7e25eab3c3",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/금먹는두꺼비/Ready.png": "ec2ca56c724083f3154014c7dad92c65d16c5448d135580fb8743c63dbaf80ef",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/금먹는두꺼비/Attack.png": "83ce52047a9391e8e98dce48dcc47022f7c600f369c7c66748ddcf823905e7db",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/금먹는두꺼비/Dead.png": "b561d7bf0ce5407e8e80fb725f21eb73b1ae8699f3b43340710dce14565aa9dd"
+  },
+  "cropReview": "Top-left sheet pixel rectangles preserve complete silhouettes that extend a few pixels past nominal grid. Neighbor bodies remain outside each rectangle.",
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/금먹는두꺼비-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  }
+}

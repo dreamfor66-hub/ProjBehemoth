@@ -52,7 +52,7 @@ namespace DungeonSlash.Tests
                     var stage = planner.Stage(act);
                     for (var i = 0; i < 6; i++) Assert.That(planner.Get(act, RoomEncounterType.Combat, i + 1, i).members.Count, Is.EqualTo(1));
                     for (var i = 6; i < 9; i++) Assert.That(planner.Get(act, RoomEncounterType.Combat, i + 1, i).members.Count, Is.LessThanOrEqualTo(2));
-                    if (act == 1) for (var i = 9; i < 20; i++) Assert.That(planner.Get(act, RoomEncounterType.Combat, i + 1, i).members.Count, Is.LessThanOrEqualTo(2));
+                    if (act == 1) for (var i = 9; i < 20; i++) Assert.That(planner.Get(act, RoomEncounterType.Combat, i + 1, i, 7).members.Count, Is.LessThanOrEqualTo(3));
                     var elites = Enumerable.Range(1, 3).Select(id => planner.Get(act, RoomEncounterType.Elite, id, 0)).ToArray();
                     Assert.That(elites.Distinct().Count(), Is.EqualTo(3));
                     Assert.That(planner.Get(act, RoomEncounterType.Elite, 1, 999), Is.SameAs(elites[0]), "Returning to a room must not reroll its encounter.");
@@ -66,7 +66,7 @@ namespace DungeonSlash.Tests
             var samurai = Run(CharacterKind.Samurai).Player; samurai.TrySetGuard(true); samurai.Tick(.15f); Hurt(samurai);
             Assert.That(samurai.CurrentHp, Is.EqualTo(samurai.MaxHp));
             foreach (var kind in System.Enum.GetValues(typeof(CharacterKind)).Cast<CharacterKind>())
-            { var player = Run(kind).Player; player.TrySetGuard(true); player.Buffs.Tick(0); player.Tick(.3f); var result = Hurt(player, 5); Assert.That(result.HpDamage, Is.Zero); Assert.That(result.ShieldDamage, Is.EqualTo(5)); }
+            { var player = Run(kind).Player; player.TrySetGuard(true); player.Buffs.Tick(0); player.Tick(2f); var result = Hurt(player, 5); Assert.That(result.HpDamage, Is.Zero, kind.ToString()); Assert.That(result.ShieldDamage, Is.EqualTo(5), kind + " ordinary guard after opening parry expires"); }
         }
         [Test] public void Samurai_SheathParryDraw_OrdinaryDrawNotCharge_ResheathCannotSpamParry()
         {
@@ -131,8 +131,8 @@ namespace DungeonSlash.Tests
             Assert.That(warrior.Spellbook.Count, Is.EqualTo(4)); Assert.That(warrior.AssignSpell(SwipeDirection.Left, spell), Is.False);
             Assert.That(Enumerable.Range(0, 4).Count(i => warrior.Slot((SwipeDirection)i) == spell), Is.EqualTo(1));
             var collision = content.spells.Single(item => item.id == "ChainLightning");
-            Assert.That(warrior.LearnSpell(collision), Is.False); Assert.That(warrior.Slot(spell.defaultSlot), Is.SameAs(spell));
-            Assert.That(warrior.LearnSpell(collision, true), Is.True); Assert.That(warrior.Slot(collision.defaultSlot), Is.SameAs(collision)); Assert.That(warrior.RuntimeFor(spell), Is.Null);
+            Assert.That(warrior.LearnSpell(collision), Is.False); Assert.That(warrior.Slot(SwipeDirection.Left), Is.SameAs(spell));
+            Assert.That(warrior.LearnSpell(collision, true), Is.True); Assert.That(warrior.Slot(SwipeDirection.Left), Is.SameAs(collision)); Assert.That(warrior.RuntimeFor(spell), Is.Null);
         }
         [Test] public void ExclusiveRelics_OnlyMatchingClass_CapThree_EightCandidatesRemainDistinct()
         {

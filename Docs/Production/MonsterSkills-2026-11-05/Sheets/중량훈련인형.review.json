@@ -1,0 +1,81 @@
+{
+  "species": "중량훈련인형",
+  "file": "Sheets/중량훈련인형.png",
+  "sourceReady": true,
+  "generationMode": "built-in image_gen; transparent_background=true; per-state original pose style transfer",
+  "prompt": "Use case: precise style-transfer of FOUR EXISTING POSE PAINTINGS, NOT new pose or concept design.\nINPUT ROLES: image1 actual Darkest Dungeon creature is DRAWING TECHNIQUE ONLY, never camera/pose/identity. Images2,3,4,5 are immutable project originals Idle,Ready,Attack,Dead in that order. Transfer the selective irregular hand ink, large connected shadow masses, quiet matte broad local-color planes and mature severe rendering from1 onto EXACT poses in2-5. No pixel art; paint clean high-resolution brush/ink art. Preserve ALL original identities, body proportions, camera yaw/pitch, head/gaze, limbs and equipment positions, attack direction, foreshortening, original silhouette and overlap. Absolutely do not turn screen-facing attacks into lateral DD combat poses. Do not use DD1 pose as reference. No facet tessellation or triangles tiled across every surface; keep organic broad material forms and few contour cuts. No added scratches/noise/grunge/detail. Same palette families and local costume colors, deeper selective occlusion as DD drawing requires, not uniformly darkening.\nOUTPUT 1536x1024 transparent sheet,3cols x2rows,512px cells. top=exact Idle/Ready/Attack from images2/3/4. bottom=Stunned / exact Dead from image5 / EMPTY. Each original whole source composition is uniformly fitted to its cell without rotating/mirroring/recomposing. Transparent gutters; no pose crossing cell bounds; no labels/grid/ground shadow/fog/halo. True alpha0 in background. Stunned has no authored original: add only slight front-facing bent-knee recoil consistent with original Idle camera, never substitute or change any existing state. DEAD MUST PRESERVE original death arrangement (even if seated/frontal/unchanged), do not invent a side fall. Geometry must remain undistorted and hands genuinely grip the same weapons.\nSpecific original-pose locks: Practice mannequin: same faceless oval iron head, segmented lean torso, faded orange-red bands, short broad steel sword in right hand and oval grey shield left. Idle original has sword UPRIGHT angled slightly out, shield beside left torso, hips squared camera. Ready original right elbow extends toward screen-left at shoulder level; forearm bent UP so short sword points upper-right; shield left flank, legs wide. Attack original face/chest remain FRONT toward screen and short sword strongly foreshortens toward SCREEN-LEFT/CAMERA, right arm extended across upper foreground; shield remains screen-right beside body. Do NOT change to side-facing right thrust or downward slash. Dead original mannequin breaks/disassembles into few separated rounded limb segments lying diagonally across ground, detached head on upper-left, torso center, sword lower-left and oval shield lower-right; preserve this arrangement and no flesh/gore.",
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-BoneSoldier.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/경량훈련인형/Idle.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/경량훈련인형/Ready.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/경량훈련인형/Attack.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/경량훈련인형/Dead.png"
+  ],
+  "sharedOriginals": {
+    "species": [
+      "경량훈련인형",
+      "균형훈련인형",
+      "중량훈련인형"
+    ],
+    "reason": "All four immutable authored source state PNG SHA256 are identical. One exact same corrected source used for all three training data identities."
+  },
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "originalPoseReview": {
+    "passed": true,
+    "notes": {
+      "Idle": "Original upright raised short sword at screen-left and shield at screen-right; square camera-facing chest/oval head retained.",
+      "Ready": "Original high right elbow and sword upper-right diagonal, shield side and wide feet retained; not overhead two-hand cleave.",
+      "Attack": "Original foreshortened sword and right forearm project toward screen-left/camera with frontal head and shield at screen-right; changed lateral/downward attack removed.",
+      "Dead": "Original disassembled practice mannequin arrangement retained: head upper-left, torso center, limb pieces around, sword lower-left and shield lower-right. Not intact side-sleep."
+    },
+    "Stunned": "No pre-existing Stunned source. Newly painted small front-facing recoil from original Idle, recorded as new state rather than preservation claim."
+  },
+  "review": {
+    "drawing": "Actual related DD source reopened beside result; selective broad irregular ink and connected dark occlusion, quiet broad matte planes, no new dense scratches/detail.",
+    "design": "Equipment/body identity and original per-state camera/gaze/action retained after previous mismatched candidate rejection.",
+    "palette": "Original material/local-color families preserved with selective deep shadows and limited pale focal edges.",
+    "geometry": "Original whole-body silhouette/limb chains/weapon grip and viewing angle checked per state.",
+    "limits": "Source pose/art inspection only; root installed-size and actual Charge weakpoint review pending."
+  },
+  "crops": [],
+  "previousRejectedPose": "RejectedPose/중량훈련인형.png",
+  "alphaAnalysis": {
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "zeroFraction": 0.6930586496988932,
+    "sixthCellVisiblePixels_gt16": 0
+  },
+  "referenceSha256": {
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-BoneSoldier.png": "d9fb28cfc3f2439b31231cc4872975f2c0707fc85a5957c87d2740652dc5f22d",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/경량훈련인형/Idle.png": "28da2e945b0505b3327e5900772d7d87144bbbe5a34f6114bf2e5abc79c82dfb",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/경량훈련인형/Ready.png": "416c1850dc74930e76c6050b751cf47dff4e4105862bb3e92f1f1936bf114ab2",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/경량훈련인형/Attack.png": "7343ac29257b9e3e1139c2d56fa6607ade8e74a311a84e476f19b960d6d7951c",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/경량훈련인형/Dead.png": "4d129c44b50552f78372d89734ddb45aa6978f1db5eea6e1ffcdc2e9612d7792"
+  },
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/중량훈련인형-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  }
+}

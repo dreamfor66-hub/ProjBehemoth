@@ -1,0 +1,11 @@
+PASS reachable button Choice_0
+PASS pointer reaches Choice_0; actual Choice_0
+PASS drawing study actual chapter1
+PASS drawing study clear fixture only
+PASS candidate loads original generated PNG
+SCREEN DD-B1-Background-Only
+SCREEN DD-B1-With-Current-Actor
+PASS candidate displayed in actual existing room canvas
+DRAWING STUDY ONLY: current actor and old door overlays are not declared DD-style accepted. Candidate does not mutate production PNGs, scene or gameplay data.
+PASS drawing study returns chapter1 start
+7 checks; 0 failures. Scoped Unity Canvas/event-system review; no extra Editor or balance suite.

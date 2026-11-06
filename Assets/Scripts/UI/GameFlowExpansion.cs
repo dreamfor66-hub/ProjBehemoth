@@ -121,10 +121,10 @@ namespace DungeonSlash
                 case EventEffectKind.SpellChoice:
                     var pool = effect.spellPool != null && effect.spellPool.Count > 0 ? effect.spellPool : content.spells;
                     var spellRandom = new System.Random(StableHash(story.id, run.Seed + run.SeenEvents.Count * 7919));
-                    var spells = pool.Where(spell => run.MagicIntroduced && spell != null && spell.tier < 2 && run.RuntimeFor(spell) == null).Distinct().OrderBy(_ => spellRandom.Next()).Take(Mathf.Max(1,effect.spellChoiceCount)).ToArray();
+                    var spells = pool.Where(spell => run.MagicIntroduced && spell != null && spell.CanUse(run.Player.Data.character) && spell.tier < 2 && run.RuntimeFor(spell) == null).Distinct().OrderBy(_ => spellRandom.Next()).Take(Mathf.Max(1,effect.spellChoiceCount)).ToArray();
                     if (spells.Length == 0) { run.GainGold(20); messages.Add(GameText.Get("ui.gameflowexpansion.7b666ce8")); break; }
                     void ShowSpellChoices() => expansionView.ShowModal(GameText.Get("ui.gameflowexpansion.805b2755"), GameText.Get("ui.gameflowexpansion.7c97cdb8"), spells.Select(spell => new PresentationChoice {
-                        Title = SwipeDirectionUtility.Label(spell.defaultSlot) + " " + spell.displayName, Description = RunExpansionView.SpellDetails(spell, run.Player), Icon = spell.icon,
+                        Title = spell.displayName, Description = RunExpansionView.SpellDetails(spell, run.Player), Icon = spell.icon,
                         Selected = () => expansionView.OfferSpell(spell, accepted => {
                             if (!accepted) { ShowSpellChoices(); return; }
                             if (!string.IsNullOrEmpty(effect.flag)) run.EventSpellChoices[effect.flag] = spell;
@@ -165,7 +165,7 @@ namespace DungeonSlash
             run.EmitEvent(TriggerType.OnCombatWon, default);
             if (eventCombatCompleted == null) return false;
             var completed = eventCombatCompleted; eventCombatCompleted = null;
-            GrantAndShowReward(runController.GetCombatReward(result.Monsters, false), completed); return true;
+            GrantAndShowReward(runController.GetCombatReward(result.Monsters, RoomEncounterType.Event), completed); return true;
         }
         private static int StableHash(string text, int seed)
         { unchecked { var hash = seed; foreach (var c in text ?? "") hash = hash * 31 + c; return hash & int.MaxValue; } }

@@ -17,6 +17,9 @@ MonoBehaviour:
   artRevision: 11
   narrativeRevision: 2
   spellbookPoolRevision: 1
+  skillRevision: 6
+  growthPacingRevision: 3
+  progressionSettings: {fileID: 11400000, guid: b09998fd2e8e9a146b48e6b3e72496e4, type: 2}
   fatigueRevision: 1
   fatigue: {fileID: 11400000, guid: a19c0d2707c9ffc42863cc06d5a74995, type: 2}
   variables: {fileID: 11400000, guid: 2fe27ee98c8752542a22371a023b3043, type: 2}
@@ -27,6 +30,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: e3c7bf600b926294691121a699157b28, type: 2}
   - {fileID: 11400000, guid: 6a262dc71ab556449a37ed19ca26c0cc, type: 2}
   - {fileID: 11400000, guid: 87f60e4892f0a3745af9e2b28926e951, type: 2}
+  playableCharacters:
+  - {fileID: 11400000, guid: 30d0c9972668937499d3654a45690659, type: 2}
   equipment:
   - {fileID: 11400000, guid: b2fff78e36118a146a86277c7df9f15c, type: 2}
   - {fileID: 11400000, guid: f8a52808ea4fe1b499d4d9597a77a39d, type: 2}
@@ -131,6 +136,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 585284c7ee0dd32499d7e1d51d6d888e, type: 2}
   - {fileID: 11400000, guid: a0347135ee351254eb6901333c42baab, type: 2}
   - {fileID: 11400000, guid: 241c207db8ed1654b982f1cd77778d94, type: 2}
+  - {fileID: 11400000, guid: 251b2119fa9ca6742b3bc1c938732151, type: 2}
   perks:
   - {fileID: 11400000, guid: 1ceea9ca34dc31b4b85a398166259a75, type: 2}
   - {fileID: 11400000, guid: 010fdece41f693f4e965e0379e14c7eb, type: 2}
@@ -173,6 +179,20 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 77b9f50e99f0a4048ae8dec6d7825360, type: 2}
   - {fileID: 11400000, guid: 07fa9f6119281564babed0ff4ea7b7ee, type: 2}
   - {fileID: 11400000, guid: abfff0d59ecdb93408da9cc31666a83a, type: 2}
+  - {fileID: 11400000, guid: 7e8b0c5719ee0f342b66ee6be1ea4f0d, type: 2}
+  - {fileID: 11400000, guid: ebe459f16308427458c8f9c053154d53, type: 2}
+  - {fileID: 11400000, guid: 5c3be7e136fd16d4f9d5a03a64447412, type: 2}
+  - {fileID: 11400000, guid: eda1da47e4e34764c879a6bb2f250ffe, type: 2}
+  - {fileID: 11400000, guid: 80e2fe5561b73d14080fc6a0dc53e335, type: 2}
+  - {fileID: 11400000, guid: 59586429d392d2944976b9d87914bb71, type: 2}
+  - {fileID: 11400000, guid: 365c6a448e0f2424a961c17fd0066423, type: 2}
+  - {fileID: 11400000, guid: 2adedf5434c08e944a878411fe452944, type: 2}
+  - {fileID: 11400000, guid: 89214ec1467450b47ad94ebbe8fa3840, type: 2}
+  - {fileID: 11400000, guid: 0229f2607bf993843a3e0350e06146c2, type: 2}
+  - {fileID: 11400000, guid: 0211e23b612598f46a6e3f0551350bfb, type: 2}
+  - {fileID: 11400000, guid: 4fd90ef57cc98354aade07afbcfecc41, type: 2}
+  - {fileID: 11400000, guid: 1b0200c3693963d4ba70f78264ed493a, type: 2}
+  - {fileID: 11400000, guid: a43d42da4ca5bb74692300b09d657100, type: 2}
   spells:
   - {fileID: 11400000, guid: fee773feed6f55743b7a6ebb9bb8e1aa, type: 2}
   - {fileID: 11400000, guid: 0aa4718ef680d8e43a55a7c28993bb15, type: 2}
@@ -190,6 +210,11 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 61d828d623244f14db543868094d9bc8, type: 2}
   - {fileID: 11400000, guid: 7a7df806faccfc140927bc9ba5dbed82, type: 2}
   - {fileID: 11400000, guid: 66877fbce89f85a4e9fec3840874bbf1, type: 2}
+  - {fileID: 11400000, guid: 9599d2789a148fe4692bc8d770fcfaab, type: 2}
+  - {fileID: 11400000, guid: 6ee6552a03781c346a38420d905f24c0, type: 2}
+  - {fileID: 11400000, guid: e8337f10b7dabc346a3c5f6eb9ab0da1, type: 2}
+  - {fileID: 11400000, guid: 75b8c0381ea5d714e887f2a4e7377a96, type: 2}
+  - {fileID: 11400000, guid: b918227b3cb1482faea03d31fbbfd946, type: 2}
   stages:
   - {fileID: 11400000, guid: cd7a4ad76a07d3b419f87c8573b1f981, type: 2}
   - {fileID: 11400000, guid: 87d58353c431c8341bb0023eca025f7b, type: 2}

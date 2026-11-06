@@ -1,0 +1,57 @@
+{
+  "species": "미궁스핑크스",
+  "file": "Sheets/미궁스핑크스.png",
+  "sourceReady": true,
+  "generationMode": "built-in image_gen; transparent_background=true",
+  "prompt": "Use case: style-transfer, precise preservation. The FIRST input contact sheet contains the FIVE ABSOLUTE pose/composition/camera/identity authorities, in top row Idle/Ready/Attack, bottom row Stunned/Dead/empty. The SECOND input is actual Darkest Dungeon artwork for DRAWING STYLE ONLY. Do NOT copy its side-view composition, anatomy, pose, outfit or character design. Repaint each of the five existing paintings in the first sheet into the DD hand-ink technique while preserving that image's exact camera yaw/pitch, face direction and pupil gaze, limb positions/bends, torso angle, silhouette proportions, head/body ratio, weapon angles and foreshortening, all overlap order, clothing/equipment construction and pose expression. The monster faces THE VIEWER/player when it does in the original. Never turn it sideways to copy a DD profile. Do not design new poses, no new species proportions, no new equipment, no added mouth/teeth/fingers. Keep exactly each original pose. This is not a redesign. Preserve original intended material colors, improving DD value hierarchy without changing identity. Style transfer means selective expressive thick hand ink, connected internal black shadow masses, broad quiet matte material colors and very sparse softly brushed highlights, no vector bevel tiles and no grain/noise/speckled grime. Mature tension comes from ink/light, not changed anatomy. Output a 1536x1024 transparent production sheet with THREE columns TWO rows: same original cell Idle top-left, Ready top-middle, Attack top-right, Stunned bottom-left, Dead bottom-middle, EMPTY bottom-right. Each whole pose centered inside its 512px cell with transparent gutter, same natural body size between poses, no clipped fingertips/weapon/tail. Do NOT spread or re-angle limbs to fill the cell. Genuine transparent background alpha0, opaque figures; NO glow/halo/fog/cast shadow/vignette/cell separators/text.  Preserve original wide low gray lion guardian creature, ivory mane, huge paws, two enormous dark FEATHER wings spread horizontally up and out, round gold chest necklace, curled tail on IMAGE-RIGHT. NOT human-faced or bat-winged. ALL states preserve original near-frontal body facing PLAYER, NO profile lion pose. Idle heavy crouch on all4 with big near forepaws forward, mouth CLOSED, bright narrow eyes. Ready slightly taller chest/head than Idle, forepaws same wide stance, wings same full spread. Attack crouches lunging TOWARD PLAYER, both forepaws planted larger in foreground, mouth OPEN roar facing straight camera. Stunned lowers shoulders/head and bows face slightly down/left, mouth closed, wings slightly droop but stay spread, all four paws in same positions. IMPORTANT original Dead is the SAME authored pose as Idle, eyes open; retain it EXACTLY, do not invent prone corpse or broken stone. Keep original gray stone-like skin, ivory broad mane locks, gold disk, dark feather geometry/length/count broadly same; do not copy Gargoyle horns/bat membranes/skull/extra stone cracks. Erase only original transparent-edge stray colored lines, not silhouette. Image2 actual DD Gargoyle is hand-ink/shadow/value technique ONLY, not design/anatomy/pose.",
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/미궁스핑크스/OriginalStates.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-Gargoyle.png"
+  ],
+  "generatedSource": "C:\\Users\\user\\.codex\\generated_images\\01a1a7ad-3bb8-7af3-a7dc-3b1ab610afe5\\exec-6d73d79d-cc43-4397-8bb1-a9313dafbc74.png",
+  "provenanceFile": "References/B1-SubjectReferences.json",
+  "originalPoseReview": {
+    "passed": true,
+    "notes": "Directly opened all five original state PNGs and the original contact sheet. Compared each new pose, camera yaw/pitch, gaze, limb bends, equipment/string connections and silhouette to its corresponding original. Preserve original wide low gray lion guardian creature, ivory mane, huge paws, two enormous dark FEATHER wings spread horizontally up and out, round gold chest necklace, curled tail on IMAGE-RIGHT. NOT human-faced or bat-winged. ALL states preserve original near-frontal body facing PLAYER, NO profile lion pose. Idle heavy crouch on all4 with big near forepaws forward, mouth CLOSED, bright narrow eyes. Ready slightly taller chest/head than Idle, forepaws same wide stance, wings same full spread. Attack crouches lunging TOWARD PLAYER, both forepaws planted larger in foreground, mouth OPEN roar facing straight camera. Stunned lowers shoulders/head and bows face slightly down/left, mouth closed, wings slightly droop but stay spread, all four paws in same positions. IMPORTANT original Dead is the SAME authored pose as Idle, eyes open; retain it EXACTLY, do not invent prone corpse or broken stone. Keep original gray stone-like skin, ivory broad mane locks, gold disk, dark feather geometry/length/count broadly same; do not copy Gargoyle horns/bat membranes/skull/extra stone cracks. Erase only original transparent-edge stray colored lines, not silhouette. Image2 actual DD Gargoyle is hand-ink/shadow/value technique ONLY, not design/anatomy/pose."
+  },
+  "review": {
+    "drawing": "Actual subject-relevant DD source opened and compared: selective hand-ink contours and connected internal black shapes replace the original geometric color facets. Soft brushed highlights remain restrained at 300–500 px gameplay size.",
+    "design": "Original species anatomy, head/body ratio, outfit, material identity and all five authored compositions retained. DD supplies drawing technique only; no DD profile, pose, equipment or anatomy substitution.",
+    "palette": "Original material colors retained under a broad dark-value hierarchy and scarce pale highlights; no neon, overall yellow tint or equal bright plane lighting.",
+    "geometry": "Five original state silhouettes, front-facing camera/gaze where authored, connected joints, overlap order and equipment perspectives compared. Full figures fit separate sheet cells.",
+    "result": "Source and original-pose review passed; installed gameplay composition and interaction verification pending root."
+  },
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "alphaReview": {
+    "corners": "alpha 0",
+    "emptyCellMaxAlpha": 1,
+    "edgeMaxAlpha": 1,
+    "notes": "Displayed dark gradient is transparent RGB. Only alpha 0/1 residual in empty cell/outer edge; actual figure alpha bounds are separated within each cell at threshold 24. No visible opaque fog/background."
+  },
+  "crops": [],
+  "sourceSha256": "e1bf74492620747e7bbbb294be73347e1054c9a0b919ef96c6e7d3a948589f53",
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/미궁스핑크스-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  }
+}

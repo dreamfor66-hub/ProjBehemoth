@@ -11,36 +11,52 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 526f8821b35880c4995327257ee3bced, type: 3}
   m_Name: "Data_Spell_\uC5D0\uB108\uC9C0_\uBCFC\uD2B8"
-  m_EditorClassIdentifier: 
+  m_EditorClassIdentifier: null
   textKeys:
   - propertyPath: displayName
     key: data.spelldata.energybolt.displayname
     lastText: "\uC5D0\uB108\uC9C0 \uBCFC\uD2B8"
   - propertyPath: description
     key: data.spelldata.energybolt.description
-    lastText: "\uADF8\uC740 \uBC29\uD5A5\uC73C\uB85C \uC5D0\uB108\uC9C0 \uBCFC\uD2B8\uB97C
-      \uB0A0\uB824 \uC801\uC744 \uAD00\uD1B5\uD55C\uB2E4."
+    lastText: "\uC9C0\uC815\uD55C \uC6D0\uD615 \uBC94\uC704\uC758 \uC801\uC5D0\uAC8C
+      \uC5D0\uB108\uC9C0 \uBCFC\uD2B8\uB97C \uB0A0\uB824 \uBC88\uAC1C \uD53C\uD574
+      17\uC744 \uC90D\uB2C8\uB2E4."
   textOwnerGuid: 0aa4718ef680d8e43a55a7c28993bb15
   id: EnergyBolt
   displayName: "\uC5D0\uB108\uC9C0 \uBCFC\uD2B8"
-  description: "\uADF8\uC740 \uBC29\uD5A5\uC73C\uB85C \uC5D0\uB108\uC9C0 \uBCFC\uD2B8\uB97C
-    \uB0A0\uB824 \uC801\uC744 \uAD00\uD1B5\uD55C\uB2E4."
+  description: "\uC9C0\uC815\uD55C \uC6D0\uD615 \uBC94\uC704\uC758 \uC801\uC5D0\uAC8C
+    \uC5D0\uB108\uC9C0 \uBCFC\uD2B8\uB97C \uB0A0\uB824 \uBC88\uAC1C \uD53C\uD574
+    17\uC744 \uC90D\uB2C8\uB2E4."
   icon: {fileID: 21300000, guid: 8c5ba2c8189b50b3977e91970470febc, type: 3}
-  mpCost: 8
   tier: 0
-  abilities: []
-  duration: 0
-  pulseInterval: 1
-  pulses: 1
   element: 1
-  shape: 0
-  targeting: 1
-  defaultSlot: 2
-  castingSeconds: 0.4
+  mpCost: 8
   cooldownSeconds: 6
-  openingCooldownSeconds: 0
-  damage: 17
-  width: 25
-  radius: 145
-  chainTargets: 3
-  slowSeconds: 0
+  allowedCharacters: 
+  aimMode: 0
+  allegiance: 0
+  readyPose: 0
+  castPose: 0
+  actorTargets: 4
+  hitInterval: 0.12
+  indicators:
+  - type: 0
+    startPos: {x: -0, y: -1200}
+    endPos: {x: 0, y: 1200}
+    radius: 145
+    offset: {x: 0, y: 0}
+    hitId: 0
+  hits:
+  - hitId: 0
+    damage:
+      basis: 0
+      amount: 17
+      variables: []
+      count: 1
+      maximum: 0
+      multiplyByBuffStacks: 0
+      scale: 0
+      scaleRatio: 0
+      guardAmount: -1
+    hitFxType: 8
+    hitApplyBuff: []

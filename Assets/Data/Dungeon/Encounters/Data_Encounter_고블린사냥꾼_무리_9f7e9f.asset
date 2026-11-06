@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be94d06916ccda047b7f2043f1c68751, type: 3}
+  m_Name: "Data_Encounter_\uACE0\uBE14\uB9B0\uC0AC\uB0E5\uAFBC_\uBB34\uB9AC_9f7e9f"
+  m_EditorClassIdentifier: 
+  textKeys:
+  - propertyPath: displayName
+    key: "data.encounterdata.data_encounter_1\uB9C9_\uACE0\uBE14\uB9B0\uC0AC\uB0E5\uAFBC_3\uCCB4.displayname"
+    lastText: "\uACE0\uBE14\uB9B0\uC0AC\uB0E5\uAFBC \uBB34\uB9AC"
+  - propertyPath: hint
+    key: "data.encounterdata.data_encounter_1\uB9C9_\uACE0\uBE14\uB9B0\uC0AC\uB0E5\uAFBC_3\uCCB4.hint"
+    lastText: "\uC791\uC740 \uCC3D\uC744 \uB4E0 \uACE0\uBE14\uB9B0 \uC0AC\uB0E5\uAFBC.
+      \uAC15\uD0C0 \uC900\uBE44 \uC911 \uC911\uC2EC \uC57D\uC810\uC744 \uB04A\uC790."
+  textOwnerGuid: 9f7e9f7d297e1c940b69a9d7e21383a2
+  id: Maze_59d88fb5cea09ae409b378a705c6c6e1_Pack3
+  displayName: "\uACE0\uBE14\uB9B0\uC0AC\uB0E5\uAFBC \uBB34\uB9AC"
+  hint: "\uC791\uC740 \uCC3D\uC744 \uB4E0 \uACE0\uBE14\uB9B0 \uC0AC\uB0E5\uAFBC.
+    \uAC15\uD0C0 \uC900\uBE44 \uC911 \uC911\uC2EC \uC57D\uC810\uC744 \uB04A\uC790."
+  category: 1
+  minimumPlayerLevel: 7
+  members:
+  - monster: {fileID: 11400000, guid: 59d88fb5cea09ae409b378a705c6c6e1, type: 2}
+    offset: {x: -370, y: -65}
+    actionDelay: 0
+  - monster: {fileID: 11400000, guid: 59d88fb5cea09ae409b378a705c6c6e1, type: 2}
+    offset: {x: 0, y: 0}
+    actionDelay: 1.6
+  - monster: {fileID: 11400000, guid: 59d88fb5cea09ae409b378a705c6c6e1, type: 2}
+    offset: {x: 370, y: -65}
+    actionDelay: 3.2

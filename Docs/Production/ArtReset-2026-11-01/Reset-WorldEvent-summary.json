@@ -1,0 +1,28 @@
+{
+  "primary": {
+    "count": 49,
+    "statuses": {
+      "restore": 49
+    },
+    "scopes": {
+      "ExistingArtMood/WorldEvent": 39,
+      "PaletteCohesion/Dog": 2,
+      "PaletteCohesion/Props": 8
+    }
+  },
+  "earlierAdditional": {
+    "count": 30,
+    "statuses": {
+      "restore": 6,
+      "conflict": 24
+    }
+  },
+  "limits": [
+    "Plans only: production PNG, meta, code, data, bindings and geometry were not changed.",
+    "No uninstalled generated draft is a restore target.",
+    "No world dog Front/Side/Rear is listed in the two authoritative installed manifests inspected here; those three unchanged current-stage PNGs are not assumed repainted.",
+    "Earlier originals are selected only where same-target recorded installed SHA equals the next stage pre-edit backup SHA; no history inferred from age.",
+    "All previous aesthetic acceptance records are superseded by latest user rejection; their after-hashes are used only for safe provenance.",
+    "Room backgrounds and combat monsters/player art remain separate reset scopes."
+  ]
+}

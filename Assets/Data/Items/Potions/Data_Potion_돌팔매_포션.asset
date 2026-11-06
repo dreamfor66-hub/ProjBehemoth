@@ -47,7 +47,21 @@ MonoBehaviour:
     target: 1
     effects:
     - effectType: 1
-      effectMagnitude: 26
+      hit:
+        hitId: 0
+        damage:
+          basis: 2
+          amount: 26
+          variables: []
+          count: 1
+          maximum: 0
+          multiplyByBuffStacks: 0
+          scale: 0
+          scaleRatio: 0
+          guardAmount: -1
+        hitFxType: 0
+        hitApplyBuff: []
+      effectMagnitude: 0
       effectCount: 1
       effectAngle: 0
       effectTime: 0
@@ -92,7 +106,21 @@ MonoBehaviour:
   targetType: 1
   effect:
     effectType: 1
-    effectMagnitude: 26
+    hit:
+      hitId: 0
+      damage:
+        basis: 2
+        amount: 26
+        variables: []
+        count: 1
+        maximum: 0
+        multiplyByBuffStacks: 0
+        scale: 0
+        scaleRatio: 0
+        guardAmount: -1
+      hitFxType: 0
+      hitApplyBuff: []
+    effectMagnitude: 0
     effectCount: 1
     effectAngle: 0
     effectTime: 0

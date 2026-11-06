@@ -1,0 +1,95 @@
+{
+  "reviewedAt": "2026-11-05 20:38:50-20:38:53 KST capture generation; re-opened all seven actual PNGs and actual DD references",
+  "scope": "Seven actual production TryUseSkill casts; isolated asset approval is not substituted for live composition.",
+  "runtimeLog": "Runtime.txt",
+  "runtimeFailures": 0,
+  "references": [
+    "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/02-FungalWarmCombat.png",
+    "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/FX/References/DD2-NoxiousBlast-OfficialPlayStation.jpg"
+  ],
+  "fourAxisReview": {
+    "drawing": "Broad flat authored ink/color shapes, selective jagged hand-drawn edges, black negative-space cuts and compact focal ivory read at installed size; no glossy modeled or photo-smoke backdrop.",
+    "design": "Fire, crystalline ice, severe electric rupture, olive poison, violet arcane ribbon, gold support and iron impact remain distinct mature attack motifs. No copied DD characters/objects.",
+    "palette": "Restrained outer brick/bluegray/violet/olive/gold/iron values with small bright contact flash; fire has a saturated transient inner flame consistent with an impact focal.",
+    "geometry": "Whole illustrations remain coherent and undistorted, with no clipped lobes/shards. Runtime confirms fixed authored size and identity transforms at spawn."
+  },
+  "cases": [
+    {
+      "type": "FireBurst",
+      "screenshot": "Screens/FireBurst-ActualCast.png",
+      "visual": "Single ivory contact at enemy lower torso, broad orange/brick eruption rises over target. Whole silhouette fits combat field; clear gaps expose enemy/background.",
+      "result": "pass",
+      "captureModifiedLocal": "2026-11-05T20:38:50",
+      "captureSha256": "c5d18ef126dd4ac55f9e32815139df595f9517f45168371677d991ec74ea517b",
+      "contamination": "No prior-case label or damage number visible.",
+      "fourAxisResult": "pass in actual first-frame composition with listed real DD references; mature ink/large dark masses, localized color/flash, coherent undeformed geometry."
+    },
+    {
+      "type": "IceBurst",
+      "screenshot": "Screens/IceBurst-ActualCast.png",
+      "visual": "Focal star sits at same resolved lower torso contact; three cold slabs radiate from it, tall upper-right shard stays below top HUD. No opaque background.",
+      "result": "pass",
+      "captureModifiedLocal": "2026-11-05T20:38:51",
+      "captureSha256": "624f55ad801501840913e7c87347ba6b42472e9283f58421e57e440318e4f5c3",
+      "contamination": "No prior-case label or damage number visible.",
+      "fourAxisResult": "pass in actual first-frame composition with listed real DD references; mature ink/large dark masses, localized color/flash, coherent undeformed geometry."
+    },
+    {
+      "type": "LightningBurst",
+      "screenshot": "Screens/LightningBurst-ActualCast.png",
+      "visual": "Ivory lightning path converges on lower torso star; desaturated violet cuts distinguish outer strike from warm room. Full graphic fits combat field.",
+      "result": "pass",
+      "captureModifiedLocal": "2026-11-05T20:38:51",
+      "captureSha256": "04eac3c02fd540dda6851d5bd4f47464456a305b3b32b8b5fa34444a9501687b",
+      "contamination": "No prior-case label or damage number visible.",
+      "fourAxisResult": "pass in actual first-frame composition with listed real DD references; mature ink/large dark masses, localized color/flash, coherent undeformed geometry."
+    },
+    {
+      "type": "PoisonBurst",
+      "screenshot": "Screens/PoisonBurst-ActualCast.png",
+      "visual": "Olive-black lobes and limited acid highlight converge on target lower torso; holes show environment, no rectangular haze. Low lobe remains above player helmet.",
+      "result": "pass",
+      "captureModifiedLocal": "2026-11-05T20:38:51",
+      "captureSha256": "4447bb6cb38ef7c32021826329789425c33d31b8fc7a210a9a005548c0b185f6",
+      "contamination": "No prior-case label or damage number visible.",
+      "fourAxisResult": "pass in actual first-frame composition with listed real DD references; mature ink/large dark masses, localized color/flash, coherent undeformed geometry."
+    },
+    {
+      "type": "ArcaneBurst",
+      "screenshot": "Screens/ArcaneBurst-ActualCast.png",
+      "visual": "Violet arcs and long diagonal flash share one contact point at lower torso. Negative space keeps target readable; no crop or deformation.",
+      "result": "pass",
+      "captureModifiedLocal": "2026-11-05T20:38:52",
+      "captureSha256": "7e8efff5a75f8a099beb73b17938c29bf769bf8409b7e1d7353dbb1d1d5e57b4",
+      "contamination": "No prior-case label or damage number visible.",
+      "fourAxisResult": "pass in actual first-frame composition with listed real DD references; mature ink/large dark masses, localized color/flash, coherent undeformed geometry."
+    },
+    {
+      "type": "SupportBurst",
+      "screenshot": "Screens/SupportBurst-ActualCast.png",
+      "visual": "Gold narrow flash/sweeps appear on selected player upper back/neck and rise around helmet, distinct from enemy impacts. No cut at screen bottom or HUD overlap.",
+      "result": "pass",
+      "captureModifiedLocal": "2026-11-05T20:38:52",
+      "captureSha256": "d897a0a4c11d1ab4a5fabb60e88478c7be623309d2de3427f4d4365416d6b560",
+      "contamination": "No prior-case label or damage number visible.",
+      "fourAxisResult": "pass in actual first-frame composition with listed real DD references; mature ink/large dark masses, localized color/flash, coherent undeformed geometry."
+    },
+    {
+      "type": "ShieldImpact",
+      "screenshot": "Screens/ShieldImpact-ActualCast.png",
+      "visual": "Iron-gray fan and diagonal ivory flash meet enemy lower torso; player visibly uses front Guard shield painting at cast. Whole impact silhouette fits field.",
+      "result": "pass",
+      "captureModifiedLocal": "2026-11-05T20:38:53",
+      "captureSha256": "605b40dfa728bf041c1278032f7489978421947e3c5d08cf076f656b3013faf3",
+      "contamination": "No prior-case label or damage number visible.",
+      "fourAxisResult": "pass in actual first-frame composition with listed real DD references; mature ink/large dark masses, localized color/flash, coherent undeformed geometry."
+    }
+  ],
+  "presentationCaveat": null,
+  "limits": "Still first-frame composition review. Pause/fade fixed-transform behavior was checked by prior direct-Play runtime matrix; these seven cases specifically establish production cast dispatch, correct PNG, contact point and authored size. No live Unity operation performed by this reviewer.",
+  "previousCaptureCaveat": "Several captures retain floating labels/damage from the preceding case (for example Ice shows previous fire label, Support retains EnergyBolt/17 at enemy and Shield retains Cleanse near player). This is capture-fixture contamination; type-specific PNG and source cast are independently confirmed by runtime log and Results.json. A clean label capture would improve review evidence.",
+  "contaminationCleared": true,
+  "contaminationReview": "All seven new full screenshots were actually opened. Prior Fire text is absent from Ice; prior EnergyBolt/17 is absent from Support enemy; prior Cleanse at player is absent from Shield. Each remaining floating label belongs to its current cast. No old damage number remains.",
+  "runtimeLogLatest": "Runtime.txt ends COMPLETE failures=0; seven real production TryUseSkill cases, correct shared PNG, MP/cooldown/source preservation."
+}

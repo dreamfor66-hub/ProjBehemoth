@@ -1,0 +1,43 @@
+{
+  "species": "파계기마수",
+  "correction": "Stunned only, restore held halberd",
+  "sourceReady": true,
+  "mode": "built-in image_gen",
+  "source": "C:/Users/user/.codex/generated_images/01a1a7ad-55a0-7552-9565-3ab0175db54e/exec-51f7a428-f063-4dc9-a928-05e9d3b95483.png",
+  "consumeOnly": {
+    "state": "Stunned",
+    "x": 0,
+    "y": 512,
+    "width": 512,
+    "height": 512
+  },
+  "preservation": "Root must consume ONLY bottom-left crop via generic crop.source override. Original production sheet and other4 frame pixels remain unchanged; other4 cells of this candidate are not approved replacements.",
+  "prompt": "Precise single-cell correction to image1 CURRENT PRODUCTION CENTAUR sprite sheet. Change ONLY the bottom-left Stunned cell (x0..511,y512..1023) to restore a missing held halberd. Top Idle/Ready/Attack and bottom-middle Dead MUST remain exactly as image1, no redraw/repose, preserve their pixels/composition/ink/palette/framing. Stunned already has the correct minimal bowed frontal helmet, sagged armored human torso, four skeletal horse legs, broad muted claret stole and rear battle flag. KEEP all of that shape/camera/equipment. His image-RIGHT hand currently hangs empty: let it LOOSELY GRIP the SAME existing upright HALBERD at image-right as image1 top-left Idle and image2 IMMUTABLE ORIGINAL Idle weapon authority. The halberd has one straight dark shaft, same big pale jagged crescent axe/spike head and claret binding; keep identical length/head design/proportion to Idle. Small natural bent wrist/closed fingers around shaft at waist/hip; no twisted wrist, no floating shaft, no extra arm. The head should be above his lowered helmet to the right, butt down near hooves, entire weapon within bottom-left square with margin; it is not the separate rear banner spear. Minimal stagger, head bowed, same frontal player camera. Image3 ACTUAL DD Swinetaur is ink/material style ONLY: preserve current broad solid black armor shadows and muted matte material, avoid more pits/noise/contour teeth or polygon-vector highlights. Image4 original state contact reaffirms all original four poses untouched. True alphaZERO background, same1536x1024 3x2 layout Idle Ready Attack / Stunned Dead EMPTY. No new fog/shadows/aura or added props, no labels/grid. Only restore the weapon in the existing Stunned painting.",
+  "references": [
+    "Sheets/파계기마수.png",
+    "PoseOriginals/파계기마수/Idle.png",
+    "References/dd-swinetaur.png",
+    "PoseOriginals/파계기마수/OriginalStates.png"
+  ],
+  "review": {
+    "drawing": "Actual DD Swinetaur comparison: current broad connected armor/hide black masses and selective pale bone/helmet ink retained, coarse source matte grain not enlarged with extra pits.",
+    "design": "Same undead armored centaur, horned front-facing barred helmet, broad claret stoles, original rear banner and held original halberd; minimal bowed Stunned.",
+    "palette": "Same charcoal/ivory/claret with restricted pale lit armor/bone accents and black recesses. No hue drift or halo.",
+    "geometry": "Same lowered frontal head/torso and all four connected skeletal horse legs. Image-right hand closes naturally around one straight shaft; same original halberd crescent/spike head and claret binding. Head above helmet on right and butt beside right forehoof, all inside bottom-left512square crop. No twisted grip/floating shaft/extra arm.",
+    "alpha": {
+      "majorFourConnectedAlphaComponents": [
+        {
+          "pixels": 106899,
+          "bounds": [
+            71,
+            2,
+            452,
+            486
+          ]
+        }
+      ],
+      "note": "One major >=128 alpha component includes body/all four hooves/held halberd; no detached hoof or prop. Sheet corner alpha0 and empty cell residual max1."
+    },
+    "runtime": "Pending root override installation and fresh Stunned actual screenshot."
+  }
+}

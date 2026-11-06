@@ -1,0 +1,73 @@
+{
+  "species": "종토끼",
+  "file": "Sheets/종토끼.png",
+  "sourceReady": true,
+  "generationMode": "built-in image_gen; transparent_background=true; original per-state pose-preserving style transfer",
+  "prompt": "Use case: precise style-transfer of FOUR EXISTING POSE PAINTINGS, NOT new pose or concept design.\nINPUT ROLES: image1 actual Darkest Dungeon creature is DRAWING TECHNIQUE ONLY, never camera/pose/identity. Images2,3,4,5 are immutable project originals Idle,Ready,Attack,Dead in that order. Transfer the selective irregular hand ink, large connected shadow masses, quiet matte broad local-color planes and mature severe rendering from1 onto EXACT poses in2-5. No pixel art; paint clean high-resolution brush/ink art. Preserve ALL original identities, body proportions, camera yaw/pitch, head/gaze, limbs and equipment positions, attack direction, foreshortening, original silhouette and overlap. Absolutely do not turn screen-facing attacks into lateral DD combat poses. Do not use DD1 pose as reference. No facet tessellation or triangles tiled across every surface; keep organic broad material forms and few contour cuts. No added scratches/noise/grunge/detail. Same palette families and local costume colors, deeper selective occlusion as DD drawing requires, not uniformly darkening.\nOUTPUT 1536x1024 transparent sheet,3cols x2rows,512px cells. top=exact Idle/Ready/Attack from images2/3/4. bottom=Stunned / exact Dead from image5 / EMPTY. Each original whole source composition is uniformly fitted to its cell without rotating/mirroring/recomposing. Transparent gutters; no pose crossing cell bounds; no labels/grid/ground shadow/fog/halo. True alpha0 in background. Stunned has no authored original: add only slight front-facing bent-knee recoil consistent with original Idle camera, never substitute or change any existing state. DEAD MUST PRESERVE original death arrangement (even if seated/frontal/unchanged), do not invent a side fall. Geometry must remain undistorted and hands genuinely grip the same weapons.\nSpecific original-pose locks: Bell rabbit original stocky pale grey-white humanoid hare with darkblue shoulder cowl, large brass bell on brown strap, paws with darkdigits, one tall ear screenLEFT and one bent ear SCREENRIGHT. Preserve pale furidentity, heavy paws and stern original frontgaze, NOT redesign as canine horror. Idle FRONT3quarter wide plantedfeet, rightpaw screenLEFT forwardlow and leftpaw screenRIGHT atchest, tallleft/bentright ears. Ready exact FRONT lower crouch with wide bentknees, screenLEFT ear bends BACK/LEFT nearlyhorizontal, other bendsrightback, near rightpaw screenLEFT lowforward and leftfist screenRIGHT drawnback. Attack frontal RIGHTFIST punches FORESHORTENED toward camera at SCREENLEFT upperforeground, otherfist backright, forwardfoot lowerleft, headfront and bell sternum; no sideprofile dash. Dead exact FRONT lowkneeling collapse, headbowedcenter, both paws onground foreground, original tall/bent ears, bell lowcenter; no curledsidecorpse. Gnasher1 styleonly: broad handink/fur groups and blackocclusion, no muzzle lengthening, exposed flesh, wounds or dogpose copied.",
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-Gnasher-DD1.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/종토끼/Idle.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/종토끼/Ready.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/종토끼/Attack.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/종토끼/Dead.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "originalPoseReview": {
+    "passed": true,
+    "notes": {
+      "Idle": "Original frontal stocky hare, tall screen-left/bent screen-right ears, bell, poised paws and wide feet retained.",
+      "Ready": "Original lowered wide crouch, screen-left ear swept backward nearly horizontal and opposite fist drawn back retained.",
+      "Attack": "Original giant near right fist projecting toward player at screen-left, frontal head, rear fist and forward foot retained.",
+      "Dead": "Original frontal kneeling collapse, bowed head, two foreground paws, tall/bent ears and low bell retained."
+    },
+    "Stunned": "No authored Stunned original exists. Newly painted small recoil retaining Idle camera is new-state work, not a preservation claim."
+  },
+  "review": {
+    "drawing": "Actual related DD creature reopened and compared with full result: broad selective hand ink, connected black occlusion and quiet matte color masses without extra tiny distress.",
+    "design": "Original monster identity, gaze, camera and each state's original action retained; DD used for drawing treatment only.",
+    "palette": "Original local costume/material color families retained with limited focal light and stronger selective occlusion.",
+    "geometry": "Original limb/wing/crystal overlap, silhouette and camera direction compared directly per state.",
+    "limits": "Source-art review only; actual installed composition, scale and Charge weakpoint inspection remains root runtime work."
+  },
+  "crops": [],
+  "previousRejectedPose": "RejectedPose/종토끼.png",
+  "alphaAnalysis": {
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "zeroFraction": 0.6176745096842448,
+    "sixthCellVisiblePixels_gt16": 0
+  },
+  "referenceSha256": {
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-Gnasher-DD1.png": "15b3b45e2da34c6966886c07b1c5380a937901611d8c2396a48ff799187c32f8",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/종토끼/Idle.png": "275a4bcd43b791f414a4c256bc604f4a32622adb93868e218ee8c7d663ea2eb4",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/종토끼/Ready.png": "d8b63e5a46dd395a8b7aa45ce4c6d14ac3fc8d13f322ad57229037632c9317f6",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/종토끼/Attack.png": "067956241a59efab70d9d6afb3becf5f830247efb07936220cf80efda6780987",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/종토끼/Dead.png": "3fead7c1f475cf6ac1c9bc9eeccd442dddecb3626de3a2cac95dd51be4a95a45"
+  },
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/종토끼-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  }
+}

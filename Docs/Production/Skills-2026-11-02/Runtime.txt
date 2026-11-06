@@ -1,0 +1,58 @@
+Existing Unity Editor. Scoped production pointer Begin/Move/End + live combat. Practice monsters cloned. No DPS/balance suite.
+PASS Warrior starts with two configured skills and three slots
+PASS skills ready at combat start
+PASS Warrior reward pool contains exactly fourteen requested perks
+GEOMETRY first=(-260.00, -47.69) second=(260.00, -47.69) start=(-520.00, -47.69) end=(520.00, -47.69)
+PASS right stroke hits every crossed enemy even though endpoint is beyond both
+PASS quick stroke triggers without casting hold, exactly once
+PASS one stroke spends MP once
+PASS cooldown rejection preserves MP
+PASS wheel selection cycles equipped skills
+PASS five authored hits apply to both crossed enemies during weapon recovery
+PASS five-hit skill charges one MP payment
+PASS switching skills retains both independent cooldowns
+PASS no casting bar or endpoint spell guide
+PASS holding right button neither spends MP nor charges
+PASS canceled skill spends no MP
+PASS insufficient MP rejects without cooldown consumption
+PASS off-path stroke does not automatically target enemies
+PASS left normal attack still traverses both enemies
+PASS left held swipe retains authored charge attack
+PASS self-target cleanse uses ordinary swipe without requiring an enemy or endpoint target
+PASS lifting one sustained contact preserves the other
+PASS overlap lift/repress cycle 1 preserves held contact
+PASS overlap lift/repress cycle 2 preserves held contact
+PASS overlap lift/repress cycle 3 preserves held contact
+PASS slot relic adds one equipment slot
+PASS new skills fill any free slot regardless of old direction
+PASS full slots retain a separately learned skill in storage
+PASS skill management displays expanded slots
+PASS management button replaces chosen slot and preserves previous skill in storage
+PASS skill management slot labels, description and instructions fit their boxes
+PASS guard efficiency reduces shield cost from ten to 9.4
+PASS normal hit leaves independently inspectable scar on both enemies
+PASS charge consumes each crossed enemy's scar
+PASS authored stat perk applies: 무기 숙련
+PASS authored stat perk applies: 빠른 검
+PASS authored stat perk applies: 집중된 준비
+PASS authored stat perk applies: 예리한 눈
+PASS authored stat perk applies: 화염 숙련
+PASS authored stat perk applies: 깊은 치명상
+PASS authored stat perk applies: 마력 회복
+PASS authored stat perk applies: 빠른 재사용
+PASS authored stat perk applies: 견고한 방패
+PASS authored shield recovery perk restores at least two shield per second
+PASS authored stat perk applies: 방어 효율
+PASS skill impact triggers authored on-hit fire damage
+PASS act 1 acquisition expectations are ten perks and two relics
+PASS act 2 acquisition expectations are ten perks and two relics
+PASS act 3 acquisition expectations are ten perks and two relics
+PASS Warrior starts with usable authored skills
+PASS Rogue starts with usable authored skills
+PASS Barbarian starts with usable authored skills
+PASS Samurai starts with usable authored skills
+PASS Monk starts with usable authored skills
+PASS Wizard starts with usable authored skills
+PASS blade skills enforce three allowed characters
+PASS combat loot cannot be claimed twice
+COMPLETE failures=0

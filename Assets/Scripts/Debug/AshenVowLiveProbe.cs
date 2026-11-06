@@ -115,11 +115,11 @@ public sealed class AshenVowLiveProbe : MonoBehaviour
         if(run.RuntimeFor(content.spells.Single(s=>s.id=="FireBloom"))==null)yield return ClickUntil("화염폭발");yield return DrainConclusion();
         Check(run.EventFlags.Contains("TeacherLesson2"),"grown reunion provides another lesson");
         run.LearnSpell(content.spells.Single(s=>s.id=="FrostRing"),true);Perk("ManaVessel");run.SpellCasts=12;ShowEvent("MagicTeacherAdvanced");yield return ClickUntil("번개를 한곳");
-        Check(expansion.modalNarrative.text.Contains("자질"),"unsupported advanced element refuses without consuming other choice");yield return ClickUntil("다른 수업");var prepared=run.Slot(content.spells.Single(s=>s.id=="Meteor").defaultSlot);yield return ClickUntil("큰 불덩이");
+        Check(expansion.modalNarrative.text.Contains("자질"),"unsupported advanced element refuses without consuming other choice");yield return ClickUntil("다른 수업");var prepared=run.Slot(SwipeDirection.Left);yield return ClickUntil("큰 불덩이");
         if(run.RuntimeFor(content.spells.Single(s=>s.id=="Meteor"))==null){expansion.choices[1].button.onClick.Invoke();yield return new WaitForSeconds(.12f);}yield return DrainConclusion();
         Check(run.RuntimeFor(content.spells.Single(s=>s.id=="Meteor"))!=null&&run.RuntimeFor(content.spells.Single(s=>s.id=="Ember"))!=null&&run.EventFlags.Contains("TeacherMastered"),"advanced lesson ADDS Meteor and preserves Firebolt");
-        Check(run.Slot(content.spells.Single(s=>s.id=="Meteor").defaultSlot)==prepared,"learning into spellbook preserves currently prepared spell");
-        expansion.ShowSpellbook();yield return ClickUntil("파이어볼트");Check(run.Slot(content.spells.Single(s=>s.id=="Ember").defaultSlot).id=="Ember","spellbook re-equips retained Firebolt");
+        Check(run.Slot(SwipeDirection.Left)==prepared,"learning into spellbook preserves currently prepared spell");
+        expansion.ShowSpellbook();yield return ClickUntil("파이어볼트");Check(run.Slot(SwipeDirection.Left).id=="Ember","spellbook re-equips retained Firebolt");
         var meat=run.Player.Data.startingSupplies.First().supply;var before=run.SupplyCount(meat);var hp=run.Player.CurrentHp;ShowEvent("StrayDog");yield return ClickUntil("목줄을 풀어");yield return ClickUntil("먹을 것을");yield return DrainConclusion();
         Check(run.SupplyCount(meat)==before-1&&run.Companions.Any()&&Mathf.Approximately(hp,run.Player.CurrentHp),"dog joins after meat payment without healing player");
         Check(!expansion.IsModalOpen,"story conclusion returns to navigation");File.AppendAllText(path,"COMPLETE\n");
@@ -155,7 +155,7 @@ public sealed class AshenVowLiveProbe : MonoBehaviour
         foreach(var spell in combat.Content.spells.ToArray())
         {
             combat.ResetEncounter();controller.State.LearnSpell(spell,true);controller.State.EquipKnownSpell(spell);combat.PrepareEncounter(controller.State,new[]{practice},1);combat.BeginPreparedCombat();expansion.HideModal();
-            yield return null;var before=controller.State.Player.CurrentMp;var success=combat.TryCastSpell(spell.defaultSlot,1);
+            yield return null;var before=controller.State.Player.CurrentMp;var success=combat.TryCastSpell(SwipeDirection.Left,1);
             var spent=before-controller.State.Player.CurrentMp;var ok=success&&Mathf.Abs(spent-spell.mpCost)<.05f;
             File.AppendAllText(path,$"{(ok?"PASS":"FAIL")} {spell.displayName}: cast={success}, MP={spent:0.##}/{spell.mpCost:0.##}, enemy HP={combat.Enemies[0].CurrentHp:0.##}\n");
             if(!ok)Debug.LogError("AshenVow spell probe failed: "+spell.displayName);

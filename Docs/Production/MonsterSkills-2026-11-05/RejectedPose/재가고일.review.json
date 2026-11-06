@@ -1,0 +1,63 @@
+{
+  "species": "재가고일",
+  "date": "2026-11-05",
+  "mode": "built-in image_gen",
+  "sheet": "Sheets/재가고일.png",
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  "references": [
+    {
+      "path": "References/dd-gargoyle.png",
+      "url": "https://bogleech.com/vgmonsters/dd-gargoyle.png",
+      "search": "darkestDungeon gargoyle official monster sprite",
+      "role": "actual DD drawing/design/shadow reference, opened"
+    },
+    {
+      "path": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재가고일_Idle.png",
+      "role": "current installed identity and body proportions, opened"
+    },
+    {
+      "path": "Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png",
+      "role": "actual user DD screenshot, opened"
+    }
+  ],
+  "prompts": [
+    "Use case: stylized-concept. Asset: production combat sprite sheet for Behemoth, original Ash Gargoyle monster. Reference 1 is actual Darkest Dungeon Gargoyle, DRAWING STYLE ONLY; reference 2 is the current project creature, IDENTITY/SILHOUETTE ONLY; reference 3 is actual DD combat, palette/value and material simplification. Redraw the project monster as if it belonged in a Darkest Dungeon sequel: a weighty squat gray stone gargoyle with two short horns, bat wings attached at the shoulders, broad muscular forearms and large clawed hands/feet, small amber eyes, hard mature ominous face rather than a cute bat mascot. Selective rough hand-ink contours, substantial connected solid black internal shadow masses, quiet broad slate-gray stone planes, sparse edge light and no airbrushed modeling; very few large chips, no stone-tile facets or scratch noise. Keep original silhouette/body volume and intact wings, clear joint connections. Generate ONE exact 3-column x 2-row sheet, landscape 1536x1024 or larger same ratio, six equal square invisible cells. Top row left-to-right Idle (grounded crouched stance), Ready (wings drawn back and both arms tensed before a strike), Attack (one heavy claw driving forward, body committed). Bottom row left-to-right Stunned (head drooped, wings sagging, knees bent), Dead (lifeless fallen stone body and folded wing, no gore), EMPTY transparent cell. FIVE independently drawn full-body poses of the same design, no mirrored duplicates or transformed reuse. Every pose fits completely inside its own cell with generous transparent margins; same consistent creature scale, no cell overlaps, no text, no panel lines, no labels. Genuine alpha transparency everywhere except the creature, including the empty sixth cell. NO ground, NO backdrop, NO smoke, NO mist, NO aura, NO soft halo, NO cast shadow/drop shadow. Shapes must stay anatomically clear even at small gameplay size.",
+    "Edit target image 1. Preserve these exact five gargoyle drawings, their separate poses, colors and heavy black shadow design. Correct ONLY sprite sheet production framing/transparency: six equal invisible cells in 3 columns x2 rows; each of the five subjects must be fully inside its cell with at least 35px clear margin at all sides, especially top-right attacking hand which currently touches/crops at the right sheet edge. Leave bottom-right cell EMPTY. Remove ALL white/gray background and soft shadows; set every non-creature pixel to fully transparent alpha ZERO, not translucent white. No paper texture, checkerboard pattern, glow, fog, ground, soft halo or cast shadow. Solid opaque ink and stone within each character with only tiny antialiased silhouette edges. Ref2 actual Darkest Dungeon gargoyle remains the drawing reference; keep mature menace and connected black shapes. Output true RGBA transparent 1536x1024 sprite sheet."
+  ],
+  "review": {
+    "drawing": "Pass for candidate: connected black interior masses replace original uniform cell shading; irregular hand ink and quiet stone planes compared to actual DD gargoyle.",
+    "design": "Pass for candidate: mature heavy crouched stone predator retains bat wings/horns/huge arms and grounded mass. No casual bright palette.",
+    "palette": "Pass for candidate: neutral gray/slate material and very small amber eye focus, dark large black underside.",
+    "geometry": "Pass for candidate: five distinct poses, attached wings, coherent shoulder-elbow-hand/clawed feet; fixed formerly clipped attack hand. All subjects now inside cell.",
+    "alpha": {
+      "zeroFraction": 0.6856422424,
+      "corner": [
+        37,
+        34,
+        30,
+        0
+      ],
+      "sixthCellMax": 1,
+      "edgeMax": 1,
+      "note": "RGB dark haze is alpha-zero; single alpha-unit residual outside art is not visible. Initial candidate white background failed and was corrected using imagegen."
+    },
+    "limits": "Root must inspect sliced sprites at actual gameplay size and composition; this is reviewed source sheet, not installed/runtime accepted."
+  },
+  "status": "rejected_latest_user_camera_pose_preservation",
+  "strictReview": "Connected blacks alone are insufficient: current candidate retains clean triangular/vector construction from original identity source. Must redraw with related actual DD creature as primary input.",
+  "sourceReady": false,
+  "latestUserCorrection": "DD is drawing style only; preserve original front-facing camera, gaze and authored per-state pose. Prior generation invented poses / side views and cannot be installed."
+}

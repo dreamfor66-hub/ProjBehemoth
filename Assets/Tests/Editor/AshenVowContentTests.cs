@@ -61,20 +61,20 @@ namespace DungeonSlash.Tests
             var run=Run(CharacterKind.Warrior);Take(run,"FireMastery",2);Assert.That(run.Player.ElementMultiplier(SpellElement.Fire),Is.EqualTo(1.2f).Within(.001f));
             Assert.That(run.Player.ElementMultiplier(SpellElement.Ice),Is.EqualTo(1));
             Assert.That(content.spells.Where(s=>s.id.StartsWith("Enchant")).Count(),Is.EqualTo(3));
-            foreach(var spell in content.spells.Where(s=>s.id.StartsWith("Enchant")))Assert.That(spell.abilities.SelectMany(a=>a.effects).Single().buff.Units.Any(a=>a.effects.Any(e=>e.effectType==EffectType.ElementDamage)),Is.True);
+            foreach(var spell in content.spells.Where(s=>s.id.StartsWith("Enchant")))Assert.That(spell.hits.SelectMany(hit=>hit.hitApplyBuff).Single().Units.Any(a=>a.effects.Any(e=>e.effectType==EffectType.ElementDamage)),Is.True);
         }
         [Test] public void AdvancedLearning_PreservesEarlierSpell_AndBothCanBeSelected()
         {
             var run=Run(CharacterKind.Wizard);var old=content.spells.Single(s=>s.id=="FireBloom");var advanced=content.spells.Single(s=>s.id=="Meteor");
             Assert.That(run.LearnSpell(old,true),Is.True);Assert.That(run.LearnSpell(advanced,true),Is.True);
             Assert.That(run.RuntimeFor(old),Is.Not.Null);Assert.That(run.RuntimeFor(advanced),Is.Not.Null);
-            Assert.That(run.Slot(old.defaultSlot),Is.EqualTo(advanced));Assert.That(run.EquipKnownSpell(old),Is.True);Assert.That(run.Slot(old.defaultSlot),Is.EqualTo(old));
+            Assert.That(run.Slot(SwipeDirection.Left),Is.EqualTo(advanced));Assert.That(run.EquipKnownSpell(old),Is.True);Assert.That(run.Slot(SwipeDirection.Left),Is.EqualTo(old));
         }
         [Test] public void LearningWithoutEquipping_PreservesPreparedSpellAndKeepsNewSpell()
         {
             var run=Run(CharacterKind.Warrior);var old=content.spells.Single(s=>s.id=="FireBloom");var advanced=content.spells.Single(s=>s.id=="Meteor");
             run.LearnSpell(old,true);Assert.That(run.RememberSpell(advanced),Is.True);
-            Assert.That(run.Slot(old.defaultSlot),Is.EqualTo(old));Assert.That(run.RuntimeFor(advanced),Is.Not.Null);
+            Assert.That(run.Slot(SwipeDirection.Left),Is.EqualTo(old));Assert.That(run.RuntimeFor(advanced),Is.Not.Null);
             Assert.That(run.EquipKnownSpell(advanced),Is.True);
         }
         [Test] public void WizardGuardRecovery_AndMpPerk_AddToSmallNaturalRecovery()
@@ -93,7 +93,7 @@ namespace DungeonSlash.Tests
         [Test] public void EveryPortraitIconAndEnemyArtIsAuthored_AndAllCastsAreShort()
         {
             Assert.That(content.artRevision,Is.GreaterThan(0));Assert.That(content.characters.All(c=>c.portrait!=null&&c.combatSprite!=null),Is.True);
-            Assert.That(content.perks.All(p=>p.icon!=null),Is.True);Assert.That(content.equipment.All(e=>e.icon!=null),Is.True);Assert.That(content.spells.All(s=>s.icon!=null&&s.castingSeconds<=.6f&&s.mpCost>=8),Is.True);
+            Assert.That(content.perks.All(p=>p.icon!=null),Is.True);Assert.That(content.equipment.All(e=>e.icon!=null),Is.True);Assert.That(content.spells.All(s=>s.icon!=null&&s.indicators.Count>0&&s.mpCost>=8),Is.True);
             foreach(var guid in AssetDatabase.FindAssets("t:MonsterData",new[]{"Assets/Data"}))Assert.That(DungeonSlash.DesignerAssetPaths.Load<MonsterData>(AssetDatabase.GUIDToAssetPath(guid)).portrait,Is.Not.Null,AssetDatabase.GUIDToAssetPath(guid));
         }
         private BuffData Buff(string name)=>DungeonSlash.DesignerAssetPaths.Load<BuffData>("Assets/Data/Combat/Buffs/"+name+".asset");

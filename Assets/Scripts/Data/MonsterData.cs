@@ -51,6 +51,7 @@ namespace DungeonSlash
         public Sprite portrait;
         public CombatSpriteAnimation combatAnimation;
         [TextArea] public string encounterHint;
+        public HitData counterHit = new() { damage = new HitDamage { amount = 9, guardAmount = 10 }, hitFxType = HitFxType.None };
         public MonsterPattern pattern;
         public string supportId;
         public bool diesWithLeader;

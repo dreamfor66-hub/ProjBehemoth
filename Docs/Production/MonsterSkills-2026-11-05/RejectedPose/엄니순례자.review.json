@@ -1,0 +1,97 @@
+{
+  "species": "엄니순례자",
+  "file": "Sheets/엄니순례자.png",
+  "sourceReady": false,
+  "generationMode": "built-in image_gen; transparent_background=true",
+  "prompt": "Use case: style-transfer. Asset type: 2D GAME ENEMY five-pose production sprite sheet, landscape 1536x1024 exactly, TRUE transparent alpha.\nFirst input is actual Darkest Dungeon RELATED creature art controlling hand drawing, severe mature character design, ink and material simplification. Second input actual DD1 combat controls palette/value hierarchy. LAST input current game identity/silhouette/view only. Do NOT retain its vector facets or uniformly outlined cells; paint entirely in first image's selective hand ink and large black occlusions.\nRedraw same identity so context-free it belongs in a Darkest Dungeon sequel. Selective broad hand-ink outlines and large connected interior black masses, only two or three broad muted material planes. Mature menace/weight, NO smooth clean vector facets, NO 3D modeling, no micro cracks, tiny scratches, surface noise or many teeth in contours. Lit face/equipment edges local, most unlit surfaces almost black.\nLAYOUT STRICT: Three columns x two rows, equal 512x512 cells. Top row: Idle / Ready / Attack. Bottom row: Stunned / Dead / EMPTY. Exactly FIVE distinct individually drawn WHOLE BODY poses. Standing scale/camera/body proportions same in all poses; painted anticipation and painted impact rather than rotating/squashing one image. Body entirely within own cell including weapons, plenty transparent gutters, no drawing across 512/1024px divisions or horizontal512 line. No grid lines, captions, UI, no border, no ground shadows, no smoke/aura/glow/dust. All unpainted background pixels genuinely alpha0, not an opaque checkerboard. Lower-right cell wholly empty transparent.\nSubject LAST identity: TUSK PILGRIM, stocky walrus-like humanoid wanderer with brown-grey skin, long TWO ivory tusks falling on either side of mouth, whiskered muzzle, heavy brows, charcoal cloth hood and short mantle, pale rough cloth wraps on forearms/waist/shins, simple wooden crook staff held right hand, rough grey stone pilgrim pack lashed on back by brown leather straps. Two arms and two squat legs. Preserve WALRUS identity; no pig snout, no fungal pustules, no tree-club giant concept. Related actual DD Giant teaches heavy posture, skin plane simplification, correct hand grip and mature worn cloth drawn in large connected shadows. Shoulder mantle/tusks/staff/pack match source, no added bone ornaments or jewellery. Brown-grey hide largely shadowed, small face/tusk focal, quiet dark blue-grey cloak. IDLE staff planted beside body; READY crook raised high backward with both hands preparing heavy swing; ATTACK committed staff downward cross-body strike with tusks and chin forward; STUNNED head/tusks sag while bracing staff, knee bent; DEAD body collapsed on side staff and stone pack retained, no pieces scattered. Tusks correctly rooted to mouth and not fingers. Correct closed hand/staff grip.",
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-uncleangiant.png",
+    "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png",
+    "E:/Github/Proj_Behemoth/Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_엄니순례자_Idle.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "review": {
+    "drawing": "Reviewed actual related DD FIRST reference beside complete sheet. Selective broad hand ink, connected large black mass, quiet desaturated material planes; source clean vector facet lighting replaced.",
+    "design": "Walrus identity preserved: paired long tusks, whiskers, hooded mantle, crook and stone pack, wraps. Actual DD Giant informs weight and broad hide/cloth simplification, no copied fungal growth/tree-club.",
+    "geometry": "Tusks rooted to muzzle, two hands visibly gripping one continuous staff, two squat legs and coherent loaded pack; swing/stun/collapse original poses.",
+    "palette": "Deep grey-black body/robe and restrained cool slate or brown material color; local ivory face/equipment highlights. No uniform bright polish.",
+    "sourceVisualReview": "passes source art review; installed-size/runtime composition pending root"
+  },
+  "crops": [
+    {
+      "state": "Idle",
+      "x": 0,
+      "y": 0,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "state": "Ready",
+      "x": 512,
+      "y": 0,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "state": "Attack",
+      "x": 1024,
+      "y": 0,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "state": "Stunned",
+      "x": 0,
+      "y": 512,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "state": "Dead",
+      "x": 512,
+      "y": 512,
+      "width": 540,
+      "height": 512
+    }
+  ],
+  "alphaAnalysis": {
+    "size": [
+      1536,
+      1024
+    ],
+    "zeroFraction": 0.5979595184326172,
+    "emptyCellVisiblePixelCount_gt16": 10,
+    "note": "Dead staff tip extends a few pixels beyond default cell; widened Dead crop preserves it. Empty region is otherwise clear."
+  },
+  "referenceSha256": {
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-uncleangiant.png": "e40e41a8c918225530da604528025b375ce8c4c5b0d563654ed400bb4f3cd47e",
+    "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png": "25bdaa56efd136cb77015c3c3344387e094c92d3c26507ffe551c1da09912ff5",
+    "E:/Github/Proj_Behemoth/Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_엄니순례자_Idle.png": "cbeb108c4d932b721729e893a8d28b0cec7e5385f1a962ffb4920123c3c34a1f"
+  },
+  "originalPoseReview": {
+    "passed": false,
+    "notes": "Rejected after direct original-vs-candidate five-state camera/gaze/pose comparison. Latest rule: DD is drawing style ONLY.",
+    "failedStates": {
+      "Ready": "Original crook horizontal ABOVE head, one right hand high, face toward screen; candidate diagonal across body with both hands raised.",
+      "Attack": "Original crook diagonal up-right with butt foreshortened toward viewer-left, face still frontal; candidate horizontal low rightward swing profile.",
+      "Dead": "Original frontal seated slump staff diagonally across knees; candidate side-prone."
+    }
+  }
+}

@@ -107,21 +107,52 @@ namespace DungeonSlash
             if (characterStatus != null) { characterStatus.text = player.StatusText; characterStatus.gameObject.SetActive(battle.IsActive && !string.IsNullOrEmpty(player.StatusText)); }
             if (companionLabel != null) companionLabel.text = string.Join(" · ", run.State.EventBurdens.Select(item => GameFlowController.BurdenLabel(item.Key) + GameText.Format("ui.runexpansionview.660793f8", item.Value))
                 .Concat(run.State.EventGoldDebt > 0 ? new[] { GameText.Format("ui.runexpansionview.9c90367", run.State.EventGoldDebt) } : Array.Empty<string>()));
-            for (var i = 0; i < 4; i++)
+            EnsureSkillHud(run.State.SkillSlotCapacity);
+            for (var i = 0; i < spellButtons.Length; i++)
             {
-                var spell = run.State.Slot((SwipeDirection)i);
-                var arrow = SwipeDirectionUtility.Label((SwipeDirection)i);
-                spellButtons[i].gameObject.SetActive(spell != null && battle.IsActive);
+                var spell = run.State.SkillAt(i);
+                var selected = i == run.State.SelectedSkillIndex;
+                spellButtons[i].gameObject.SetActive(i < run.State.SkillSlotCapacity && battle.IsActive);
+                spellLabels[i].text = GameText.Format("ui.skill.empty.slot", i + 1);
+                var icon = spellButtons[i].transform.Find("SpellIcon")?.GetComponent<Image>();
+                if (icon != null) { icon.sprite = spell?.icon; icon.color = Color.white; icon.enabled = spell?.icon != null; }
+                spellFills[i].enabled = false;
+                spellButtons[i].transform.localScale = Vector3.one;
+                spellLabels[i].color = new Color(.55f, .52f, .48f);
                 if (spell == null) continue;
                 var runtime = run.State.RuntimeFor(spell);
-                var need = spell.castingSeconds * player.SpellCastingFor(spell);
-                var readiness = runtime.Cooldown > 0 ? GameText.Format("ui.runexpansionview.98b418ae", runtime.Cooldown) : battle.CastingSeconds >= need ? GameText.Get("ui.runexpansionview.9ebf2a5b") : battle.CastingSeconds > 0 ? GameText.Format("ui.runexpansionview.9dd5ca8c", need) : spell.displayName;
-                spellLabels[i].text = compact?arrow+(runtime.Cooldown>0?Mathf.CeilToInt(runtime.Cooldown).ToString():spell.mpCost.ToString("0")):GameText.Format("ui.spell.slotcompact", arrow, spell.mpCost, readiness);
-                var icon = spellButtons[i].transform.Find("SpellIcon")?.GetComponent<Image>();
-                if (icon != null) { icon.sprite = spell.icon; icon.color = Color.white; icon.enabled = spell.icon != null; }
-                spellLabels[i].color = runtime.Cooldown > 0 || !player.CanPayMp(spell.mpCost) ? new Color(.48f, .46f, .54f) : spell.Color;
-                SetProgress(spellFills[i], runtime.Cooldown > 0 ? 1f - runtime.Cooldown / (spell.cooldownSeconds * player.SpellCooldownFor(spell)) : Mathf.Clamp01(battle.CastingSeconds / need));
+                spellLabels[i].text = GameText.Format(selected ? "ui.skill.hud.selected" : "ui.skill.hud.other", spell.displayName, spell.mpCost,
+                    runtime.Cooldown > 0 ? GameText.Format("ui.skill.cooldown", runtime.Cooldown) : GameText.Get("ui.skill.ready"));
+                spellLabels[i].color = !player.CanPayMp(spell.mpCost) ? new Color(.65f, .7f, .85f) : selected ? new Color(1, .87f, .55f) : new Color(.8f, .76f, .69f);
+                spellButtons[i].transform.localScale = Vector3.one * (selected ? 1.08f : 1);
+                SetProgress(spellFills[i], runtime.Cooldown > 0 ? 1f - runtime.Cooldown / Mathf.Max(.01f, spell.cooldownSeconds * player.SpellCooldownFor(spell)) : 1);
                 spellFills[i].color = spell.Color;
+            }
+        }
+        private void EnsureSkillHud(int capacity)
+        {
+            while (spellButtons.Length < capacity)
+            {
+                var index = spellButtons.Length;
+                var clone = Instantiate(spellButtons[0], spellButtons[0].transform.parent);
+                clone.name = "Skill_" + (index + 1);
+                var label = clone.GetComponentsInChildren<TextMeshProUGUI>(true).First();
+                var fill = clone.GetComponentsInChildren<Image>(true).First(image => image.name == spellFills[0].name);
+                Array.Resize(ref spellButtons, index + 1); Array.Resize(ref spellLabels, index + 1); Array.Resize(ref spellFills, index + 1);
+                spellButtons[index] = clone; spellLabels[index] = label; spellFills[index] = fill;
+            }
+            for (var index = 0; index < spellButtons.Length; index++)
+            {
+                var rect = (RectTransform)spellButtons[index].transform;
+                rect.anchorMin = rect.anchorMax = new Vector2(.5f, 0);
+                rect.anchoredPosition = new Vector2((index % 6 - (Mathf.Min(capacity, 6) - 1) * .5f) * 180, 112 + index / 6 * 112);
+                rect.sizeDelta = new Vector2(164, 88);
+                var icon = spellButtons[index].transform.Find("SpellIcon") as RectTransform;
+                if (icon != null) { icon.anchorMin = icon.anchorMax = new Vector2(.18f, .5f); icon.anchoredPosition = Vector2.zero; icon.sizeDelta = Vector2.one * 42; }
+                var textRect = spellLabels[index].rectTransform;
+                textRect.anchorMin = new Vector2(.35f, .1f); textRect.anchorMax = new Vector2(.98f, .9f); textRect.offsetMin = textRect.offsetMax = Vector2.zero;
+                spellLabels[index].fontSize = compact ? 24 : 18;
+                spellLabels[index].enableAutoSizing = true; spellLabels[index].fontSizeMin = 14; spellLabels[index].fontSizeMax = compact ? 24 : 18;
             }
         }
         public void SetStage(string name, int act) { if (stageTitle != null) stageTitle.text = GameText.Format("ui.runexpansionview.b3a6d243", act, name); }
@@ -272,13 +303,14 @@ namespace DungeonSlash
         public void OfferSpell(SpellData spell, Action<bool> completed, Func<bool> beforeLearning = null)
         {
             if (run.State.RuntimeFor(spell) != null) { completed(true); return; }
-            var previous = run.State.Slot(spell.defaultSlot);
-            if (previous == null)
+            if (!spell.CanUse(run.State.Player.Data.character)) { completed(false); return; }
+            var previous = run.State.SelectedSkill;
+            if (run.State.HasEmptySkillSlot)
             {
                 if (beforeLearning != null && !beforeLearning()) { completed(false); return; }
                 run.State.LearnSpell(spell); RefreshCombat(combat); completed(true); return;
             }
-            ShowModal(GameText.Get("ui.spell.learn.title"), GameText.Format("ui.spell.learn.body",spell.displayName,SwipeDirectionUtility.Label(spell.defaultSlot)), new[] {
+            ShowModal(GameText.Get("ui.skill.learn.title"), GameText.Format("ui.skill.learn.full",spell.displayName,previous?.displayName), new[] {
                 new PresentationChoice { Title = spell.displayName + GameText.Get("ui.spell.learn.prepare"), Description = SpellDetails(spell, run.State.Player), Icon = spell.icon,
                     Selected = () => {
                         if (beforeLearning != null && !beforeLearning()) { completed(false); return; }
@@ -302,12 +334,12 @@ namespace DungeonSlash
             if(spellbookView!=null){HideModal();if(combat!=null)combat.InputPaused=true;spellbookView.Open(run.State);return;}
             ShowModal(GameText.Get("ui.spellbook.title"), GameText.Get("ui.spellbook.description"), run.State.Spellbook.Select(s => new PresentationChoice
             {
-                Title = SwipeDirectionUtility.Label(s.Data.defaultSlot) + " " + s.Data.displayName,
+                Title = s.Data.displayName,
                 Description = SpellDetails(s.Data, run.State.Player), Icon = s.Data.icon,
                 Selected = () => { run.State.EquipKnownSpell(s.Data); RefreshCombat(combat); }
             }).Append(new PresentationChoice { Title = GameText.Get("ui.common.close"), Selected = () => { } }));
         }
         public void RefreshSpellbookHud()=>RefreshCombat(combat);
-        public static string SpellDetails(SpellData spell, PlayerCombatRuntime player) => GameText.Format("ui.spell.details", SwipeDirectionUtility.Label(spell.defaultSlot), spell.displayName, spell.castingSeconds * player.SpellCastingFor(spell), spell.cooldownSeconds * player.SpellCooldownFor(spell), spell.description) + GameText.Format("ui.mana.cost", spell.mpCost);
+        public static string SpellDetails(SpellData spell, PlayerCombatRuntime player) => GameText.Format("ui.skill.details", spell.displayName, spell.mpCost, spell.cooldownSeconds * player.SpellCooldownFor(spell), spell.description);
     }
 }

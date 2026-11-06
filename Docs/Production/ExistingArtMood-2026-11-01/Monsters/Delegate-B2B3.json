@@ -1,0 +1,382 @@
+[
+  {
+    "monster": "쌍각 파수꾼",
+    "data": "Data/Combat/Monsters/Data_Monster_B2_Elite_쌍각파수꾼.asset",
+    "animation": "Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_쌍각파수꾼.asset",
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_쌍각파수꾼_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_쌍각파수꾼_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍각파수꾼_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍각파수꾼_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍각파수꾼_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍각파수꾼_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍각파수꾼_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍각파수꾼_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍각파수꾼_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍각파수꾼_Dead.asset"
+      }
+    },
+    "combatScale": 1.65,
+    "hitBoxes": [
+      {
+        "center": {
+          "x": 0,
+          "y": 0
+        },
+        "radius": 108
+      }
+    ],
+    "reason": "밝은 뿔/얼굴/다리가 고르게 밝혀져 순한 장난감 동물처럼 읽힘. 눈구멍/턱/가슴 안쪽 큰 검정과 무게 필요. 뿔/발 위치 보존."
+  },
+  {
+    "monster": "결정 성게",
+    "data": "Data/Combat/Monsters/Data_Monster_B2_Normal_결정성게.asset",
+    "animation": "Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_결정성게.asset",
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_결정성게_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_결정성게_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_결정성게_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_결정성게_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_결정성게_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_결정성게_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_결정성게_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_결정성게_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_결정성게_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_결정성게_Dead.asset"
+      }
+    },
+    "combatScale": 0.62,
+    "hitBoxes": [
+      {
+        "center": {
+          "x": 0,
+          "y": 0
+        },
+        "radius": 95
+      }
+    ],
+    "reason": "외눈이 웃는 반달 표정이고 수정과 돌이 매끈한 아이콘처럼 보임. 외눈 위치/크기 유지하면서 어두운 상안검과 불길한 석재/결정 물성 필요."
+  },
+  {
+    "monster": "깃바늘 정령",
+    "data": "Data/Combat/Monsters/Data_Monster_B2_Normal_깃바늘정령.asset",
+    "animation": "Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_깃바늘정령.asset",
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_깃바늘정령_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_깃바늘정령_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_깃바늘정령_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_깃바늘정령_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_깃바늘정령_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_깃바늘정령_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_깃바늘정령_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_깃바늘정령_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_깃바늘정령_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_깃바늘정령_Dead.asset"
+      }
+    },
+    "combatScale": 0.6,
+    "hitBoxes": [
+      {
+        "center": {
+          "x": 0,
+          "y": 0
+        },
+        "radius": 108
+      }
+    ],
+    "reason": "흰 깃털이 전신에 고르게 분포해 푹신한 마스코트. 날개/뾰족깃/몸 구도 유지하며 얼굴/목/날개 겹침 큰 먹, 절제된 상아깃 필요."
+  },
+  {
+    "monster": "엄니 순례자",
+    "data": "Data/Combat/Monsters/Data_Monster_B2_Normal_엄니순례자.asset",
+    "animation": "Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_엄니순례자.asset",
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_엄니순례자_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_엄니순례자_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_엄니순례자_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_엄니순례자_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_엄니순례자_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_엄니순례자_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_엄니순례자_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_엄니순례자_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_엄니순례자_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_엄니순례자_Dead.asset"
+      }
+    },
+    "combatScale": 1,
+    "hitBoxes": [
+      {
+        "center": {
+          "x": 0,
+          "y": 0
+        },
+        "radius": 108
+      }
+    ],
+    "reason": "둥근 바다코끼리 얼굴과 매끈한 갈색 피부/포장 짐이 친근함. 엄니/지팡이/짐 정체성 유지하고 눈두덩/후드/몸 겹침 먹과 피로감 필요."
+  },
+  {
+    "monster": "장막 예언자",
+    "data": "Data/Combat/Monsters/Data_Monster_B2_Normal_장막예언자.asset",
+    "animation": "Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_장막예언자.asset",
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_장막예언자_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_장막예언자_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_장막예언자_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_장막예언자_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_장막예언자_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_장막예언자_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_장막예언자_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_장막예언자_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_장막예언자_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_장막예언자_Dead.asset"
+      }
+    },
+    "combatScale": 1,
+    "hitBoxes": [
+      {
+        "center": {
+          "x": 0,
+          "y": 0
+        },
+        "radius": 108
+      }
+    ],
+    "reason": "커다란 밝은 눈 두개와 깔끔한 파란 로브가 캐주얼함. 눈/팔 위치 유지하고 검은 후드/옷깊이와 좁은 응시 필요."
+  },
+  {
+    "monster": "일식의 키메라",
+    "data": "Data/Combat/Monsters/Data_Monster_B3_Boss_일식의키메라.asset",
+    "animation": "Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_일식의키메라.asset",
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_일식의키메라_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_일식의키메라_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_일식의키메라_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_일식의키메라_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_일식의키메라_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_일식의키메라_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_일식의키메라_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_일식의키메라_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_일식의키메라_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_일식의키메라_Dead.asset"
+      }
+    },
+    "combatScale": 1,
+    "hitBoxes": [
+      {
+        "center": {
+          "x": 0,
+          "y": 0
+        },
+        "radius": 95
+      }
+    ],
+    "reason": "선명한 노랑 갈기/붉은 뿔, 균일한 회색 몸이 완구 인상. 사자/염소뿔/날개/꼬리/구도 유지하며 얼굴/갈기밑/몸 연결 큰 검정과 둔한 재질 필요."
+  },
+  {
+    "monster": "해 우상",
+    "data": "Data/Combat/Monsters/Data_Monster_B3_Boss_해우상.asset",
+    "animation": "Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_해우상.asset",
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_해우상_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_해우상_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해우상_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해우상_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해우상_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해우상_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해우상_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해우상_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해우상_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해우상_Dead.asset"
+      }
+    },
+    "combatScale": 0.74,
+    "hitBoxes": [
+      {
+        "center": {
+          "x": 0,
+          "y": 0
+        },
+        "radius": 65
+      }
+    ],
+    "reason": "매끈 밝은 황금 얼굴과 균일한 삼각면이 장난감 배지. 입 구멍/눈/지팡이 형상 그대로 오래된 무광 황동/그림자 위계 필요."
+  },
+  {
+    "monster": "핏빛 백작",
+    "data": "Data/Combat/Monsters/Data_Monster_B3_Elite_핏빛백작.asset",
+    "animation": "Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_핏빛백작.asset",
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_핏빛백작_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_핏빛백작_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_핏빛백작_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_핏빛백작_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_핏빛백작_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_핏빛백작_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_핏빛백작_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_핏빛백작_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_핏빛백작_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_핏빛백작_Dead.asset"
+      }
+    },
+    "combatScale": 1.1,
+    "hitBoxes": [
+      {
+        "center": {
+          "x": 0,
+          "y": 0
+        },
+        "radius": 95
+      }
+    ],
+    "reason": "커다란 뾰족 애니 얼굴과 말끔한 옷/은잔이 깨끗함. 귀족 정체성/잔/손/포즈 유지하며 지친 냉정한 눈과 얼굴/옷 내부 큰 검정 필요."
+  },
+  {
+    "monster": "뱀 수문장",
+    "data": "Data/Combat/Monsters/Data_Monster_B3_Normal_뱀수문장.asset",
+    "animation": "Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_뱀수문장.asset",
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_뱀수문장_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_뱀수문장_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_뱀수문장_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_뱀수문장_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_뱀수문장_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_뱀수문장_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_뱀수문장_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_뱀수문장_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_뱀수문장_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_뱀수문장_Dead.asset"
+      }
+    },
+    "combatScale": 1,
+    "hitBoxes": [
+      {
+        "center": {
+          "x": 0,
+          "y": 0
+        },
+        "radius": 108
+      }
+    ],
+    "reason": "밝은 상아 몸과 번쩍한 금테가 깨끗한 피규어. 뱀 꼬리/창/목테 위치 그대로 얼굴 가림/겨드랑이/꼬리 겹침 먹과 무광 오래된 재질 필요."
+  },
+  {
+    "monster": "왕관 거신",
+    "data": "Data/Combat/Monsters/Data_Monster_Special_왕관거신.asset",
+    "animation": "Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_왕관거신.asset",
+    "roles": {
+      "portrait": {
+        "png": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_왕관거신_Portrait.png",
+        "wrapper": "Art/Enemies/Portraits/Catalog/T_Sprite_Monster_왕관거신_Portrait.asset"
+      },
+      "idle": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_왕관거신_Idle.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_왕관거신_Idle.asset"
+      },
+      "ready": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_왕관거신_Ready.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_왕관거신_Ready.asset"
+      },
+      "attack": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_왕관거신_Attack.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_왕관거신_Attack.asset"
+      },
+      "dead": {
+        "png": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_왕관거신_Dead.png",
+        "wrapper": "Art/Combat/NativeMonsterFrames/T_Sprite_Monster_왕관거신_Dead.asset"
+      }
+    },
+    "combatScale": 1.85,
+    "hitBoxes": [
+      {
+        "center": {
+          "x": 0,
+          "y": 0
+        },
+        "radius": 95
+      }
+    ],
+    "reason": "전신이 밝은 공장 금속 판금처럼 균일함. 왕관/가슴문양/주먹/신체부위 유지하며 갑옷 겹침 큰 먹, 무광 오래된 철과 제한된 금빛 필요."
+  }
+]

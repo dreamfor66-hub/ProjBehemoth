@@ -1,0 +1,89 @@
+{
+  "species": "왕관거신",
+  "file": "Sheets/왕관거신.png",
+  "sourceReady": true,
+  "generationMode": "built-in image_gen; transparent_background=true; original per-state pose-preserving style transfer",
+  "prompt": "Use case: precise style-transfer of FOUR EXISTING POSE PAINTINGS, NOT new pose or concept design.\nINPUT ROLES: image1 actual Darkest Dungeon creature is DRAWING TECHNIQUE ONLY, never camera/pose/identity. Images2,3,4,5 are immutable project originals Idle,Ready,Attack,Dead in that order. Transfer the selective irregular hand ink, large connected shadow masses, quiet matte broad local-color planes and mature severe rendering from1 onto EXACT poses in2-5. No pixel art; paint clean high-resolution brush/ink art. Preserve ALL original identities, body proportions, camera yaw/pitch, head/gaze, limbs and equipment positions, attack direction, foreshortening, original silhouette and overlap. Absolutely do not turn screen-facing attacks into lateral DD combat poses. Do not use DD1 pose as reference. No facet tessellation or triangles tiled across every surface; keep organic broad material forms and few contour cuts. No added scratches/noise/grunge/detail. Same palette families and local costume colors, deeper selective occlusion as DD drawing requires, not uniformly darkening.\nOUTPUT 1536x1024 transparent sheet,3cols x2rows,512px cells. top=exact Idle/Ready/Attack from images2/3/4. bottom=Stunned / exact Dead from image5 / EMPTY. Each original whole source composition is uniformly fitted to its cell without rotating/mirroring/recomposing. Transparent gutters; no pose crossing cell bounds; no labels/grid/ground shadow/fog/halo. True alpha0 in background. Stunned has no authored original: add only slight front-facing bent-knee recoil consistent with original Idle camera, never substitute or change any existing state. DEAD MUST PRESERVE original death arrangement (even if seated/frontal/unchanged), do not invent a side fall. Geometry must remain undistorted and hands genuinely grip the same weapons.\nSpecific original-pose locks: Crowned giant stone/iron golem with broad dark grey plates, thin oldgold trim/crown and same ring-and-spike chest emblem. Preserve original huge fists, head/shoulder/body proportions. Idle front3quarter, fists at both sides. Ready right upperarm drawn back HIGH SCREENLEFT with fist at upperleft, other leftfist stays lowright, facefront and wide plantedlegs. Attack giant RIGHT fist punches OUT toward viewer SCREENLEFT upperforeground; forearm nearhorizontal foreshortened at camera, crownhelm facefront center-right, oppositearm retracts farSCREENRIGHT; never downward lowpunch or sideprofile. Dead precisely original FRONTAL SEATED slump, spread foldedknees, headbowed center-right, both fists braced in foreground, chestemblem facingcamera; no sidefall. Giant1 is irregular handink only, do not copy flesh/mushrooms/club.",
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-uncleangiant.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/왕관거신/Idle.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/왕관거신/Ready.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/왕관거신/Attack.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/왕관거신/Dead.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "originalPoseReview": {
+    "passed": true,
+    "notes": {
+      "Idle": "Original broad front-facing crowned armor, side fists, planted feet and chest emblem retained.",
+      "Ready": "Original right arm drawn back upper-left, left fist low-right and frontal crown retained.",
+      "Attack": "Original huge right fist projects toward camera at upper-left with opposite arm retracted screen-right retained.",
+      "Dead": "Original frontal seated slump with bent spread legs, bowed crowned head and two foreground fists retained."
+    },
+    "Stunned": "No authored Stunned original exists. Newly painted small recoil retaining Idle camera is new-state work, not a preservation claim."
+  },
+  "review": {
+    "drawing": "Compared full output with actual related DD creature: broad selective irregular hand ink and connected black occlusion, restrained broad material planes; original broad plates retained without added tiny facets.",
+    "design": "Original monster identity and per-state action/camera retained; no DD lateral battle pose substituted.",
+    "palette": "Original local material colors retained with deeper selective shadows and limited focal light.",
+    "geometry": "Original silhouette, limb overlap, foreshortening and equipment positions directly compared for all four original states.",
+    "limits": "Source-art inspection only. Installed composition/scale and actual Charge weakpoint review remain root runtime work."
+  },
+  "crops": [
+    {
+      "state": "Attack",
+      "x": 1024,
+      "y": 0,
+      "width": 512,
+      "height": 520
+    },
+    {
+      "state": "Dead",
+      "x": 510,
+      "y": 608,
+      "width": 542,
+      "height": 396
+    }
+  ],
+  "previousRejectedPose": "RejectedPose/왕관거신.png",
+  "alphaAnalysis": {
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "zeroFraction": 0.5188140869140625,
+    "sixthCellVisiblePixels_gt16": 1151
+  },
+  "referenceSha256": {
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-uncleangiant.png": "e40e41a8c918225530da604528025b375ce8c4c5b0d563654ed400bb4f3cd47e",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/왕관거신/Idle.png": "55343b75345580ba9493622db6a587bedd48795b48e286f4091f903bea354c4c",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/왕관거신/Ready.png": "233766905f37713f836bf8e1aa85e2c982fbf19a6a9a09d9ae96b3d00edffcf4",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/왕관거신/Attack.png": "850983470681414e528809768ea4701710c8cbc852811745f8e510ef79d88c3b",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/왕관거신/Dead.png": "0c73be2a3869c4731a915554ac812c25a8d8e7b2a1a28127fa034c1b311e7722"
+  },
+  "cropReview": "Top-left sheet pixel rectangles preserve complete silhouettes that extend a few pixels past nominal grid. Neighbor bodies remain outside each rectangle.",
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/왕관거신-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  }
+}

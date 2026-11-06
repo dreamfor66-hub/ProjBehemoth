@@ -1,0 +1,61 @@
+{
+  "species": "깃바늘정령",
+  "file": "Sheets/깃바늘정령.png",
+  "sourceReady": false,
+  "generationMode": "built-in image_gen; transparent_background=true",
+  "prompt": "Use case: style-transfer. Asset type: 2D GAME ENEMY five-pose production sprite sheet, landscape 1536x1024 exactly, TRUE transparent alpha.\nFirst input is actual Darkest Dungeon RELATED creature art controlling hand drawing, severe mature character design, ink and material simplification. Second input actual DD1 combat controls palette/value hierarchy. LAST input current game identity/silhouette/view only. Do NOT retain its vector facets or uniformly outlined cells; paint entirely in first image's selective hand ink and large black occlusions.\nRedraw same identity so context-free it belongs in a Darkest Dungeon sequel. Selective broad hand-ink outlines and large connected interior black masses, only two or three broad muted material planes. Mature menace/weight, NO smooth clean vector facets, NO 3D modeling, no micro cracks, tiny scratches, surface noise or many teeth in contours. Lit face/equipment edges local, most unlit surfaces almost black.\nLAYOUT STRICT: Three columns x two rows, equal 512x512 cells. Top row: Idle / Ready / Attack. Bottom row: Stunned / Dead / EMPTY. Exactly FIVE distinct individually drawn WHOLE BODY poses. Standing scale/camera/body proportions same in all poses; painted anticipation and painted impact rather than rotating/squashing one image. Body entirely within own cell including weapons, plenty transparent gutters, no drawing across 512/1024px divisions or horizontal512 line. No grid lines, captions, UI, no border, no ground shadows, no smoke/aura/glow/dust. All unpainted background pixels genuinely alpha0, not an opaque checkerboard. Lower-right cell wholly empty transparent.\nSubject LAST identity: FEATHER-NEEDLE SPIRIT, a compact hovering crow/owl-like bird elemental with black-blue broad feathers, long pointed ivory beak-mask and ivory brow crown, small cold pale eyes, broad wings with four main ivory-tipped flight feathers each, two short grey talon feet. Keep the sharp bird face, dark feather body and ivory flight tips; no exposed red flesh or many eyes from Shrieker. Actual DD Shrieker is the related mature threatening bird drawing authority: feathers clustered in few broad meaningful shapes with selective black occlusion. Remove source's many small layered triangular feather facets, do not substitute surface roughness. Mature uncanny clever predator, not Pokemon/cute mascot. IDLE hovering wings half-raised; READY both wings pull high and back to expose front; ATTACK forward beak strike with wings swept back and talons reaching at peak; STUNNED wings droop unevenly, beak drops; DEAD bird slumped on side wings folded with beak visible. Each wing and tip contained in own cell, no loose feather shower, no glow/aura.",
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-shrieker.png",
+    "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png",
+    "E:/Github/Proj_Behemoth/Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_깃바늘정령_Idle.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "review": {
+    "drawing": "Reviewed actual related DD FIRST reference beside complete sheet. Selective broad hand ink, connected large black mass, quiet desaturated material planes; source clean vector facet lighting replaced.",
+    "design": "Preserves bird-spirit ivory beak/brow, black-blue body, pale flight tips and two talons. DD Shrieker directly supplied; no red exposed flesh or extra eyes copied. Feather groups broad, partial black visibility.",
+    "geometry": "Beak attached to face, two wing roots and two talon chains; raised/ready and streamlined attack separately drawn, no extra wings. Lower-right empty.",
+    "palette": "Deep grey-black body/robe and restrained cool slate or brown material color; local ivory face/equipment highlights. No uniform bright polish.",
+    "sourceVisualReview": "passes source art review; installed-size/runtime composition pending root"
+  },
+  "crops": [],
+  "alphaAnalysis": {
+    "size": [
+      1536,
+      1024
+    ],
+    "zeroFraction": 0.6300347646077474,
+    "emptyCellVisiblePixelCount_gt16": 0
+  },
+  "referenceSha256": {
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-shrieker.png": "fdfd95f52f0ddf2d2638419e2ec947c9865e35bd64016d92456ff4099fa318ce",
+    "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png": "25bdaa56efd136cb77015c3c3344387e094c92d3c26507ffe551c1da09912ff5",
+    "E:/Github/Proj_Behemoth/Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_깃바늘정령_Idle.png": "667d7f79a627cb26c3868cf1bf13d0fa56db166770ef883ccbe7a69b5404e3c5"
+  },
+  "originalPoseReview": {
+    "passed": false,
+    "notes": "Rejected after direct original-vs-candidate five-state camera/gaze/pose comparison. Latest rule: DD is drawing style ONLY.",
+    "failedStates": {
+      "Idle": "Original left wing raised high, right wing down, head faces screen; candidate wings symmetrical lowered and yaw altered.",
+      "Ready": "Original wings spread high, frontal face and reaching talons; candidate head turned right.",
+      "Attack": "Original front downward dive with raised left wing and both talons toward viewer; candidate full lateral right flight.",
+      "Dead": "Original frontal crouched bird with wings folded and talons visible; candidate side-prone bird."
+    }
+  }
+}

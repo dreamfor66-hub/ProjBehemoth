@@ -18,8 +18,19 @@ MonoBehaviour:
   wallMounted: 0
   fitsDoorway: 0
   includesDoorframe: 0
+  doorLeafRegion:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
   wallSuspended: 0
+  wallRelief: 0
   facePlayerOnFirstEncounter: 0
+  gazePaintedLeft: 0
+  sideGazePaintedLeft: 0
+  rearGazePaintedLeft: 0
+  sidePaintedForRightWall: 0
   rearApproach: {fileID: 0}
   roomInterior: 0
   usedForm: {fileID: 0}
@@ -35,78 +46,78 @@ MonoBehaviour:
   - sprite: {fileID: 21300000, guid: a0b7e74c09dcc0a48afa5cc45b9321f0, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.049848944
-      y: 0.034511786
-      width: 0.8965256
-      height: 0.85353535
+      x: 0.08610272
+      y: 0.04040404
+      width: 0.82854986
+      height: 0.84511787
     footprint:
       serializedVersion: 2
-      x: 0.2560423
-      y: 0.04292929
-      width: 0.49848944
-      height: 0.1875926
+      x: 0.2839879
+      y: 0.103535354
+      width: 0.41012087
+      height: 0.18574074
   - sprite: {fileID: 21300000, guid: b73bcf621e367aa4991ff7dcce85404f, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.026435046
-      y: 0.044612795
-      width: 0.9493958
-      height: 0.89141417
+      x: 0.079305135
+      y: 0.026094276
+      width: 0.8444109
+      height: 0.88804716
     footprint:
       serializedVersion: 2
-      x: 0.22885196
-      y: 0.0513468
-      width: 0.50679755
-      height: 0.19592592
+      x: 0.25302115
+      y: 0.037037037
+      width: 0.49773416
+      height: 0.19518518
   - sprite: {fileID: 21300000, guid: 36c5f3564665bee41b99a46397bf21ea, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.068731114
-      y: 0.045454547
-      width: 0.8617825
-      height: 0.8518518
+      x: 0.097432025
+      y: 0.0479798
+      width: 0.79909366
+      height: 0.83838385
     footprint:
       serializedVersion: 2
-      x: 0.27039275
-      y: 0.053872053
-      width: 0.4546828
-      height: 0.18722223
+      x: 0.27719033
+      y: 0.11363637
+      width: 0.45090634
+      height: 0.18425924
   - sprite: {fileID: 21300000, guid: d48c5514f11941e45b3c482814534624, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.049093656
-      y: 0.034511786
-      width: 0.89803624
-      height: 0.82828283
+      x: 0.04607251
+      y: 0.043771043
+      width: 0.90558916
+      height: 0.81649834
     footprint:
       serializedVersion: 2
-      x: 0.2560423
-      y: 0.042087544
-      width: 0.49848944
-      height: 0.18203704
+      x: 0.29154077
+      y: 0.09680135
+      width: 0.42749247
+      height: 0.17944446
   - sprite: {fileID: 21300000, guid: bd1417411b1980b4dbd36e7da6d2967d, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.026435046
-      y: 0.04292929
-      width: 0.9493958
-      height: 0.8560606
+      x: 0.07703927
+      y: 0.022727273
+      width: 0.8466767
+      height: 0.82828283
     footprint:
       serializedVersion: 2
-      x: 0.22885196
-      y: 0.05050505
-      width: 0.50679755
-      height: 0.18814814
+      x: 0.25377643
+      y: 0.038720537
+      width: 0.50981873
+      height: 0.18203704
   - sprite: {fileID: 21300000, guid: e99fe64ad799175448bf1ae2957fb5f1, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.0694864
-      y: 0.044612795
-      width: 0.86102724
-      height: 0.81565654
+      x: 0.09063444
+      y: 0.026936026
+      width: 0.81570995
+      height: 0.79713804
     footprint:
       serializedVersion: 2
-      x: 0.27039275
-      y: 0.053030305
-      width: 0.4546828
-      height: 0.17925927
+      x: 0.2620846
+      y: 0.07575758
+      width: 0.44259816
+      height: 0.17518519

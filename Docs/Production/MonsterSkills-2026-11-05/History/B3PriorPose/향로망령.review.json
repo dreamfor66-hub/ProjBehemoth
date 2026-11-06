@@ -1,0 +1,62 @@
+{
+  "species": "향로망령",
+  "date": "2026-11-05",
+  "mode": "built-in image_gen",
+  "sheet": "Sheets/향로망령.png",
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  "references": [
+    {
+      "path": "References/dd-collector.png",
+      "url": "https://bogleech.com/vgmonsters/dd-collector.png",
+      "search": "darkestDungeon fanatic brigand raider cultist priest monster sprite",
+      "role": "actual DD original, opened"
+    },
+    {
+      "path": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_향로망령_Idle.png",
+      "role": "installed identity, opened"
+    },
+    {
+      "path": "Sheets/재가고일.png",
+      "role": "layout/alpha reference only, not sole style source"
+    }
+  ],
+  "prompts": [
+    "Use case: stylized-concept, original Behemoth combat sprite sheet. Reference1 current Censer Wraith is IDENTITY; reference2 actual Darkest Dungeon Collector is the authoritative DRAWING/MOOD/PALETTE reference, not a subject to copy; reference3 is ONLY a five-pose 3x2 transparent sheet LAYOUT/ALPHA template. REPLACE all gargoyles of template with this wraith. Original identity: sinister gaunt hooded dead priest with a long bony pallid face and black gaping mouth, charcoal full-length robe, muted claret sash, long bony hands/feet, one hand holds a dark aged-brass hanging censer by a structurally connected chain. No tentacles or extra heads from DD collector. Strong mature DD dread, dark cloth nearly merges into large solid-black internal shadows, selective forceful hand-ink contours, few broad robe folds, sparse pale facial/bony highlights and quiet brass. No vector facets, bright toy colors, semi-real rendering or all-over texture. FIVE distinctly authored full-body poses, exactly same design and scale: top left Idle (censer hangs at side), top middle Ready (chain drawn back taut, claw gathering), top right Attack (arm swings censer forward at impact, entire censer and chain visible); bottom left Stunned (hunched, hood bowed, chain loose), bottom middle Dead (robe and body collapsed, censer lies beside held chain), bottom-right EMPTY. 1536x1024 sheet, equal square invisible cells, all art at least35px inside each cell. Entire figures/weapons intact and separable. Preserve template's genuine transparent background: all non-creature pixels alpha ZERO, opaque character inks, no white paper or translucent backdrop. NO smoke from censer, NO fog/aura/halo, NO ground or cast/drop shadows, no labels/text/grid.",
+    "Edit image1 ONLY remove its gray/white background/soft shadows from the 5-pose Censer Wraith sprite sheet. Preserve the five opaque character drawings exactly: robes, face, hands, hanging censer chain, all poses and framing. Fully erase outside them to alpha ZERO. Current background is not sufficiently transparent. Output true transparent RGBA, every blank/background pixel alpha 0, not faint white alpha. Keep only narrow natural silhouette antialias, no halos or ground shadows. Leave sixth cell completely alpha zero. No new artwork, no text. Actual DD Collector image2 remains style context, do not add its heads."
+  ],
+  "review": {
+    "drawing": "Compared whole sheet with actual Collector: connected black robe shadows and limited selected opaque fold planes; quiet brass and ivory marks replace uniformly lit vector surfaces.",
+    "design": "Censer-bearing hooded wraith identity preserved, long ghastly mouth and dead eyes with threatening hunched stance; no imported Collector heads/coat.",
+    "palette": "Desaturated charcoal-violet, small muted claret sash and aged dull brass. Pale face/hands are selected focus.",
+    "geometry": "Distinct chain pull/forward swing poses and collapsed death; chain runs from actual closed hand to censer. All full weapons in cell. No anatomy/gear distortion found.",
+    "alpha": {
+      "zeroFraction": 0.6698970795,
+      "corner": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "sixthCellMax": 1,
+      "note": "Initial background max18 in empty cell failed; re-edited through imagegen."
+    },
+    "limits": "Actual combat composition and state transitions require root installation/runtime review."
+  },
+  "status": "rejected_latest_user_camera_pose_preservation",
+  "strictReview": "Connected blacks alone are insufficient: current candidate retains clean triangular/vector construction from original identity source. Must redraw with related actual DD creature as primary input.",
+  "sourceReady": false,
+  "latestUserCorrection": "DD is drawing style only; preserve original front-facing camera, gaze and authored per-state pose. Prior generation invented poses / side views and cannot be installed."
+}

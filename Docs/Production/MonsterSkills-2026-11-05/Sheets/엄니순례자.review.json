@@ -1,0 +1,82 @@
+{
+  "species": "엄니순례자",
+  "file": "Sheets/엄니순례자.png",
+  "sourceReady": true,
+  "generationMode": "built-in image_gen; transparent_background=true; per-state original pose style transfer",
+  "prompt": "Use case: precise style-transfer of FOUR EXISTING POSE PAINTINGS, NOT new pose or concept design.\nINPUT ROLES: image1 actual Darkest Dungeon creature is DRAWING TECHNIQUE ONLY, never camera/pose/identity. Images2,3,4,5 are immutable project originals Idle,Ready,Attack,Dead in that order. Transfer the selective irregular hand ink, large connected shadow masses, quiet matte broad local-color planes and mature severe rendering from1 onto EXACT poses in2-5. No pixel art; paint clean high-resolution brush/ink art. Preserve ALL original identities, body proportions, camera yaw/pitch, head/gaze, limbs and equipment positions, attack direction, foreshortening, original silhouette and overlap. Absolutely do not turn screen-facing attacks into lateral DD combat poses. Do not use DD1 pose as reference. No facet tessellation or triangles tiled across every surface; keep organic broad material forms and few contour cuts. No added scratches/noise/grunge/detail. Same palette families and local costume colors, deeper selective occlusion as DD drawing requires, not uniformly darkening.\nOUTPUT 1536x1024 transparent sheet,3cols x2rows,512px cells. top=exact Idle/Ready/Attack from images2/3/4. bottom=Stunned / exact Dead from image5 / EMPTY. Each original whole source composition is uniformly fitted to its cell without rotating/mirroring/recomposing. Transparent gutters; no pose crossing cell bounds; no labels/grid/ground shadow/fog/halo. True alpha0 in background. Stunned has no authored original: add only slight front-facing bent-knee recoil consistent with original Idle camera, never substitute or change any existing state. DEAD MUST PRESERVE original death arrangement (even if seated/frontal/unchanged), do not invent a side fall. Geometry must remain undistorted and hands genuinely grip the same weapons.\nSpecific original-pose locks: Walrus tusk pilgrim: preserve squat walrus body, two long ivory tusks, whiskers, hood, dark cloth, pale wraps, strapped stone backpack and plain wood crook. Idle FRONT toward viewer with crook upright screen-left; massive left free fist screen-right. Ready FRONT face and tusks: RIGHT arm raised so crook shaft is almost HORIZONTAL OVER HEAD, crook hook at upper-right, lower butt screen-left; other fist low screen-right. Do not put staff diagonal two-hand before chest. Attack FRONT-facing diagonal thrust: crook hook high SCREEN-RIGHT, shaft down-left into large foreshortened RIGHT fist near lower-left foreground, second hand high on shaft; forward foot lower-left, other foot rear-right. Do NOT rotate head/body to profile or swing staff low-right. Dead original is FRONTAL SEATED SLUMP head bowed, knees spread and both hands resting, crook laid diagonal across knees lower-left to lower-right, not side-prone.",
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-uncleangiant.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/엄니순례자/Idle.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/엄니순례자/Ready.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/엄니순례자/Attack.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/엄니순례자/Dead.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "originalPoseReview": {
+    "passed": true,
+    "notes": {
+      "Idle": "Original frontal planted crook at screen-left, tusks and free fist at screen-right retained.",
+      "Ready": "Original FRONT face with single raised right hand supporting almost horizontal crook above head, hook screen-right restored.",
+      "Attack": "Original frontal face and low-left projecting right fist on diagonally up-right crook restored; no low lateral profile swing.",
+      "Dead": "Original frontal seated slump with knees spread, head bowed and staff across lap restored; no side fall."
+    },
+    "Stunned": "No pre-existing Stunned source. Newly painted small front-facing recoil from original Idle, recorded as new state rather than preservation claim."
+  },
+  "review": {
+    "drawing": "Actual related DD source reopened beside result; selective broad irregular ink and connected dark occlusion, quiet broad matte planes, no new dense scratches/detail.",
+    "design": "Equipment/body identity and original per-state camera/gaze/action retained after previous mismatched candidate rejection.",
+    "palette": "Original material/local-color families preserved with selective deep shadows and limited pale focal edges.",
+    "geometry": "Original whole-body silhouette/limb chains/weapon grip and viewing angle checked per state.",
+    "limits": "Source pose/art inspection only; root installed-size and actual Charge weakpoint review pending."
+  },
+  "crops": [
+    {
+      "state": "Dead",
+      "x": 504,
+      "y": 600,
+      "width": 526,
+      "height": 420
+    }
+  ],
+  "previousRejectedPose": "RejectedPose/엄니순례자.png",
+  "alphaAnalysis": {
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "zeroFraction": 0.5265541076660156,
+    "sixthCellVisiblePixels_gt16": 7
+  },
+  "referenceSha256": {
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-uncleangiant.png": "e40e41a8c918225530da604528025b375ce8c4c5b0d563654ed400bb4f3cd47e",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/엄니순례자/Idle.png": "cbeb108c4d932b721729e893a8d28b0cec7e5385f1a962ffb4920123c3c34a1f",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/엄니순례자/Ready.png": "ceb506c917540ce5c9e5b836fee38c3756be67ff7dc267b3ad0072681cb7269f",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/엄니순례자/Attack.png": "e36f3d7fdcdcf8818699d54523e94694dbc4f846e3d67795dbdee241d8cd87d0",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/엄니순례자/Dead.png": "16dcfe7e6b4b8d18770b01e450e194e65b74a571662638ac75d1f5dd87f34e8b"
+  },
+  "cropReview": "Top-left sheet pixel rectangles preserve complete silhouettes that extend a few pixels past nominal grid. Neighbor bodies remain outside each rectangle.",
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/엄니순례자-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  }
+}

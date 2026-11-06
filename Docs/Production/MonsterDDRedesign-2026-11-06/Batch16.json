@@ -1,0 +1,32 @@
+[
+  {
+    "species": "철니미믹",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a1a7ac-acf5-7472-ad38-882419eee974\\exec-d3162d65-bc64-41fa-b4a3-4c692b45b575.png",
+    "refs": [
+      "dd-shambler.png",
+      "dd-gardenguardian.png"
+    ],
+    "promptFile": "Prompts/철니미믹.txt",
+    "design": "Original IRON-TOOTH MIMIC. A massive squat living treasure chest horror facing player straight on. Shambler's huge warped jaws and Guardian's crude weighty iron artifact forms. One broad heavy dark wooden chest, THREE thick dull iron bands, lid opens as an immense black maw lined with SIX very large irregular iron teeth, ONE thick muted red tongue, FOUR short crooked claw feet. No human eyes or smiling face, no gems/piles of gold, no tiny nails or woodgrain, no little teeth shards. Matte dark charcoal brown wood, black maw, broad slate iron planes and muted burgundy flesh. Idle lid barely open revealing dark teeth, Ready lid raised high and tongue retracted exposing central hinge/throat, Attack lid jaw and ONE great tongue thrust directly toward camera, Stunned lid hangs crooked and legs buckle, Dead chest collapsed flat with lid shut crooked and tongue limp. Full creature all five states, complete corners/feet/tongue 35px inside each cell."
+  },
+  {
+    "species": "가면성가수",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a1a7ac-acf5-7472-ad38-882419eee974\\exec-79a6a1d2-9daa-474b-923b-5b6c968067f3.png",
+    "refs": [
+      "dd-ascendedwitch.png",
+      "dd-pelagicshaman.png"
+    ],
+    "promptFile": "Prompts/가면성가수-AlphaFix.txt",
+    "design": "Use case: background-extraction. EDIT TARGET: first input is our five-pose masked chanter sheet. Preserve exactly all five figure paintings, palette, heavy clean ink, individual poses, physical proportions and 3x2 placement. Remove EVERY bit of white/gray background, backdrop gradients, floor/drop shadows, halos and fog from between and around the figures. Output a true transparent alpha0 background everywhere outside the five opaque figures, including inside the brass ring holes, between fingers and under raised arms. Do not paint white or black background and do not redesign or reduce opaque black ink parts of the creature. Keep all five entire silhouettes and the empty bottom-right cell. The second input is actual DD Ascended Witch for ink comparison only; don't copy her silhouette."
+  },
+  {
+    "species": "왕관거신",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a1a7ac-acf5-7472-ad38-882419eee974\\exec-90a7fae6-bb03-441f-b3ac-dff7900972b4.png",
+    "refs": [
+      "dd-uncleangiant.png",
+      "dd-gardenguardian.png"
+    ],
+    "promptFile": "Prompts/왕관거신-Fix.txt",
+    "design": "Use case: stylized-concept. Create NEW original production enemy art that looks native to Darkest Dungeon 1 in drawing, grotesque PROPORTIONS and design, using the supplied actual DD art as authority. Our game is FIRST-PERSON combat: every living head/eye/chest must face the camera/player FRONTALLY. Do not copy DD's side-view orientation. Redesign from scratch; no old project sprite is a design lock. Inking is CLEAN, ECONOMICAL and HEAVY: long deliberate tapered black lines merge into substantial solid connected black shadow masses, with broad quiet matte color fields between them. Keep a small number of purposeful internal strokes defining major overlap/joint/expression. Never scatter little dark wedges, dots, hatching or scratches across skin/cloth/armor; never add distress noise or a shredded confetti silhouette. No uniform rounded vector outlines, no bright polygon facets, no realistic rendering or shiny edge lights. Look like actual DD comic drawings, not generic dark fantasy or a casual mascot. Draw FIVE independent coherent poses of the same creature, 1536x1024 landscape, THREE columns TWO rows, each cell 512x512: Idle top-left, Ready top-middle, Attack top-right, Stunned bottom-left, Dead bottom-middle, bottom-right empty. All body parts/weapons fully contained in their own cell with at least 20px clear margin; no touching adjacent cells. All five share the same physical body size. True transparent alpha0 background with fully opaque figures; NO scene, floor, shadow, fog, halo, vignette, text, separators or grid. Ready visibly anticipates its attack and exposes identifiable body parts; Attack is aimed toward camera, Stunned is slack/interrupted, Dead is collapsed lifeless.\n\nEdit first input: our crowned colossus sheet. Preserve the same tiny wasted crowned face, broad gray mantle, gigantic hands, compact legs, charcoal/gray-brown palette and five authored poses. Correct two production defects: completely remove the opaque WHITE background, gradient and drop shadows so outside all figures is genuinely alpha0, and redraw the Attack's far hand/knuckles COMPLETE, never cut off by the canvas edge. Fit each complete pose within a 512px cell with 35px margin all around; you may recompose the Attack arm to fit but keep thrust directly toward viewer. Keep same physical head/torso size in all poses. No extra details. Actual DD Giant and Garden Guardian supplied as ink/design authorities. Large connected ink masses, a few deliberate long tapered lines and broad quiet matte fields. No decorative noisy marks or vector rounded outline."
+  }
+]

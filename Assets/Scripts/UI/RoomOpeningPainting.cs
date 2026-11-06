@@ -15,9 +15,30 @@ namespace DungeonSlash
         private bool fullFrame;
         private float frameWidthFactor=1.68f;
         private Vector2 frameGround;
+        private Vector2[] reliefCorners;
         public override Texture mainTexture => sprite != null ? sprite.texture : Texture2D.whiteTexture;
         public void Set(Sprite value, Rect opaqueBounds, FloorArtwork.OpeningContour opening, bool flipped, bool side, bool frame = false, float frameWidth = 1.68f, Vector2? ground = null)
-        { sprite = value; source = opaqueBounds; contour = opening; mirror = flipped; sidePlane = side; fullFrame=frame; frameWidthFactor=frameWidth; frameGround=ground??new Vector2(.5f,.35f); raycastTarget = false; SetAllDirty(); }
+        { sprite = value; source = opaqueBounds; contour = opening; mirror = flipped; sidePlane = side; fullFrame=frame; reliefCorners=null; frameWidthFactor=frameWidth; frameGround=ground??new Vector2(.5f,.35f); raycastTarget = false; SetAllDirty(); }
+        public static Vector2[] ReliefCorners(Vector2 support, Vector2 size, bool side)
+        {
+            var width = size.x * (side ? .45f : 1);
+            var left = support.x - width * .5f; var right = support.x + width * .5f;
+            if (!side) return new[] { new Vector2(left, support.y), new Vector2(right, support.y), new Vector2(right, support.y + size.y), new Vector2(left, support.y + size.y) };
+            var vanishing = FloorArtwork.RoomVanishingPoint;
+            float Height(float horizontal, float vertical) => vanishing.y + (vertical - vanishing.y) * Mathf.Abs(horizontal - vanishing.x) / Mathf.Abs(support.x - vanishing.x);
+            return new[] { new Vector2(left, Height(left, support.y)), new Vector2(right, Height(right, support.y)), new Vector2(right, Height(right, support.y + size.y)), new Vector2(left, Height(left, support.y + size.y)) };
+        }
+        public static Rect BoundsOf(Vector2[] points)
+        {
+            var minimum = points[0]; var maximum = points[0];
+            foreach (var point in points) { minimum = Vector2.Min(minimum, point); maximum = Vector2.Max(maximum, point); }
+            return Rect.MinMaxRect(minimum.x, minimum.y, maximum.x, maximum.y);
+        }
+        public void SetRelief(Sprite value, Rect opaqueBounds, Vector2[] corners, bool side)
+        {
+            sprite = value; source = opaqueBounds; reliefCorners = corners; contour = null;
+            fullFrame = true; sidePlane = side; mirror = false; raycastTarget = false; SetAllDirty();
+        }
         public static Vector2[] FrameCorners(FloorArtwork.OpeningContour opening, bool side, float widthFactor = 1.68f, Vector2? ground = null)
         {
             var b=opening.bounds;var vp=FloorArtwork.RoomVanishingPoint;
@@ -38,11 +59,11 @@ namespace DungeonSlash
         protected override void OnPopulateMesh(VertexHelper vh)
         {
             vh.Clear();
-            if (sprite == null || contour?.left == null || contour.left.Length < 2) return;
+            if (sprite == null || reliefCorners == null && (contour?.left == null || contour.left.Length < 2)) return;
             if(fullFrame)
             {
-                var points=FrameCorners(contour,sidePlane,frameWidthFactor,frameGround);
-                var frameBox=FrameBounds(contour,sidePlane,frameWidthFactor,frameGround);var bounds=rectTransform.rect;
+                var points=reliefCorners ?? FrameCorners(contour,sidePlane,frameWidthFactor,frameGround);
+                var frameBox=BoundsOf(points);var bounds=rectTransform.rect;
                 var uvRect=DataUtility.GetOuterUV(sprite);var vp=FloorArtwork.RoomVanishingPoint;
                 const int columns=12,rows=8;
                 for(var row=0;row<=rows;row++)for(var column=0;column<=columns;column++)

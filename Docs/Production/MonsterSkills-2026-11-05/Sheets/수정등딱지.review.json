@@ -1,0 +1,42 @@
+{
+  "species": "수정등딱지",
+  "generationMode": "built-in image_gen",
+  "source": "C:\\Users\\user\\.codex\\generated_images\\01a1a7ac-acf5-7472-ad38-882419eee974\\exec-c8d906a5-4c43-40ad-8337-cfc04f6d6b81.png",
+  "prompt": "Use case: style-transfer. FIRST INPUT is the original game's pose reference sheet. Strict one-to-one faithful repaint of each cell: keep original camera, player/viewer-facing gaze, original yaw/pitch of head/torso, same limb and weapon positions, foreshortening, silhouette landmarks and attack direction. DO NOT adopt DD's SIDE VIEW camera. DD images after first are DRAWING STYLE ONLY: expressive organic selective thick/thin hand ink, substantial connected interior solid-black occlusion, subdued matte broad lit planes, ominous mature character. Replace the original clean polygon/vector bevels but never change its pose. Quiet broad forms, no tiny scratches, excessive contour teeth, triangle facets or added objects. Output exact 3x2: Idle/Ready/Attack; Stunned/Dead/EMPTY. Each entire pose within own equal cell and generous transparent gutters. Where original Stunned cell is empty, you MUST paint an additional fifth figure in BOTTOM LEFT: same frontal camera, a minimal sagging/drooping stagger with same body. Keep the other FOUR original poses exactly; never leave Stunned blank. TRUE transparent backdrop, opaque interior blacks, no halo/fog/floor/shadow/text. Slate crystal crab: Idle original two pincers asymmetrically positioned, Ready both claws raised, Attack original huge image-left pincer thrust toward viewer and other pincer high right, Dead low flattened tucked claws as first input. All heads/front eyes face us. Pale blue three back spires/ivory pincer tips, six legs, connected broad underbody. DD's Uca only ink/material style; do not copy its red/coral anatomy.",
+  "sourceReady": true,
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/수정등딱지/OriginalStates.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-ucacrusher.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ]
+  },
+  "crops": [],
+  "originalPoseReview": {
+    "passed": true,
+    "notes": "Original asymmetric frontal claws Idle; both raised Ready; enlarged image-left pincer projecting at camera Attack; original low tucked Dead retained. New Stunned stays frontal with dropped claws; no previous Stunned exists."
+  },
+  "review": {
+    "drawing": "Actual named DD creature opened and supplied, selective organic ink/interior broad blacks, broad matte colors; no polygon bevel reconstruction.",
+    "design": "Original species identity/costume/material and per-state composition preserved; all state comparison before installation.",
+    "palette": "Original color families with connected low-value shadows, restrained focal illumination.",
+    "geometry": "Connected limbs/claws/wings, complete silhouettes and equipment; no gross warping. Final original-bound fitting and collision review pending.",
+    "runtime": "pending"
+  },
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/수정등딱지-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  }
+}

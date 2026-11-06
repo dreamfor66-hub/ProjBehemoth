@@ -29,10 +29,10 @@ namespace DungeonSlash
     [Serializable] public class BuffUnitData
     {
         public bool mergeConditionTrigger;
-        [ListDrawerSettings(ShowFoldout=false,ShowIndexLabels=false,ShowItemCount=false)] public List<AbilityCondition> conditions = new();
+        [TableList(AlwaysExpanded = true, DrawScrollView = true, MinScrollViewHeight = 0, MaxScrollViewHeight = 200, ShowIndexLabels = true)] public List<AbilityCondition> conditions = new();
         public EquipmentTrigger trigger = new() { triggerCount = 1, triggerAttackTypeFilter = TriggerAttackTypeFilter.All, triggerAttackWayFilter = TriggerAttackWayFilter.All, chancePercent = 100 };
         public TargetType target = TargetType.Owner;
-        [ListDrawerSettings(ShowFoldout=false,ShowIndexLabels=false,ShowItemCount=false)] public List<EquipmentEffect> effects = new();
+        [TableList(AlwaysExpanded = true, DrawScrollView = true, MinScrollViewHeight = 0, MaxScrollViewHeight = 200, ShowIndexLabels = true)] public List<EquipmentEffect> effects = new();
         public bool Matches(RunState run, EquipmentTriggerContext context)
         {
             if (trigger.triggerType == TriggerType.Passive && context.HasAttack)
@@ -60,7 +60,7 @@ namespace DungeonSlash
         public string displayName;
         [TextArea(5, 12)] public string description;
         public List<BuffTagData> Tags = new();
-        public List<EquipmentAbility> Units = new();
+        [TableList(AlwaysExpanded = true, DrawScrollView = true, MinScrollViewHeight = 0, MaxScrollViewHeight = 200, ShowIndexLabels = true)] public List<EquipmentAbility> Units = new();
         [Title("해제 조건"), HideLabel] public BuffReleaseData ReleaseData = new();
         [Title("중복 버프 처리"), HideLabel] public BuffDuplicationData DuplicationData = new();
         public bool showInHud;

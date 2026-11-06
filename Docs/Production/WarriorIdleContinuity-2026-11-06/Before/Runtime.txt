@@ -1,0 +1,35 @@
+Existing Unity Editor. Production framing, no actor translation/scale compensation or sprite replacement during capture. Idle + Guard + four Ready/Attack directions; no balance suite.
+PASS production combat framing fully settled before comparisons
+PASS same production image dimensions/scale: Idle
+PASS production Guard
+PASS same production image dimensions/scale: Guard
+PASS same production image dimensions/scale: Idle-AfterGuard
+PASS production battle contact: RightToLeft
+PASS authored Ready: RightToLeft
+PASS same production image dimensions/scale: Ready-RightToLeft
+PASS authored Attack: RightToLeft
+PASS same production image dimensions/scale: Attack-RightToLeft
+PASS returns to Idle: RightToLeft
+PASS same production image dimensions/scale: Idle-After-RightToLeft
+PASS production battle contact: LeftToRight
+PASS authored Ready: LeftToRight
+PASS same production image dimensions/scale: Ready-LeftToRight
+PASS authored Attack: LeftToRight
+PASS same production image dimensions/scale: Attack-LeftToRight
+PASS returns to Idle: LeftToRight
+PASS same production image dimensions/scale: Idle-After-LeftToRight
+PASS production battle contact: TopToBottom
+PASS authored Ready: TopToBottom
+PASS same production image dimensions/scale: Ready-TopToBottom
+PASS authored Attack: TopToBottom
+PASS same production image dimensions/scale: Attack-TopToBottom
+PASS returns to Idle: TopToBottom
+PASS same production image dimensions/scale: Idle-After-TopToBottom
+PASS production battle contact: BottomToTop
+PASS authored Ready: BottomToTop
+PASS same production image dimensions/scale: Ready-BottomToTop
+PASS authored Attack: BottomToTop
+PASS same production image dimensions/scale: Attack-BottomToTop
+PASS returns to Idle: BottomToTop
+PASS same production image dimensions/scale: Idle-After-BottomToTop
+COMPLETE failures=0. Functional assignment/frame checks only; art continuity requires visual comparison of the saved Play frames.

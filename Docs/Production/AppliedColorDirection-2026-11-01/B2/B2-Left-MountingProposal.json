@@ -1,0 +1,133 @@
+{
+  "target": "Assets/Data/Presentation/Angular/B2.asset",
+  "field": "openingPlacement[1]",
+  "expectedCurrentAuthoredValue": {
+    "x": 0.17,
+    "y": 0.305,
+    "width": 0.08,
+    "height": 0.695
+  },
+  "recommendedAuthoredValue": {
+    "x": 0.16909604519774013,
+    "y": 0.3031758530183727,
+    "width": 0.08271186440677966,
+    "height": 0.6065288713910761
+  },
+  "originalPhysicalFullCanvasTransform": {
+    "scaleX": 0.7557062146892656,
+    "scaleY": 0.858261154855643,
+    "offsetX": 0.04299435028248588,
+    "offsetY": 0.14173884514435692
+  },
+  "beforeAlpha180Bounds": [
+    281,
+    0,
+    458,
+    762
+  ],
+  "afterAlpha180Bounds": [
+    279,
+    99,
+    462,
+    764
+  ],
+  "reason": "Only unrelated copied ceiling was removed. Existing automatic alpha-bounds fit otherwise enlarges the retained door. Retarget the existing authored mounting Rect to the new source bounds to preserve the ORIGINAL full-canvas physical scale/offset exactly; do not reshape the PNG or copy stale derived contours.",
+  "mutation": "PROPOSAL ONLY; root owns guarded data application and Unity verification.",
+  "geometryLimits": {
+    "method": "Actual black mask maxRGB<16/alpha>240,9x9 erosion, largest connected aperture component; no alignment or deformation.",
+    "samples": [
+      {
+        "y": 350,
+        "beforeLeftRight": [
+          313,
+          362
+        ],
+        "afterLeftRight": [
+          313,
+          363
+        ],
+        "deltaLeftRight": [
+          0,
+          1
+        ]
+      },
+      {
+        "y": 400,
+        "beforeLeftRight": [
+          311,
+          373
+        ],
+        "afterLeftRight": [
+          312,
+          375
+        ],
+        "deltaLeftRight": [
+          1,
+          2
+        ]
+      },
+      {
+        "y": 500,
+        "beforeLeftRight": [
+          309,
+          371
+        ],
+        "afterLeftRight": [
+          308,
+          373
+        ],
+        "deltaLeftRight": [
+          -1,
+          2
+        ]
+      },
+      {
+        "y": 600,
+        "beforeLeftRight": [
+          329,
+          369
+        ],
+        "afterLeftRight": [
+          329,
+          371
+        ],
+        "deltaLeftRight": [
+          0,
+          2
+        ]
+      },
+      {
+        "y": 700,
+        "beforeLeftRight": [
+          330,
+          343
+        ],
+        "afterLeftRight": [
+          330,
+          348
+        ],
+        "deltaLeftRight": [
+          0,
+          5
+        ]
+      }
+    ],
+    "commonRows": 388,
+    "medianEdgeShiftPx": 1.0,
+    "maxEdgeShiftPx": 7,
+    "sourceOpeningRows": [
+      315,
+      702
+    ],
+    "afterOpeningRows": [
+      313,
+      703
+    ],
+    "currentRuntimeThreshold38Diagnostic": {
+      "medianEdgeShiftPx": 25.0,
+      "maxEdgeShiftPx": 44,
+      "cause": "Dark neutral jamb material now falls below38; the runtime mask absorbs it into aperture. This is color-classification ambiguity, not evidence that the actual black doorway shape moved by that amount."
+    },
+    "limitation": "Opening color-dependent erosion is only a diagnostic. Gable outline, material edge and actual Unity mounting/ground must still be visually inspected."
+  }
+}

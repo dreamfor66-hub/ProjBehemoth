@@ -1,0 +1,21 @@
+{
+  "species": "왕관거신",
+  "status": "installed and locally reviewed in actual Unity; not user approval",
+  "builtinImageGen": true,
+  "promptFile": "Prompts/왕관거신-Fix.txt",
+  "references": [
+    "References/Web/dd-uncleangiant.png",
+    "References/Web/dd-gardenguardian.png"
+  ],
+  "sourceSha256": "8946570e62cac241259bd482a2c9dfb24a5e4b23756f010461e878424429dc39",
+  "design": "Use case: stylized-concept. Create NEW original production enemy art that looks native to Darkest Dungeon 1 in drawing, grotesque PROPORTIONS and design, using the supplied actual DD art as authority. Our game is FIRST-PERSON combat: every living head/eye/chest must face the camera/player FRONTALLY. Do not copy DD's side-view orientation. Redesign from scratch; no old project sprite is a design lock. Inking is CLEAN, ECONOMICAL and HEAVY: long deliberate tapered black lines merge into substantial solid connected black shadow masses, with broad quiet matte color fields between them. Keep a small number of purposeful internal strokes defining major overlap/joint/expression. Never scatter little dark wedges, dots, hatching or scratches across skin/cloth/armor; never add distress noise or a shredded confetti silhouette. No uniform rounded vector outlines, no bright polygon facets, no realistic rendering or shiny edge lights. Look like actual DD comic drawings, not generic dark fantasy or a casual mascot. Draw FIVE independent coherent poses of the same creature, 1536x1024 landscape, THREE columns TWO rows, each cell 512x512: Idle top-left, Ready top-middle, Attack top-right, Stunned bottom-left, Dead bottom-middle, bottom-right empty. All body parts/weapons fully contained in their own cell with at least 20px clear margin; no touching adjacent cells. All five share the same physical body size. True transparent alpha0 background with fully opaque figures; NO scene, floor, shadow, fog, halo, vignette, text, separators or grid. Ready visibly anticipates its attack and exposes identifiable body parts; Attack is aimed toward camera, Stunned is slack/interrupted, Dead is collapsed lifeless.\n\nEdit first input: our crowned colossus sheet. Preserve the same tiny wasted crowned face, broad gray mantle, gigantic hands, compact legs, charcoal/gray-brown palette and five authored poses. Correct two production defects: completely remove the opaque WHITE background, gradient and drop shadows so outside all figures is genuinely alpha0, and redraw the Attack's far hand/knuckles COMPLETE, never cut off by the canvas edge. Fit each complete pose within a 512px cell with 35px margin all around; you may recompose the Attack arm to fit but keep thrust directly toward viewer. Keep same physical head/torso size in all poses. No extra details. Actual DD Giant and Garden Guardian supplied as ink/design authorities. Large connected ink masses, a few deliberate long tapered lines and broad quiet matte fields. No decorative noisy marks or vector rounded outline.",
+  "runtime": "All45-States.txt",
+  "review": {
+    "drawing": "Whole authored result compared with actual DD inputs: connected heavy blacks, selective tapered structure lines and quiet large surfaces. Rejected fragmented Goblin V1 is excluded.",
+    "character": "Front-facing player confrontation; DD-based grotesque proportions and threatening/mournful design. No old silhouette lock or side-view transfer.",
+    "palette": "Actual neutral-alpha sheet and genuine act backdrop compared for matte material color, substantial ink blacks and limited light planes.",
+    "geometry": "Five distinct authored states viewed; cropped tips, opaque backgrounds and neighboring-frame fragments corrected. Fixed species scale/ground; existing approximate designer body circles retained.",
+    "runtime": "All five actual Unity state captures visually reviewed; Ready weakpoints reviewed separately.",
+    "userApproval": false
+  }
+}

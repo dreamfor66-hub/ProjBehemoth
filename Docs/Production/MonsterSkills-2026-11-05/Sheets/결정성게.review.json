@@ -1,0 +1,73 @@
+{
+  "species": "결정성게",
+  "file": "Sheets/결정성게.png",
+  "sourceReady": true,
+  "generationMode": "built-in image_gen; transparent_background=true; original per-state pose-preserving style transfer",
+  "prompt": "Use case: precise style-transfer of FOUR EXISTING POSE PAINTINGS, NOT new pose or concept design.\nINPUT ROLES: image1 actual Darkest Dungeon creature is DRAWING TECHNIQUE ONLY, never camera/pose/identity. Images2,3,4,5 are immutable project originals Idle,Ready,Attack,Dead in that order. Transfer the selective irregular hand ink, large connected shadow masses, quiet matte broad local-color planes and mature severe rendering from1 onto EXACT poses in2-5. No pixel art; paint clean high-resolution brush/ink art. Preserve ALL original identities, body proportions, camera yaw/pitch, head/gaze, limbs and equipment positions, attack direction, foreshortening, original silhouette and overlap. Absolutely do not turn screen-facing attacks into lateral DD combat poses. Do not use DD1 pose as reference. No facet tessellation or triangles tiled across every surface; keep organic broad material forms and few contour cuts. No added scratches/noise/grunge/detail. Same palette families and local costume colors, deeper selective occlusion as DD drawing requires, not uniformly darkening.\nOUTPUT 1536x1024 transparent sheet,3cols x2rows,512px cells. top=exact Idle/Ready/Attack from images2/3/4. bottom=Stunned / exact Dead from image5 / EMPTY. Each original whole source composition is uniformly fitted to its cell without rotating/mirroring/recomposing. Transparent gutters; no pose crossing cell bounds; no labels/grid/ground shadow/fog/halo. True alpha0 in background. Stunned has no authored original: add only slight front-facing bent-knee recoil consistent with original Idle camera, never substitute or change any existing state. DEAD MUST PRESERVE original death arrangement (even if seated/frontal/unchanged), do not invent a side fall. Geometry must remain undistorted and hands genuinely grip the same weapons.\nSpecific original-pose locks: Crystal urchin: front-facing squat rocky darkgrey orb with ONE narrow yellow horizontal cyclops eye and smallnotched mouth, exactly SIX large pale coldblue crystalspikes aroundbody. Preserve exact whole geometry/camera/eye in each source, do not redesign as exploding crystalmonster or add dozens of spikes. Idle sixspikes: topvertical, upperleft, upperright, lowerleft, lowerright, bottom. Ready original whole orb slightly CLOCKWISE tilted, topcrystal now points upperLEFT, mouthstill small and sameface. Attack original radialorientation different, one large near crystal points BOTTOMLEFT, topupperleft and uppermiddle tall, eye still narrowandfront; no giantopen mouth or outgoing shards. Dead original low frontal slumpedflattened orb, eye CLOSED, all SIX crystals present spreadaround ring, uppercone points upperLEFT. Only handdrawn DD ink and selective blackshadows from Uca1, never redcarapace/claws/legs. Crystal planes broadquiet 2or3tone not fragmentednoise.",
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-UcaCrusher.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/결정성게/Idle.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/결정성게/Ready.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/결정성게/Attack.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/결정성게/Dead.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "originalPoseReview": {
+    "passed": true,
+    "notes": {
+      "Idle": "Original front cyclops rocky orb and exact six-spike radial arrangement retained.",
+      "Ready": "Original orb tilt and top spike pointing upper-left retained; same narrow front eye.",
+      "Attack": "Original near bottom-left projecting crystal and radial turn retained, eye remains narrow, no invented burst/mouth.",
+      "Dead": "Original low frontal orb with closed eye and six crystals splayed around intact body retained."
+    },
+    "Stunned": "No authored Stunned original exists. Newly painted small recoil retaining Idle camera is new-state work, not a preservation claim."
+  },
+  "review": {
+    "drawing": "Actual related DD creature reopened and compared with full result: broad selective hand ink, connected black occlusion and quiet matte color masses without extra tiny distress.",
+    "design": "Original monster identity, gaze, camera and each state's original action retained; DD used for drawing treatment only.",
+    "palette": "Original local costume/material color families retained with limited focal light and stronger selective occlusion.",
+    "geometry": "Original limb/wing/crystal overlap, silhouette and camera direction compared directly per state.",
+    "limits": "Source-art review only; actual installed composition, scale and Charge weakpoint inspection remains root runtime work."
+  },
+  "crops": [],
+  "previousRejectedPose": "RejectedPose/결정성게.png",
+  "alphaAnalysis": {
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "zeroFraction": 0.5871772766113281,
+    "sixthCellVisiblePixels_gt16": 0
+  },
+  "referenceSha256": {
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-UcaCrusher.png": "4a1b2ff8635b2294cde748d0e660b08d2a230cc262e18c920c908ddd018f37f2",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/결정성게/Idle.png": "f9ade8f40a1b4a0cc04101ef5cba019f8f64a9cd5b591b915f53f641e3d435c1",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/결정성게/Ready.png": "fdd5b4599e374f2302450ad232c49186abd221ce03408cb54a632bed76e2e876",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/결정성게/Attack.png": "4af887dace5a320b19bc9f9d7dd3312611f12c1eb36167ba7da4618f5e3fab5a",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/결정성게/Dead.png": "2f6bc36b58f5b8037ad071f43061440a12584ac886f9955dfc2cdede103d19f6"
+  },
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/결정성게-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  }
+}

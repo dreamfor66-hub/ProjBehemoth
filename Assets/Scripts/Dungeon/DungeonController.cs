@@ -16,6 +16,7 @@ namespace DungeonSlash
         public ExplorationSettings Exploration => generationSettings != null ? generationSettings.exploration : null;
         public event Action<DungeonRoom> RoomEntered;
         public void Configure(DungeonMapView map, NavigationChoiceView choices, DungeonGenerationSettings settings) { mapView = map; navigation = choices; generationSettings = settings; }
+        public void AvoidWorldArtwork(System.Collections.Generic.IEnumerable<RoomObjectSlot> slots) => navigation?.AvoidWorldArtwork(slots);
         public void BeginRun(int seed) => BeginFloor(seed, 1);
         public void BeginFloor(int seed, int floor)
         {
@@ -59,6 +60,14 @@ namespace DungeonSlash
         {
             hoveredDirection = direction;
             if (State != null) mapView.Render(State, hoveredDirection, true);
+            string hint = null;
+            if (direction.HasValue && State?.Player?.CurrentRoom != null)
+            {
+                var target = State.Graph.At(State.Player.CurrentRoom.Position + DirectionUtility.Offset(direction.Value));
+                hint = target?.Type == RoomEncounterType.Elite ? Exploration?.eliteEntrance?.labelKey
+                    : target?.Type == RoomEncounterType.Boss ? Exploration?.bossEntrance?.labelKey : null;
+            }
+            FindFirstObjectByType<ExplorationView>()?.ShowPassageHint(hint);
         }
         private void Move(RelativeDirection relative)
         {

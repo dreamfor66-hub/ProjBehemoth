@@ -18,6 +18,7 @@ namespace DungeonSlash
         public string displayName;
         [TextArea] public string hint;
         public RoomEncounterType category;
+        [Min(1)] public int minimumPlayerLevel = 1;
         public List<EncounterMember> members = new();
     }
 }

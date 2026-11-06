@@ -1,0 +1,51 @@
+{
+  "species": "달우상",
+  "sourceReady": false,
+  "status": "rejected_latest_user_camera_pose_preservation",
+  "date": "2026-11-05",
+  "mode": "built-in image_gen",
+  "sheet": "Sheets/달우상.png",
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  "references": [
+    {
+      "path": "References/dd-gardenguardian.png",
+      "url": "https://bogleech.com/vgmonsters/dd-gardenguardian.png",
+      "search": "darkestDungeon cultist herald altar idol deacon monster art",
+      "role": "actual related animate DD statuary, FIRST primary input opened"
+    },
+    {
+      "path": "References/dd-mammothcyst.png",
+      "url": "https://bogleech.com/vgmonsters/dd-mammothcyst.png",
+      "role": "actual related DD living-eye creature, primary input opened"
+    },
+    {
+      "path": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_달우상_Idle.png",
+      "role": "identity-only last reference, opened"
+    }
+  ],
+  "prompts": [
+    "Primary references image1 ACTUAL DD Garden Guardian animate statuary and image2 ACTUAL DD Mammoth Cyst eye horror. Use their organic selective hand-ink medium and mature ritual horror as authorities. Invent a new Moon Idol enemy in that DD world. Image3 old project provides identity ONLY: thick crescent-shaped black stone/aged pale-gray metal idol, crescent tips upward left and right, raised central long diamond-shaped setting contains ONE pale vertical-slit eye, faded claret cloth band wrapped around both horns and lower center, dark old-brass attachment rings. No arms/body/legs. Reimagine this as an ancient bound haunted lunar reliquary, not a shiny symmetrical UI icon or vector axe head. Major surfaces nearly black, quiet broad matte gray light only on selected rim/central eye socket, irregular brush-shadow shapes and selective variable pen edges, dark claret binding. No tidy triangular bevels/facets, tiny chipped teeth, random mottling/scratches or toy sheen. Eye is living unblinking eldritch with no cute glossy glints, deeply nested in blackened socket. Five distinctly authored paintings3x2 sheet: top Idle unblinking upright, Ready eyelid narrows and cloth tension, Attack full eye wide with ritual intent and cloth whipping (no beams/effects), bottom Stunned eye half shut and bands slack, Dead single crescent split into TWO large chunks, eye closed and cloth down, sixth EMPTY. Rigid form stays coherent, tips intact, no deforming/squashing scaling duplicates. Exact1536x1024 equal invisible square cells, generous35px margins. Opaque figure ink only on actual alpha ZERO background, no paper/aura/glow/halo/fog/smoke/cast shadows/ground, no text/grid.",
+    "Edit target Moon Idol sheet image1. Image2 ACTUAL DD Garden Guardian is the primary hand-ink/material authority. Retain this mature heavy haunted crescent design, eye socket, major connected black shadows, muted gray/claret palette, all5 authored states and composition. Current surface has too many holes/pits/tiny contour bites and shredded ribbons: REMOVE ALL small pockmarks/speckles and 80% of the little gouges. Keep only2-3 substantial age cuts on whole idol. Make crescent horns broadly curved and mostly intact with selective hand-drawn contour, not clean vector bevels; retain one broad matte gray light plane and one deep black underside per horn. Center eye housing keeps3 major sculpted shadow folds only. Bindings become broad simple faded fabric wraps with unbroken hems, just one or two large worn ends, no lace holes/fray teeth. Quiet large forms without flattening the important irregular hand-ink or mature character. Keep true alpha ZERO outside art; no smoke/glow/fog/halo/ground/drop-shadow; all full forms within respective3x2 cells1536x1024."
+  ],
+  "review": {
+    "drawing": "Initial version had excessive pitting/ragged ribbon noise and was revised. Final shows broad curved horns with irregular pen shadow cuts, quiet matte material and connected deep eye-socket shadows; compared to Garden Guardian.",
+    "design": "Ancient animate lunar reliquary with one living slit eye retains crescent silhouette/bindings/rings; mature ominous material avoids toy/clean vector icon.",
+    "palette": "Muted gray upper rim isolated from large black body; claret cloth and small dull brass rings; pallid eye stays focus.",
+    "geometry": "Five separate state drawings and rigid coherent crescent horns, physical wrapped fabric/ring connections. Dead breaks into two large pieces; no tiny shards.",
+    "limits": "Source pass remains pending root actual combat-scale comparison and runtime transitions."
+  },
+  "latestUserCorrection": "DD is drawing style only; preserve original front-facing camera, gaze and authored per-state pose. Prior generation invented poses / side views and cannot be installed."
+}

@@ -66,8 +66,8 @@ namespace DungeonSlash.Tests
                 if (spell != null && player.CanNormalAttack())
                 {
                     Guard(true); if (castStarted < 0) castStarted = now;
-                    if (now - castStarted >= spell.Data.castingSeconds * player.SpellCastingMultiplier)
-                    { Guard(false); if (combat.TryCastSpell(spell.Data.defaultSlot, now - castStarted)) result.casts++; castStarted = -1; }
+                    if (now - castStarted >= 0f)
+                    { Guard(false); if (combat.TryCastSpell(SwipeDirection.Left, now - castStarted)) result.casts++; castStarted = -1; }
                     yield return null; continue;
                 }
                 castStarted = -1;

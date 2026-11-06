@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="6" result="Passed" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-03 00:06:39Z" end-time="2026-11-03 00:06:43Z" duration="4.3530964">
+  <test-suite type="TestSuite" id="1000" name="Dungeon Mortalis" fullname="Dungeon Mortalis" runstate="Runnable" testcasecount="193" result="Passed" start-time="2026-11-03 00:06:39Z" end-time="2026-11-03 00:06:43Z" duration="4.353096" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1214" name="DungeonSlash.Tests.Editor.dll" fullname="E:/Github/Proj_Behemoth/Library/ScriptAssemblies/DungeonSlash.Tests.Editor.dll" runstate="Runnable" testcasecount="193" result="Passed" start-time="2026-11-03 00:06:40Z" end-time="2026-11-03 00:06:43Z" duration="2.773027" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="51492" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1215" name="DungeonSlash" fullname="DungeonSlash" runstate="Runnable" testcasecount="193" result="Passed" start-time="2026-11-03 00:06:40Z" end-time="2026-11-03 00:06:43Z" duration="2.766125" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1216" name="Tests" fullname="DungeonSlash.Tests" runstate="Runnable" testcasecount="193" result="Passed" start-time="2026-11-03 00:06:40Z" end-time="2026-11-03 00:06:43Z" duration="2.759973" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1080" name="BehemothExpansionTests" fullname="DungeonSlash.Tests.BehemothExpansionTests" classname="DungeonSlash.Tests.BehemothExpansionTests" runstate="Runnable" testcasecount="20" result="Passed" start-time="2026-11-03 00:06:40Z" end-time="2026-11-03 00:06:43Z" duration="2.591268" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1083" name="Planner_FirstSixNormalsSingle_ThenGradualPacks_ElitesNeverRepeat" fullname="DungeonSlash.Tests.BehemothExpansionTests.Planner_FirstSixNormalsSingle_ThenGradualPacks_ElitesNeverRepeat" methodname="Planner_FirstSixNormalsSingle_ThenGradualPacks_ElitesNeverRepeat" classname="DungeonSlash.Tests.BehemothExpansionTests" runstate="Runnable" seed="1608484267" result="Passed" start-time="2026-11-03 00:06:41Z" end-time="2026-11-03 00:06:43Z" duration="1.585923" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1139" name="DungeonSlashCoreTests" fullname="DungeonSlash.Tests.DungeonSlashCoreTests" classname="DungeonSlash.Tests.DungeonSlashCoreTests" runstate="Runnable" testcasecount="66" result="Passed" start-time="2026-11-03 00:06:43Z" end-time="2026-11-03 00:06:43Z" duration="0.106653" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1174" name="DungeonGeneration_CreatesOneElitePerBasementFloor" fullname="DungeonSlash.Tests.DungeonSlashCoreTests.DungeonGeneration_CreatesOneElitePerBasementFloor" methodname="DungeonGeneration_CreatesOneElitePerBasementFloor" classname="DungeonSlash.Tests.DungeonSlashCoreTests" runstate="Runnable" seed="283030010" result="Passed" start-time="2026-11-03 00:06:43Z" end-time="2026-11-03 00:06:43Z" duration="0.077556" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1206" name="GrowthPacingTests" fullname="DungeonSlash.Tests.GrowthPacingTests" classname="DungeonSlash.Tests.GrowthPacingTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-03 00:06:43Z" end-time="2026-11-03 00:06:43Z" duration="0.054910" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1210" name="EligibleNormalEncounters_CannotCrossTwoLevelBoundariesFromAnyValidRemainder" fullname="DungeonSlash.Tests.GrowthPacingTests.EligibleNormalEncounters_CannotCrossTwoLevelBoundariesFromAnyValidRemainder" methodname="EligibleNormalEncounters_CannotCrossTwoLevelBoundariesFromAnyValidRemainder" classname="DungeonSlash.Tests.GrowthPacingTests" runstate="Runnable" seed="1927033278" result="Passed" start-time="2026-11-03 00:06:43Z" end-time="2026-11-03 00:06:43Z" duration="0.037718" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1208" name="GeneratedVolumeAndElites_AreAuthoredPerAct" fullname="DungeonSlash.Tests.GrowthPacingTests.GeneratedVolumeAndElites_AreAuthoredPerAct" methodname="GeneratedVolumeAndElites_AreAuthoredPerAct" classname="DungeonSlash.Tests.GrowthPacingTests" runstate="Runnable" seed="302517983" result="Passed" start-time="2026-11-03 00:06:43Z" end-time="2026-11-03 00:06:43Z" duration="0.004036" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1207" name="InstalledProgression_PreservesIncreasingRequirements_SeparatesShrineAndLoot" fullname="DungeonSlash.Tests.GrowthPacingTests.InstalledProgression_PreservesIncreasingRequirements_SeparatesShrineAndLoot" methodname="InstalledProgression_PreservesIncreasingRequirements_SeparatesShrineAndLoot" classname="DungeonSlash.Tests.GrowthPacingTests" runstate="Runnable" seed="306889355" result="Passed" start-time="2026-11-03 00:06:43Z" end-time="2026-11-03 00:06:43Z" duration="0.002554" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1209" name="NormalPools_ContainMixedPairsAndSameSpeciesPairsAndTriples" fullname="DungeonSlash.Tests.GrowthPacingTests.NormalPools_ContainMixedPairsAndSameSpeciesPairsAndTriples" methodname="NormalPools_ContainMixedPairsAndSameSpeciesPairsAndTriples" classname="DungeonSlash.Tests.GrowthPacingTests" runstate="Runnable" seed="1320802045" result="Passed" start-time="2026-11-03 00:06:43Z" end-time="2026-11-03 00:06:43Z" duration="0.002947" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: C:/Users/user/AppData/LocalLow/DefaultCompany/Dungeon Mortalis\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be94d06916ccda047b7f2043f1c68751, type: 3}
+  m_Name: "Data_Encounter_\uAC70\uBBF8_\uBB34\uB9AC_3e1c60"
+  m_EditorClassIdentifier: 
+  textKeys:
+  - propertyPath: displayName
+    key: "data.encounterdata.data_encounter_1\uB9C9_\uAC70\uBBF8_2\uCCB4.displayname"
+    lastText: "\uAC70\uBBF8 \uBB34\uB9AC"
+  - propertyPath: hint
+    key: "data.encounterdata.data_encounter_1\uB9C9_\uAC70\uBBF8_2\uCCB4.hint"
+    lastText: "\uB0AE\uC740 \uC790\uC138\uB85C \uB2EC\uB824\uB4DC\uB294 \uAC70\uBBF8.
+      \uAC15\uD0C0\uB97C \uC900\uBE44\uD558\uBA74 \uB178\uCD9C\uB41C \uC57D\uC810\uC744
+      \uBD80\uC218\uC790."
+  textOwnerGuid: 3e1c600746460af40b17077a7066ca60
+  id: Maze_e38eba67e08948347ab295b6c79c7e34_Pack2
+  displayName: "\uAC70\uBBF8 \uBB34\uB9AC"
+  hint: "\uB0AE\uC740 \uC790\uC138\uB85C \uB2EC\uB824\uB4DC\uB294 \uAC70\uBBF8. \uAC15\uD0C0\uB97C
+    \uC900\uBE44\uD558\uBA74 \uB178\uCD9C\uB41C \uC57D\uC810\uC744 \uBD80\uC218\uC790."
+  category: 1
+  minimumPlayerLevel: 4
+  members:
+  - monster: {fileID: 11400000, guid: e38eba67e08948347ab295b6c79c7e34, type: 2}
+    offset: {x: -204, y: 18.518677}
+    actionDelay: 0
+  - monster: {fileID: 11400000, guid: e38eba67e08948347ab295b6c79c7e34, type: 2}
+    offset: {x: 204, y: 18.518677}
+    actionDelay: 1.6

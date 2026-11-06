@@ -94,7 +94,7 @@ namespace DungeonSlash.Tests
 
             // Buying a spell replacement must charge only after accepting the choice.
             foreach (var spell in Content.spells)
-                if (run.Slot(spell.defaultSlot) == null) run.LearnSpell(spell);
+                if (run.Slot(SwipeDirection.Left) == null) run.LearnSpell(spell);
             DungeonRoom bookRoom = null; EquipmentData[] bookStock = null; var bookIndex = -1;
             for (var attempt = 0; attempt < 100 && bookIndex < 0; attempt++)
             {
@@ -104,12 +104,12 @@ namespace DungeonSlash.Tests
             }
             Assert.That(bookIndex, Is.GreaterThanOrEqualTo(0));
             Call(flow, "ShowShop", bookRoom);
-            var book = bookStock[bookIndex]; var oldSpell = run.Slot(book.grantedSpell.defaultSlot); var beforeBook = run.Gold;
+            var book = bookStock[bookIndex]; var oldSpell = run.Slot(SwipeDirection.Left); var beforeBook = run.Gold;
             Field<Button>(cards[bookIndex], "button").onClick.Invoke(); Assert.That(expansion.IsModalOpen, Is.True);
             expansion.choices[1].button.onClick.Invoke();
-            Assert.That(run.Gold, Is.EqualTo(beforeBook)); Assert.That(run.Slot(book.grantedSpell.defaultSlot), Is.EqualTo(oldSpell));
+            Assert.That(run.Gold, Is.EqualTo(beforeBook)); Assert.That(run.Slot(SwipeDirection.Left), Is.EqualTo(oldSpell));
             Field<Button>(cards[bookIndex], "button").onClick.Invoke(); expansion.choices[0].button.onClick.Invoke();
-            Assert.That(run.Gold, Is.EqualTo(beforeBook - book.price)); Assert.That(run.Slot(book.grantedSpell.defaultSlot), Is.EqualTo(book.grantedSpell));
+            Assert.That(run.Gold, Is.EqualTo(beforeBook - book.price)); Assert.That(run.Slot(SwipeDirection.Left), Is.EqualTo(book.grantedSpell));
             Assert.That(Field<Button>(cards[bookIndex], "button").interactable, Is.False);
             Matrix("상점 추가 확인: 포션 슬롯 부족, 주문 교체 취소 무차감·수락 시 1회 차감·품절");
             run.SpendGold(run.Gold); Call(flow, "ShowShop", room); yield return null;

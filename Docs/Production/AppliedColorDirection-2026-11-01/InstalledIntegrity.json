@@ -1,0 +1,1930 @@
+{
+  "checkedUTC": "2026-11-01T12:54:29.799925+00:00",
+  "scope": "Backgrounds and six player classes only; world/monster/UI work remains separate",
+  "summary": {
+    "Backgrounds": {
+      "roles": 41,
+      "changed": 41,
+      "kept": 0
+    },
+    "Actors": {
+      "roles": 50,
+      "changed": 45,
+      "kept": 5
+    }
+  },
+  "failures": [],
+  "entries": [
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Angular/RoomThemes/T_UI_Room_B1_물자보관칸.png",
+      "manifest": "B1Rooms/Installation.json",
+      "expected": "de3d8bd194ce59cbd39cde8596d26fd33489949b90dc0f275f4a57c4632a5b8c",
+      "meta": "539a58cc82a9e1603d9ed5e704c1139b35466b33b2f0f610e66fc621b44e0a7e",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "de3d8bd194ce59cbd39cde8596d26fd33489949b90dc0f275f4a57c4632a5b8c",
+      "actualMetaSha256": "539a58cc82a9e1603d9ed5e704c1139b35466b33b2f0f610e66fc621b44e0a7e",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Angular/RoomThemes/T_UI_Room_B1_옛경비실.png",
+      "manifest": "B1Rooms/Installation.json",
+      "expected": "162df1903cffe87ad9a7863892342521e79cdbd24b6305bb065b6023edd905a6",
+      "meta": "6dbf36788c18d9f26eccd72ad0a09e6a25ba5ed250510e5b5bd05ecd0c67ea50",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "162df1903cffe87ad9a7863892342521e79cdbd24b6305bb065b6023edd905a6",
+      "actualMetaSha256": "6dbf36788c18d9f26eccd72ad0a09e6a25ba5ed250510e5b5bd05ecd0c67ea50",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Angular/RoomThemes/T_UI_Room_B1_폐성급료고.png",
+      "manifest": "B1Rooms/Installation.json",
+      "expected": "f2fa62f55b6f42464a81ab17af7e056938d664a8a33e9c0f89a7775710d3b74a",
+      "meta": "55b5ae5b72c8132f4c0c025da3ebcf165e49224d5a7decb0bd425bb72c3c2cf4",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "f2fa62f55b6f42464a81ab17af7e056938d664a8a33e9c0f89a7775710d3b74a",
+      "actualMetaSha256": "55b5ae5b72c8132f4c0c025da3ebcf165e49224d5a7decb0bd425bb72c3c2cf4",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Angular/RoomThemes/T_UI_Room_B1_혈근번식실.png",
+      "manifest": "B1Rooms/Installation.json",
+      "expected": "1c70b984cbb88c71ea80e111d5bc6f771c86df2779705cbdee9685adccf0c79b",
+      "meta": "4fb760b97a23922bf35ddc3ac7c7c0b1e538b4ede2de25954a5f5783f4560b6e",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "1c70b984cbb88c71ea80e111d5bc6f771c86df2779705cbdee9685adccf0c79b",
+      "actualMetaSha256": "4fb760b97a23922bf35ddc3ac7c7c0b1e538b4ede2de25954a5f5783f4560b6e",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Angular/RoomThemes/T_UI_Room_공용_서약실.png",
+      "manifest": "B1Rooms/Installation.json",
+      "expected": "a904a3e3c38d6e038624a685eb651a3e29c0e8c5c6fa4733cf9c4123d1f835ed",
+      "meta": "a1cea02604507938c3994e45fd7c7b26363d430c2ce945bc9e82f3a6f4044f02",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "a904a3e3c38d6e038624a685eb651a3e29c0e8c5c6fa4733cf9c4123d1f835ed",
+      "actualMetaSha256": "a1cea02604507938c3994e45fd7c7b26363d430c2ce945bc9e82f3a6f4044f02",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Angular/RoomThemes/T_UI_Room_장식_경비천.png",
+      "manifest": "B1Rooms/Installation.json",
+      "expected": "eb40bcd733c9776265e85a1c5e352415e02bf29c7b985f6a1de5fee76177975b",
+      "meta": "20287b15211e6a32266aeb330cbf26ce7a1799b5bb6035dda2d1d26110c03440",
+      "canvas": [
+        887,
+        1774
+      ],
+      "keptOriginal": false,
+      "actualSha256": "eb40bcd733c9776265e85a1c5e352415e02bf29c7b985f6a1de5fee76177975b",
+      "actualMetaSha256": "20287b15211e6a32266aeb330cbf26ce7a1799b5bb6035dda2d1d26110c03440",
+      "actualCanvas": [
+        887,
+        1774
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Angular/RoomThemes/T_UI_Room_장식_돌문장.png",
+      "manifest": "B1Rooms/Installation.json",
+      "expected": "1f8321a8bc2d72c4f1a203beddcb2e37aa1cf4b3837988ea1a8dc079f38c8b35",
+      "meta": "fd1797296657371a9b9db695588cd84ad77838c89459c820448dc8aa20890104",
+      "canvas": [
+        1086,
+        1448
+      ],
+      "keptOriginal": false,
+      "actualSha256": "1f8321a8bc2d72c4f1a203beddcb2e37aa1cf4b3837988ea1a8dc079f38c8b35",
+      "actualMetaSha256": "fd1797296657371a9b9db695588cd84ad77838c89459c820448dc8aa20890104",
+      "actualCanvas": [
+        1086,
+        1448
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Exploration/T_UI_Room_B1_Camp.png",
+      "manifest": "B1Rooms/Installation.json",
+      "expected": "e55a70a803b7d5a2abfa961378478ffdd2934a8ed2db3bc6c8f9d71d3793c9cf",
+      "meta": "ff53b9ea367580970d1c5e2904ed9eb6fbf1e4f0613e55022a9d47beb1713f38",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "e55a70a803b7d5a2abfa961378478ffdd2934a8ed2db3bc6c8f9d71d3793c9cf",
+      "actualMetaSha256": "ff53b9ea367580970d1c5e2904ed9eb6fbf1e4f0613e55022a9d47beb1713f38",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Exploration/T_UI_Room_B1기록더미내부.png",
+      "manifest": "B1Rooms/Installation.json",
+      "expected": "eb4c0b2a700964398b6cb8e618f14a76fcef1d55f14e859b9b0718f62bbc7ee5",
+      "meta": "ee23a94c3d26ecf87372241d1c92a11d97327d2f08aed0a4c2b6484b2056e3df",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "eb4c0b2a700964398b6cb8e618f14a76fcef1d55f14e859b9b0718f62bbc7ee5",
+      "actualMetaSha256": "ee23a94c3d26ecf87372241d1c92a11d97327d2f08aed0a4c2b6484b2056e3df",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Exploration/T_UI_Room_B1보스내부.png",
+      "manifest": "B1Rooms/Installation.json",
+      "expected": "f151e3d8dfcf39d3af071a8459c27c8c7cf47f41b77ec71c2d5474933874fcb9",
+      "meta": "7c100af2ffa9033b0ff298af617ed433225774bdf2d2fbde393f8fe86d98698d",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "f151e3d8dfcf39d3af071a8459c27c8c7cf47f41b77ec71c2d5474933874fcb9",
+      "actualMetaSha256": "7c100af2ffa9033b0ff298af617ed433225774bdf2d2fbde393f8fe86d98698d",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Exploration/T_UI_Room_B1운반틀내부.png",
+      "manifest": "B1Rooms/Installation.json",
+      "expected": "8bb6b7a9f36521c12582e3caf375231b3edc117476779990063c2b9e343baaf5",
+      "meta": "5643fb1fdf17cec147b17c9b7485cdf106c437a6a9226657e577d971aa7d2846",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "8bb6b7a9f36521c12582e3caf375231b3edc117476779990063c2b9e343baaf5",
+      "actualMetaSha256": "5643fb1fdf17cec147b17c9b7485cdf106c437a6a9226657e577d971aa7d2846",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Angular/Backdrops/B2-Walls.png",
+      "manifest": "B2/Installed.json",
+      "expected": "e3efef1b7b9db6611bdbc2389d2815b269b4478d4f64a2df583b2f00f2ffdc7f",
+      "meta": "bb40a5ff9d4bb394aa154f3f4ced06d4c3d2de493e8fbab0e8c76c436f4e0e99",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "e3efef1b7b9db6611bdbc2389d2815b269b4478d4f64a2df583b2f00f2ffdc7f",
+      "actualMetaSha256": "bb40a5ff9d4bb394aa154f3f4ced06d4c3d2de493e8fbab0e8c76c436f4e0e99",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Angular/Backdrops/B2-Forward.png",
+      "manifest": "B2/Installed.json",
+      "expected": "2db550d36ca6dd63b5c643ac67b7f19d41e0c0fe8c1d1510d662d280c1507f2f",
+      "meta": "36b0b22f135bc89378d275b41dec72d11a417e06850725cfd029eae0bffb4f0d",
+      "canvas": [
+        1672,
+        940
+      ],
+      "keptOriginal": false,
+      "actualSha256": "2db550d36ca6dd63b5c643ac67b7f19d41e0c0fe8c1d1510d662d280c1507f2f",
+      "actualMetaSha256": "36b0b22f135bc89378d275b41dec72d11a417e06850725cfd029eae0bffb4f0d",
+      "actualCanvas": [
+        1672,
+        940
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Angular/Backdrops/B2-Left.png",
+      "manifest": "B2/Installed.json",
+      "expected": "8435a0914f9e9e9930f3cb1dc2648257125591fe3ae9b0cb3e434e985b8f7286",
+      "meta": "c9f0eecfe3a13200d90a8c792b84d85fc7ab80089bdc38414dea9925fda02cb8",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "8435a0914f9e9e9930f3cb1dc2648257125591fe3ae9b0cb3e434e985b8f7286",
+      "actualMetaSha256": "c9f0eecfe3a13200d90a8c792b84d85fc7ab80089bdc38414dea9925fda02cb8",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Angular/Backdrops/B2-Right.png",
+      "manifest": "B2/Installed.json",
+      "expected": "4c8fa675aa51a78120140d40c99a22dacfaac1a55118c9306202288672f06618",
+      "meta": "1555be7f52838d2546bed658b2b7f1ce967e55b95b880b0a0245a05e5f9c8c47",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "4c8fa675aa51a78120140d40c99a22dacfaac1a55118c9306202288672f06618",
+      "actualMetaSha256": "1555be7f52838d2546bed658b2b7f1ce967e55b95b880b0a0245a05e5f9c8c47",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Angular/RoomThemes/T_UI_Room_B2_물자보관칸.png",
+      "manifest": "B2/Installed.json",
+      "expected": "a2be7a4b4d74ec326ec46fe16ec0bbe6e7d0777b7104923b0a3336ecfe27845c",
+      "meta": "a829067d9b280d4f6d259b602b4d9e294fd1269cc78751242735b54cdace1224",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "a2be7a4b4d74ec326ec46fe16ec0bbe6e7d0777b7104923b0a3336ecfe27845c",
+      "actualMetaSha256": "a829067d9b280d4f6d259b602b4d9e294fd1269cc78751242735b54cdace1224",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Angular/RoomThemes/T_UI_Room_B2_서약실.png",
+      "manifest": "B2/Installed.json",
+      "expected": "0284f6c4c6bfc38a998ab55b445924778d06401ccd4917377c030e8fe718573e",
+      "meta": "a0fe47a9008fefcdfb1592659e376c5303e7a266ae22320fc9d8786e64d95130",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "0284f6c4c6bfc38a998ab55b445924778d06401ccd4917377c030e8fe718573e",
+      "actualMetaSha256": "a0fe47a9008fefcdfb1592659e376c5303e7a266ae22320fc9d8786e64d95130",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Angular/RoomThemes/T_UI_Room_B2_옛경비실.png",
+      "manifest": "B2/Installed.json",
+      "expected": "d4be85221d6dbc2d545278c03a1a7b08251a4208e40a63572f3f0886fc4a89e2",
+      "meta": "1308f1207241ca27c8233b615c5be5893a3cd640bb6bda9ff741818ca754853f",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "d4be85221d6dbc2d545278c03a1a7b08251a4208e40a63572f3f0886fc4a89e2",
+      "actualMetaSha256": "1308f1207241ca27c8233b615c5be5893a3cd640bb6bda9ff741818ca754853f",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Angular/RoomThemes/T_UI_Room_B2_폐성급료고.png",
+      "manifest": "B2/Installed.json",
+      "expected": "a57d7015eb3cb30acf4b8314bf2fecf4e1552c6b0b6405b3f718c29fef8963b8",
+      "meta": "92487fac05b118a939c371ab50c2c30f7707e6b0274b4619fd4b8ae6dbd91f6c",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "a57d7015eb3cb30acf4b8314bf2fecf4e1552c6b0b6405b3f718c29fef8963b8",
+      "actualMetaSha256": "92487fac05b118a939c371ab50c2c30f7707e6b0274b4619fd4b8ae6dbd91f6c",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Angular/RoomThemes/T_UI_Room_B2_혈근번식실.png",
+      "manifest": "B2/Installed.json",
+      "expected": "858bcb811cf51b7b40d96b1842536edb0adfa277556245c7e5c61b32265825ff",
+      "meta": "9a59e2e22cd14c2792cdb821ad0568ac6636b84c9bb7c855975a702c7b04d593",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "858bcb811cf51b7b40d96b1842536edb0adfa277556245c7e5c61b32265825ff",
+      "actualMetaSha256": "9a59e2e22cd14c2792cdb821ad0568ac6636b84c9bb7c855975a702c7b04d593",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Exploration/T_UI_Room_B2_Camp.png",
+      "manifest": "B2/Installed.json",
+      "expected": "0816613af61ac61143ad539ce54e36211d663d8fe9cb693646d139dbf9339614",
+      "meta": "8b7cd10629ce178f101e92a0f5c2b45ec9c3018f78118b418fc5e2020248ae33",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "0816613af61ac61143ad539ce54e36211d663d8fe9cb693646d139dbf9339614",
+      "actualMetaSha256": "8b7cd10629ce178f101e92a0f5c2b45ec9c3018f78118b418fc5e2020248ae33",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Exploration/T_UI_Room_B2기록더미내부.png",
+      "manifest": "B2/Installed.json",
+      "expected": "b2d3c95c8fbe4198f867e918ddd1b8833e965e3748cb570024b49921438d292a",
+      "meta": "ad3c8750aac87afca2b253d91272ed236c6b4870a145c4a88924313b93133c73",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "b2d3c95c8fbe4198f867e918ddd1b8833e965e3748cb570024b49921438d292a",
+      "actualMetaSha256": "ad3c8750aac87afca2b253d91272ed236c6b4870a145c4a88924313b93133c73",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Exploration/T_UI_Room_B2보스내부.png",
+      "manifest": "B2/Installed.json",
+      "expected": "7cd4246f161b0d9acb7f44f609521f93a9a5374ff32c43b91b5ab40dbe1a1fbb",
+      "meta": "d760b7918afe1d35228a52103a5b21097ae6f6061c48e26e254e4d74a2f0c459",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "7cd4246f161b0d9acb7f44f609521f93a9a5374ff32c43b91b5ab40dbe1a1fbb",
+      "actualMetaSha256": "d760b7918afe1d35228a52103a5b21097ae6f6061c48e26e254e4d74a2f0c459",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Exploration/T_UI_Room_B2운반틀내부.png",
+      "manifest": "B2/Installed.json",
+      "expected": "47cd46bba712562700661ab57dd7fdc9bfa1554639c5eb22662d688b4ff8e6e7",
+      "meta": "09e5fd7da86c469b043fe942973195bfcc7a09b7c660113450524b96d24f9bb7",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "47cd46bba712562700661ab57dd7fdc9bfa1554639c5eb22662d688b4ff8e6e7",
+      "actualMetaSha256": "09e5fd7da86c469b043fe942973195bfcc7a09b7c660113450524b96d24f9bb7",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Angular/Backdrops/B3-Walls.png",
+      "manifest": "B3/Installed.json",
+      "expected": "c2640bdb8b4aaead70d47dc3738dfb64330fb63805bdee9be04d62d5e1f57b22",
+      "meta": "d96269d84f242ac3e53f365a06d984fc3084c01e66f105d39427d7efbac9525e",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "c2640bdb8b4aaead70d47dc3738dfb64330fb63805bdee9be04d62d5e1f57b22",
+      "actualMetaSha256": "d96269d84f242ac3e53f365a06d984fc3084c01e66f105d39427d7efbac9525e",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Angular/RoomThemes/T_UI_Room_B3_옛경비실.png",
+      "manifest": "B3/Installed.json",
+      "expected": "c292792f455de12e946bca7da765e3a0bfe58a61192916b5621f2ace82b9bef7",
+      "meta": "3f3654ad0f9b6d601498b0d2ec3bea5153c1eab0533ee8b1b6a3f36fa752001c",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "c292792f455de12e946bca7da765e3a0bfe58a61192916b5621f2ace82b9bef7",
+      "actualMetaSha256": "3f3654ad0f9b6d601498b0d2ec3bea5153c1eab0533ee8b1b6a3f36fa752001c",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Angular/RoomThemes/T_UI_Room_B3_물자보관칸.png",
+      "manifest": "B3/Installed.json",
+      "expected": "1eb840ff45173fddfeb50d6a3cee8f5137184a0ea378f239584855507e2472a1",
+      "meta": "bfe7a2b0392b429cd34fb91022555e422b2ff114216e1756f4321e558930f0b8",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "1eb840ff45173fddfeb50d6a3cee8f5137184a0ea378f239584855507e2472a1",
+      "actualMetaSha256": "bfe7a2b0392b429cd34fb91022555e422b2ff114216e1756f4321e558930f0b8",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Angular/RoomThemes/T_UI_Room_B3_폐성급료고.png",
+      "manifest": "B3/Installed.json",
+      "expected": "256efd7dd0ac634fd1ce9e05af724181ce3ef2f83b24c009a91a3527ddb355a3",
+      "meta": "de18b35137997df5219fb87a9140e310a59144b1725b8c630478ea3648c75734",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "256efd7dd0ac634fd1ce9e05af724181ce3ef2f83b24c009a91a3527ddb355a3",
+      "actualMetaSha256": "de18b35137997df5219fb87a9140e310a59144b1725b8c630478ea3648c75734",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Angular/RoomThemes/T_UI_Room_B3_혈근번식실.png",
+      "manifest": "B3/Installed.json",
+      "expected": "9e2867a47becc14228f7e5c47e8c6ca396cc467e4464ebf61aaf34a048aafb28",
+      "meta": "01529025260e39716db806cf3411fe887db250faebb9bc7ec8cf4e23c73f21b0",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "9e2867a47becc14228f7e5c47e8c6ca396cc467e4464ebf61aaf34a048aafb28",
+      "actualMetaSha256": "01529025260e39716db806cf3411fe887db250faebb9bc7ec8cf4e23c73f21b0",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Angular/RoomThemes/T_UI_Room_B3_서약실.png",
+      "manifest": "B3/Installed.json",
+      "expected": "3c4e6a0d993a965660c80d728eeaeb1db5a0f1b120d95b17a85b608672556f3c",
+      "meta": "0d65f60a6c917aecd937734f7ac2b1906be8387d69912c23ca782622c938ffdf",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "3c4e6a0d993a965660c80d728eeaeb1db5a0f1b120d95b17a85b608672556f3c",
+      "actualMetaSha256": "0d65f60a6c917aecd937734f7ac2b1906be8387d69912c23ca782622c938ffdf",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Exploration/T_UI_Room_B3_Camp.png",
+      "manifest": "B3/Installed.json",
+      "expected": "44840779b32a8620ed19cf8717bf02e099207149cb8d0687de87f059194d8fe3",
+      "meta": "e752c01724f0d2357638f603390283bf53ebb9c45e6225c98bdc2b5f2d45c21b",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "44840779b32a8620ed19cf8717bf02e099207149cb8d0687de87f059194d8fe3",
+      "actualMetaSha256": "e752c01724f0d2357638f603390283bf53ebb9c45e6225c98bdc2b5f2d45c21b",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Exploration/T_UI_Room_B3기록더미내부.png",
+      "manifest": "B3/Installed.json",
+      "expected": "240b11a1c4b22bd1b092d4ef9ec63ae8c68b5fe97158aae94acca5564449ff3f",
+      "meta": "6cadec87d51966117144ca9b67e4b3886ffa0679c4fc98396642b488d1e48025",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "240b11a1c4b22bd1b092d4ef9ec63ae8c68b5fe97158aae94acca5564449ff3f",
+      "actualMetaSha256": "6cadec87d51966117144ca9b67e4b3886ffa0679c4fc98396642b488d1e48025",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Exploration/T_UI_Room_B3보스내부.png",
+      "manifest": "B3/Installed.json",
+      "expected": "b760be9585c96d9ad40fd8d9104b686c0b3bf2c5ce8b3c9517c555b6297370f7",
+      "meta": "a0184feb879a21deaf94feb2ff4d22e5d52970b9fc89c297f8bfa35d95f18334",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "b760be9585c96d9ad40fd8d9104b686c0b3bf2c5ce8b3c9517c555b6297370f7",
+      "actualMetaSha256": "a0184feb879a21deaf94feb2ff4d22e5d52970b9fc89c297f8bfa35d95f18334",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Exploration/T_UI_Room_B3운반틀내부.png",
+      "manifest": "B3/Installed.json",
+      "expected": "5244aad25c524b9b78ca5edf457acaa71adb3663ec726f79e6dbe0aaa054f020",
+      "meta": "1049c8ddae814e0609fe742ea250ed1c519c87f8578fbb74289332d13420be0c",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "5244aad25c524b9b78ca5edf457acaa71adb3663ec726f79e6dbe0aaa054f020",
+      "actualMetaSha256": "1049c8ddae814e0609fe742ea250ed1c519c87f8578fbb74289332d13420be0c",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Angular/Backdrops/B3-Forward.png",
+      "manifest": "B3/Installed.json",
+      "expected": "e9ce6d164724d46709858fa58152d9de5e1bf3acddf031401187b78a13bf84e4",
+      "meta": "052cf075046c68f04dc2f9e02a3e08d27c8e347c6d41d7faf6ee9803e7072b2f",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "e9ce6d164724d46709858fa58152d9de5e1bf3acddf031401187b78a13bf84e4",
+      "actualMetaSha256": "052cf075046c68f04dc2f9e02a3e08d27c8e347c6d41d7faf6ee9803e7072b2f",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Angular/Backdrops/B3-Left.png",
+      "manifest": "B3/Installed.json",
+      "expected": "ce42b812acba144af1a3123e2fac183b877172e3a73e8cefde399dbd27696946",
+      "meta": "dc81461e58da3e4c735c7a7d0b35588a072761a4142839b6264475130fecb98f",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "ce42b812acba144af1a3123e2fac183b877172e3a73e8cefde399dbd27696946",
+      "actualMetaSha256": "dc81461e58da3e4c735c7a7d0b35588a072761a4142839b6264475130fecb98f",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Angular/Backdrops/B3-Right.png",
+      "manifest": "B3/Installed.json",
+      "expected": "6e1dadb46bb7948660d862daa706741d6f8d48c18250308c6d19e95559c249cc",
+      "meta": "0cd1ab40df55097408cc9f7da5f692662b3fd07959a149cc801e250b860e35f8",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "6e1dadb46bb7948660d862daa706741d6f8d48c18250308c6d19e95559c249cc",
+      "actualMetaSha256": "0cd1ab40df55097408cc9f7da5f692662b3fd07959a149cc801e250b860e35f8",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Warrior_Idle.png",
+      "manifest": "Actors/Warrior-Idle-Installed.json",
+      "expected": "d2bfa3d881beb99e6a77ef49245ad177dd19ba20853f56f1f4a3c67ec4257bf8",
+      "meta": "ef20f6b572542fa446abec108ac34d7d2f2320a07e8683c10df1c131eb08acbf",
+      "canvas": [
+        2896,
+        1304
+      ],
+      "keptOriginal": false,
+      "actualSha256": "d2bfa3d881beb99e6a77ef49245ad177dd19ba20853f56f1f4a3c67ec4257bf8",
+      "actualMetaSha256": "ef20f6b572542fa446abec108ac34d7d2f2320a07e8683c10df1c131eb08acbf",
+      "actualCanvas": [
+        2896,
+        1304
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Warrior_Ready.png",
+      "manifest": "Warrior/Installed.json",
+      "expected": "169fec27d07cb78acec6f767bbb8a55b13c2607108e04a145de86ec4e7f1d597",
+      "meta": "d2b7c1530232af7f0da490b4a979ce2628a843faf0675d1ae5ec7f6eed504131",
+      "canvas": [
+        2896,
+        1304
+      ],
+      "keptOriginal": false,
+      "actualSha256": "169fec27d07cb78acec6f767bbb8a55b13c2607108e04a145de86ec4e7f1d597",
+      "actualMetaSha256": "d2b7c1530232af7f0da490b4a979ce2628a843faf0675d1ae5ec7f6eed504131",
+      "actualCanvas": [
+        2896,
+        1304
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Warrior_Attack.png",
+      "manifest": "Warrior/Installed.json",
+      "expected": "af8b11cb82c9ca18b87280853d52e677ae97be10c64acf67a758b5945a803836",
+      "meta": "a38883d95b6680f773151e80e824a5e9c65a381fe003f5e0eeb32d9255f9996e",
+      "canvas": [
+        2896,
+        1304
+      ],
+      "keptOriginal": false,
+      "actualSha256": "af8b11cb82c9ca18b87280853d52e677ae97be10c64acf67a758b5945a803836",
+      "actualMetaSha256": "a38883d95b6680f773151e80e824a5e9c65a381fe003f5e0eeb32d9255f9996e",
+      "actualCanvas": [
+        2896,
+        1304
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Warrior_Guard.png",
+      "manifest": "Warrior/Installed.json",
+      "expected": "a372740293dd9e9efdd2eb34330c2463772536577d066e74f62df50460dd4ea8",
+      "meta": "bcc9407e8be2e2f907d3a0c3aa74908c41757e7ca7724c879b7ae9bf89d46b83",
+      "canvas": [
+        2896,
+        1304
+      ],
+      "keptOriginal": false,
+      "actualSha256": "a372740293dd9e9efdd2eb34330c2463772536577d066e74f62df50460dd4ea8",
+      "actualMetaSha256": "bcc9407e8be2e2f907d3a0c3aa74908c41757e7ca7724c879b7ae9bf89d46b83",
+      "actualCanvas": [
+        2896,
+        1304
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Warrior_ReadyLeftToRight.png",
+      "manifest": "Warrior/Installed.json",
+      "expected": "d8161f7dce1ba8f278fa3b5936a74257f1ffe97a5149f2d9995dccacd87e0673",
+      "meta": "1430566da75e7dd3800e34f3f4a81d6d96bdc1c336091fea6ab23a0507e3c475",
+      "canvas": [
+        2896,
+        1304
+      ],
+      "keptOriginal": false,
+      "actualSha256": "d8161f7dce1ba8f278fa3b5936a74257f1ffe97a5149f2d9995dccacd87e0673",
+      "actualMetaSha256": "1430566da75e7dd3800e34f3f4a81d6d96bdc1c336091fea6ab23a0507e3c475",
+      "actualCanvas": [
+        2896,
+        1304
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Warrior_AttackLeftToRight.png",
+      "manifest": "Warrior/Installed.json",
+      "expected": "316f9afadc7f153ce4a39d4577bb42da54a6d057c62104564a23ff1c7dcca074",
+      "meta": "076215acaf527387a8a62ed7ae06a92e6e3ad335a284c41bb8aab3c228ac9583",
+      "canvas": [
+        2896,
+        1304
+      ],
+      "keptOriginal": false,
+      "actualSha256": "316f9afadc7f153ce4a39d4577bb42da54a6d057c62104564a23ff1c7dcca074",
+      "actualMetaSha256": "076215acaf527387a8a62ed7ae06a92e6e3ad335a284c41bb8aab3c228ac9583",
+      "actualCanvas": [
+        2896,
+        1304
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/Heroes/T_Sprite_Character_Warrior_Portrait.png",
+      "manifest": "Warrior/Installed.json",
+      "expected": "f19938d4b94567fd92e41a2c847e87cba3021aff2e8619c8ae00142a0f9fcf00",
+      "meta": "08fbdba888de947dacd0784deee81f988ebe7983df60bec077cf7d9a287cfed9",
+      "canvas": [
+        640,
+        640
+      ],
+      "keptOriginal": false,
+      "actualSha256": "f19938d4b94567fd92e41a2c847e87cba3021aff2e8619c8ae00142a0f9fcf00",
+      "actualMetaSha256": "08fbdba888de947dacd0784deee81f988ebe7983df60bec077cf7d9a287cfed9",
+      "actualCanvas": [
+        640,
+        640
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/UI/Outgame/T_UI_CharacterButton_Warrior.png",
+      "manifest": "Warrior/Installed.json",
+      "expected": "d74441ed9fff1c51f99f29a57a8131a13c7bdca3cd093e8821c5164624e03785",
+      "meta": "93274fa7e041df68fe0a4b636f3cec9a559dd4407e2a59155ea8af5f3078fa2a",
+      "canvas": [
+        600,
+        600
+      ],
+      "keptOriginal": false,
+      "actualSha256": "d74441ed9fff1c51f99f29a57a8131a13c7bdca3cd093e8821c5164624e03785",
+      "actualMetaSha256": "93274fa7e041df68fe0a4b636f3cec9a559dd4407e2a59155ea8af5f3078fa2a",
+      "actualCanvas": [
+        600,
+        600
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/UI/Outgame/T_UI_CharacterSelection_Warrior.png",
+      "manifest": "Warrior/Installed.json",
+      "expected": "2de70433e1da91b560fc90a7d995701849a0183bf3e266b2e87e6796830987fc",
+      "meta": "4ac80ddc62a34ac812a8013a35e5e5f7dc382bc65bab3abb807d1300e286a711",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "2de70433e1da91b560fc90a7d995701849a0183bf3e266b2e87e6796830987fc",
+      "actualMetaSha256": "4ac80ddc62a34ac812a8013a35e5e5f7dc382bc65bab3abb807d1300e286a711",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/UI/Portraits/Angular/T_UI_Portrait_Warrior.png",
+      "manifest": "Warrior/Installed.json",
+      "expected": "5833c13e0a938b9649701f66870124e35ab019e38a221ec3bbedcf80b7658d65",
+      "meta": "5cd298619dec6f372c2d27f9e296271453a598dbf495c5ed9d463c2a809d4079",
+      "canvas": [
+        420,
+        420
+      ],
+      "keptOriginal": false,
+      "actualSha256": "5833c13e0a938b9649701f66870124e35ab019e38a221ec3bbedcf80b7658d65",
+      "actualMetaSha256": "5cd298619dec6f372c2d27f9e296271453a598dbf495c5ed9d463c2a809d4079",
+      "actualCanvas": [
+        420,
+        420
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Barbarian_Idle.png",
+      "manifest": "Barbarian/Installed.json",
+      "expected": "fe83f783bf6a269eee4e6a1475c2c0096d97fc0f5049d604e8b2d853d8de7328",
+      "meta": "05c136197c8e28184ba46b2b28172b47debc5c8964731a8c5e5d11fa89c1ea6a",
+      "canvas": [
+        2896,
+        1304
+      ],
+      "keptOriginal": false,
+      "actualSha256": "fe83f783bf6a269eee4e6a1475c2c0096d97fc0f5049d604e8b2d853d8de7328",
+      "actualMetaSha256": "05c136197c8e28184ba46b2b28172b47debc5c8964731a8c5e5d11fa89c1ea6a",
+      "actualCanvas": [
+        2896,
+        1304
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Barbarian_Ready.png",
+      "manifest": "Barbarian/Installed.json",
+      "expected": "9ff11265262f08c8d0ee1ad149e807e78431f2b10c9df533dbc5003e9a111ca2",
+      "meta": "dd310f22e3354e0c2a64657e2720ad087f374e9b458733ff83a9e250ac515dff",
+      "canvas": [
+        2896,
+        1304
+      ],
+      "keptOriginal": false,
+      "actualSha256": "9ff11265262f08c8d0ee1ad149e807e78431f2b10c9df533dbc5003e9a111ca2",
+      "actualMetaSha256": "dd310f22e3354e0c2a64657e2720ad087f374e9b458733ff83a9e250ac515dff",
+      "actualCanvas": [
+        2896,
+        1304
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Barbarian_Attack.png",
+      "manifest": "Barbarian/Installed.json",
+      "expected": "d98c92dce970f4f5d90540030bedf8a5af134b80e43259fbccd797ccaba003ec",
+      "meta": "93be06c5432335f06981f7af97ac3dfc86e0168239285c7ba90ae4afe4a2b1dd",
+      "canvas": [
+        2896,
+        1304
+      ],
+      "keptOriginal": false,
+      "actualSha256": "d98c92dce970f4f5d90540030bedf8a5af134b80e43259fbccd797ccaba003ec",
+      "actualMetaSha256": "93be06c5432335f06981f7af97ac3dfc86e0168239285c7ba90ae4afe4a2b1dd",
+      "actualCanvas": [
+        2896,
+        1304
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Barbarian_Guard.png",
+      "manifest": "Barbarian/Installed.json",
+      "expected": "b975e430c3d64e3f39cc8d36d911c72de8dac7f81455224408d63320cb260073",
+      "meta": "3d7cdd2c8a35989b90f48483d301a5724549e3c7a30ed1ec59d4524c0ba4a202",
+      "canvas": [
+        2896,
+        1304
+      ],
+      "keptOriginal": false,
+      "actualSha256": "b975e430c3d64e3f39cc8d36d911c72de8dac7f81455224408d63320cb260073",
+      "actualMetaSha256": "3d7cdd2c8a35989b90f48483d301a5724549e3c7a30ed1ec59d4524c0ba4a202",
+      "actualCanvas": [
+        2896,
+        1304
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/Heroes/T_Sprite_Character_Barbarian_Portrait.png",
+      "manifest": "Barbarian/Installed.json",
+      "expected": "7b09d31df4b1fd5b160bccebc0d08c06c36dd3daf79305b05d56b1fa72ef93d3",
+      "meta": "826ec3763d825abfe047fe65b4df813a1d1d318ed01f34a5a3793b452a0b3d57",
+      "canvas": [
+        640,
+        640
+      ],
+      "keptOriginal": false,
+      "actualSha256": "7b09d31df4b1fd5b160bccebc0d08c06c36dd3daf79305b05d56b1fa72ef93d3",
+      "actualMetaSha256": "826ec3763d825abfe047fe65b4df813a1d1d318ed01f34a5a3793b452a0b3d57",
+      "actualCanvas": [
+        640,
+        640
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/UI/Outgame/T_UI_CharacterButton_Barbarian.png",
+      "manifest": "Barbarian/Installed.json",
+      "expected": "ae458a0590b61a2b21a1fd2cdb215ea101bb320a1949ed2234d5234ec0b8c6a1",
+      "meta": "e2e022640bfaf6b516a88067063581899a18e27cb5b402631161123ed0cc2ef0",
+      "canvas": [
+        630,
+        630
+      ],
+      "keptOriginal": false,
+      "actualSha256": "ae458a0590b61a2b21a1fd2cdb215ea101bb320a1949ed2234d5234ec0b8c6a1",
+      "actualMetaSha256": "e2e022640bfaf6b516a88067063581899a18e27cb5b402631161123ed0cc2ef0",
+      "actualCanvas": [
+        630,
+        630
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/UI/Outgame/T_UI_CharacterSelection_Barbarian.png",
+      "manifest": "Barbarian/Installed.json",
+      "expected": "2ed2846c2b4acca5ea97205d2268a4e85d8307d4f356d72e2bfee650b215d16b",
+      "meta": "fe46af8a87d6478a3b1eee7bf0c0d0a870ac0d86018c5651b09eeecce3bc054b",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "2ed2846c2b4acca5ea97205d2268a4e85d8307d4f356d72e2bfee650b215d16b",
+      "actualMetaSha256": "fe46af8a87d6478a3b1eee7bf0c0d0a870ac0d86018c5651b09eeecce3bc054b",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/UI/Portraits/Angular/T_UI_Portrait_Barbarian.png",
+      "manifest": "Barbarian/Installed.json",
+      "expected": "e382d5c6a94d82ddbcec5dafc7db4f730a46afd1852c1c6d389db381737a255c",
+      "meta": "eaf52993d5de7411bd8bf94c92616bcdaad20290430c824d65cfe6c7de332a0a",
+      "canvas": [
+        375,
+        375
+      ],
+      "keptOriginal": false,
+      "actualSha256": "e382d5c6a94d82ddbcec5dafc7db4f730a46afd1852c1c6d389db381737a255c",
+      "actualMetaSha256": "eaf52993d5de7411bd8bf94c92616bcdaad20290430c824d65cfe6c7de332a0a",
+      "actualCanvas": [
+        375,
+        375
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/Heroes/T_Sprite_Character_Wizard_Portrait.png",
+      "manifest": "Wizard/Installed.json",
+      "expected": "17408d56c9fd107df01ae80c9fb4f8abc467a5d30ebcc760309d5e9a4d673ea3",
+      "meta": "5f81dffe4bf9d3b73f56e17dc0bc9abaa71859d2538b09d958a14700045f20bd",
+      "canvas": [
+        640,
+        640
+      ],
+      "keptOriginal": false,
+      "actualSha256": "17408d56c9fd107df01ae80c9fb4f8abc467a5d30ebcc760309d5e9a4d673ea3",
+      "actualMetaSha256": "5f81dffe4bf9d3b73f56e17dc0bc9abaa71859d2538b09d958a14700045f20bd",
+      "actualCanvas": [
+        640,
+        640
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Wizard_Idle.png",
+      "manifest": "Wizard/Installed.json",
+      "expected": "71c5c89f8ed5f950db2ee2e3d05fb153ded47007d89a23d3578a1611240f492e",
+      "meta": "861fc57f3661e626834b21627903dbf1a26d07a9d8530903566501ea337d375e",
+      "canvas": [
+        2896,
+        1304
+      ],
+      "keptOriginal": false,
+      "actualSha256": "71c5c89f8ed5f950db2ee2e3d05fb153ded47007d89a23d3578a1611240f492e",
+      "actualMetaSha256": "861fc57f3661e626834b21627903dbf1a26d07a9d8530903566501ea337d375e",
+      "actualCanvas": [
+        2896,
+        1304
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Wizard_Attack.png",
+      "manifest": "Wizard/Installed.json",
+      "expected": "0cef9981308b1916ced9ad6828fc04d2de3b5f5367731c5de20c9e24be5522d8",
+      "meta": "5b38d3c195f75390e6d3c3de3b2471ca1f30f146cc4d27fefcbb3c56bb27efad",
+      "canvas": [
+        2896,
+        1304
+      ],
+      "keptOriginal": false,
+      "actualSha256": "0cef9981308b1916ced9ad6828fc04d2de3b5f5367731c5de20c9e24be5522d8",
+      "actualMetaSha256": "5b38d3c195f75390e6d3c3de3b2471ca1f30f146cc4d27fefcbb3c56bb27efad",
+      "actualCanvas": [
+        2896,
+        1304
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/UI/Outgame/T_UI_CharacterButton_Wizard.png",
+      "manifest": "Wizard/Installed.json",
+      "expected": "0f3895ba077735a106e1edb4c97446f6b03304aac94dd4fb8a2e730a0914b918",
+      "meta": "736ed1f4c865308ed852c1bfd417f6b4977bc45295a19dfaf67b121ce967d887",
+      "canvas": [
+        600,
+        600
+      ],
+      "keptOriginal": false,
+      "actualSha256": "0f3895ba077735a106e1edb4c97446f6b03304aac94dd4fb8a2e730a0914b918",
+      "actualMetaSha256": "736ed1f4c865308ed852c1bfd417f6b4977bc45295a19dfaf67b121ce967d887",
+      "actualCanvas": [
+        600,
+        600
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Wizard_Guard.png",
+      "manifest": "Wizard/Installed.json",
+      "expected": "fa3eae743ee76ea275eb80f5e7b1562789327634f3589f6ca5d0cf85dbc4193b",
+      "meta": "cff3cfd3ee3bc9dff00a9b4faed165b6c106d26701d12a080e508f6b1ca26b00",
+      "canvas": [
+        2896,
+        1304
+      ],
+      "keptOriginal": false,
+      "actualSha256": "fa3eae743ee76ea275eb80f5e7b1562789327634f3589f6ca5d0cf85dbc4193b",
+      "actualMetaSha256": "cff3cfd3ee3bc9dff00a9b4faed165b6c106d26701d12a080e508f6b1ca26b00",
+      "actualCanvas": [
+        2896,
+        1304
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Wizard_Ready.png",
+      "manifest": "Wizard/Installed.json",
+      "expected": "d96c4f706beebf9680ddf465ba46264d4d6e5d5d085dfa60be97943663ba76b6",
+      "meta": "955de3ae2dd82d80363b59456b54e9d5b586dfd7549614c13be6d00b1d7bc2ec",
+      "canvas": [
+        2896,
+        1304
+      ],
+      "keptOriginal": false,
+      "actualSha256": "d96c4f706beebf9680ddf465ba46264d4d6e5d5d085dfa60be97943663ba76b6",
+      "actualMetaSha256": "955de3ae2dd82d80363b59456b54e9d5b586dfd7549614c13be6d00b1d7bc2ec",
+      "actualCanvas": [
+        2896,
+        1304
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/UI/Outgame/T_UI_CharacterSelection_Wizard.png",
+      "manifest": "Wizard/Installed.json",
+      "expected": "0abaa9109bcc9183ead098396b1f4fef47a75a432c939230eb7a168241031167",
+      "meta": "4c6f8515b25bde23e6a016dd4fab70c6ae058b2ba0d74ba36efbcfffaf599f00",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "0abaa9109bcc9183ead098396b1f4fef47a75a432c939230eb7a168241031167",
+      "actualMetaSha256": "4c6f8515b25bde23e6a016dd4fab70c6ae058b2ba0d74ba36efbcfffaf599f00",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/UI/Portraits/Angular/T_UI_Portrait_Wizard.png",
+      "manifest": "Wizard/Installed.json",
+      "expected": "38400512368c538f3cc2336931d5e53766cdf8a0ff12df429c280560d255c2aa",
+      "meta": "0cb8c8fd40e47a776a2018a7629997b1f6612c6b59bad14d80e070d6cee859e5",
+      "canvas": [
+        370,
+        370
+      ],
+      "keptOriginal": false,
+      "actualSha256": "38400512368c538f3cc2336931d5e53766cdf8a0ff12df429c280560d255c2aa",
+      "actualMetaSha256": "0cb8c8fd40e47a776a2018a7629997b1f6612c6b59bad14d80e070d6cee859e5",
+      "actualCanvas": [
+        370,
+        370
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Rogue_Idle.png",
+      "manifest": "Rogue/Installed.json",
+      "expected": "b6dff2e2c8e6ea8600f398dd8862625dc3613b4ca90acd23fb6b8fa0168f1dd7",
+      "meta": "ff87ee6369e35bccad9b76ca6b691201006849983ae83a8682963efa0b243dc3",
+      "canvas": [
+        2896,
+        1304
+      ],
+      "keptOriginal": false,
+      "actualSha256": "b6dff2e2c8e6ea8600f398dd8862625dc3613b4ca90acd23fb6b8fa0168f1dd7",
+      "actualMetaSha256": "ff87ee6369e35bccad9b76ca6b691201006849983ae83a8682963efa0b243dc3",
+      "actualCanvas": [
+        2896,
+        1304
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Rogue_Ready.png",
+      "manifest": "Rogue/Installed.json",
+      "expected": "cbf84f5625eb0f7e24c4c92625be4fb5df0d5433e04e4a960194d57689101ac4",
+      "meta": "b2957ab8a583c0d8737c738c5889a29a673b6dbbfe5a22a7ce4b62f5e65630f0",
+      "canvas": [
+        2896,
+        1304
+      ],
+      "keptOriginal": false,
+      "actualSha256": "cbf84f5625eb0f7e24c4c92625be4fb5df0d5433e04e4a960194d57689101ac4",
+      "actualMetaSha256": "b2957ab8a583c0d8737c738c5889a29a673b6dbbfe5a22a7ce4b62f5e65630f0",
+      "actualCanvas": [
+        2896,
+        1304
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Rogue_Attack.png",
+      "manifest": "Rogue/Installed.json",
+      "expected": "503814688664bad571413768c262c8de6a0e642454aa85816afac7223da5ed53",
+      "meta": "fe6d4876c8b53700753ed163ace1fc27733e6ff6fe3f2dec12d239fb1186797e",
+      "canvas": [
+        2896,
+        1304
+      ],
+      "keptOriginal": false,
+      "actualSha256": "503814688664bad571413768c262c8de6a0e642454aa85816afac7223da5ed53",
+      "actualMetaSha256": "fe6d4876c8b53700753ed163ace1fc27733e6ff6fe3f2dec12d239fb1186797e",
+      "actualCanvas": [
+        2896,
+        1304
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Rogue_Guard.png",
+      "manifest": "Rogue/Installed.json",
+      "expected": "885e794c30e354e96d32aa4fa7e1683506c1c1a1d0d9536054a979b2715fe2dd",
+      "meta": "1eb91e4f8924c8b1e6cbcd20d0d017c5df3eabd9e98335bd45fb89f68b6f5439",
+      "canvas": [
+        2896,
+        1304
+      ],
+      "keptOriginal": false,
+      "actualSha256": "885e794c30e354e96d32aa4fa7e1683506c1c1a1d0d9536054a979b2715fe2dd",
+      "actualMetaSha256": "1eb91e4f8924c8b1e6cbcd20d0d017c5df3eabd9e98335bd45fb89f68b6f5439",
+      "actualCanvas": [
+        2896,
+        1304
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Samurai_Idle.png",
+      "manifest": "Samurai/Installed.json",
+      "expected": "28a7c054baa8941ffe16ead47a86cc0c3bbf481056f96e5e5fa8f8eddd27b32c",
+      "meta": "54a7a030acb88c86b26b446b4a16b6809a5f7eac092457f44e8c2f5e4e2e109c",
+      "canvas": [
+        2896,
+        1304
+      ],
+      "keptOriginal": false,
+      "actualSha256": "28a7c054baa8941ffe16ead47a86cc0c3bbf481056f96e5e5fa8f8eddd27b32c",
+      "actualMetaSha256": "54a7a030acb88c86b26b446b4a16b6809a5f7eac092457f44e8c2f5e4e2e109c",
+      "actualCanvas": [
+        2896,
+        1304
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Samurai_Ready.png",
+      "manifest": "Samurai/Installed.json",
+      "expected": "d2ebc648e349eb19f0ef398788b6797a83429b06e024e3b43d5c5f045883af99",
+      "meta": "74d15559cf9defc5f1a6e28bcfc245e7e698e74c5c2a2effb0beee4a3032d375",
+      "canvas": [
+        2896,
+        1304
+      ],
+      "keptOriginal": false,
+      "actualSha256": "d2ebc648e349eb19f0ef398788b6797a83429b06e024e3b43d5c5f045883af99",
+      "actualMetaSha256": "74d15559cf9defc5f1a6e28bcfc245e7e698e74c5c2a2effb0beee4a3032d375",
+      "actualCanvas": [
+        2896,
+        1304
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Samurai_Attack.png",
+      "manifest": "Samurai/Installed.json",
+      "expected": "fb665a7848595a7b4238ceee7a28a333731961f5295d49548280d77384592d8c",
+      "meta": "ec1f231cb560fadc03d92ecd921515d41d53653a917a8fef76a9e9188b41b2d8",
+      "canvas": [
+        2896,
+        1304
+      ],
+      "keptOriginal": false,
+      "actualSha256": "fb665a7848595a7b4238ceee7a28a333731961f5295d49548280d77384592d8c",
+      "actualMetaSha256": "ec1f231cb560fadc03d92ecd921515d41d53653a917a8fef76a9e9188b41b2d8",
+      "actualCanvas": [
+        2896,
+        1304
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Samurai_Guard.png",
+      "manifest": "Samurai/Installed.json",
+      "expected": "2b7f5ea8576305453daf32ae362a52f8d16e9dadbc6f59fed9b731242a238454",
+      "meta": "f34630774aa81e52171d805575b114179a0eb28840bb4bf28b9760eb206bd682",
+      "canvas": [
+        2895,
+        1305
+      ],
+      "keptOriginal": false,
+      "actualSha256": "2b7f5ea8576305453daf32ae362a52f8d16e9dadbc6f59fed9b731242a238454",
+      "actualMetaSha256": "f34630774aa81e52171d805575b114179a0eb28840bb4bf28b9760eb206bd682",
+      "actualCanvas": [
+        2895,
+        1305
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/Heroes/T_Sprite_Character_Samurai_Portrait.png",
+      "manifest": "Samurai/Installed.json",
+      "expected": "9756893e53863570fd7584a24a8c624609ea1825d6d8cf12d9476812fab285fc",
+      "meta": "0a2ab4ac01c05fd11dff81fdc1187a1b0aba169c8751c30cfbc513481b33dd0a",
+      "canvas": [
+        640,
+        640
+      ],
+      "keptOriginal": false,
+      "actualSha256": "9756893e53863570fd7584a24a8c624609ea1825d6d8cf12d9476812fab285fc",
+      "actualMetaSha256": "0a2ab4ac01c05fd11dff81fdc1187a1b0aba169c8751c30cfbc513481b33dd0a",
+      "actualCanvas": [
+        640,
+        640
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/UI/Outgame/T_UI_CharacterButton_Samurai.png",
+      "manifest": "Samurai/Installed.json",
+      "expected": "e7d87a9503bf281cc6b6d1453e53ffb5cf437bdeec78eac167196ec5e9e8ce29",
+      "meta": "e1ed99140d6a4f4da6d25d28ec2654a763b81a2b555542cd5014db7634b3b393",
+      "canvas": [
+        600,
+        600
+      ],
+      "keptOriginal": false,
+      "actualSha256": "e7d87a9503bf281cc6b6d1453e53ffb5cf437bdeec78eac167196ec5e9e8ce29",
+      "actualMetaSha256": "e1ed99140d6a4f4da6d25d28ec2654a763b81a2b555542cd5014db7634b3b393",
+      "actualCanvas": [
+        600,
+        600
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/UI/Outgame/T_UI_CharacterSelection_Samurai.png",
+      "manifest": "Samurai/Installed.json",
+      "expected": "29bac71b5714b8d3f2f1564fb49f63182bb15aa3359657bef7c8e552e3761a07",
+      "meta": "185acd5a4140905e5bf6e1817fce5a2483d9abb15db2e104fed25e70f3cdc910",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": true,
+      "actualSha256": "29bac71b5714b8d3f2f1564fb49f63182bb15aa3359657bef7c8e552e3761a07",
+      "actualMetaSha256": "185acd5a4140905e5bf6e1817fce5a2483d9abb15db2e104fed25e70f3cdc910",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/UI/Portraits/Angular/T_UI_Portrait_Samurai.png",
+      "manifest": "Samurai/Installed.json",
+      "expected": "3030cf028928581dd145312500ced7d1debc459396436b83b1fb4baada01661c",
+      "meta": "6a9012ce0c5f0e44d0c820f0fa38a49ac441f39057a05e79e87a41cb41970f11",
+      "canvas": [
+        370,
+        370
+      ],
+      "keptOriginal": false,
+      "actualSha256": "3030cf028928581dd145312500ced7d1debc459396436b83b1fb4baada01661c",
+      "actualMetaSha256": "6a9012ce0c5f0e44d0c820f0fa38a49ac441f39057a05e79e87a41cb41970f11",
+      "actualCanvas": [
+        370,
+        370
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Monk_Idle.png",
+      "manifest": "Monk/Installed.json",
+      "expected": "b74fc2d76477eb5acf04c0b00df9e3e77c135f35bb57984af2fd8edd11be54c4",
+      "meta": "6a64d78c5dd4b50e2890b2e574c7e0f78e381bcbccb498a6b28c0036ed9fdcad",
+      "canvas": [
+        2896,
+        1304
+      ],
+      "keptOriginal": false,
+      "actualSha256": "b74fc2d76477eb5acf04c0b00df9e3e77c135f35bb57984af2fd8edd11be54c4",
+      "actualMetaSha256": "6a64d78c5dd4b50e2890b2e574c7e0f78e381bcbccb498a6b28c0036ed9fdcad",
+      "actualCanvas": [
+        2896,
+        1304
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Monk_Ready.png",
+      "manifest": "Monk/Installed.json",
+      "expected": "9ca68e0881b588071e2ec33624e342ac5d42d1288bbfdee94a426c63b4fb51b6",
+      "meta": "154800d7bd9aabbcdab85176b08352a7a341b0dbb6a76a0328cc53b27080f332",
+      "canvas": [
+        2896,
+        1304
+      ],
+      "keptOriginal": false,
+      "actualSha256": "9ca68e0881b588071e2ec33624e342ac5d42d1288bbfdee94a426c63b4fb51b6",
+      "actualMetaSha256": "154800d7bd9aabbcdab85176b08352a7a341b0dbb6a76a0328cc53b27080f332",
+      "actualCanvas": [
+        2896,
+        1304
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Monk_Attack.png",
+      "manifest": "Monk/Installed.json",
+      "expected": "08882c7b71085cbdbc4476e2ffcee575d9c3736a0799a2ac28a12dd5cc9f984a",
+      "meta": "992d8d68f45ab3f47bd3610f8e99c75018424fd8645039dd07d31ecf2667a5fd",
+      "canvas": [
+        2896,
+        1304
+      ],
+      "keptOriginal": false,
+      "actualSha256": "08882c7b71085cbdbc4476e2ffcee575d9c3736a0799a2ac28a12dd5cc9f984a",
+      "actualMetaSha256": "992d8d68f45ab3f47bd3610f8e99c75018424fd8645039dd07d31ecf2667a5fd",
+      "actualCanvas": [
+        2896,
+        1304
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Monk_Guard.png",
+      "manifest": "Monk/Installed.json",
+      "expected": "29d5b355480b1070b7e33f22989446ff8f4a79992ccef7e022010889a1db64a7",
+      "meta": "47de87cae8c50479c3d02e7e6d5fe4634940f4245b6c80b0411fb1c81549964e",
+      "canvas": [
+        2896,
+        1304
+      ],
+      "keptOriginal": false,
+      "actualSha256": "29d5b355480b1070b7e33f22989446ff8f4a79992ccef7e022010889a1db64a7",
+      "actualMetaSha256": "47de87cae8c50479c3d02e7e6d5fe4634940f4245b6c80b0411fb1c81549964e",
+      "actualCanvas": [
+        2896,
+        1304
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/Heroes/T_Sprite_Character_Monk_Portrait.png",
+      "manifest": "Monk/Installed.json",
+      "expected": "1a7586d5acd99bc24531aa09b58377e6eefd1d84848d0964269d0102666ecc15",
+      "meta": "39338db8781235e1d0e746db12f821c26725c062f3f5feec375bbebdea0ccad5",
+      "canvas": [
+        640,
+        640
+      ],
+      "keptOriginal": false,
+      "actualSha256": "1a7586d5acd99bc24531aa09b58377e6eefd1d84848d0964269d0102666ecc15",
+      "actualMetaSha256": "39338db8781235e1d0e746db12f821c26725c062f3f5feec375bbebdea0ccad5",
+      "actualCanvas": [
+        640,
+        640
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/UI/Outgame/T_UI_CharacterButton_Monk.png",
+      "manifest": "Monk/Installed.json",
+      "expected": "7d24ed0b61a6208c0441b2ab4eb1e5e4971b71bb43f19105cd6664fc16419316",
+      "meta": "a2a3dee4bcaa2ca39115decc431646db99b076d85d7cfa531bafbe4ccf2e8d0e",
+      "canvas": [
+        600,
+        600
+      ],
+      "keptOriginal": false,
+      "actualSha256": "7d24ed0b61a6208c0441b2ab4eb1e5e4971b71bb43f19105cd6664fc16419316",
+      "actualMetaSha256": "a2a3dee4bcaa2ca39115decc431646db99b076d85d7cfa531bafbe4ccf2e8d0e",
+      "actualCanvas": [
+        600,
+        600
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/UI/Outgame/T_UI_CharacterSelection_Monk.png",
+      "manifest": "Monk/Installed.json",
+      "expected": "b5ea7e0e18dd61b9fab3ef6a1fca756c0ad7326f79db05e64705c0cc066dc311",
+      "meta": "e255d88e40ba8fc97a9d87ac928a0075c6c165aed3b060f20b6f4c7d8db78539",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "b5ea7e0e18dd61b9fab3ef6a1fca756c0ad7326f79db05e64705c0cc066dc311",
+      "actualMetaSha256": "e255d88e40ba8fc97a9d87ac928a0075c6c165aed3b060f20b6f4c7d8db78539",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/UI/Portraits/Angular/T_UI_Portrait_Monk.png",
+      "manifest": "Monk/Installed.json",
+      "expected": "8cc545e3be301a68313f9dcdff60f019d5d9bbf6e61e0b22576f6e261519e8d9",
+      "meta": "ca9b8edd6942f84f39136703c438b07b72ce9868805f7b06addf29cfcbc1d09e",
+      "canvas": [
+        370,
+        370
+      ],
+      "keptOriginal": false,
+      "actualSha256": "8cc545e3be301a68313f9dcdff60f019d5d9bbf6e61e0b22576f6e261519e8d9",
+      "actualMetaSha256": "ca9b8edd6942f84f39136703c438b07b72ce9868805f7b06addf29cfcbc1d09e",
+      "actualCanvas": [
+        370,
+        370
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/World/Angular/Heroes/T_Sprite_Character_Rogue_Portrait.png",
+      "manifest": "Rogue/ProtectedFrontRoles.json",
+      "expected": "22b12b76cd935fb5d547d1ba581747ac2e07c4a70a1ec2506b083ef12004ea9d",
+      "meta": "cd3ff5733b5a64eb6bf1d09ca3c1c40628556aadeba88d31e8d5f0c2cb0cbe58",
+      "canvas": [
+        640,
+        640
+      ],
+      "keptOriginal": true,
+      "actualSha256": "22b12b76cd935fb5d547d1ba581747ac2e07c4a70a1ec2506b083ef12004ea9d",
+      "actualMetaSha256": "cd3ff5733b5a64eb6bf1d09ca3c1c40628556aadeba88d31e8d5f0c2cb0cbe58",
+      "actualCanvas": [
+        640,
+        640
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/UI/Outgame/T_UI_CharacterButton_Rogue.png",
+      "manifest": "Rogue/ProtectedFrontRoles.json",
+      "expected": "342c3fbcd392fb28e5ada9d537c890da9e78fd6aace886399f03905bcfab8abf",
+      "meta": "4cbc1ddab71c5141bfd8e0f328fc1f139e16be04a18138d9c66e910f6dcc7d10",
+      "canvas": [
+        600,
+        600
+      ],
+      "keptOriginal": true,
+      "actualSha256": "342c3fbcd392fb28e5ada9d537c890da9e78fd6aace886399f03905bcfab8abf",
+      "actualMetaSha256": "4cbc1ddab71c5141bfd8e0f328fc1f139e16be04a18138d9c66e910f6dcc7d10",
+      "actualCanvas": [
+        600,
+        600
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/UI/Outgame/T_UI_CharacterSelection_Rogue.png",
+      "manifest": "Rogue/ProtectedFrontRoles.json",
+      "expected": "00f31755f859563debd3211279e4b83b4995f532660bb835a76ab4a0aa9ffebb",
+      "meta": "27398b1f5b993e600806ab298e1aef3d7af704713555822f494715e160dff9b7",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": true,
+      "actualSha256": "00f31755f859563debd3211279e4b83b4995f532660bb835a76ab4a0aa9ffebb",
+      "actualMetaSha256": "27398b1f5b993e600806ab298e1aef3d7af704713555822f494715e160dff9b7",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Actors",
+      "path": "Assets/Art/UI/Portraits/Angular/T_UI_Portrait_Rogue.png",
+      "manifest": "Rogue/ProtectedFrontRoles.json",
+      "expected": "8307f3a113a3afdb82add99aba5760b115678a47a4e7d22c7a0c28f4c8cec424",
+      "meta": "d836bcb27510673bfa364f4d6c03a107157636a0c7a5e9c0c205144e61b2aced",
+      "canvas": [
+        360,
+        360
+      ],
+      "keptOriginal": true,
+      "actualSha256": "8307f3a113a3afdb82add99aba5760b115678a47a4e7d22c7a0c28f4c8cec424",
+      "actualMetaSha256": "d836bcb27510673bfa364f4d6c03a107157636a0c7a5e9c0c205144e61b2aced",
+      "actualCanvas": [
+        360,
+        360
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Angular/Restoration01/B1-Walls.png",
+      "manifest": "Root/FinalInstalled.json",
+      "expected": "967304b935137ceedf573a4369164744d74730aa5d116ff3735d6ce21f56ccab",
+      "meta": "99ade8db43e6e0c49f088720083894991fcbfa5b1dbb87976e1e7a89b01dcbb4",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "967304b935137ceedf573a4369164744d74730aa5d116ff3735d6ce21f56ccab",
+      "actualMetaSha256": "99ade8db43e6e0c49f088720083894991fcbfa5b1dbb87976e1e7a89b01dcbb4",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Angular/Restoration01/B1-Forward.png",
+      "manifest": "Root/FinalInstalled.json",
+      "expected": "b754e14198c14d405998064c49e1e286900d8fd69cb8d40baebd15bc312e296d",
+      "meta": "40e4485c962e0e34d8dab0f515ff223ec65d97c4e5ec38929ff4aa677dea41fd",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "b754e14198c14d405998064c49e1e286900d8fd69cb8d40baebd15bc312e296d",
+      "actualMetaSha256": "40e4485c962e0e34d8dab0f515ff223ec65d97c4e5ec38929ff4aa677dea41fd",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Angular/Restoration01/B1-Left.png",
+      "manifest": "Root/FinalInstalled.json",
+      "expected": "954553e48518fc1d9f5cf1e5711b92389874a8adf9c4f312c2b58840518fa0b7",
+      "meta": "6b8f2e8921ea3042137ea04587705f9b39704534298b1e83f1f4c2b7fc01b0f2",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "954553e48518fc1d9f5cf1e5711b92389874a8adf9c4f312c2b58840518fa0b7",
+      "actualMetaSha256": "6b8f2e8921ea3042137ea04587705f9b39704534298b1e83f1f4c2b7fc01b0f2",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    },
+    {
+      "category": "Backgrounds",
+      "path": "Assets/Art/World/Angular/Restoration01/B1-Right.png",
+      "manifest": "Root/FinalInstalled.json",
+      "expected": "46d0290f3e4b80a1a7d7fc2f7054f17b32f96506e46629cc2e65a9da461cb3db",
+      "meta": "d77a29570c180c67f7078021a3d171f9f48e00c2af436b7740c101b6b17bdfb2",
+      "canvas": [
+        1672,
+        941
+      ],
+      "keptOriginal": false,
+      "actualSha256": "46d0290f3e4b80a1a7d7fc2f7054f17b32f96506e46629cc2e65a9da461cb3db",
+      "actualMetaSha256": "d77a29570c180c67f7078021a3d171f9f48e00c2af436b7740c101b6b17bdfb2",
+      "actualCanvas": [
+        1672,
+        941
+      ],
+      "pngMatches": true,
+      "metaUnchanged": true,
+      "canvasMatches": true
+    }
+  ]
+}

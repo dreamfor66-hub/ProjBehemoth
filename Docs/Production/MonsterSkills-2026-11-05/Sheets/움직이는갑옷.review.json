@@ -1,0 +1,49 @@
+{
+  "species": "움직이는갑옷",
+  "file": "Sheets/움직이는갑옷.png",
+  "sourceReady": true,
+  "generationMode": "built-in image_gen; transparent_background=true",
+  "prompt": "Use case: style-transfer, precise preservation. The FIRST input contact sheet contains the FIVE ABSOLUTE pose/composition/camera/identity authorities, in top row Idle/Ready/Attack, bottom row Stunned/Dead/empty. The SECOND input is actual Darkest Dungeon artwork for DRAWING STYLE ONLY. Do NOT copy its side-view composition, anatomy, pose, outfit or character design. Repaint each of the five existing paintings in the first sheet into the DD hand-ink technique while preserving that image's exact camera yaw/pitch, face direction and pupil gaze, limb positions/bends, torso angle, silhouette proportions, head/body ratio, weapon angles and foreshortening, all overlap order, clothing/equipment construction and pose expression. The monster faces THE VIEWER/player when it does in the original. Never turn it sideways to copy a DD profile. Do not design new poses, no new species proportions, no new equipment, no added mouth/teeth/fingers. Keep exactly each original pose. This is not a redesign. Preserve original intended material colors, improving DD value hierarchy without changing identity. Style transfer means selective expressive thick hand ink, connected internal black shadow masses, broad quiet matte material colors and very sparse softly brushed highlights, no vector bevel tiles and no grain/noise/speckled grime. Mature tension comes from ink/light, not changed anatomy. Output a 1536x1024 transparent production sheet with THREE columns TWO rows: same original cell Idle top-left, Ready top-middle, Attack top-right, Stunned bottom-left, Dead bottom-middle, EMPTY bottom-right. Each whole pose centered inside its 512px cell with transparent gutter, same natural body size between poses, no clipped fingertips/weapon/tail. Do NOT spread or re-angle limbs to fill the cell. Genuine transparent background alpha0, opaque figures; NO glow/halo/fog/cast shadow/vignette/cell separators/text. All five originals face PLAYER/VIEWER straight forward, NOT DD profile. Idle symmetric upright, both gauntlets rest on sword pommel/point down. Ready both arms raised directly OVER HEAD with hands near upper center and sword points diagonally UPPER-LEFT across top; do NOT put sword over sideways shoulder. Attack both grip hands low center-right and straight sword projects diagonally UP-LEFT into foreground across chest, helmet faces front, legs planted wide; do NOT replace with downward-right swing. Stunned kneels on image-RIGHT knee with image-LEFT foot planted, head BOWS down-left, hands stacked resting on upright sword as support; not backward recoil. Dead SITS slumped forward, both legs splayed out LEFT and RIGHT, one hand on ground right and the other on sword hilt, sword laid diagonally toward lower-right in foreground; not side-lying armor. Same exact original helmet and plate designs, proportions.",
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/움직이는갑옷/OriginalStates.png",
+    "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/WarriorKnight/01-User-Knight.webp"
+  ],
+  "originalPoseReview": {
+    "passed": true,
+    "notes": "All five originals face PLAYER/VIEWER straight forward, NOT DD profile. Idle symmetric upright, both gauntlets rest on sword pommel/point down. Ready both arms raised directly OVER HEAD with hands near upper center and sword points diagonally UPPER-LEFT across top; do NOT put sword over sideways shoulder. Attack both grip hands low center-right and straight sword projects diagonally UP-LEFT into foreground across chest, helmet faces front, legs planted wide; do NOT replace with downward-right swing. Stunned kneels on image-RIGHT knee with image-LEFT foot planted, head BOWS down-left, hands stacked resting on upright sword as support; not backward recoil. Dead SITS slumped forward, both legs splayed out LEFT and RIGHT, one hand on ground right and the other on sword hilt, sword laid diagonally toward lower-right in foreground; not side-lying armor. Same exact original helmet and plate designs, proportions. Individually opened all five original PNGs; directly compared all new poses after generation: original view, gait, arm and weapon angles, kneeling/sitting/prone state as applicable, overlaps and gaze retained."
+  },
+  "review": {
+    "drawing": "Selective irregular hand ink, connected black shadow shapes and restrained quiet painted material values matched actual subject DD style-only reference.",
+    "design": "Original character design/proportions/equipment fully retained rather than redesigning from DD character.",
+    "palette": "Original material colors kept with broad dark value hierarchy and local highlights.",
+    "geometry": "No disconnected joints or distorted equipment; exact original state silhouettes/camera checked; no new pose direction.",
+    "result": "Source and original-pose review passed. Installed runtime pending root."
+  },
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "crops": [],
+  "sourceSha256": "de4478f8c4c1bbd3531fad2c132be387a0a0df82760a63328a990f15bea7dec8",
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/움직이는갑옷-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  }
+}

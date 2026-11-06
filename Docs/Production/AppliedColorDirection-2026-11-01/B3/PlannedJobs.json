@@ -1,0 +1,186 @@
+[
+  {
+    "key": "DoorForward",
+    "target": "Assets/Art/World/Angular/Backdrops/B3-Forward.png",
+    "transparent": true,
+    "extra": "This target is a TRANSPARENT doorway overlay, not a whole room. Preserve the pointed arch outer boundary, all arch/jamb/threshold positions and sizes EXACTLY in the full1672x941 canvas. Keep its actual black door aperture opaque black, preserve outer alpha. Change its currently golden arch stones to the base room's muted neutral dark stone, retaining only narrow local amber faces. No new trim or decoration. Never add wall/background rectangles. True transparent outer background, one existing frame only.",
+    "args": {
+      "prompt": "Use case: lighting-weather / COLOR AND BROAD VALUES ONLY. Image1 is the ORIGINAL edit target; image2 is the new B3 color reference (NOT a geometry/drawing source); images3/4 are actual user DD screenshots for color/value hierarchy only, do not copy their subjects or details. Keep image1's exact camera, floor perspective/height, all column feet, framing, silhouettes, stone/arch/paving/prop edges and sparse original ink drawing. NO new cracks/chips/stains/protrusions/facets/hatching/texture or small paint patches, no thickened outlines, no architecture redesign, no new objects. Keep the original quiet large flat material planes and broad black recesses. Change ONLY existing plane color/exposure: unlit stone and floor low-chroma neutral charcoal grey, a slight cool shadow bias, with restrained small local warm amber light near the already existing lamps. No golden/kakhi/yellow/brown/rust wash on room surfaces. Existing reddish structural trim and cloth become deep muted oxblood, never bright orange. Dull bronze stays understated. Match image2's dark underlying exposure and neutral stone, while preserving enough broad floor/shape separation for navigation. No vignette/fog or global cast-shadow redesign. This target is a TRANSPARENT doorway overlay, not a whole room. Preserve the pointed arch outer boundary, all arch/jamb/threshold positions and sizes EXACTLY in the full1672x941 canvas. Keep its actual black door aperture opaque black, preserve outer alpha. Change its currently golden arch stones to the base room's muted neutral dark stone, retaining only narrow local amber faces. No new trim or decoration. Never add wall/background rectangles. True transparent outer background, one existing frame only.",
+      "referenced_image_paths": [
+        "E:/Github/Proj_Behemoth/Docs/Production/AppliedColorDirection-2026-11-01/B3/Before/Assets/Art/World/Angular/Backdrops/B3-Forward.png",
+        "C:/Users/user/.codex/generated_images/01a19684-e510-77c1-ad42-ab37880c25b8/exec-c7e2f5ec-b382-4f90-8df8-a2cc08829498.png",
+        "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/01-DarkDungeonCombat.jpg",
+        "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png"
+      ],
+      "transparent_background": true
+    }
+  },
+  {
+    "key": "DoorLeft",
+    "target": "Assets/Art/World/Angular/Backdrops/B3-Left.png",
+    "transparent": true,
+    "extra": "This is the TRANSPARENT left perspective doorway overlay on full1672x941 canvas. Preserve actual doorway/jamb/sloped triangular lintel/threshold EXACTLY in their current positions, sizes and perspective; do not center or enlarge. Remove ONLY the accidental copied wall/pillar continuation rising above the actual sloped door lintel toward top canvas edge: this unrelated backing must be alpha0, not a rectangular slab. Keep actual frame intact. Stone neutral dark grey matching image2, old red horizontal accents muted deep oxblood, no yellow edging. Opaque black door aperture; true transparent outside actual door structure. No added surrounding architecture or ground.",
+    "args": {
+      "prompt": "Use case: lighting-weather / COLOR AND BROAD VALUES ONLY. Image1 is the ORIGINAL edit target; image2 is the new B3 color reference (NOT a geometry/drawing source); images3/4 are actual user DD screenshots for color/value hierarchy only, do not copy their subjects or details. Keep image1's exact camera, floor perspective/height, all column feet, framing, silhouettes, stone/arch/paving/prop edges and sparse original ink drawing. NO new cracks/chips/stains/protrusions/facets/hatching/texture or small paint patches, no thickened outlines, no architecture redesign, no new objects. Keep the original quiet large flat material planes and broad black recesses. Change ONLY existing plane color/exposure: unlit stone and floor low-chroma neutral charcoal grey, a slight cool shadow bias, with restrained small local warm amber light near the already existing lamps. No golden/kakhi/yellow/brown/rust wash on room surfaces. Existing reddish structural trim and cloth become deep muted oxblood, never bright orange. Dull bronze stays understated. Match image2's dark underlying exposure and neutral stone, while preserving enough broad floor/shape separation for navigation. No vignette/fog or global cast-shadow redesign. This is the TRANSPARENT left perspective doorway overlay on full1672x941 canvas. Preserve actual doorway/jamb/sloped triangular lintel/threshold EXACTLY in their current positions, sizes and perspective; do not center or enlarge. Remove ONLY the accidental copied wall/pillar continuation rising above the actual sloped door lintel toward top canvas edge: this unrelated backing must be alpha0, not a rectangular slab. Keep actual frame intact. Stone neutral dark grey matching image2, old red horizontal accents muted deep oxblood, no yellow edging. Opaque black door aperture; true transparent outside actual door structure. No added surrounding architecture or ground.",
+      "referenced_image_paths": [
+        "E:/Github/Proj_Behemoth/Docs/Production/AppliedColorDirection-2026-11-01/B3/Before/Assets/Art/World/Angular/Backdrops/B3-Left.png",
+        "C:/Users/user/.codex/generated_images/01a19684-e510-77c1-ad42-ab37880c25b8/exec-c7e2f5ec-b382-4f90-8df8-a2cc08829498.png",
+        "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/01-DarkDungeonCombat.jpg",
+        "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png"
+      ],
+      "transparent_background": true
+    }
+  },
+  {
+    "key": "DoorRight",
+    "target": "Assets/Art/World/Angular/Backdrops/B3-Right.png",
+    "transparent": true,
+    "extra": "This is the TRANSPARENT right perspective doorway overlay. Preserve EXACT current far-right doorway boundary/sloping lintel/jamb/threshold shape, position, scale and perspective in full1672x941 canvas. Do not center or enlarge it. Neutral dark stone and restrained old dark oxblood existing bands, no golden/yellow wash. Keep black door aperture opaque black, true alpha0 outside originaldoor silhouette. No copied wall rectangle or new objects.",
+    "args": {
+      "prompt": "Use case: lighting-weather / COLOR AND BROAD VALUES ONLY. Image1 is the ORIGINAL edit target; image2 is the new B3 color reference (NOT a geometry/drawing source); images3/4 are actual user DD screenshots for color/value hierarchy only, do not copy their subjects or details. Keep image1's exact camera, floor perspective/height, all column feet, framing, silhouettes, stone/arch/paving/prop edges and sparse original ink drawing. NO new cracks/chips/stains/protrusions/facets/hatching/texture or small paint patches, no thickened outlines, no architecture redesign, no new objects. Keep the original quiet large flat material planes and broad black recesses. Change ONLY existing plane color/exposure: unlit stone and floor low-chroma neutral charcoal grey, a slight cool shadow bias, with restrained small local warm amber light near the already existing lamps. No golden/kakhi/yellow/brown/rust wash on room surfaces. Existing reddish structural trim and cloth become deep muted oxblood, never bright orange. Dull bronze stays understated. Match image2's dark underlying exposure and neutral stone, while preserving enough broad floor/shape separation for navigation. No vignette/fog or global cast-shadow redesign. This is the TRANSPARENT right perspective doorway overlay. Preserve EXACT current far-right doorway boundary/sloping lintel/jamb/threshold shape, position, scale and perspective in full1672x941 canvas. Do not center or enlarge it. Neutral dark stone and restrained old dark oxblood existing bands, no golden/yellow wash. Keep black door aperture opaque black, true alpha0 outside originaldoor silhouette. No copied wall rectangle or new objects.",
+      "referenced_image_paths": [
+        "E:/Github/Proj_Behemoth/Docs/Production/AppliedColorDirection-2026-11-01/B3/Before/Assets/Art/World/Angular/Backdrops/B3-Right.png",
+        "C:/Users/user/.codex/generated_images/01a19684-e510-77c1-ad42-ab37880c25b8/exec-c7e2f5ec-b382-4f90-8df8-a2cc08829498.png",
+        "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/01-DarkDungeonCombat.jpg",
+        "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png"
+      ],
+      "transparent_background": true
+    }
+  },
+  {
+    "key": "Guardroom",
+    "target": "Assets/Art/World/Angular/RoomThemes/T_UI_Room_B3_옛경비실.png",
+    "extra": "Keep the three high thin embrasures, all existing originaltwoflames, red bands and every masonry edge in place. Dim the orange slot glow and lamp illumination locally; it must not tint all room stone. Opaque exact1672x941.",
+    "args": {
+      "prompt": "Use case: lighting-weather / COLOR AND BROAD VALUES ONLY. Image1 is the ORIGINAL edit target; image2 is the new B3 color reference (NOT a geometry/drawing source); images3/4 are actual user DD screenshots for color/value hierarchy only, do not copy their subjects or details. Keep image1's exact camera, floor perspective/height, all column feet, framing, silhouettes, stone/arch/paving/prop edges and sparse original ink drawing. NO new cracks/chips/stains/protrusions/facets/hatching/texture or small paint patches, no thickened outlines, no architecture redesign, no new objects. Keep the original quiet large flat material planes and broad black recesses. Change ONLY existing plane color/exposure: unlit stone and floor low-chroma neutral charcoal grey, a slight cool shadow bias, with restrained small local warm amber light near the already existing lamps. No golden/kakhi/yellow/brown/rust wash on room surfaces. Existing reddish structural trim and cloth become deep muted oxblood, never bright orange. Dull bronze stays understated. Match image2's dark underlying exposure and neutral stone, while preserving enough broad floor/shape separation for navigation. No vignette/fog or global cast-shadow redesign. Keep the three high thin embrasures, all existing originaltwoflames, red bands and every masonry edge in place. Dim the orange slot glow and lamp illumination locally; it must not tint all room stone. Opaque exact1672x941.",
+      "referenced_image_paths": [
+        "E:/Github/Proj_Behemoth/Docs/Production/AppliedColorDirection-2026-11-01/B3/Before/Assets/Art/World/Angular/RoomThemes/T_UI_Room_B3_옛경비실.png",
+        "C:/Users/user/.codex/generated_images/01a19684-e510-77c1-ad42-ab37880c25b8/exec-c7e2f5ec-b382-4f90-8df8-a2cc08829498.png",
+        "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/01-DarkDungeonCombat.jpg",
+        "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png"
+      ],
+      "transparent_background": false
+    }
+  },
+  {
+    "key": "Storage",
+    "target": "Assets/Art/World/Angular/RoomThemes/T_UI_Room_B3_물자보관칸.png",
+    "extra": "Keep shelves, horizontal rails, rope loops, originaltwoflames and all existing edges in EXACTpositions. Convert pink/red broad light wash into very small muted amber lamp light; shelves stay very dark dull wood, no red selfillumination. Stone/floor neutralcharcoal likeimage2. Opaque exact1672x941.",
+    "args": {
+      "prompt": "Use case: lighting-weather / COLOR AND BROAD VALUES ONLY. Image1 is the ORIGINAL edit target; image2 is the new B3 color reference (NOT a geometry/drawing source); images3/4 are actual user DD screenshots for color/value hierarchy only, do not copy their subjects or details. Keep image1's exact camera, floor perspective/height, all column feet, framing, silhouettes, stone/arch/paving/prop edges and sparse original ink drawing. NO new cracks/chips/stains/protrusions/facets/hatching/texture or small paint patches, no thickened outlines, no architecture redesign, no new objects. Keep the original quiet large flat material planes and broad black recesses. Change ONLY existing plane color/exposure: unlit stone and floor low-chroma neutral charcoal grey, a slight cool shadow bias, with restrained small local warm amber light near the already existing lamps. No golden/kakhi/yellow/brown/rust wash on room surfaces. Existing reddish structural trim and cloth become deep muted oxblood, never bright orange. Dull bronze stays understated. Match image2's dark underlying exposure and neutral stone, while preserving enough broad floor/shape separation for navigation. No vignette/fog or global cast-shadow redesign. Keep shelves, horizontal rails, rope loops, originaltwoflames and all existing edges in EXACTpositions. Convert pink/red broad light wash into very small muted amber lamp light; shelves stay very dark dull wood, no red selfillumination. Stone/floor neutralcharcoal likeimage2. Opaque exact1672x941.",
+      "referenced_image_paths": [
+        "E:/Github/Proj_Behemoth/Docs/Production/AppliedColorDirection-2026-11-01/B3/Before/Assets/Art/World/Angular/RoomThemes/T_UI_Room_B3_물자보관칸.png",
+        "C:/Users/user/.codex/generated_images/01a19684-e510-77c1-ad42-ab37880c25b8/exec-c7e2f5ec-b382-4f90-8df8-a2cc08829498.png",
+        "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/01-DarkDungeonCombat.jpg",
+        "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png"
+      ],
+      "transparent_background": false
+    }
+  },
+  {
+    "key": "Payroom",
+    "target": "Assets/Art/World/Angular/RoomThemes/T_UI_Room_B3_폐성급료고.png",
+    "extra": "Keep metal straps/rivets/upper niche/twoflames all exactly in place. Replace room-wide pink/red lighting with very limited small muted amber lamp light; iron bands almostblack; stone/floor neutral charcoal. No added details. Opaqueexact1672x941.",
+    "args": {
+      "prompt": "Use case: lighting-weather / COLOR AND BROAD VALUES ONLY. Image1 is the ORIGINAL edit target; image2 is the new B3 color reference (NOT a geometry/drawing source); images3/4 are actual user DD screenshots for color/value hierarchy only, do not copy their subjects or details. Keep image1's exact camera, floor perspective/height, all column feet, framing, silhouettes, stone/arch/paving/prop edges and sparse original ink drawing. NO new cracks/chips/stains/protrusions/facets/hatching/texture or small paint patches, no thickened outlines, no architecture redesign, no new objects. Keep the original quiet large flat material planes and broad black recesses. Change ONLY existing plane color/exposure: unlit stone and floor low-chroma neutral charcoal grey, a slight cool shadow bias, with restrained small local warm amber light near the already existing lamps. No golden/kakhi/yellow/brown/rust wash on room surfaces. Existing reddish structural trim and cloth become deep muted oxblood, never bright orange. Dull bronze stays understated. Match image2's dark underlying exposure and neutral stone, while preserving enough broad floor/shape separation for navigation. No vignette/fog or global cast-shadow redesign. Keep metal straps/rivets/upper niche/twoflames all exactly in place. Replace room-wide pink/red lighting with very limited small muted amber lamp light; iron bands almostblack; stone/floor neutral charcoal. No added details. Opaqueexact1672x941.",
+      "referenced_image_paths": [
+        "E:/Github/Proj_Behemoth/Docs/Production/AppliedColorDirection-2026-11-01/B3/Before/Assets/Art/World/Angular/RoomThemes/T_UI_Room_B3_폐성급료고.png",
+        "C:/Users/user/.codex/generated_images/01a19684-e510-77c1-ad42-ab37880c25b8/exec-c7e2f5ec-b382-4f90-8df8-a2cc08829498.png",
+        "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/01-DarkDungeonCombat.jpg",
+        "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png"
+      ],
+      "transparent_background": false
+    }
+  },
+  {
+    "key": "Roots",
+    "target": "Assets/Art/World/Angular/RoomThemes/T_UI_Room_B3_혈근번식실.png",
+    "extra": "Keep EXACT the existing broad root shapes and all current sparse root/stone contours; do NOT add root tips, cracks, soil or texture. Root material remains very dark muted burgundy. Replace broad red/pink lighting wash with very small local restrained amber around the same two flames; the rest of stone/floor neutral charcoal. Opaqueexact1672x941.",
+    "args": {
+      "prompt": "Use case: lighting-weather / COLOR AND BROAD VALUES ONLY. Image1 is the ORIGINAL edit target; image2 is the new B3 color reference (NOT a geometry/drawing source); images3/4 are actual user DD screenshots for color/value hierarchy only, do not copy their subjects or details. Keep image1's exact camera, floor perspective/height, all column feet, framing, silhouettes, stone/arch/paving/prop edges and sparse original ink drawing. NO new cracks/chips/stains/protrusions/facets/hatching/texture or small paint patches, no thickened outlines, no architecture redesign, no new objects. Keep the original quiet large flat material planes and broad black recesses. Change ONLY existing plane color/exposure: unlit stone and floor low-chroma neutral charcoal grey, a slight cool shadow bias, with restrained small local warm amber light near the already existing lamps. No golden/kakhi/yellow/brown/rust wash on room surfaces. Existing reddish structural trim and cloth become deep muted oxblood, never bright orange. Dull bronze stays understated. Match image2's dark underlying exposure and neutral stone, while preserving enough broad floor/shape separation for navigation. No vignette/fog or global cast-shadow redesign. Keep EXACT the existing broad root shapes and all current sparse root/stone contours; do NOT add root tips, cracks, soil or texture. Root material remains very dark muted burgundy. Replace broad red/pink lighting wash with very small local restrained amber around the same two flames; the rest of stone/floor neutral charcoal. Opaqueexact1672x941.",
+      "referenced_image_paths": [
+        "E:/Github/Proj_Behemoth/Docs/Production/AppliedColorDirection-2026-11-01/B3/Before/Assets/Art/World/Angular/RoomThemes/T_UI_Room_B3_혈근번식실.png",
+        "C:/Users/user/.codex/generated_images/01a19684-e510-77c1-ad42-ab37880c25b8/exec-c7e2f5ec-b382-4f90-8df8-a2cc08829498.png",
+        "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/01-DarkDungeonCombat.jpg",
+        "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png"
+      ],
+      "transparent_background": false
+    }
+  },
+  {
+    "key": "Oath",
+    "target": "Assets/Art/World/Angular/RoomThemes/T_UI_Room_B3_서약실.png",
+    "shape": "E:/Github/Proj_Behemoth/Docs/Production/PaletteCohesion-2026-11-01/Before/Assets/Art/World/Angular/RoomThemes/T_UI_Room_공용_서약실.png",
+    "extra": "Image1 is the ORIGINAL pre-repaint shared Oath room, its quiet precise drawing is the shape authority. Keep its unlit sconces UNLIT, two upper blind niches, geometric frieze, every stone face and thin contour EXACTLY. Do not add flags/marks/lights/red patterns. Remove overall yellow/olive cast from stone/floor and lower midtones to image2 neutral charcoal. It is a quiet darker chamber without a visible warm active light, no yellow glow, no newdamage. Opaqueexact1672x941.",
+    "args": {
+      "prompt": "Use case: lighting-weather / COLOR AND BROAD VALUES ONLY. Image1 is the ORIGINAL edit target; image2 is the new B3 color reference (NOT a geometry/drawing source); images3/4 are actual user DD screenshots for color/value hierarchy only, do not copy their subjects or details. Keep image1's exact camera, floor perspective/height, all column feet, framing, silhouettes, stone/arch/paving/prop edges and sparse original ink drawing. NO new cracks/chips/stains/protrusions/facets/hatching/texture or small paint patches, no thickened outlines, no architecture redesign, no new objects. Keep the original quiet large flat material planes and broad black recesses. Change ONLY existing plane color/exposure: unlit stone and floor low-chroma neutral charcoal grey, a slight cool shadow bias, with restrained small local warm amber light near the already existing lamps. No golden/kakhi/yellow/brown/rust wash on room surfaces. Existing reddish structural trim and cloth become deep muted oxblood, never bright orange. Dull bronze stays understated. Match image2's dark underlying exposure and neutral stone, while preserving enough broad floor/shape separation for navigation. No vignette/fog or global cast-shadow redesign. Image1 is the ORIGINAL pre-repaint shared Oath room, its quiet precise drawing is the shape authority. Keep its unlit sconces UNLIT, two upper blind niches, geometric frieze, every stone face and thin contour EXACTLY. Do not add flags/marks/lights/red patterns. Remove overall yellow/olive cast from stone/floor and lower midtones to image2 neutral charcoal. It is a quiet darker chamber without a visible warm active light, no yellow glow, no newdamage. Opaqueexact1672x941.",
+      "referenced_image_paths": [
+        "E:/Github/Proj_Behemoth/Docs/Production/PaletteCohesion-2026-11-01/Before/Assets/Art/World/Angular/RoomThemes/T_UI_Room_공용_서약실.png",
+        "C:/Users/user/.codex/generated_images/01a19684-e510-77c1-ad42-ab37880c25b8/exec-c7e2f5ec-b382-4f90-8df8-a2cc08829498.png",
+        "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/01-DarkDungeonCombat.jpg",
+        "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png"
+      ],
+      "transparent_background": false
+    }
+  },
+  {
+    "key": "Camp",
+    "target": "Assets/Art/World/Exploration/T_UI_Room_B3_Camp.png",
+    "extra": "Keep all existing bedroll, backpack, fire, firestones, logs, two wallflames and exact floor contacts/contours. The campfire still glows locally warm on the near bed and nearbyshort floor patch, a restful small light. Outside that patch stone/floor return to dark neutral charcoal ofimage2. Do not tint whole roomorange; existing redbands deepmutedoxblood. No addedmarks. Opaqueexact1672x941.",
+    "args": {
+      "prompt": "Use case: lighting-weather / COLOR AND BROAD VALUES ONLY. Image1 is the ORIGINAL edit target; image2 is the new B3 color reference (NOT a geometry/drawing source); images3/4 are actual user DD screenshots for color/value hierarchy only, do not copy their subjects or details. Keep image1's exact camera, floor perspective/height, all column feet, framing, silhouettes, stone/arch/paving/prop edges and sparse original ink drawing. NO new cracks/chips/stains/protrusions/facets/hatching/texture or small paint patches, no thickened outlines, no architecture redesign, no new objects. Keep the original quiet large flat material planes and broad black recesses. Change ONLY existing plane color/exposure: unlit stone and floor low-chroma neutral charcoal grey, a slight cool shadow bias, with restrained small local warm amber light near the already existing lamps. No golden/kakhi/yellow/brown/rust wash on room surfaces. Existing reddish structural trim and cloth become deep muted oxblood, never bright orange. Dull bronze stays understated. Match image2's dark underlying exposure and neutral stone, while preserving enough broad floor/shape separation for navigation. No vignette/fog or global cast-shadow redesign. Keep all existing bedroll, backpack, fire, firestones, logs, two wallflames and exact floor contacts/contours. The campfire still glows locally warm on the near bed and nearbyshort floor patch, a restful small light. Outside that patch stone/floor return to dark neutral charcoal ofimage2. Do not tint whole roomorange; existing redbands deepmutedoxblood. No addedmarks. Opaqueexact1672x941.",
+      "referenced_image_paths": [
+        "E:/Github/Proj_Behemoth/Docs/Production/AppliedColorDirection-2026-11-01/B3/Before/Assets/Art/World/Exploration/T_UI_Room_B3_Camp.png",
+        "C:/Users/user/.codex/generated_images/01a19684-e510-77c1-ad42-ab37880c25b8/exec-c7e2f5ec-b382-4f90-8df8-a2cc08829498.png",
+        "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/01-DarkDungeonCombat.jpg",
+        "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png"
+      ],
+      "transparent_background": false
+    }
+  },
+  {
+    "key": "Archive",
+    "target": "Assets/Art/World/Exploration/T_UI_Room_B3기록더미내부.png",
+    "extra": "Keep original shelves/books/boards/boxes/ropes, bronze insetpatterns and two originalflames exactlysame shapes and position. Lower books/boards exposure so they belong to dark room, no bright cream-yellow faces. Stone/floor neutralcharcoal, original redtrim mutedoxblood. No extra wear/texture/ink. Opaqueexact1672x941.",
+    "args": {
+      "prompt": "Use case: lighting-weather / COLOR AND BROAD VALUES ONLY. Image1 is the ORIGINAL edit target; image2 is the new B3 color reference (NOT a geometry/drawing source); images3/4 are actual user DD screenshots for color/value hierarchy only, do not copy their subjects or details. Keep image1's exact camera, floor perspective/height, all column feet, framing, silhouettes, stone/arch/paving/prop edges and sparse original ink drawing. NO new cracks/chips/stains/protrusions/facets/hatching/texture or small paint patches, no thickened outlines, no architecture redesign, no new objects. Keep the original quiet large flat material planes and broad black recesses. Change ONLY existing plane color/exposure: unlit stone and floor low-chroma neutral charcoal grey, a slight cool shadow bias, with restrained small local warm amber light near the already existing lamps. No golden/kakhi/yellow/brown/rust wash on room surfaces. Existing reddish structural trim and cloth become deep muted oxblood, never bright orange. Dull bronze stays understated. Match image2's dark underlying exposure and neutral stone, while preserving enough broad floor/shape separation for navigation. No vignette/fog or global cast-shadow redesign. Keep original shelves/books/boards/boxes/ropes, bronze insetpatterns and two originalflames exactlysame shapes and position. Lower books/boards exposure so they belong to dark room, no bright cream-yellow faces. Stone/floor neutralcharcoal, original redtrim mutedoxblood. No extra wear/texture/ink. Opaqueexact1672x941.",
+      "referenced_image_paths": [
+        "E:/Github/Proj_Behemoth/Docs/Production/AppliedColorDirection-2026-11-01/B3/Before/Assets/Art/World/Exploration/T_UI_Room_B3기록더미내부.png",
+        "C:/Users/user/.codex/generated_images/01a19684-e510-77c1-ad42-ab37880c25b8/exec-c7e2f5ec-b382-4f90-8df8-a2cc08829498.png",
+        "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/01-DarkDungeonCombat.jpg",
+        "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png"
+      ],
+      "transparent_background": false
+    }
+  },
+  {
+    "key": "Boss",
+    "target": "Assets/Art/World/Exploration/T_UI_Room_B3보스내부.png",
+    "extra": "Keep EXACT crown mural silhouette and all marks, throne, flags, flags' originalraggededges, columns/carvings/torchflames, all source camera and geometry. Mural/flags very deep mutedoxblood, not bright redorange; throne/stone/floor darkneutralcharcoal; dull bronze small local accent only. Do notadd skulls/chains/damage or alter emblem. Opaqueexact1672x941.",
+    "args": {
+      "prompt": "Use case: lighting-weather / COLOR AND BROAD VALUES ONLY. Image1 is the ORIGINAL edit target; image2 is the new B3 color reference (NOT a geometry/drawing source); images3/4 are actual user DD screenshots for color/value hierarchy only, do not copy their subjects or details. Keep image1's exact camera, floor perspective/height, all column feet, framing, silhouettes, stone/arch/paving/prop edges and sparse original ink drawing. NO new cracks/chips/stains/protrusions/facets/hatching/texture or small paint patches, no thickened outlines, no architecture redesign, no new objects. Keep the original quiet large flat material planes and broad black recesses. Change ONLY existing plane color/exposure: unlit stone and floor low-chroma neutral charcoal grey, a slight cool shadow bias, with restrained small local warm amber light near the already existing lamps. No golden/kakhi/yellow/brown/rust wash on room surfaces. Existing reddish structural trim and cloth become deep muted oxblood, never bright orange. Dull bronze stays understated. Match image2's dark underlying exposure and neutral stone, while preserving enough broad floor/shape separation for navigation. No vignette/fog or global cast-shadow redesign. Keep EXACT crown mural silhouette and all marks, throne, flags, flags' originalraggededges, columns/carvings/torchflames, all source camera and geometry. Mural/flags very deep mutedoxblood, not bright redorange; throne/stone/floor darkneutralcharcoal; dull bronze small local accent only. Do notadd skulls/chains/damage or alter emblem. Opaqueexact1672x941.",
+      "referenced_image_paths": [
+        "E:/Github/Proj_Behemoth/Docs/Production/AppliedColorDirection-2026-11-01/B3/Before/Assets/Art/World/Exploration/T_UI_Room_B3보스내부.png",
+        "C:/Users/user/.codex/generated_images/01a19684-e510-77c1-ad42-ab37880c25b8/exec-c7e2f5ec-b382-4f90-8df8-a2cc08829498.png",
+        "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/01-DarkDungeonCombat.jpg",
+        "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png"
+      ],
+      "transparent_background": false
+    }
+  },
+  {
+    "key": "Training",
+    "target": "Assets/Art/World/Exploration/T_UI_Room_B3운반틀내부.png",
+    "extra": "Keep the source red hangingcloth, both racks/shields/spearshafts, rolledbundle, stone and all exact contours/positions. Existing wooden items/cloth are muted and dark, clothdeepoxblood; no luminous brown/yellow inventoryicon boards. Stone/floor neutralcharcoal with narrow originaltorch light. NO newwear/folds/scratches. Opaqueexact1672x941.",
+    "args": {
+      "prompt": "Use case: lighting-weather / COLOR AND BROAD VALUES ONLY. Image1 is the ORIGINAL edit target; image2 is the new B3 color reference (NOT a geometry/drawing source); images3/4 are actual user DD screenshots for color/value hierarchy only, do not copy their subjects or details. Keep image1's exact camera, floor perspective/height, all column feet, framing, silhouettes, stone/arch/paving/prop edges and sparse original ink drawing. NO new cracks/chips/stains/protrusions/facets/hatching/texture or small paint patches, no thickened outlines, no architecture redesign, no new objects. Keep the original quiet large flat material planes and broad black recesses. Change ONLY existing plane color/exposure: unlit stone and floor low-chroma neutral charcoal grey, a slight cool shadow bias, with restrained small local warm amber light near the already existing lamps. No golden/kakhi/yellow/brown/rust wash on room surfaces. Existing reddish structural trim and cloth become deep muted oxblood, never bright orange. Dull bronze stays understated. Match image2's dark underlying exposure and neutral stone, while preserving enough broad floor/shape separation for navigation. No vignette/fog or global cast-shadow redesign. Keep the source red hangingcloth, both racks/shields/spearshafts, rolledbundle, stone and all exact contours/positions. Existing wooden items/cloth are muted and dark, clothdeepoxblood; no luminous brown/yellow inventoryicon boards. Stone/floor neutralcharcoal with narrow originaltorch light. NO newwear/folds/scratches. Opaqueexact1672x941.",
+      "referenced_image_paths": [
+        "E:/Github/Proj_Behemoth/Docs/Production/AppliedColorDirection-2026-11-01/B3/Before/Assets/Art/World/Exploration/T_UI_Room_B3운반틀내부.png",
+        "C:/Users/user/.codex/generated_images/01a19684-e510-77c1-ad42-ab37880c25b8/exec-c7e2f5ec-b382-4f90-8df8-a2cc08829498.png",
+        "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/01-DarkDungeonCombat.jpg",
+        "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png"
+      ],
+      "transparent_background": false
+    }
+  }
+]

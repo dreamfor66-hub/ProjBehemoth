@@ -1,0 +1,24 @@
+Shield geometry focused managed verification — 2026-11-05
+Actual source: Assets/Scripts/Data/IndicatorData.cs
+Harness: Temp/ShieldIndicatorVerification/Check.csproj
+Command: dotnet run --project Temp/ShieldIndicatorVerification/Check.csproj --configuration Release
+Managed references: current DungeonSlash.dll, UnityEngine.CoreModule.dll (6000.0.59f2), Odin attributes.
+No Unity instance started, no balance or broad suite executed.
+
+PASS upper shoulder extends beyond circle
+PASS lower corner excluded
+PASS shield point included
+PASS body grazes top
+PASS body beyond top excluded
+PASS containing rect
+PASS rect crosses point
+PASS rect lower corner excluded
+PASS rect edge crossing without vertex containment
+PASS confirmed geometry frozen
+PASS translated shoulder
+PASS existing circle boundary
+PASS existing line full-width contract
+passed=13
+
+NUnit source: Assets/Tests/Editor/ShieldIndicatorTests.cs (not run through Unity Test Runner in this subtask).
+Live aim/cast/recipient behavior remains for parent's scoped Unity runtime verification.

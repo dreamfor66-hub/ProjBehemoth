@@ -1,0 +1,151 @@
+[
+  {
+    "role": "Idle",
+    "target": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Monk_Idle.png",
+    "guid": "d6d4a4a25696a9847becbf1660d3a5bb",
+    "serializedConsumers": [
+      {
+        "asset": "Assets/Data/Characters/Data_Character_몽크.asset",
+        "references": [
+          {
+            "line": 39,
+            "text": "combatSprite: {fileID: 21300000, guid: d6d4a4a25696a9847becbf1660d3a5bb, type: 3}"
+          }
+        ]
+      },
+      {
+        "asset": "Assets/Data/Presentation/Angular/Animations/Hero-Monk.asset",
+        "references": [
+          {
+            "line": 15,
+            "text": "idle: {fileID: 21300000, guid: d6d4a4a25696a9847becbf1660d3a5bb, type: 3}"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "role": "Ready",
+    "target": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Monk_Ready.png",
+    "guid": "e3a31c321f732fc478bfa6ea620d72a0",
+    "serializedConsumers": [
+      {
+        "asset": "Assets/Data/Presentation/Angular/Animations/Hero-Monk.asset",
+        "references": [
+          {
+            "line": 18,
+            "text": "ready: {fileID: 21300000, guid: e3a31c321f732fc478bfa6ea620d72a0, type: 3}"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "role": "Attack",
+    "target": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Monk_Attack.png",
+    "guid": "38b86f1b066aebb4cb54633559ebf0ab",
+    "serializedConsumers": [
+      {
+        "asset": "Assets/Data/Presentation/Angular/Animations/Hero-Monk.asset",
+        "references": [
+          {
+            "line": 16,
+            "text": "attack: {fileID: 21300000, guid: 38b86f1b066aebb4cb54633559ebf0ab, type: 3}"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "role": "Guard",
+    "target": "Assets/Art/World/Angular/States/Heroes/T_Sprite_Character_Monk_Guard.png",
+    "guid": "1471fc7d24162924d96976eb834b0a77",
+    "serializedConsumers": [
+      {
+        "asset": "Assets/Data/Presentation/Angular/Animations/Hero-Monk.asset",
+        "references": [
+          {
+            "line": 17,
+            "text": "guard: {fileID: 21300000, guid: 1471fc7d24162924d96976eb834b0a77, type: 3}"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "role": "Portrait",
+    "target": "Assets/Art/World/Angular/Heroes/T_Sprite_Character_Monk_Portrait.png",
+    "guid": "8e89c2596466d5c419e8da75ccce9336",
+    "serializedConsumers": [
+      {
+        "asset": "Assets/Data/Characters/Data_Character_몽크.asset",
+        "references": [
+          {
+            "line": 35,
+            "text": "portrait: {fileID: 21300000, guid: 8e89c2596466d5c419e8da75ccce9336, type: 3}"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "role": "Card",
+    "target": "Assets/Art/UI/Outgame/T_UI_CharacterButton_Monk.png",
+    "guid": "b6c05279790b2b64289d1d4b791d9900",
+    "serializedConsumers": [
+      {
+        "asset": "Assets/Scenes/OutGameScene.unity",
+        "references": [
+          {
+            "line": 5017,
+            "text": "m_Sprite: {fileID: 21300000, guid: b6c05279790b2b64289d1d4b791d9900, type: 3}"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "role": "Selection",
+    "target": "Assets/Art/UI/Outgame/T_UI_CharacterSelection_Monk.png",
+    "guid": "901a463a4207b774ea58135757027c74",
+    "serializedConsumers": [
+      {
+        "asset": "Assets/Data/Characters/Data_Character_몽크.asset",
+        "references": [
+          {
+            "line": 36,
+            "text": "selectionIllustration: {fileID: 21300000, guid: 901a463a4207b774ea58135757027c74, type: 3}"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "role": "HUD",
+    "target": "Assets/Art/UI/Portraits/Angular/T_UI_Portrait_Monk.png",
+    "guid": "a7f1b4db4b22a5943a42435229997c80",
+    "serializedConsumers": [
+      {
+        "asset": "Assets/Data/Presentation/Angular/HeroFaces.asset",
+        "references": [
+          {
+            "line": 42,
+            "text": "- {fileID: 21300000, guid: a7f1b4db4b22a5943a42435229997c80, type: 3}"
+          },
+          {
+            "line": 43,
+            "text": "- {fileID: 21300000, guid: a7f1b4db4b22a5943a42435229997c80, type: 3}"
+          },
+          {
+            "line": 44,
+            "text": "- {fileID: 21300000, guid: a7f1b4db4b22a5943a42435229997c80, type: 3}"
+          },
+          {
+            "line": 45,
+            "text": "- {fileID: 21300000, guid: a7f1b4db4b22a5943a42435229997c80, type: 3}"
+          }
+        ]
+      }
+    ]
+  }
+]

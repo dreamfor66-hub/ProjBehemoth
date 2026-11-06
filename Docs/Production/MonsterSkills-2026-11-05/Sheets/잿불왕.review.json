@@ -1,0 +1,43 @@
+{
+  "species": "잿불왕",
+  "generationMode": "built-in image_gen",
+  "source": "C:\\Users\\user\\.codex\\generated_images\\01a1a7ac-acf5-7472-ad38-882419eee974\\exec-17c79cbd-fca6-42ff-950b-0e843966a1be.png",
+  "prompt": "Use case: style-transfer. FIRST INPUT is original game sprite states. Repaint existing cell-by-cell ORIGINAL POSES, exact camera/composition, forward gaze at player/viewer, head/body direction, limb/weapon positions, foreshortening and action direction. NO DD side-view transfer, no new poses for existing states. Actual DD images after first give ONLY drawing: selective variable-width hand ink, huge connected internal black shadows, broad quiet subdued matte light/color. Replace vector/polygon/toy rendering with mature ominous illustrated material, without changing proportions/equipment or adding clutter/noise/shards. OUTPUT true-transparent 1536x1024 3x2 sheet: Idle/Ready/Attack, Stunned/Dead/EMPTY. Entire figures/tail/weapon in own cell with safe margin. If original Stunned empty, add a FIFTH frontal minimally sagging stagger in bottom-left, not a new camera. Keep all four existing original states. No fog/halo/shadow/floor/checkerboard/text, opaque ink inside body. Undead crowned king exactly original long charcoal robes, pale ivory broad fur collar/two stoles, muted red center cloth, bone skull, staff upright on image-right with purple flame. Idle hand relaxed left; Ready left fingers curled next to head and right staff raised; Attack original foreshortened image-left hand reaches toward player, staff tilts right, chest frontal. Dead ORIGINAL slumped seated frontal body, head down-right and staff horizontal at feet with purple flame right; never side-lying. New Stunned bottom-left only bowed head and sagging same standing frontal pose. Keep staff straight and all original ornaments/straps; broad quiet cloth not ragged extra shreds.",
+  "sourceReady": true,
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/잿불왕/OriginalStates.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-necromancer.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-collector.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ]
+  },
+  "crops": [],
+  "originalPoseReview": {
+    "passed": true,
+    "notes": "Original frontal/3quarter camera; left claw near head Ready; foreshortened hand reaching player Attack; original seated head-down body with staff at feet Dead preserved. New Stunned minimally bowed frontal standing."
+  },
+  "review": {
+    "drawing": "Actual DD named related creature compared; expressive organic broad selective ink with connected interior blacks and limited material planes. Fine matte source grain evaluated at installed size.",
+    "design": "Original identity and state-specific camera, gaze, direction, equipment arrangement retained.",
+    "palette": "Original color families under restrained light and substantial occluding blacks.",
+    "geometry": "Original linked limb/weapon action preserved, whole figures; corners alpha0–1, no opaque backdrop. Final Unity composition pending.",
+    "runtime": "pending"
+  },
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/잿불왕-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  }
+}

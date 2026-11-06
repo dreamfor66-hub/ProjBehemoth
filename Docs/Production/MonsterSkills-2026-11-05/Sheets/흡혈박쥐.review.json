@@ -1,0 +1,49 @@
+{
+  "species": "흡혈박쥐",
+  "file": "Sheets/흡혈박쥐.png",
+  "sourceReady": true,
+  "generationMode": "built-in image_gen; transparent_background=true",
+  "prompt": "Use case: style-transfer, precise preservation. The FIRST input contact sheet contains the FIVE ABSOLUTE pose/composition/camera/identity authorities, in top row Idle/Ready/Attack, bottom row Stunned/Dead/empty. The SECOND input is actual Darkest Dungeon artwork for DRAWING STYLE ONLY. Do NOT copy its side-view composition, anatomy, pose, outfit or character design. Repaint each of the five existing paintings in the first sheet into the DD hand-ink technique while preserving that image's exact camera yaw/pitch, face direction and pupil gaze, limb positions/bends, torso angle, silhouette proportions, head/body ratio, weapon angles and foreshortening, all overlap order, clothing/equipment construction and pose expression. The monster faces THE VIEWER/player when it does in the original. Never turn it sideways to copy a DD profile. Do not design new poses, no new species proportions, no new equipment, no added mouth/teeth/fingers. Keep exactly each original pose. This is not a redesign. Preserve original intended material colors, improving DD value hierarchy without changing identity. Style transfer means selective expressive thick hand ink, connected internal black shadow masses, broad quiet matte material colors and very sparse softly brushed highlights, no vector bevel tiles and no grain/noise/speckled grime. Mature tension comes from ink/light, not changed anatomy. Output a 1536x1024 transparent production sheet with THREE columns TWO rows: same original cell Idle top-left, Ready top-middle, Attack top-right, Stunned bottom-left, Dead bottom-middle, EMPTY bottom-right. Each whole pose centered inside its 512px cell with transparent gutter, same natural body size between poses, no clipped fingertips/weapon/tail. Do NOT spread or re-angle limbs to fill the cell. Genuine transparent background alpha0, opaque figures; NO glow/halo/fog/cast shadow/vignette/cell separators/text. Keep exact original FRONT three-quarter toward player in every live state. Idle asymmetry huge tall image-LEFT wing rises upper-left, smaller image-right wing rises upper-right, body near lower-center and fangs closed toward viewer; Ready wings BOTH very tall forming V and mouth wideopen, body vertical with feet dangling; Attack full FRONTAL head diving toward player with BOTH wings sweeping DOWN around lower sides, fangs visible but mouth not a big roar; Stunned vertically slumped with head leaning image-RIGHT/down and both wings sagging, not a rotated upside-down bat; Dead lies BELLY-DOWN head forward near bottom-center, image-LEFT wing remains raised/spread broadly upper-left while right wing lies lower-right. Do not fold both wings together in Dead or turn active head to side profile. Preserve original ears/fur body/amber eyes, wing finger structure, membrane areas and silhouette proportions exactly.",
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/흡혈박쥐/OriginalStates.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-Gargoyle.png"
+  ],
+  "originalPoseReview": {
+    "passed": true,
+    "notes": "Keep exact original FRONT three-quarter toward player in every live state. Idle asymmetry huge tall image-LEFT wing rises upper-left, smaller image-right wing rises upper-right, body near lower-center and fangs closed toward viewer; Ready wings BOTH very tall forming V and mouth wideopen, body vertical with feet dangling; Attack full FRONTAL head diving toward player with BOTH wings sweeping DOWN around lower sides, fangs visible but mouth not a big roar; Stunned vertically slumped with head leaning image-RIGHT/down and both wings sagging, not a rotated upside-down bat; Dead lies BELLY-DOWN head forward near bottom-center, image-LEFT wing remains raised/spread broadly upper-left while right wing lies lower-right. Do not fold both wings together in Dead or turn active head to side profile. Preserve original ears/fur body/amber eyes, wing finger structure, membrane areas and silhouette proportions exactly. Individually opened all five original PNGs; directly compared all new poses after generation: original view, gait, arm and weapon angles, kneeling/sitting/prone state as applicable, overlaps and gaze retained. Bat Dead iris correction applied, closed/dark eyelids."
+  },
+  "review": {
+    "drawing": "Selective irregular hand ink, connected black shadow shapes and restrained quiet painted material values matched actual subject DD style-only reference.",
+    "design": "Original character design/proportions/equipment fully retained rather than redesigning from DD character.",
+    "palette": "Original material colors kept with broad dark value hierarchy and local highlights.",
+    "geometry": "No disconnected joints or distorted equipment; exact original state silhouettes/camera checked; no new pose direction.",
+    "result": "Source and original-pose review passed. Installed runtime pending root."
+  },
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "crops": [],
+  "sourceSha256": "78ea2eac72d79214542c1e8530a01655cda3734f02aa827f3bdbd2df0c6e27a1",
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/흡혈박쥐-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  }
+}

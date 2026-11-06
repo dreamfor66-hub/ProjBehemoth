@@ -1,0 +1,38 @@
+{
+  "species": "거울나방",
+  "generationMode": "built-in image_gen",
+  "source": "C:/Users/user/.codex/generated_images/01a1a7ac-acf5-7472-ad38-882419eee974/exec-af30db27-efaf-4e2a-99c7-62cf7008c3ba.png",
+  "prompt": "Primary actual Darkest Dungeon insect style: image1 Courtesan transformed; image2 Countess bloodlust. Study the heavy connected interior blacks, selective irregular hand ink, organic body anatomy and mature disturbing wing design. LAST input only identity for this game's Mirror Moth: tall upright moth creature, four large broad slate-blue wings with four pale ivory eye-shaped spots, two swept antennae, ivory shaggy chest, short black claws and feet, small dark face. Redraw from scratch in actual DD hand ink, NOT vector triangular planes, NOT cute/cuddly mascot, NOT glossy Pokemon. Keep same species recognizable, but mature uncanny nocturnal moth with long narrow face and tiny pale eyes under a heavy brow. Natural rounded broad wing membrane lobes, only four eye spots; chest fur grouped into few heavy draping tufts and largely black in shadow, not uniformly white. Restricted desaturated slate, dirty ivory and blue-black, soft flat two-value painted masses, sparse deliberate curved contour. No insect-human mutation copied from DD inputs, no gore. NO noise, scratch pattern or excessive feather/wing teeth. FIVE distinct whole-body authored poses, 3x2 transparent sheet: top Idle wings spread at rest, Ready wings drawn backward/body tense/claws ready, Attack wings sweep forward and claws reach toward viewer; bottom Stunned bent/slumped with antenna drooping, Dead inert side-lying body with folded wings. Last bottom-right cell empty alpha. Same body scale through poses. Each whole silhouette with margins in own equal cell, no clipping or overlap. No captions/grid/background/floor/fog/halo/drop shadow, actual transparent alpha outside drawings. A mature threatening DD sequel creature.",
+  "references": [
+    {
+      "path": "References/dd-courtesan2.png",
+      "source": "https://bogleech.com/halloween/hall17-darkestdungeon2",
+      "role": "Actual DD creature, opened and supplied as input"
+    },
+    {
+      "path": "References/dd-countessbloodlust.png",
+      "source": "https://bogleech.com/halloween/hall17-darkestdungeon2",
+      "role": "Actual DD creature, opened and supplied as input"
+    }
+  ],
+  "sourceReady": true,
+  "review": {
+    "drawing": "Organic hand ink and connected interior black; clean triangular planes replaced. Visible brush grain must remain quiet at actual game scale.",
+    "design": "Mature tall nocturnal moth; four eye spots, four wings, attached narrow claws and feet.",
+    "palette": "Muted slate and bone, deepest underside black with restricted local light.",
+    "geometry": "Whole silhouettes visibly separated; no obvious disconnected limbs or warped mask/wing planes. Final Unity pose/pivot/body-circle review pending.",
+    "runtime": "pending"
+  },
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "species": "실짜는공작부인",
+  "file": "Sheets/실짜는공작부인.png",
+  "sourceReady": true,
+  "generationMode": "built-in image_gen; transparent_background=true",
+  "prompt": "Use case: style-transfer, precise preservation. The FIRST input contact sheet contains the FIVE ABSOLUTE pose/composition/camera/identity authorities, in top row Idle/Ready/Attack, bottom row Stunned/Dead/empty. The SECOND input is actual Darkest Dungeon artwork for DRAWING STYLE ONLY. Do NOT copy its side-view composition, anatomy, pose, outfit or character design. Repaint each of the five existing paintings in the first sheet into the DD hand-ink technique while preserving that image's exact camera yaw/pitch, face direction and pupil gaze, limb positions/bends, torso angle, silhouette proportions, head/body ratio, weapon angles and foreshortening, all overlap order, clothing/equipment construction and pose expression. The monster faces THE VIEWER/player when it does in the original. Never turn it sideways to copy a DD profile. Do not design new poses, no new species proportions, no new equipment, no added mouth/teeth/fingers. Keep exactly each original pose. This is not a redesign. Preserve original intended material colors, improving DD value hierarchy without changing identity. Style transfer means selective expressive thick hand ink, connected internal black shadow masses, broad quiet matte material colors and very sparse softly brushed highlights, no vector bevel tiles and no grain/noise/speckled grime. Mature tension comes from ink/light, not changed anatomy. Output a 1536x1024 transparent production sheet with THREE columns TWO rows: same original cell Idle top-left, Ready top-middle, Attack top-right, Stunned bottom-left, Dead bottom-middle, EMPTY bottom-right. Each whole pose centered inside its 512px cell with transparent gutter, same natural body size between poses, no clipped fingertips/weapon/tail. Do NOT spread or re-angle limbs to fill the cell. Genuine transparent background alpha0, opaque figures; NO glow/halo/fog/cast shadow/vignette/cell separators/text.  The original is the SAME slim green-hooded mask-faced string-weaver on a broad gray spider lower body, pale pointed simple MASK not human face, bandaged narrow torso and same cloth torn-hem count. Keep EXACT spider leg positions/proportions. Her mask/head points PLAYER/front in active states. Idle image-LEFT claw up at shoulder, right claw slightly lower, pale strings stretched between them across torso with 3 drooping ends. Ready LEFT hand lifted HIGH above her head upper-left, right hand at shoulder right, same web-string arcs. Attack image-LEFT hand FORESHORTENS TOWARD VIEWER upper-left, right hand high/right, strings sweep across front with same hanging ends. Stunned torso folds forward, mask bows/down slightly image-right, BOTH arms hang low center in front, strings slack vertically; spider legs remain standing wide. Dead torso seated and bowed forward, mask bowed down, BOTH hands on floor center-right and pale threads pooled on ground; broad spider body and legs fold low but do NOT topple sideways. Maintain mask shape, head angles, arm bends, claw perspective, robe color, bandages, exact original silhouette. Images 2/3 actual DD aristocratic insect/arachnid hand-ink style ONLY; do NOT copy hairstyle, face, dress, tail, red palette or body anatomy.",
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/실짜는공작부인/OriginalStates.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-Countess.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-Spider.png"
+  ],
+  "generatedSource": "C:\\Users\\user\\.codex\\generated_images\\01a1a7ad-3bb8-7af3-a7dc-3b1ab610afe5\\exec-624df3e7-3f98-4582-b48e-5b92d21e8268.png",
+  "provenanceFile": "References/B1-SubjectReferences.json",
+  "originalPoseReview": {
+    "passed": true,
+    "notes": "Directly opened all five original state PNGs and the original contact sheet. Compared each new pose, camera yaw/pitch, gaze, limb bends, equipment/string connections and silhouette to its corresponding original. The original is the SAME slim green-hooded mask-faced string-weaver on a broad gray spider lower body, pale pointed simple MASK not human face, bandaged narrow torso and same cloth torn-hem count. Keep EXACT spider leg positions/proportions. Her mask/head points PLAYER/front in active states. Idle image-LEFT claw up at shoulder, right claw slightly lower, pale strings stretched between them across torso with 3 drooping ends. Ready LEFT hand lifted HIGH above her head upper-left, right hand at shoulder right, same web-string arcs. Attack image-LEFT hand FORESHORTENS TOWARD VIEWER upper-left, right hand high/right, strings sweep across front with same hanging ends. Stunned torso folds forward, mask bows/down slightly image-right, BOTH arms hang low center in front, strings slack vertically; spider legs remain standing wide. Dead torso seated and bowed forward, mask bowed down, BOTH hands on floor center-right and pale threads pooled on ground; broad spider body and legs fold low but do NOT topple sideways. Maintain mask shape, head angles, arm bends, claw perspective, robe color, bandages, exact original silhouette. Images 2/3 actual DD aristocratic insect/arachnid hand-ink style ONLY; do NOT copy hairstyle, face, dress, tail, red palette or body anatomy."
+  },
+  "review": {
+    "drawing": "Actual subject-relevant DD source opened and compared: selective hand-ink contours and connected internal black shapes replace the original geometric color facets. Soft brushed highlights remain restrained at 300–500 px gameplay size.",
+    "design": "Original species anatomy, head/body ratio, outfit, material identity and all five authored compositions retained. DD supplies drawing technique only; no DD profile, pose, equipment or anatomy substitution.",
+    "palette": "Original material colors retained under a broad dark-value hierarchy and scarce pale highlights; no neon, overall yellow tint or equal bright plane lighting.",
+    "geometry": "Five original state silhouettes, front-facing camera/gaze where authored, connected joints, overlap order and equipment perspectives compared. Full figures fit separate sheet cells.",
+    "result": "Source and original-pose review passed; installed gameplay composition and interaction verification pending root."
+  },
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "alphaReview": {
+    "corners": "alpha 0",
+    "emptyCellMaxAlpha": 1,
+    "edgeMaxAlpha": 1,
+    "notes": "Displayed dark gradient is transparent RGB. Only alpha 0/1 residual in empty cell/outer edge; actual figure alpha bounds are separated within each cell at threshold 24. No visible opaque fog/background."
+  },
+  "crops": [],
+  "sourceSha256": "70c56b66fff889ce297fd7cbdbb314ee9fd02d9dcf500d045207a44c23b5c5b0",
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/실짜는공작부인-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  }
+}

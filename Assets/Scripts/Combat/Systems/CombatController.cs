@@ -134,6 +134,8 @@ namespace DungeonSlash
 
         public void ResetEncounter()
         {
+            foreach (var buffs in companionBuffs.Values) buffs.EndCombat();
+            companionBuffs.Clear();
             reinforcementTimers.Clear();
             StopAllCoroutines(); resolvingAttackSequence=false; IsActive = false; isFinishing = false; InputPaused = false;
             input?.CancelAll(); run?.Player?.EndCharacterCombat(); ClearMonsterViews(); attackLine?.Hide(); sceneView?.ResetCameraShake();
@@ -144,7 +146,7 @@ namespace DungeonSlash
         public void ShowPlayer(RunState runState)
         {
             if (run != runState) { encounterPlanner = null; trackedFloor = -1; normalEncountersOnFloor = 0; }
-            run = runState;
+            run = runState; BindHitFeedback(runState);
             EnsurePlayerView();
             playerView.SetCombatFraming(sceneView.PlayerAnchor, false);
             playerView.Bind(Player);
@@ -186,7 +188,7 @@ namespace DungeonSlash
 
         public void PrepareEncounter(RunState runState, RoomEncounterType roomType, int roomId, int floor = 1)
         {
-            if (run != runState) { run = runState; encounterPlanner = null; }
+            if (run != runState) { run = runState; BindHitFeedback(runState); encounterPlanner = null; }
             EnsurePlanner();
             var normalizedFloor = Mathf.Max(1, floor);
             if (trackedFloor != normalizedFloor)
@@ -202,7 +204,8 @@ namespace DungeonSlash
         /// <summary>Entry point for future room definitions that spawn a group rather than one monster.</summary>
         public void PrepareEncounter(RunState runState, IReadOnlyList<MonsterData> encounterMonsters, int floor = 1)
         {
-            run = runState;
+            foreach (var buffs in companionBuffs.Values) buffs.EndCombat();
+            run = runState; BindHitFeedback(runState);
             encounterFloor = Mathf.Max(1, floor);
             if (run.CurrentAct != encounterFloor) { run.CurrentAct = encounterFloor; run.NormalCombatsInAct = 0; }
             sceneView?.ResetCameraShake();
@@ -321,6 +324,7 @@ namespace DungeonSlash
             if (playerView != null)
             {
                 playerView.PreparingAttack = IsActive && !InputPaused && input != null && input.IsPreparingAttack;
+                playerView.PreparingSkill = playerView.PreparingAttack ? input.PreparingSkill : null;
                 playerView.ShowLegacyRecovery = hud == null || hud.attackRecovery == null;
                 playerView.PreparingSwing = input!=null?input.PreparingSwing:SwordSwingDirection.RightToLeft;
                 playerView.Bind(Player);
@@ -532,7 +536,7 @@ namespace DungeonSlash
                 segment = new AttackSegment(segment.Start, segment.Start + (segment.End - segment.Start) * range, segment.Width * range);
             }
             Player.StartAttackCooldown();
-            var swing=visualSwing??(segment.Start.x<sceneView.LogicalArea.rect.center.x?SwordSwingDirection.LeftToRight:SwordSwingDirection.RightToLeft);
+            var swing=visualSwing??SwordSwingDirectionUtility.FromVector(segment.End-segment.Start);
             playerView?.PlayAttack(swing);
             if (currentAttack.AttackBuff != null) ShowDamage(sceneView.PlayerPosition + new Vector2(0, 120), currentAttack.AttackBuff.displayName, new Color(.55f, 1f, .7f));
             if (currentAttack.Draw) ShowDamage(sceneView.PlayerPosition + new Vector2(0, 120), GameText.Get(currentAttack.FeedbackKey ?? "ui.combatcontroller.9b76b68d"), new Color(1f, .65f, .8f));
@@ -580,16 +584,16 @@ namespace DungeonSlash
             if (activeMonsters.Count > 0 && activeMonsters.All(monster => !monster.Runtime.IsAlive)) Finish(true);
         }
 
-        private void ExecutePlayerAttack(AttackSegment segment, bool charged, float damageMultiplier, TriggerAttackType attackType, bool resolveWeakPoints, bool isDirectAttack, int chainDepth)
+        private void ExecutePlayerAttack(AttackSegment segment, bool charged, float damageMultiplier, TriggerAttackType attackType, bool resolveWeakPoints, bool isDirectAttack, int chainDepth, HitData authoredHit = null)
         {
             if (!IsActive || chainDepth > 8) return;
             var target = activeMonsters.FirstOrDefault(monster => monster.Runtime.IsAlive);
             var context = BuildAttackContext(segment, attackType, charged, target);
             ResolveEquipmentTriggers(TriggerType.OnAttack, context, target, chainDepth);
-            ApplyPlayerAttack(segment, charged, damageMultiplier, attackType, resolveWeakPoints, isDirectAttack, chainDepth);
+            ApplyPlayerAttack(segment, charged, damageMultiplier, attackType, resolveWeakPoints, isDirectAttack, chainDepth, authoredHit);
         }
 
-        private bool ApplyPlayerAttack(AttackSegment segment, bool charged, float damageMultiplier, TriggerAttackType attackType, bool resolveWeakPoints, bool isDirectAttack, int chainDepth)
+        private bool ApplyPlayerAttack(AttackSegment segment, bool charged, float damageMultiplier, TriggerAttackType attackType, bool resolveWeakPoints, bool isDirectAttack, int chainDepth, HitData authoredHit = null)
         {
             var hitAny = false;
             foreach (var monster in activeMonsters.Where(monster => monster.Runtime.IsAlive))
@@ -643,7 +647,7 @@ namespace DungeonSlash
                     baseDamage*=Mathf.Max(0,1+hitPacket.DamageBonus);
                     hitAny = true;
                     ShakeCombat(charged ? 8f : 3.5f, charged ? .13f : .08f);
-                    var hitResult = damageResolver.ApplyToMonster(runtime,baseDamage,Player,criticalRandom,!InfiniteBattleEnabled);
+                    var hitResult = HitPipeline.Attack(new HitRequest(authoredHit ?? (charged ? Player.Data.chargeHit : Player.Data.normalHit), runtime.Buffs, baseDamage, run: run, actor: run.Buffs, context: hitContext, random: criticalRandom, apply: !InfiniteBattleEnabled)).Monster;
                     var dealtDamage = hitResult.Damage;
                     // Update immediately: the final hit must visibly empty the HP gauge before its impact hold.
                     monster.View?.Bind(runtime);
@@ -651,7 +655,9 @@ namespace DungeonSlash
                     Player.RestoreShield(Player.ShieldOnHit);
                     if (!InfiniteBattleEnabled)
                         ShowHitDamage(ClosestPointOnSegment(segment, monster.Position), dealtDamage, hitResult.IsCritical);
-                    run.FinishHit(hitEffects,dealtDamage);ResolveQueuedAbilities(chainDepth);
+                    run.FinishHit(hitEffects,dealtDamage);
+                    if (dealtDamage > 0) run.Buffs.Dispatch(TriggerType.OnDealtHit, hitContext.WithDamage(dealtDamage).WithActor(run.Buffs, runtime.Buffs));
+                    ResolveQueuedAbilities(chainDepth);
                     if (!runtime.IsAlive) ReportKill(runtime, BuildAttackContext(segment, attackType, charged, monster, dealtDamage));
                     if (isDirectAttack) OnExpandedDirectHit(monster, segment, charged, dealtDamage);
                 }
@@ -666,7 +672,7 @@ namespace DungeonSlash
             if (attack == null) return default;
             source.View?.PlayAttack(attack.type==MonsterAttackType.Charge?.5f:.4f);
             var rawDamage = InfiniteBattleEnabled ? 0f : attack.damage * runtime.DamageMultiplier;
-            var result = damageResolver.ApplyToPlayer(Player, new DamageRequest(DamageType.MonsterAttack, rawDamage, attack.shieldDamage * runtime.DamageMultiplier, attack.guardable, runtime));
+            var result = HitPipeline.Attack(new HitRequest(attack.hit, run.Buffs, rawDamage, HitResolution.Incoming, run, runtime.Buffs, guardDamage: attack.shieldDamage * runtime.DamageMultiplier, guardable: attack.guardable)).Player;
             ShowPlayerDamage(result);
             if (result.HpDamage > 0f)
                 ShakeCombat(8f, .14f);
@@ -723,6 +729,8 @@ namespace DungeonSlash
         private void ResolveDamageTriggers(DamageResult result, ActiveMonster source)
         {
             if (run == null) return;
+            if (source != null && (result.HpDamage > 0 || result.ShieldDamage > 0))
+                source.Runtime.Buffs.Dispatch(TriggerType.OnDealtHit, new EquipmentTriggerContext(default, TriggerAttackType.None, TriggerAttackWay.None, false, false, damage: result.HpDamage, actor: source.Runtime.Buffs, recipient: run.Buffs));
             ResolveQueuedAbilities(0);
             if (activeMonsters.Count > 0 && activeMonsters.All(monster => !monster.Runtime.IsAlive)) Finish(true);
         }
@@ -735,8 +743,8 @@ namespace DungeonSlash
 
         private void ApplyEquipmentDamage(ActiveMonster target, EquipmentEffect effect)
         {
-            var baseDamage = Player.NormalAttackDamage * Mathf.Max(0f, effect.effectMagnitude) * Mathf.Max(1, effect.effectCount);
-            var result=damageResolver.ApplyToMonster(target.Runtime,baseDamage,Player,criticalRandom,!InfiniteBattleEnabled);
+            var baseDamage = effect.hit != null ? effect.hit.damage.FormulaValue(run, default) : Player.NormalAttackDamage * Mathf.Max(0f, effect.effectMagnitude) * Mathf.Max(1, effect.effectCount);
+            var result=HitPipeline.Attack(new HitRequest(effect.AttackHit, target.Runtime.Buffs, baseDamage, run: run, actor: run.Buffs, random: criticalRandom, apply: !InfiniteBattleEnabled)).Monster;
             target.View?.Bind(target.Runtime);
             if (!InfiniteBattleEnabled)
                 ShowHitDamage(target.Position,result.Damage,result.IsCritical);
@@ -910,7 +918,7 @@ namespace DungeonSlash
             {
                 var appliedDamage = Mathf.Min(damage*(run.Fatigue.FinalDamageMultiplier), Mathf.Max(0f, monster.Runtime.CurrentHp - 1f));
                 if (appliedDamage <= 0f) continue;
-                monster.Runtime.TakeDamage(appliedDamage);
+                HitPipeline.Attack(new HitRequest(HitData.Fixed(appliedDamage), monster.Runtime.Buffs, appliedDamage, HitResolution.Raw, run, run.Buffs));
                 monster.View.Bind(monster.Runtime);
                 ShowDamage(monster.Position, $"-{appliedDamage:0}", new Color(.72f, .72f, .72f));
             }
@@ -961,6 +969,7 @@ namespace DungeonSlash
         private void Finish(bool playerWon)
         {
             if (!IsActive || isFinishing) return;
+            foreach (var buffs in companionBuffs.Values) buffs.EndCombat();
             var result = new CombatResult(playerWon, !Player.IsAlive, activeMonsters.Select(monster => monster.Runtime.Data).ToArray());
             Player?.EndCharacterCombat();
             IsActive = false;

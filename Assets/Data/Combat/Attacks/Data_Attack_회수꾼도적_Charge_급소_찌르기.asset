@@ -19,8 +19,14 @@ MonoBehaviour:
   textOwnerGuid: 1ce1b45442ce1bc4bb3de35b529bf341
   type: 1
   displayName: "\uAE09\uC18C \uCC0C\uB974\uAE30"
-  damage: 30.24
-  shieldDamage: 30.24
+  hit:
+    hitId: 0
+    damage:
+      basis: 0
+      amount: 30.24
+      guardAmount: 30.24
+    hitFxType: 0
+    hitApplyBuff: []
   windupDuration: 0.01
   recoveryDuration: 0.5
   guardable: 1
@@ -28,7 +34,7 @@ MonoBehaviour:
   chargeTimeLimit: 4
   chargeWeakPoints:
   - id: head
-    localPosition: {x: -20, y: 112}
+    localPosition: {x: -17.523, y: 11.688}
     hitRadius: 30
     requiredChargeHits: 1
     optional: 0

@@ -1,0 +1,52 @@
+{
+  "species": "숯불도롱뇽",
+  "date": "2026-11-05",
+  "mode": "built-in image_gen",
+  "sheet": "Sheets/숯불도롱뇽.png",
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  "references": [
+    {
+      "path": "References/dd-gargoyle.png",
+      "url": "https://bogleech.com/vgmonsters/dd-gargoyle.png",
+      "search": "darkestDungeon gargoyle official monster sprite",
+      "role": "actual DD original, opened"
+    },
+    {
+      "path": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_숯불도롱뇽_Idle.png",
+      "role": "actual installed identity/geometry, opened"
+    }
+  ],
+  "prompts": [
+    "Use case stylized-concept. Input1 project Charcoal Salamander is IDENTITY only; input2 actual DD Gargoyle is authoritative DRAWING/SHADOW/material simplification. A heavy squat four-legged charcoal-black armored salamander with low broad head, yellowed bone belly, thick curved tail terminating in a SMALL opaque drawn ember flame, small amber slit eyes and heavy claw feet. Preserve original broad crawling body volume and tail, no wings/no added horns, stop looking like a cute dragon pet. Weighty mature vicious reptilian predator with narrow angular face and deep ink-shadow sockets. Hide most scale description within solid black; show just a handful of broad stone-black armor planes, no mosaic scale facets/no all-over spikes. Idle grounded crawl; Ready crouched gathered to spring, head low and forelimbs bent; Attack lunge with broad jaws snapping open (four connected legs/tail still visible); Stunned sprawls down with dim eyes/head sagging; Dead lifeless side-collapse with flame extinguished. Flame is small hard-edged painted shape connected to tail, NO halo/smoke/light bloom. One production transparent RGBA combat sprite sheet, exact 3 columns x2 rows, 1536x1024. Six equal square invisible cells. Top row Idle, Ready, Attack; bottom row Stunned, Dead, EMPTY. Five separately drawn full-body poses of same creature/scale, not transformed duplicates. All extremities/weapons/tails fit fully inside each cell with 35px blank margins; no overlap/grid/text. Background must be fully transparent alpha zero, no white paper/translucent haze, NO ground, NO drop/cast shadow, NO aura/smoke/mist/halo. Darkest Dungeon sequel maturity: selective hand-ink contours and HUGE connected solid black internal shadow masses, few broad quiet matte material planes, limited lit detail. No vector facets, cute cartoon design, photoreal gradients, scratch noise or tiny repeated surface detail."
+  ],
+  "review": {
+    "drawing": "Actual DD Gargoyle comparison: very large connected ink masses and sparse broad lit armor planes; removes original uniformly modeled faceting.",
+    "design": "Squat adult armored reptile retains four legs, heavy claws and thick flame-tipped tail; narrowed predatory face and braced body avoid pet/mascot impression.",
+    "palette": "Nearly black slate body, very limited bone belly and small amber eye/ember accents; flame hard-edged with no visible alpha halo.",
+    "geometry": "Five newly authored poses including bent-limb preparation, open-jaw lunge, low stunned and extinguished collapsed dead. Whole legs/tail/jaws in cells.",
+    "alpha": {
+      "zeroFraction": 0.65618578593,
+      "cornerAlpha": 0,
+      "sixthCellMax": 1,
+      "edgeMax": 1
+    },
+    "limits": "Reviewed production source candidate; root must inspect actual gameplay-size composite and runtime state changes."
+  },
+  "status": "rejected_latest_user_camera_pose_preservation",
+  "strictReview": "Connected blacks alone are insufficient: current candidate retains clean triangular/vector construction from original identity source. Must redraw with related actual DD creature as primary input.",
+  "sourceReady": false,
+  "latestUserCorrection": "DD is drawing style only; preserve original front-facing camera, gaze and authored per-state pose. Prior generation invented poses / side views and cannot be installed."
+}

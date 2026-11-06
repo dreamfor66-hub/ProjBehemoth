@@ -1,0 +1,60 @@
+Existing Unity Editor, scoped production Begin/Move/End contacts. No balance or DPS comparisons.
+PASS four saved vertical PNG assignments
+PASS stroke begins on battle surface TopToBottom
+PASS press predicts TopToBottom
+PASS authored Ready TopToBottom
+PASS production traversal fires TopToBottom
+PASS normal/charged semantics TopToBottom charged=False
+PASS matching authored Attack TopToBottom
+PASS returns to corrected Idle TopToBottom
+PASS stroke begins on battle surface BottomToTop
+PASS press predicts BottomToTop
+PASS authored Ready BottomToTop
+PASS production traversal fires BottomToTop
+PASS normal/charged semantics BottomToTop charged=False
+PASS matching authored Attack BottomToTop
+PASS returns to corrected Idle BottomToTop
+PASS stroke begins on battle surface LeftToRight
+PASS press predicts LeftToRight
+PASS authored Ready LeftToRight
+PASS production traversal fires LeftToRight
+PASS normal/charged semantics LeftToRight charged=False
+PASS matching authored Attack LeftToRight
+PASS returns to corrected Idle LeftToRight
+PASS stroke begins on battle surface RightToLeft
+PASS press predicts RightToLeft
+PASS authored Ready RightToLeft
+PASS production traversal fires RightToLeft
+PASS normal/charged semantics RightToLeft charged=False
+PASS matching authored Attack RightToLeft
+PASS returns to corrected Idle RightToLeft
+PASS stroke begins on battle surface TopToBottom
+PASS press predicts TopToBottom
+PASS authored Ready TopToBottom
+PASS charged hold retains visible Ready TopToBottom
+PASS production traversal fires TopToBottom
+PASS normal/charged semantics TopToBottom charged=True
+PASS matching authored Attack TopToBottom
+PASS returns to corrected Idle TopToBottom
+PASS stroke begins on battle surface BottomToTop
+PASS press predicts BottomToTop
+PASS authored Ready BottomToTop
+PASS charged hold retains visible Ready BottomToTop
+PASS production traversal fires BottomToTop
+PASS normal/charged semantics BottomToTop charged=True
+PASS matching authored Attack BottomToTop
+PASS returns to corrected Idle BottomToTop
+PASS second contact preserves first held direction
+PASS cancel first exposes remaining upward Ready
+PASS cancellation restores Idle without firing
+PASS guard blocks overlapping vertical attack cycle 0
+PASS guard contact survives other lift/repress cycle 0
+PASS guard blocks overlapping vertical attack cycle 1
+PASS guard contact survives other lift/repress cycle 1
+PASS guard blocks overlapping vertical attack cycle 2
+PASS guard contact survives other lift/repress cycle 2
+PASS final guard release returns to corrected Idle
+PASS pose swaps retain fixed actor transforms
+PASS unconfigured actors retain existing paintings
+PASS missing Ready safely falls back instead of drawing white Image
+COMPLETE failures=0. Real touch-device feel remains untested.

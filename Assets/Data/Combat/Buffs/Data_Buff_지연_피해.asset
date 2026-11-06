@@ -41,6 +41,25 @@ MonoBehaviour:
     target: 0
     effects:
     - effectType: 1
+      hit:
+        hitId: 0
+        damage:
+          basis: 2
+          amount: 0
+          variables:
+          - type: 3
+            buff: {fileID: 0}
+            rule: 0
+            multiplier: 0.01
+            limit: 0
+          count: 1
+          maximum: 0
+          multiplyByBuffStacks: 0
+          scale: 0
+          scaleRatio: 0
+          guardAmount: -1
+        hitFxType: 0
+        hitApplyBuff: []
       effectMagnitude: 0
       effectCount: 1
       effectAngle: 0
@@ -58,12 +77,7 @@ MonoBehaviour:
       spell: {fileID: 0}
       buff: {fileID: 0}
       buffTag: {fileID: 0}
-      valueVariables:
-      - type: 3
-        buff: {fileID: 0}
-        rule: 0
-        multiplier: 0.01
-        limit: 0
+      valueVariables: []
       guardFeedback: 0
       multiplyByBuffStacks: 0
       companion: {fileID: 0}
@@ -135,6 +149,25 @@ MonoBehaviour:
     target: 0
     effects:
     - effectType: 1
+      hit:
+        hitId: 0
+        damage:
+          basis: 2
+          amount: 0
+          variables:
+          - type: 17
+            buff: {fileID: 0}
+            rule: 0
+            multiplier: 1
+            limit: 0
+          count: 1
+          maximum: 0
+          multiplyByBuffStacks: 0
+          scale: 0
+          scaleRatio: 0
+          guardAmount: -1
+        hitFxType: 0
+        hitApplyBuff: []
       effectMagnitude: 0
       effectCount: 1
       effectAngle: 0
@@ -152,12 +185,7 @@ MonoBehaviour:
       spell: {fileID: 0}
       buff: {fileID: 0}
       buffTag: {fileID: 0}
-      valueVariables:
-      - type: 17
-        buff: {fileID: 0}
-        rule: 0
-        multiplier: 1
-        limit: 0
+      valueVariables: []
       guardFeedback: 0
       multiplyByBuffStacks: 0
       companion: {fileID: 0}

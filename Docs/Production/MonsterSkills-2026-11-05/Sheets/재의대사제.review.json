@@ -1,0 +1,89 @@
+{
+  "species": "재의대사제",
+  "sourceReady": true,
+  "status": "original_pose_source_and_scoped_runtime_visual_pass",
+  "date": "2026-11-05",
+  "mode": "built-in image_gen",
+  "sheet": "Sheets/재의대사제.png",
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "states": [
+      "Idle",
+      "Ready",
+      "Attack",
+      "Stunned",
+      "Dead",
+      null
+    ],
+    "width": 1536,
+    "height": 1024
+  },
+  "references": [
+    {
+      "path": "PoseOriginals/재의대사제/OriginalStates.png",
+      "role": "Immutable original per-state camera, pose, gaze and geometry authority; individual Idle/Ready/Attack/Dead originals opened and compared."
+    },
+    {
+      "path": "References/dd-necromancer.png",
+      "url": "https://image.pngaaa.com/53/3896053-middle.png",
+      "search": "darkestDungeon necromancer sprite png",
+      "creature": "Darkest Dungeon Necromancer",
+      "role": "Actual related undead caster opened and supplied as DRAWING STYLE ONLY; no pose/camera copied."
+    }
+  ],
+  "prompts": [
+    "STRICT ORIGINAL-POSE REPAINT, not character/pose redesign. Image1 immutable ORIGINAL Ash High Priest contact sheet is absolute camera, head/gaze, proportions, costume and gesture authority. Faithfully redraw source top Idle/Ready/Attack and bottom-middle Dead EXACT poses. The skull mask FACE and small eye holes look out at PLAYER in original frontal3quarter camera; no DD side view. Idle bony claw low, lantern hanging at right; Ready original raised bent lantern arm ABOVE shoulder and small forward claw curled; Attack original BIG OPEN CLAW projects FORESHORTENED OUT TOWARD CAMERA and lantern swings toward viewer at right; Dead original kneeling/slumped seated cloth with one hand on floor, head bowed and lantern laid sideways still held. Keep original pose-specific limb/robe/feet/head positions and physical sun-ring behind hood. Do not substitute a new extended-side-arm attack, upstretched ritual pose, alternate mask/costume or fallen sideways corpse. Bottom-left originally empty Stunned: separately author minimal same-frontalIdle head/shoulder droop, same footprint. Image2 ACTUAL DD Necromancer is related undead caster DRAWING STYLE ONLY, no anatomical/camera/gear copying. Apply its selective irregular pen contours, large connected opaque black hood/robe shadows, dim quiet broad cloth fields, muted claret sun stoles, restricted pallid mask/hand light and dull-brass lantern. Solid restrained violet flame stays inside cage; no glow cloud. Avoid uniform vector stroke/triangular facets, overly ragged contour teeth, tiny noise/cracks or semi-real rendering. Preserve exact source geometry/identity. Five complete authored frames same3x2 layout1536x1024, true alpha ZERO beyond art. No paper/fog/halo/aura/smoke/ground/drop shadow/text/grid."
+  ],
+  "originalPoseReview": {
+    "passed": true,
+    "notes": "Compared final with actual individual original Idle, Ready, Attack and Dead plus immutable contact sheet. Original frontal three-quarter skull mask and player-directed eye orientation retained; Idle low curled claw/hanging lantern, Ready lantern raised above bent shoulder with smaller forward curled claw, Attack large open claw foreshortened toward camera and forward lantern, Dead kneeling slump with supporting floor hand and sideways lantern retained. Original ring, stole placement, boots, cloth mass and body proportions preserved. No side-view or invented corpse replacement.",
+    "states": {
+      "Idle": true,
+      "Ready": true,
+      "Attack": true,
+      "Dead": true,
+      "Stunned": "Original state absent. Separate minimal frontal Idle head/shoulder droop, same viewing direction and footprint."
+    }
+  },
+  "review": {
+    "drawing": "Actual Necromancer comparison: selective irregular hand-ink contours and connected black hood/robe shadows replace source polygon facets; quiet large fabric fields. Fine matte grain does not become contour clutter at gameplay scale.",
+    "design": "Ominous skull-mask caster retained; DD reference contributes mature rendering, not identity redesign.",
+    "palette": "Low-value charcoal and muted claret broad cloth, restricted pale skull/hand focus and dull brass. Violet localized inside lantern cage; no fog or aura.",
+    "geometry": "Complete five figures fit independent 512px cells. Ring, wrists, hands, cage and boots are connected and retain original camera and foreshortening.",
+    "alpha": {
+      "zeroFraction": 0.6319382985432943,
+      "corner": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "emptyCellMaxAlpha": 1,
+      "notes": "Displayed background RGB is invisible alpha; no opaque smoke, ground shadow or halo."
+    },
+    "limits": "Scoped actual Unity visual capture review passed; physical input/hit dispatch and DPS/balance are not claimed by this art inspection."
+  },
+  "history": "Prior invented-pose sheet/review archived in History/B3PriorPose before replacement. New generation uses immutable original states and actual DD, not rejected candidate.",
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/재의대사제-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  },
+  "runtimeReview": {
+    "passed": true,
+    "report": "B3-RuntimeVisualReview.json",
+    "scope": "Actual existing Unity capture Idle/Ready/Attack/Stunned/Dead and all authored weak/body-circle screenshots compared with immutable original states and related actual DD references at gameplay size. Visual geometry review, not input-hit resolution or DPS/balance testing.",
+    "notes": "Original skull mask/gaze, lantern raised above bent arm Ready, near big open claw/forward lantern Attack, kneeling slumped head/floor hand/sideways lantern Dead retained. Substantial connected hood/robe blacks, muted claret and localized violet cage light. Weak centers over lower stole/robe, cyan circle lower body core; no clipping/opaque fog.",
+    "captureFiles": [
+      "Screens/재의대사제-Ready.png",
+      "Screens/재의대사제-Attack.png",
+      "Screens/재의대사제-Dead.png",
+      "Screens/재의대사제-Idle.png",
+      "Screens/재의대사제-Stunned.png"
+    ],
+    "followUp": null
+  }
+}

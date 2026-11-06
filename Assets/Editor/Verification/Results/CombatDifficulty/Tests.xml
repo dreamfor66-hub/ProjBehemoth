@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="15" result="Failed(Child)" total="15" passed="14" failed="1" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-03 00:59:53Z" end-time="2026-11-03 00:59:59Z" duration="5.4164414">
+  <test-suite type="TestSuite" id="1000" name="Dungeon Mortalis" fullname="Dungeon Mortalis" runstate="Runnable" testcasecount="200" result="Failed" site="Child" start-time="2026-11-03 00:59:53Z" end-time="2026-11-03 00:59:59Z" duration="5.416441" total="15" passed="14" failed="1" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1223" name="DungeonSlash.Tests.Editor.dll" fullname="E:/Github/Proj_Behemoth/Library/ScriptAssemblies/DungeonSlash.Tests.Editor.dll" runstate="Runnable" testcasecount="200" result="Failed" site="Child" start-time="2026-11-03 00:59:55Z" end-time="2026-11-03 00:59:59Z" duration="3.749838" total="15" passed="14" failed="1" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="51492" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1224" name="DungeonSlash" fullname="DungeonSlash" runstate="Runnable" testcasecount="200" result="Failed" site="Child" start-time="2026-11-03 00:59:55Z" end-time="2026-11-03 00:59:59Z" duration="3.454239" total="15" passed="14" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1225" name="Tests" fullname="DungeonSlash.Tests" runstate="Runnable" testcasecount="200" result="Failed" site="Child" start-time="2026-11-03 00:59:55Z" end-time="2026-11-03 00:59:59Z" duration="3.444354" total="15" passed="14" failed="1" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestFixture" id="1080" name="BehemothExpansionTests" fullname="DungeonSlash.Tests.BehemothExpansionTests" classname="DungeonSlash.Tests.BehemothExpansionTests" runstate="Runnable" testcasecount="20" result="Failed" site="Child" start-time="2026-11-03 00:59:56Z" end-time="2026-11-03 00:59:58Z" duration="2.829905" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-case id="1084" name="AllClasses_GuardHasNoChip_OrdinaryGuardConsumesGauge" fullname="DungeonSlash.Tests.BehemothExpansionTests.AllClasses_GuardHasNoChip_OrdinaryGuardConsumesGauge" methodname="AllClasses_GuardHasNoChip_OrdinaryGuardConsumesGauge" classname="DungeonSlash.Tests.BehemothExpansionTests" runstate="Runnable" seed="2118620168" result="Failed" start-time="2026-11-03 00:59:56Z" end-time="2026-11-03 00:59:58Z" duration="1.918839" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  Expected: 5
+  But was:  0.0f
+]]></message>
+                <stack-trace><![CDATA[at DungeonSlash.Tests.BehemothExpansionTests.AllClasses_GuardHasNoChip_OrdinaryGuardConsumesGauge () [0x0012d] in E:\Github\Proj_Behemoth\Assets\Tests\Editor\BehemothExpansionTests.cs:69
+]]></stack-trace>
+              </failure>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1133" name="CombatDifficultyTests" fullname="DungeonSlash.Tests.CombatDifficultyTests" classname="DungeonSlash.Tests.CombatDifficultyTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-11-03 00:59:58Z" end-time="2026-11-03 00:59:59Z" duration="0.260006" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1141" name="ActualGuardPerksBuyAnotherHit_AndFasterRecoveryFromBreak" fullname="DungeonSlash.Tests.CombatDifficultyTests.ActualGuardPerksBuyAnotherHit_AndFasterRecoveryFromBreak" methodname="ActualGuardPerksBuyAnotherHit_AndFasterRecoveryFromBreak" classname="DungeonSlash.Tests.CombatDifficultyTests" runstate="Runnable" seed="1314028791" result="Passed" start-time="2026-11-03 00:59:59Z" end-time="2026-11-03 00:59:59Z" duration="0.020293" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1140" name="GuardBreakOnlyPassesTheUnabsorbedFractionToHealth" fullname="DungeonSlash.Tests.CombatDifficultyTests.GuardBreakOnlyPassesTheUnabsorbedFractionToHealth" classname="DungeonSlash.Tests.CombatDifficultyTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-03 00:59:59Z" end-time="2026-11-03 00:59:59Z" duration="0.011259" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1135" name="GuardBreakOnlyPassesTheUnabsorbedFractionToHealth(35,24,0)" fullname="DungeonSlash.Tests.CombatDifficultyTests.GuardBreakOnlyPassesTheUnabsorbedFractionToHealth(35,24,0)" methodname="GuardBreakOnlyPassesTheUnabsorbedFractionToHealth" classname="DungeonSlash.Tests.CombatDifficultyTests" runstate="Runnable" seed="1136724680" result="Passed" start-time="2026-11-03 00:59:59Z" end-time="2026-11-03 00:59:59Z" duration="0.001985" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1136" name="GuardBreakOnlyPassesTheUnabsorbedFractionToHealth(12,24,15)" fullname="DungeonSlash.Tests.CombatDifficultyTests.GuardBreakOnlyPassesTheUnabsorbedFractionToHealth(12,24,15)" methodname="GuardBreakOnlyPassesTheUnabsorbedFractionToHealth" classname="DungeonSlash.Tests.CombatDifficultyTests" runstate="Runnable" seed="448406909" result="Passed" start-time="2026-11-03 00:59:59Z" end-time="2026-11-03 00:59:59Z" duration="0.000254" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1137" name="GuardBreakOnlyPassesTheUnabsorbedFractionToHealth(1,24,28.75f)" fullname="DungeonSlash.Tests.CombatDifficultyTests.GuardBreakOnlyPassesTheUnabsorbedFractionToHealth(1,24,28.75f)" methodname="GuardBreakOnlyPassesTheUnabsorbedFractionToHealth" classname="DungeonSlash.Tests.CombatDifficultyTests" runstate="Runnable" seed="1254146345" result="Passed" start-time="2026-11-03 00:59:59Z" end-time="2026-11-03 00:59:59Z" duration="0.000294" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1138" name="GuardBreakOnlyPassesTheUnabsorbedFractionToHealth(24,24,0)" fullname="DungeonSlash.Tests.CombatDifficultyTests.GuardBreakOnlyPassesTheUnabsorbedFractionToHealth(24,24,0)" methodname="GuardBreakOnlyPassesTheUnabsorbedFractionToHealth" classname="DungeonSlash.Tests.CombatDifficultyTests" runstate="Runnable" seed="1273757598" result="Passed" start-time="2026-11-03 00:59:59Z" end-time="2026-11-03 00:59:59Z" duration="0.000242" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1139" name="GuardBreakOnlyPassesTheUnabsorbedFractionToHealth(1,0,0)" fullname="DungeonSlash.Tests.CombatDifficultyTests.GuardBreakOnlyPassesTheUnabsorbedFractionToHealth(1,0,0)" methodname="GuardBreakOnlyPassesTheUnabsorbedFractionToHealth" classname="DungeonSlash.Tests.CombatDifficultyTests" runstate="Runnable" seed="979770652" result="Passed" start-time="2026-11-03 00:59:59Z" end-time="2026-11-03 00:59:59Z" duration="0.000264" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1134" name="WarriorHasNoAutomaticGuardRelic_AndOnlyRecoversWhenGuardIsReleased" fullname="DungeonSlash.Tests.CombatDifficultyTests.WarriorHasNoAutomaticGuardRelic_AndOnlyRecoversWhenGuardIsReleased" methodname="WarriorHasNoAutomaticGuardRelic_AndOnlyRecoversWhenGuardIsReleased" classname="DungeonSlash.Tests.CombatDifficultyTests" runstate="Runnable" seed="960279232" result="Passed" start-time="2026-11-03 00:59:59Z" end-time="2026-11-03 00:59:59Z" duration="0.000825" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1148" name="DungeonSlashCoreTests" fullname="DungeonSlash.Tests.DungeonSlashCoreTests" classname="DungeonSlash.Tests.DungeonSlashCoreTests" runstate="Runnable" testcasecount="66" result="Passed" start-time="2026-11-03 00:59:59Z" end-time="2026-11-03 00:59:59Z" duration="0.096276" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1170" name="Guard_ExactCapacityBreaksWithoutOverflow_AndMustFullyRecover" fullname="DungeonSlash.Tests.DungeonSlashCoreTests.Guard_ExactCapacityBreaksWithoutOverflow_AndMustFullyRecover" methodname="Guard_ExactCapacityBreaksWithoutOverflow_AndMustFullyRecover" classname="DungeonSlash.Tests.DungeonSlashCoreTests" runstate="Runnable" seed="2022251479" result="Passed" start-time="2026-11-03 00:59:59Z" end-time="2026-11-03 00:59:59Z" duration="0.000848" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1171" name="KeyboardGuard_IsActiveOnlyWhileHeldAndDoesNotClearAnExistingGestureGuard" fullname="DungeonSlash.Tests.DungeonSlashCoreTests.KeyboardGuard_IsActiveOnlyWhileHeldAndDoesNotClearAnExistingGestureGuard" methodname="KeyboardGuard_IsActiveOnlyWhileHeldAndDoesNotClearAnExistingGestureGuard" classname="DungeonSlash.Tests.DungeonSlashCoreTests" runstate="Runnable" seed="1241596613" result="Passed" start-time="2026-11-03 00:59:59Z" end-time="2026-11-03 00:59:59Z" duration="0.000660" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1172" name="Shield_IsFullyRestoredAndGuardReadyWhenReturningToNavigation" fullname="DungeonSlash.Tests.DungeonSlashCoreTests.Shield_IsFullyRestoredAndGuardReadyWhenReturningToNavigation" methodname="Shield_IsFullyRestoredAndGuardReadyWhenReturningToNavigation" classname="DungeonSlash.Tests.DungeonSlashCoreTests" runstate="Runnable" seed="1425926612" result="Passed" start-time="2026-11-03 00:59:59Z" end-time="2026-11-03 00:59:59Z" duration="0.000560" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1215" name="GrowthPacingTests" fullname="DungeonSlash.Tests.GrowthPacingTests" classname="DungeonSlash.Tests.GrowthPacingTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-03 00:59:59Z" end-time="2026-11-03 00:59:59Z" duration="0.157697" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1219" name="EligibleNormalEncounters_CannotCrossTwoLevelBoundariesFromAnyValidRemainder" fullname="DungeonSlash.Tests.GrowthPacingTests.EligibleNormalEncounters_CannotCrossTwoLevelBoundariesFromAnyValidRemainder" methodname="EligibleNormalEncounters_CannotCrossTwoLevelBoundariesFromAnyValidRemainder" classname="DungeonSlash.Tests.GrowthPacingTests" runstate="Runnable" seed="1315365378" result="Passed" start-time="2026-11-03 00:59:59Z" end-time="2026-11-03 00:59:59Z" duration="0.048343" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1217" name="GeneratedVolumeAndElites_AreAuthoredPerAct" fullname="DungeonSlash.Tests.GrowthPacingTests.GeneratedVolumeAndElites_AreAuthoredPerAct" methodname="GeneratedVolumeAndElites_AreAuthoredPerAct" classname="DungeonSlash.Tests.GrowthPacingTests" runstate="Runnable" seed="1046975129" result="Passed" start-time="2026-11-03 00:59:59Z" end-time="2026-11-03 00:59:59Z" duration="0.004714" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1216" name="InstalledProgression_PreservesIncreasingRequirements_SeparatesShrineAndLoot" fullname="DungeonSlash.Tests.GrowthPacingTests.InstalledProgression_PreservesIncreasingRequirements_SeparatesShrineAndLoot" methodname="InstalledProgression_PreservesIncreasingRequirements_SeparatesShrineAndLoot" classname="DungeonSlash.Tests.GrowthPacingTests" runstate="Runnable" seed="916322494" result="Passed" start-time="2026-11-03 00:59:59Z" end-time="2026-11-03 00:59:59Z" duration="0.000614" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1218" name="NormalPools_ContainMixedPairsAndSameSpeciesPairsAndTriples" fullname="DungeonSlash.Tests.GrowthPacingTests.NormalPools_ContainMixedPairsAndSameSpeciesPairsAndTriples" methodname="NormalPools_ContainMixedPairsAndSameSpeciesPairsAndTriples" classname="DungeonSlash.Tests.GrowthPacingTests" runstate="Runnable" seed="94621282" result="Passed" start-time="2026-11-03 00:59:59Z" end-time="2026-11-03 00:59:59Z" duration="0.006416" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: C:/Users/user/AppData/LocalLow/DefaultCompany/Dungeon Mortalis\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

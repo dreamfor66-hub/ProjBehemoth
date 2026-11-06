@@ -1,0 +1,56 @@
+{
+  "canvasFirst": [
+    1672,
+    941
+  ],
+  "canvasEdit": [
+    1672,
+    941
+  ],
+  "crops": [
+    {
+      "name": "Left flame / pillar",
+      "crop": [
+        420,
+        230,
+        700,
+        625
+      ],
+      "nearBlackMaskIoUAtMaxRGB24": 0.7701,
+      "note": "Threshold comparison is supporting evidence only: not a pixel-identity or aesthetic pass."
+    },
+    {
+      "name": "Back damp / masonry",
+      "crop": [
+        700,
+        160,
+        1020,
+        595
+      ],
+      "nearBlackMaskIoUAtMaxRGB24": 0.733,
+      "note": "Threshold comparison is supporting evidence only: not a pixel-identity or aesthetic pass."
+    },
+    {
+      "name": "Floor / perspective",
+      "crop": [
+        430,
+        580,
+        1250,
+        850
+      ],
+      "nearBlackMaskIoUAtMaxRGB24": 0.5594,
+      "note": "Threshold comparison is supporting evidence only: not a pixel-identity or aesthetic pass."
+    },
+    {
+      "name": "Right pillar / ember",
+      "crop": [
+        1000,
+        250,
+        1290,
+        625
+      ],
+      "nearBlackMaskIoUAtMaxRGB24": 0.6747,
+      "note": "Threshold comparison is supporting evidence only: not a pixel-identity or aesthetic pass."
+    }
+  ]
+}

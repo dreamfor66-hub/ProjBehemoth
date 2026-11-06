@@ -13,17 +13,20 @@ MonoBehaviour:
   m_Name: "Data_ActGrowthBudget_3\uB9C9_\uC131\uC7A5_\uC608\uC0B0"
   m_EditorClassIdentifier: 
   act: 3
-  designIntent: "\uBCF4\uC2A4 \uC9C4\uC785 \uC804 \uC694\uAD6C \uC131\uC7A5\uB7C9.
-    \uD68D\uB4DD \uAE30\uD68C, \uC120\uD0DD \uC218\uB77D\uB960, \uD6A8\uACFC \uAC00\uCE58\uB294
-    \uC870\uC815 \uAC00\uB2A5\uD55C \uC124\uACC4 \uAC00\uC815\uC774\uBA70 \uB79C\uB364
-    \uB7F0 \uD3C9\uADE0\uC73C\uB85C \uC228\uAE30\uC9C0 \uC54A\uB294\uB2E4."
+  designIntent: "\uC77C\uBC18 \uBAAC\uC2A4\uD130 XP\uC640 \uB808\uBCA8\uBCC4 \uC99D\uAC00
+    \uC694\uAD6C\uB7C9 \uC720\uC9C0. \uC815\uC6081/2/2 \uC720\uBB3C, \uBCF4\uC2A4+1
+    \uBCC4\uB3C4. \uB9C9\uB2F9 \uD37D10~12/\uC720\uBB3C3~4 \uBAA9\uD45C\uB294 \uB7F0
+    \uBCF4\uC7A5\uC774 \uC544\uB2D8. seed7 \uC804\uCCB4 \uC77C\uBC18\uBC29 \uD0D0\uC0C9
+    \uACBD\uB85C\uC640 \uC5EC\uC2E0\uC0C1 \uC218 \uC2E4\uCE21; \uC774\uBCA4\uD2B8\xB7\uAD6C\uB9E4\uB294
+    \uBBF8\uC2E4\uCE21 \uC218\uB77D \uAC00\uC815. \uBC29 \uD655\uB300\uC758 \uCCB4\uB825/\uD53C\uB85C\uC640
+    \uB2E4\uCCB4 \uC555\uBC15 \uAC00\uCE58\uB294 \uAC80\uC99D \uB300\uAE30."
   stage: {fileID: 11400000, guid: 1c2a013dbb28b6845b06438ab3bba8c1, type: 2}
-  normalCombatOpportunities: 8
-  eliteCombatOpportunities: 3
-  goddessOpportunities: 1
-  inheritedExperience: 1240.5668
-  expectedExperience: 2280.2666
-  cumulativeLevelUpPerks: 12
+  normalCombatOpportunities: 18
+  eliteCombatOpportunities: 2
+  goddessOpportunities: 3
+  inheritedExperience: 826
+  expectedExperience: 1985
+  cumulativeLevelUpPerks: 20
   requiredUnits: 20
   requiredOffenseUnits: 3.5
   requiredHealthUnits: 1
@@ -35,6 +38,7 @@ MonoBehaviour:
   strongRatio: 1.35
   opportunities:
   - source: "\uC9C0\uAE08\uAE4C\uC9C0 \uB808\uBCA8\uC5C5 \uD37D"
+    acquisitionSource: 0
     opportunities: 12
     acquisitionRate: 1
     unitsPerAcquisition: 0.8
@@ -43,6 +47,7 @@ MonoBehaviour:
       0.8U\uB85C \uAC00\uC815. \uC804\uCCB4 \uD37D\uC744 \uAC19\uC740 \uAC12\uC73C\uB85C
       \uD655\uC815\uD55C \uAC83\uC774 \uC544\uB2D8."
   - source: "\uC774\uC804 \uB9C9\uC758 \uBE44\uB808\uBCA8\uC5C5 \uC131\uC7A5"
+    acquisitionSource: 0
     opportunities: 1
     acquisitionRate: 1
     unitsPerAcquisition: 12.424999
@@ -51,6 +56,7 @@ MonoBehaviour:
       \uC2DC\uC791 \uC720\uBB3C\uC740 \uD074\uB798\uC2A4 \uAE30\uBCF8 \uC131\uB2A5\uC73C\uB85C
       \uC81C\uC678."
   - source: "\uC720\uBB3C \uC0C1\uC790"
+    acquisitionSource: 0
     opportunities: 1
     acquisitionRate: 1
     unitsPerAcquisition: 2
@@ -58,6 +64,7 @@ MonoBehaviour:
       \uC720\uBB3C\uB85C \uC911\uBCF5 \uACC4\uC0B0\uD558\uC9C0 \uC54A\uC74C. \uC0C1\uC790
       \uBC29\uBB38\uC744 \uAC00\uC815\uD55C \uAE30\uD68C."
   - source: "\uC774\uBCA4\uD2B8 \uC131\uC7A5 \uC120\uD0DD"
+    acquisitionSource: 0
     opportunities: 2
     acquisitionRate: 0.35
     unitsPerAcquisition: 1.5
@@ -67,6 +74,7 @@ MonoBehaviour:
       \uAC00\uC815\uC774\uBA70 NPC \uBE44\uC911/\uC120\uD0DD \uBCC0\uACBD \uC774\uD6C4
       \uC544\uC9C1 \uC7AC\uAC80\uC99D\uD558\uC9C0 \uC54A\uC74C."
   - source: "\uC0C1\uC810 \uC131\uC7A5 \uAD6C\uB9E4"
+    acquisitionSource: 0
     opportunities: 3
     acquisitionRate: 0.3
     unitsPerAcquisition: 2
@@ -76,6 +84,76 @@ MonoBehaviour:
       \uAE30\uD68C\uB85C \uACC4\uC0B0. \uAD6C\uB9E4\uC728 30%\uC640 2U\uB294 \uBBF8\uAC80\uC99D
       \uC784\uC2DC \uAC00\uC815. \uACE8\uB4DC\uB97C \uCD94\uAC00 \uC9C0\uAE09\uD558\uC9C0
       \uC54A\uC74C."
+  perkAcquisitions:
+  - source: "\uB808\uBCA8\uC5C5: \uBA85\uC2DC\uC801 seed7 \uD0D0\uC0C9 \uACBD\uB85C"
+    acquisitionSource: 0
+    opportunities: 7
+    acquisitionRate: 1
+    unitsPerAcquisition: 1
+    assumption: "\uBA85\uC2DC\uC801 \uD0D0\uC0C9/\uC218\uB77D \uAC00\uC815. \uB7F0
+      \uD3C9\uADE0 \uC2E4\uCE21 \uB610\uB294 \uBD80\uC871\uBD84 \uBCF4\uC7A5 \uC544\uB2D8."
+  - source: "\uBCC4\uB3C4 \uC5EC\uC2E0\uC0C1"
+    acquisitionSource: 3
+    opportunities: 1
+    acquisitionRate: 1
+    unitsPerAcquisition: 1
+    assumption: 
+  - source: "NPC\xB7\uC774\uBCA4\uD2B8"
+    acquisitionSource: 0
+    opportunities: 3
+    acquisitionRate: 0.25
+    unitsPerAcquisition: 1
+    assumption: "\uBA85\uC2DC\uC801 \uD0D0\uC0C9/\uC218\uB77D \uAC00\uC815. \uB7F0
+      \uD3C9\uADE0 \uC2E4\uCE21 \uB610\uB294 \uBD80\uC871\uBD84 \uBCF4\uC7A5 \uC544\uB2D8."
+  - source: "\uC0C1\uC778 \uD37D \uAD6C\uB9E4"
+    acquisitionSource: 0
+    opportunities: 1
+    acquisitionRate: 0.25
+    unitsPerAcquisition: 1
+    assumption: "\uBA85\uC2DC\uC801 \uD0D0\uC0C9/\uC218\uB77D \uAC00\uC815. \uB7F0
+      \uD3C9\uADE0 \uC2E4\uCE21 \uB610\uB294 \uBD80\uC871\uBD84 \uBCF4\uC7A5 \uC544\uB2D8."
+  relicAcquisitions:
+  - source: "\uC815\uC608 \uCC98\uCE58"
+    acquisitionSource: 4
+    opportunities: 1
+    acquisitionRate: 1
+    unitsPerAcquisition: 1
+    assumption: 
+  - source: "\uAE30\uBCF8 \uACBD\uB85C \uC0C1\uC790: \uC2E4\uC81C \uC0DD\uC131 \uD655\uB960"
+    acquisitionSource: 5
+    opportunities: 1
+    acquisitionRate: 1
+    unitsPerAcquisition: 1
+    assumption: 
+  - source: "\uC77C\uBC18 \uC804\uD22C \uC720\uBB3C"
+    acquisitionSource: 2
+    opportunities: 1
+    acquisitionRate: 1
+    unitsPerAcquisition: 1
+    assumption: 
+  - source: "\uC120\uD0DD \uBD84\uAE30: \uC0DD\uC131 \uAC00\uB2A5\uD55C \uC704\uCE58\xB7\uBC1C\uACAC\xB7\uC644\uC8FC
+      \uC804\uBD80 \uC218\uB77D \uC2DC \uC7A0\uC7AC \uAE30\uB300"
+    acquisitionSource: 6
+    opportunities: 1
+    acquisitionRate: 1
+    unitsPerAcquisition: 1
+    assumption: 
+  - source: "NPC\xB7\uC774\uBCA4\uD2B8"
+    acquisitionSource: 0
+    opportunities: 1
+    acquisitionRate: 0.25
+    unitsPerAcquisition: 1
+    assumption: "\uBA85\uC2DC\uC801 \uD0D0\uC0C9/\uC218\uB77D \uAC00\uC815. \uB7F0
+      \uD3C9\uADE0 \uC2E4\uCE21 \uB610\uB294 \uBD80\uC871\uBD84 \uBCF4\uC7A5 \uC544\uB2D8."
+  - source: "\uC0C1\uC778 \uC720\uBB3C \uAD6C\uB9E4"
+    acquisitionSource: 0
+    opportunities: 1
+    acquisitionRate: 0.15
+    unitsPerAcquisition: 1
+    assumption: "\uBA85\uC2DC\uC801 \uD0D0\uC0C9/\uC218\uB77D \uAC00\uC815. \uB7F0
+      \uD3C9\uADE0 \uC2E4\uCE21 \uB610\uB294 \uBD80\uC871\uBD84 \uBCF4\uC7A5 \uC544\uB2D8."
+  acquisitionSettings: {fileID: 11400000, guid: b09998fd2e8e9a146b48e6b3e72496e4, type: 2}
+  generationSettings: {fileID: 11400000, guid: ca6bb77b0d299544d8840beab799ba8e, type: 2}
   normalDamageShare: 0.7
   breakFollowupShare: 0.25
   referenceFightSeconds: 20
@@ -217,7 +295,7 @@ MonoBehaviour:
     guardUnits: 0
     utilityUnits: 0
     assumedUptime: 1
-    needsDesignerReview: 0
+    needsDesignerReview: 1
     basis: "\uAE30\uBCF8 \uC6CC\uB9AC\uC5B4 \uD3C9\uD0C0 14 / \uCC28\uC9C0 24, \uD3C9\uD0C0
       \uBE44\uC911 70%, \uBE0C\uB808\uC774\uD06C \uD6C4 \uBE44\uC911 25% \uAC00\uC815.
       \uBA85\uC2DC\uB41C \uB2E8\uC21C \uB2A5\uB825\uCE58\uB9CC \uD658\uC0B0. \uB2A5\uB825
@@ -282,7 +360,7 @@ MonoBehaviour:
     guardUnits: 0
     utilityUnits: 0
     assumedUptime: 1
-    needsDesignerReview: 0
+    needsDesignerReview: 1
     basis: "\uAE30\uBCF8 \uC6CC\uB9AC\uC5B4 \uD3C9\uD0C0 14 / \uCC28\uC9C0 24, \uD3C9\uD0C0
       \uBE44\uC911 70%, \uBE0C\uB808\uC774\uD06C \uD6C4 \uBE44\uC911 25% \uAC00\uC815.
       \uBA85\uC2DC\uB41C \uB2E8\uC21C \uB2A5\uB825\uCE58\uB9CC \uD658\uC0B0. \uB2A5\uB825
@@ -503,7 +581,7 @@ MonoBehaviour:
     guardUnits: 0
     utilityUnits: 0
     assumedUptime: 1
-    needsDesignerReview: 0
+    needsDesignerReview: 1
     basis: "\uAE30\uBCF8 \uC6CC\uB9AC\uC5B4 \uD3C9\uD0C0 14 / \uCC28\uC9C0 24, \uD3C9\uD0C0
       \uBE44\uC911 70%, \uBE0C\uB808\uC774\uD06C \uD6C4 \uBE44\uC911 25% \uAC00\uC815.
       \uBA85\uC2DC\uB41C \uB2E8\uC21C \uB2A5\uB825\uCE58\uB9CC \uD658\uC0B0. \uB2A5\uB825
@@ -607,7 +685,7 @@ MonoBehaviour:
     guardUnits: 0
     utilityUnits: 0
     assumedUptime: 1
-    needsDesignerReview: 0
+    needsDesignerReview: 1
     basis: "\uAE30\uBCF8 \uC6CC\uB9AC\uC5B4 \uD3C9\uD0C0 14 / \uCC28\uC9C0 24, \uD3C9\uD0C0
       \uBE44\uC911 70%, \uBE0C\uB808\uC774\uD06C \uD6C4 \uBE44\uC911 25% \uAC00\uC815.
       \uBA85\uC2DC\uB41C \uB2E8\uC21C \uB2A5\uB825\uCE58\uB9CC \uD658\uC0B0. \uB2A5\uB825

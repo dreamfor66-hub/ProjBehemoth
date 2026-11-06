@@ -50,7 +50,7 @@ namespace DungeonSlash
             var accent=palette!=null?palette.accent:(Color)new Color32(216,187,98,255);
             for(var i=0;i<selection.characterButtons.Length;i++)
             {
-                var button=selection.characterButtons[i];button.gameObject.SetActive(true);
+                var button=selection.characterButtons[i];button.gameObject.SetActive(selection.content.IsPlayable(selection.content.characters[i]));
                 if(selection.illustratedSelection)
                 {
                     button.image.color=i==index?new Color32(83,29,23,255):new Color32(12,13,12,255);
@@ -85,9 +85,8 @@ namespace DungeonSlash
                 else if(Page!=OutGamePage.Title)ShowTitle();
             }
             if(Page!=OutGamePage.Characters)return;
-            var count=selection.characterButtons.Length;
-            if(Input.GetKeyDown(KeyCode.LeftArrow)){selection.Select((selection.SelectedIndex+count-1)%count);Focus(selection.characterButtons[selection.SelectedIndex]);}
-            if(Input.GetKeyDown(KeyCode.RightArrow)){selection.Select((selection.SelectedIndex+1)%count);Focus(selection.characterButtons[selection.SelectedIndex]);}
+            if(Input.GetKeyDown(KeyCode.LeftArrow)){selection.MoveSelection(-1);Focus(selection.characterButtons[selection.SelectedIndex]);}
+            if(Input.GetKeyDown(KeyCode.RightArrow)){selection.MoveSelection(1);Focus(selection.characterButtons[selection.SelectedIndex]);}
         }
         private static void Focus(Selectable target){if(EventSystem.current!=null)EventSystem.current.SetSelectedGameObject(target.gameObject);}
         public void Quit()

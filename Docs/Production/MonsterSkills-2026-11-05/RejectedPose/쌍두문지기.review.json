@@ -1,0 +1,60 @@
+{
+  "species": "쌍두문지기",
+  "file": "Sheets/쌍두문지기.png",
+  "sourceReady": false,
+  "generationMode": "built-in image_gen; transparent_background=true",
+  "prompt": "Create NEW original production paintings from the subject description below, using the FIRST actual Darkest Dungeon sprite as the PRIMARY pictorial authority for BOTH hand drawing technique and mature character design. This must look as if Chris Bourassa's Darkest Dungeon production team painted a new sequel enemy, not a clean angular cartoon repainted darker. Draw irregular selective brush-ink contours, broad connected black shadow shapes swallowing parts of the anatomy, simple organically curving local-color silhouettes, quiet broad flat matte hand-painted middle tones and scarce sharp warm highlights; NO speckles, corrosion mottling, film grain or dry-brush noise. Bold expressive anatomy and credible sinister gravity; never a toy, chibi mascot, vector icon, cel-shaded 3D or geometric low-poly monster. Absolutely NO patchwork triangle/quadrilateral bevel facets, no little polygon highlights tiled over every limb. Vary line thickness naturally, use rounded anatomical masses where anatomy is round; don't keep the old polygon contour. Keep the same species identity described, NOT the old drawing style. The LAST input is existing project identity only; thoroughly redesign its illustration. No tracing/copying any DD enemy; create new poses of the project's creature. Draw FIVE distinct entire-body paintings on a 1536x1024 sheet with 3 columns,2 rows: top Idle/Ready/Attack, bottom Stunned/Dead/EMPTY. 512x512 equal cells, each full creature contained with transparent gutters, no labels/grid lines. Static, individually authored anticipation, exact striking instant, real hurt posture and collapsed death. All body parts stay anatomically connected; preserve same body mass/view across poses. Background is truly alpha=0 everywhere outside creature; NO gradient/halo/fog/shadow/ground/effect/panel/background paint. Characters opaque, clean anti-aliased contour. Empty bottom-right contains NOTHING. Subject: Two-Head Gatekeeper. A gigantic ogre brute with EXACTLY TWO different bald tusked heads on one huge thick chest, exactly TWO humanlike arms and TWO huge weight-bearing legs. Broad sagging heavy belly, massive muscular shoulders, green-gray hide, brown leather harness with two iron rings, wrist/ankle wraps, simple loincloth. ONE large crude heavy dark club gripped on shoulder. Mature grotesque giant anatomy, not a chubby smiling toy. Design heads as grim aged ogre faces with small shadowed eyes, bony brows, imperfect jaws/tusks; no cute bald comic bald men. Actual DD Swine Prince governs grotesque body weight and rough selective hand ink, NOT pig features/open entrails/skin pustules. Skin is broad quiet material with connected black creases, only a few expressive face/shoulder strokes, no hundreds of wrinkle scratches. Original big body volume retained but redraw polygon-contour into heavy organic curves. IDLE club on shoulder; READY both hands properly gripping shaft raised behind shoulder and knees bent; ATTACK brutally crushing club down-forward at impact with shoulders following weight, STUNNED body rears back and both heads flinch different directions; DEAD massive body collapsed on side, club down. Entire club and two heads fit every cell, no detached hands or warped weapon.",
+  "references": [
+    "Docs/Production/MonsterSkills-2026-11-05/References/DD-SwinePrince.png",
+    "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍두문지기_Idle.png"
+  ],
+  "subjectReference": "Actual DD Swine Prince game screenshot from official Japanese publisher; hulking grotesque anatomy/weight and brush-ink mass reference, not common mood screenshot alone.",
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "review": {
+    "drawing": "Broad irregular hand-ink and connected shadows; organic rounded volumes and selective curved plate/chitin highlights instead of clean triangular tiles. Compared directly actual DD subject again at 512px cells.",
+    "design": "Two grim aged tusked heads on one heavy brute chest; two arms and legs, club and leather harness identity retained.",
+    "palette": "Muted gray/olive/brown materials, black cavities, selected old bone/metal light; no luminous plane wash.",
+    "geometry": "Two head neck attachments, club straight shaft and gripping hands, weight-bearing legs and collapsed mass checked.",
+    "result": "Source ready for installation. Final in-game composition pending root. Alpha check: apparent far empty max251 was the top Attack club extending to y514, not haze; deep empty y560+ max1.",
+    "history": "Initial clean vector/toy result preserved under History/B1-v1 and not a style authority."
+  },
+  "crops": [
+    {
+      "state": "Attack",
+      "x": 1024,
+      "y": 0,
+      "width": 512,
+      "height": 516
+    },
+    {
+      "state": "Dead",
+      "x": 480,
+      "y": 512,
+      "width": 570,
+      "height": 512
+    }
+  ],
+  "cleanupPrompt": "Background-extraction only via imagegen; preserved all anatomy, poses and color. Background RGB remains hidden under alpha0; genuine deep empty max1.",
+  "provenanceFile": "References/B1-SubjectReferences.json",
+  "originalPoseReview": {
+    "passed": false,
+    "notes": "Rejected after latest explicit user correction: all original state composition, pose and player-facing gaze must remain. Prior creative redraw is not accepted."
+  }
+}

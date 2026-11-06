@@ -1,0 +1,38 @@
+[
+  {
+    "key": "AppliedWarriorIdleArgs",
+    "args": {
+      "referenced_image_paths": [
+        "E:/Github/Proj_Behemoth/Docs/Production/AppliedColorDirection-2026-11-01/Actors/Warrior-Idle-Crop.png",
+        "E:/Github/Proj_Behemoth/Docs/Production/AppliedColorDirection-2026-11-01/Root/B1-Composed-Occluded.png",
+        "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/01-DarkDungeonCombat.jpg"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: lighting-weather. Image1 is the EDIT TARGET: the exact original Warrior rear Idle pose in a Unity game. Image2 is the NEW actual dungeon he stands in; image3 is the user's actual Darkest Dungeon screenshot for color/value mood ONLY. Return ONLY image1's same exact pose and framing as a transparent sprite, with corrected material colors and broad lighting. Do not draw a room. This is NOT a design/style redraw. Preserve all silhouette edges, the original FEW large flat shading planes, drawn line widths and number of shapes. Same helmet shape/facing, shoulders, cropped short mantle, forearms, shield ellipse/angle, hand/grip, sword width/length and angle. No new folds, cracks, nicks, spikes, surface texture, facets, decoration or scratch marks. No mottling. Quiet clean broad planes, but DARK in value. Retain existing solid ink blacks, do not add little ink marks. COLOR/LIGHT: replace the brightly exposed tan-gray iron with subdued neutral dark gunmetal, very limited restrained lighter steel on upper lit faces. Replace the brightly exposed yellow-olive mantle with low-chroma charcoal olive broad planes, dark muted brown leather/wood. The yellow hair nape becomes muted dark ochre. Keep material differences and silhouette readable against image2; do not uniformly turn every part black. In reference image3 the actors have deep flat shadows with a few lighter material planes, rather than the entire armor surface in pale polished steel. Preserve source registration and canvas aspect. Genuine transparent background and no white fringes."
+    }
+  },
+  {
+    "key": "AppliedWizardPortraitArgs",
+    "args": {
+      "referenced_image_paths": [
+        "E:/Github/Proj_Behemoth/Docs/Production/AppliedColorDirection-2026-11-01/Wizard/T_Sprite_Character_Wizard_Portrait-Input.png",
+        "E:/Github/Proj_Behemoth/Assets/Art/World/Angular/Restoration01/B1-Walls.png",
+        "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/01-DarkDungeonCombat.jpg"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: identity-preserve with color/light correction. Image1 is the EDIT TARGET, a game Wizard portrait: grey swept-back hair and beard, blue short mantle, burgundy robe, ordinary wooden staff, book, owl on shoulder. Image2 is actual NEW low-light game background; image3 is user's actual Darkest Dungeon screenshot for material/value mood. Return this same cropped bust, staff/book/shoulder owl, on true transparency. Same pose/composition, eye contact between man and owl, age, hair/beard silhouette, clothes and equipment. Preserve the original few broad color/shadow shapes and bold existing drawn contours; NO added hair strands, feathers, wrinkles, tiny folds, chipped edges, facets, scratches, grain, mottling, glow, halo or extra ink.\nCORRECT the overly bright pastel materials: broad navy-charcoal blue mantle, deep muted oxblood robe, dark warm brown leather/wood, grey-ivory hair and collar with most nonlit planes in low values, very limited pale highlights. Skin should be muted human skin, broad shadow under brow/beard, not luminous orange. Owl brown body and bone-grey facial disc in shadow, a small readable amber eye. Do not make everything monochrome or lose material/face readability.\nConcept fit, only face expression adjustment: the man is a composed, capable elderly scholar who has faced danger, still quietly affectionate toward his owl. A small closed-mouth smile and intent compact eyes rather than a beaming cartoon grandpa. Owl is a watchful adult hunting companion with compact, unsparkly eyes rather than a plush baby mascot. Keep the features simply drawn and expressive, NEVER realistic modeled anatomy or extra wrinkles. No added accessories or scars. Do not replace him with a hooded occultist or redesign his gear. This is a restrained mature expression and dark broad-color correction, not texture/detail addition. Same canvas aspect and close-crop framing."
+    }
+  },
+  {
+    "key": "AppliedWizardPortraitV2Args",
+    "args": {
+      "referenced_image_paths": [
+        "C:/Users/user/.codex/generated_images/01a190b9-78ed-7b11-a7c7-21a97973500f/exec-ace8e3ab-6be0-4dc2-8754-2f44be1fda4e.png",
+        "E:/Github/Proj_Behemoth/Docs/Production/AppliedColorDirection-2026-11-01/Wizard/T_Sprite_Character_Wizard_Portrait-Input.png",
+        "E:/Github/Proj_Behemoth/Assets/Art/World/Angular/Restoration01/B1-Walls.png"
+      ],
+      "transparent_background": true,
+      "prompt": "Precise correction to image1, with image2 the ORIGINAL shape/line-density authority, image3 the actual game lighting context. Retain image1's subdued navy/oxblood/dark leather palette and original Wizard equipment, bust framing, grey hair/beard and eye contact with shoulder owl.\nImage1 FAILED by adding too many little triangular facets and extra folds to the BLUE MANTLE. Remove all these newly added small triangles. Restore the EXACT few large cloth shapes/fold boundaries visible in original image2; just recolor those existing large planes. Quiet broad surfaces. No new marks, wrinkles, feathers, lines or texture anywhere. Keep original hair's same silhouette and large few planes. No gritty distress.\nThe Wizard's face is still too evenly illuminated orange. Use muted skin with ONE broad low-value cheek/eye-socket shadow on the far side, and a limited warm lit face plane. Simple drawn face, no anatomical modeling. Keep a restrained closed-mouth small smile, not sinister or angry. The owl should be a quietly alert adult, not scowling cartoon eyebrows; keep its original calm eye contact, dark brown body and subdued grey-ivory facial disc. Do not add new feather teeth or tiny fur shapes. Do not redesign or resize either character; no eye highlights/gloss. Same composition/crop, actual alpha transparency. Darker broad-color lighting must not create more detail."
+    }
+  }
+]

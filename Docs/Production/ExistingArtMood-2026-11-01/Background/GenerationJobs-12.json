@@ -1,0 +1,81 @@
+[
+  {
+    "id": "B1-Forward-v3",
+    "path": "Assets/Art/World/Angular/Restoration01/B1-Forward.png",
+    "act": 1,
+    "type": "door",
+    "source": "exec-8bd339bf-8da0-4340-af58-2df200b8438f.png",
+    "detail": "Output1672x941. SAME small central arch alpha silhouette x692..981,y210..584, SAME innerblackaperture and threshold584, no enlargement. Fix only drawn material grouping: current central doorface is too uniformly pale silver/cream compared image2 actual room. Repaint this door as weathered charcoal-grey stone with broad BLACK underside of voussoirs/crown and narrow dull grey-olive light on outer torch-facing edges. The top and middle crown stay dark neutral grey, NOT bright palegrey. Do not fill every stone face with light. Match the small quiet material faces of image2 nearcentral backwall. It must sit within the walls rather than pop as a button.",
+    "prompt": "Use case: precise-object-edit. Image1 is the already painted production door target; image2 same-act actual installed new fullroom anchor; images3/4 actual DD mood references. Output1672x941. SAME small central arch alpha silhouette x692..981,y210..584, SAME innerblackaperture and threshold584, no enlargement. Fix only drawn material grouping: current central doorface is too uniformly pale silver/cream compared image2 actual room. Repaint this door as weathered charcoal-grey stone with broad BLACK underside of voussoirs/crown and narrow dull grey-olive light on outer torch-facing edges. The top and middle crown stay dark neutral grey, NOT bright palegrey. Do not fill every stone face with light. Match the small quiet material faces of image2 nearcentral backwall. It must sit within the walls rather than pop as a button. Geometry and sparse alpha-canvas placement are absolute invariants; do not reframe, stretch, crop or change the visible opening. Genuine transparent background outside doorway. No texture speckle, dense chips, cracks, hatching, extra objects or text. Worn weight comes from large selective black forms not noise or overall filtering.",
+    "referenced_image_paths": [
+      "C:\\Users\\user\\.codex\\generated_images\\01a1951d-4267-7de2-b699-6aa4f07064ed\\exec-8bd339bf-8da0-4340-af58-2df200b8438f.png",
+      "E:\\Github\\Proj_Behemoth\\Docs\\Production\\ExistingArtMood-2026-11-01\\Background\\Ready\\B1-Base-v2.png",
+      "E:\\Github\\Proj_Behemoth\\Assets\\Art\\References\\DarkestDungeonVisual\\Images\\01-DarkDungeonCombat.jpg",
+      "E:\\Github\\Proj_Behemoth\\Assets\\Art\\References\\DarkestDungeonVisual\\Images\\06-CourtyardEntry.png"
+    ],
+    "transparent_background": true,
+    "output": "C:\\Users\\user\\.codex\\generated_images\\01a1951d-4267-7de2-b699-6aa4f07064ed\\exec-52d2b61e-699e-424a-91da-12626057a890.png",
+    "status": "REJECT / superseded; never installed",
+    "decision": "Wrong size or changed doorway geometry; do not force with scaling."
+  },
+  {
+    "id": "B1-Left-v2",
+    "path": "Assets/Art/World/Angular/Restoration01/B1-Left.png",
+    "act": 1,
+    "type": "door",
+    "source": "exec-79438121-bd1f-40d2-abd6-dfd25b5a9121.png",
+    "detail": "Output1672x941. SAME far-left narrow silhouette x274..426,y174..650, innerblackhole coordinates identical, threshold650. Quiet stone rather than a bright golden edge. Strengthen broad deadblack deep jambs, keep midfaces low-saturation dark charcoal/grey-olive. Only a few small dull reflected torch planes, less golden highlights. Current pale lit verticaljamb is too uniformly bright compared image2 so break that with broad dark shape, not tiny chips.",
+    "prompt": "Use case: precise-object-edit. Image1 is the already painted production door target; image2 same-act actual installed new fullroom anchor; images3/4 actual DD mood references. Output1672x941. SAME far-left narrow silhouette x274..426,y174..650, innerblackhole coordinates identical, threshold650. Quiet stone rather than a bright golden edge. Strengthen broad deadblack deep jambs, keep midfaces low-saturation dark charcoal/grey-olive. Only a few small dull reflected torch planes, less golden highlights. Current pale lit verticaljamb is too uniformly bright compared image2 so break that with broad dark shape, not tiny chips. Geometry and sparse alpha-canvas placement are absolute invariants; do not reframe, stretch, crop or change the visible opening. Genuine transparent background outside doorway. No texture speckle, dense chips, cracks, hatching, extra objects or text. Worn weight comes from large selective black forms not noise or overall filtering.",
+    "referenced_image_paths": [
+      "C:\\Users\\user\\.codex\\generated_images\\01a1951d-4267-7de2-b699-6aa4f07064ed\\exec-79438121-bd1f-40d2-abd6-dfd25b5a9121.png",
+      "E:\\Github\\Proj_Behemoth\\Docs\\Production\\ExistingArtMood-2026-11-01\\Background\\Ready\\B1-Base-v2.png",
+      "E:\\Github\\Proj_Behemoth\\Assets\\Art\\References\\DarkestDungeonVisual\\Images\\01-DarkDungeonCombat.jpg",
+      "E:\\Github\\Proj_Behemoth\\Assets\\Art\\References\\DarkestDungeonVisual\\Images\\06-CourtyardEntry.png"
+    ],
+    "transparent_background": true,
+    "output": "C:\\Users\\user\\.codex\\generated_images\\01a1951d-4267-7de2-b699-6aa4f07064ed\\exec-19e0a0fb-3430-4549-a8e1-e8a858fbd3f8.png",
+    "status": "Installed after direct generated visual and source-composite review; actual Unity final composition pending root.",
+    "sourceCanvas": [
+      1671,
+      941
+    ],
+    "productionCanvas": [
+      1672,
+      941
+    ],
+    "mechanicalFraming": "One transparent rightmost canvas column appended. Every generated pixel unchanged, no scaling.",
+    "decision": "Fixed camera/source doorway retained with broad dark ink, limited light and restrained worn planes. No rectangular copied wall backing retained for left B2/B3; see transform-refresh caveat.",
+    "installedSHA256": "5c05ae881294fbdfb22ba946f5ecb52c762cd12325166254a05f1a360bd4475f",
+    "metaUnchanged": true
+  },
+  {
+    "id": "B3-Left-v2",
+    "path": "Assets/Art/World/Angular/Backdrops/B3-Left.png",
+    "act": 3,
+    "type": "door",
+    "source": "exec-92977780-b60b-40cb-8942-5c031d93888d.png",
+    "detail": "Output1672x941. This layer contains an UNWANTED RECTANGULAR COLUMN STRIP x288..455,y0..100 ABOVE THE DOOR. Make all pixels y0..100 FULLY TRANSPARENT, because this is not doorway artwork and overlays other room architecture as a patch. Keep original ACTUAL outer doorhood beginningnearx390,y110, its red pointedslab, realdoorframe and threshold889 unchanged. Below100 paint/blackopening/perspective stays identical to source. Do not remove the real pointedhood below110. No newcolumnstrip anywhere.",
+    "prompt": "Use case: precise-object-edit. Image1 is the already painted production door target; image2 same-act actual installed new fullroom anchor; images3/4 actual DD mood references. Output1672x941. This layer contains an UNWANTED RECTANGULAR COLUMN STRIP x288..455,y0..100 ABOVE THE DOOR. Make all pixels y0..100 FULLY TRANSPARENT, because this is not doorway artwork and overlays other room architecture as a patch. Keep original ACTUAL outer doorhood beginningnearx390,y110, its red pointedslab, realdoorframe and threshold889 unchanged. Below100 paint/blackopening/perspective stays identical to source. Do not remove the real pointedhood below110. No newcolumnstrip anywhere. Geometry and sparse alpha-canvas placement are absolute invariants; do not reframe, stretch, crop or change the visible opening. Genuine transparent background outside doorway. No texture speckle, dense chips, cracks, hatching, extra objects or text. Worn weight comes from large selective black forms not noise or overall filtering.",
+    "referenced_image_paths": [
+      "C:\\Users\\user\\.codex\\generated_images\\01a1951d-4267-7de2-b699-6aa4f07064ed\\exec-92977780-b60b-40cb-8942-5c031d93888d.png",
+      "E:\\Github\\Proj_Behemoth\\Docs\\Production\\ExistingArtMood-2026-11-01\\Background\\Ready\\B3-Base-v1.png",
+      "E:\\Github\\Proj_Behemoth\\Assets\\Art\\References\\DarkestDungeonVisual\\Images\\01-DarkDungeonCombat.jpg",
+      "E:\\Github\\Proj_Behemoth\\Assets\\Art\\References\\DarkestDungeonVisual\\Images\\06-CourtyardEntry.png"
+    ],
+    "transparent_background": true,
+    "output": "C:\\Users\\user\\.codex\\generated_images\\01a1951d-4267-7de2-b699-6aa4f07064ed\\exec-9060c2b3-26f9-489d-a899-9d9a281da00c.png",
+    "status": "Installed after direct generated visual and source-composite review; actual Unity final composition pending root.",
+    "sourceCanvas": [
+      1672,
+      941
+    ],
+    "productionCanvas": [
+      1672,
+      941
+    ],
+    "mechanicalFraming": "None; exact original canvas.",
+    "decision": "Fixed camera/source doorway retained with broad dark ink, limited light and restrained worn planes. No rectangular copied wall backing retained for left B2/B3; see transform-refresh caveat.",
+    "installedSHA256": "5c8406fca426e900ceea01d3808c3b2509130b097019df7da864b5096e3c7ed4",
+    "metaUnchanged": true
+  }
+]

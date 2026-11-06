@@ -11,38 +11,50 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 526f8821b35880c4995327257ee3bced, type: 3}
   m_Name: "Data_Spell_\uD654\uC5FC\uD3ED\uBC1C"
-  m_EditorClassIdentifier: 
+  m_EditorClassIdentifier: null
   textKeys:
   - propertyPath: displayName
     key: data.spelldata.firebloom.displayname
     lastText: "\uD654\uC5FC\uD3ED\uBC1C"
   - propertyPath: description
     key: data.spelldata.firebloom.description
-    lastText: "\uCCB4\uB825 \uBE44\uC728\uC774 \uAC00\uC7A5 \uB0AE\uC740 \uC801 \uC8FC\uC704\uC5D0
-      \uD3ED\uBC1C\uD55C\uB2E4. \uBC18\uACBD \uC548\uC758 \uC801\uC744 \uD568\uAED8
-      \uACF5\uACA9\uD55C\uB2E4."
+    lastText: "\uC9C0\uC815\uD55C \uC704\uCE58\uC5D0 \uD3ED\uBC1C\uC744 \uC77C\uC73C\uCF1C
+      \uC6D0\uD615 \uBC94\uC704 \uC548\uC758 \uC801\uC744 \uD568\uAED8 \uACF5\uACA9\uD569\uB2C8\uB2E4."
   textOwnerGuid: 4ac44dd5af0d27e48bc766d668de9c77
   id: FireBloom
   displayName: "\uD654\uC5FC\uD3ED\uBC1C"
-  description: "\uCCB4\uB825 \uBE44\uC728\uC774 \uAC00\uC7A5 \uB0AE\uC740 \uC801
-    \uC8FC\uC704\uC5D0 \uD3ED\uBC1C\uD55C\uB2E4. \uBC18\uACBD \uC548\uC758 \uC801\uC744
-    \uD568\uAED8 \uACF5\uACA9\uD55C\uB2E4."
+  description: "\uC9C0\uC815\uD55C \uC704\uCE58\uC5D0 \uD3ED\uBC1C\uC744 \uC77C\uC73C\uCF1C
+    \uC6D0\uD615 \uBC94\uC704 \uC548\uC758 \uC801\uC744 \uD568\uAED8 \uACF5\uACA9\uD569\uB2C8\uB2E4."
   icon: {fileID: 21300000, guid: f1bfef2cda655fe4b83239c2ec7bb29f, type: 3}
-  mpCost: 12
   tier: 1
-  abilities: []
-  duration: 0
-  pulseInterval: 1
-  pulses: 1
   element: 0
-  shape: 1
-  targeting: 0
-  defaultSlot: 0
-  castingSeconds: 0.4
+  mpCost: 12
   cooldownSeconds: 10
-  openingCooldownSeconds: 0
-  damage: 20
-  width: 25
-  radius: 180
-  chainTargets: 3
-  slowSeconds: 0
+  allowedCharacters: 
+  aimMode: 0
+  allegiance: 0
+  readyPose: 0
+  castPose: 0
+  actorTargets: 4
+  hitInterval: 0.12
+  indicators:
+  - type: 0
+    startPos: {x: -0, y: -1200}
+    endPos: {x: 0, y: 1200}
+    radius: 180
+    offset: {x: 0, y: 0}
+    hitId: 0
+  hits:
+  - hitId: 0
+    damage:
+      basis: 0
+      amount: 20
+      variables: []
+      count: 1
+      maximum: 0
+      multiplyByBuffStacks: 0
+      scale: 0
+      scaleRatio: 0
+      guardAmount: -1
+    hitFxType: 4
+    hitApplyBuff: []

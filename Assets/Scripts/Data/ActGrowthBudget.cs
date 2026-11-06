@@ -4,13 +4,16 @@ using UnityEngine;
 
 namespace DungeonSlash
 {
+    public enum GrowthAcquisitionSource { AuthoredExpectation, CombatPerkLoot, CombatRelicLoot, GoddessPerk, EliteRelic, ChestRelic, OptionalAnnexRelic }
     [Serializable]
     public sealed class GrowthOpportunity
     {
         public string source;
-        [Min(0)] public float opportunities = 1;
-        [Range(0, 1)] public float acquisitionRate = 1;
-        [Min(0)] public float unitsPerAcquisition = 1;
+        public GrowthAcquisitionSource acquisitionSource;
+        private bool UsesCombatLoot => acquisitionSource != GrowthAcquisitionSource.AuthoredExpectation;
+        [Sirenix.OdinInspector.HideIf(nameof(UsesCombatLoot)), Min(0)] public float opportunities = 1;
+        [Sirenix.OdinInspector.HideIf(nameof(UsesCombatLoot)), Range(0, 1)] public float acquisitionRate = 1;
+        [Sirenix.OdinInspector.HideIf(nameof(UsesCombatLoot)), Min(0)] public float unitsPerAcquisition = 1;
         [TextArea] public string assumption;
         public float ExpectedUnits => opportunities * acquisitionRate * unitsPerAcquisition;
     }
@@ -81,6 +84,34 @@ namespace DungeonSlash
         [Range(.1f, 1)] public float underBudgetRatio = .65f;
         [Min(1)] public float strongRatio = 1.35f;
         public List<GrowthOpportunity> opportunities = new();
+        [Header("Acquisition counts per act, before boss; starting relic excluded")]
+        public List<GrowthOpportunity> perkAcquisitions = new();
+        public List<GrowthOpportunity> relicAcquisitions = new();
+        public RunBalanceSettings acquisitionSettings;
+        public DungeonGenerationSettings generationSettings;
+        [Sirenix.OdinInspector.ShowInInspector, Sirenix.OdinInspector.ReadOnly] public float PotentialAnnexRelics
+        {
+            get
+            {
+                var exploration = generationSettings != null ? generationSettings.exploration : null;
+                if (exploration == null) return 0;
+                var mimic = act >= 2 ? exploration.annexCombatChance : 0;
+                return (exploration.concealedEntranceChance + exploration.lockedEntranceChance) * (1 - exploration.annexEventChance)
+                    * (mimic + (1 - mimic) * exploration.annexRelicChance);
+            }
+        }
+        private float AcquisitionCount(GrowthOpportunity row) => row.acquisitionSource switch
+        {
+            GrowthAcquisitionSource.CombatPerkLoot => normalCombatOpportunities * (acquisitionSettings != null ? acquisitionSettings.combatPerkDropChance : 0),
+            GrowthAcquisitionSource.CombatRelicLoot => normalCombatOpportunities * (acquisitionSettings != null ? acquisitionSettings.RelicDropChance(act) : 0),
+            GrowthAcquisitionSource.GoddessPerk => goddessOpportunities * (acquisitionSettings != null ? acquisitionSettings.goddessPerkChoices : 0),
+            GrowthAcquisitionSource.EliteRelic => eliteCombatOpportunities,
+            GrowthAcquisitionSource.ChestRelic => act == 1 ? 1 : generationSettings != null ? (generationSettings.chestRoomCount + 1) * generationSettings.ChestRelicChance : 0,
+            GrowthAcquisitionSource.OptionalAnnexRelic => PotentialAnnexRelics,
+            _ => row.ExpectedUnits
+        };
+        [Sirenix.OdinInspector.ShowInInspector, Sirenix.OdinInspector.ReadOnly] public float ExpectedPerkCount { get { var total = 0f; foreach (var row in perkAcquisitions) total += AcquisitionCount(row); return total; } }
+        [Sirenix.OdinInspector.ShowInInspector, Sirenix.OdinInspector.ReadOnly] public float ExpectedRelicCount { get { var total = 0f; foreach (var row in relicAcquisitions) total += AcquisitionCount(row); return total; } }
         [Header("Item valuation assumptions")]
         [Range(0, 1)] public float normalDamageShare = .7f;
         [Range(0, 1)] public float breakFollowupShare = .25f;

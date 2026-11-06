@@ -1,0 +1,2153 @@
+{
+  "auditAt": "2026-11-05T07:08:27.862081+09:00",
+  "scope": "Read-only provenance/subject-input audit of all45 Inventory entries. Only this audit JSON is written. No art, code, sourceReady, or prior rejection state changed.",
+  "limits": [
+    "Concurrent production continues; this is a point-in-time snapshot.",
+    "This verifies current file identity/existence and documented reference lists; historical tool invocation order cannot be retroactively proved where generation logs/hashes are absent.",
+    "Per Art/AGENTS.md, related anatomy/material/role analogues are allowed when exact subject absent; each entry names the specific relationship and its limits.",
+    "Provenance readiness is distinct from artistic four-axis acceptance and runtime/installed-screen review.",
+    "Windows paths are case-insensitive. A changed Esquire variant under the same filename is a historical-variant caveat, not evidence of fake DD provenance."
+  ],
+  "summary": {
+    "speciesTotal": 45,
+    "documentedActualCreatureInputExists": 43,
+    "sourceReadyTrue": 37,
+    "missingOrFalseSourceReady": [
+      "쌍두문지기",
+      "일식의키메라",
+      "잿불의용",
+      "공허의눈",
+      "뱀수문장",
+      "숯불도롱뇽",
+      "재가고일",
+      "향로망령"
+    ],
+    "missingNamedActualInput": [
+      "일식의키메라",
+      "잿불의용"
+    ],
+    "partialSubjectAnalogies": [
+      "금먹는두꺼비"
+    ],
+    "missingProjectIdentityFiles": []
+  },
+  "species": [
+    {
+      "species": "납골당의종",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Boss_납골당의종.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\납골당의종.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\납골당의종.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "structural_analogy",
+        "elements": "Collector provides skeletal arms, hidden face/caged-head silhouette and ritual undead menace; bell shell remains project identity."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "The Collector",
+          "declaredInput": "Docs/Production/MonsterSkills-2026-11-05/References/DD-Collector.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\DD-Collector.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [
+            "https://bogleech.com/halloween/hall17-darkestdungeon",
+            "https://bogleech.com/vgmonsters/dd-collector.png"
+          ],
+          "sha256AtAudit": "9057522d5cd77520acd5f8e4f606ae4e2d911d54186d76c7997c8f99b0da9bf2",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_납골당의종_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_납골당의종_Idle.png",
+          "exists": true,
+          "inputIndex": 2,
+          "role": "project identity source"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_납골당의종_Idle.png",
+      "supplementaryInputs": [
+        {
+          "path": "Assets/Art/References/DarkestDungeonVisual/Images/02-FungalWarmCombat.png",
+          "exists": true,
+          "role": "Supplementary common palette/style screenshot; not per-species creature source alone"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "species": "미궁스핑크스",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Boss_미궁스핑크스.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\미궁스핑크스.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\미궁스핑크스.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "structural_analogy",
+        "elements": "Gargoyle supplies wing membrane, predatory demon face and heavy ink; sphinx lion/human combination remains project identity."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Gargoyle",
+          "declaredInput": "Docs/Production/MonsterSkills-2026-11-05/References/DD-Gargoyle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\DD-Gargoyle.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [
+            "https://bogleech.com/vgmonsters/dd-gargoyle.png"
+          ],
+          "sha256AtAudit": "a128c6ef37ed68fa55ea924fa23024ea853645d94587b4586a84e85e7729c8de",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_미궁스핑크스_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_미궁스핑크스_Idle.png",
+          "exists": true,
+          "inputIndex": 2,
+          "role": "project identity source"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_미궁스핑크스_Idle.png",
+      "supplementaryInputs": [
+        {
+          "path": "Assets/Art/References/DarkestDungeonVisual/Images/02-FungalWarmCombat.png",
+          "exists": true,
+          "role": "Supplementary common palette/style screenshot; not per-species creature source alone"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "species": "실인형",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Boss_실인형.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\실인형.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\실인형.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "structural_analogy",
+        "elements": "Bone Rabble provides articulated gaunt humanoid limb construction and skeletal tension; thread doll concept is retained rather than copied."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Bone Rabble",
+          "declaredInput": "Docs/Production/MonsterSkills-2026-11-05/References/DD-BoneRabble.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\DD-BoneRabble.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [],
+          "sha256AtAudit": "fe67b171829026df7bb8d35fb050d774a37978454a4e223fa5aac7a4df8d9f7d",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실인형_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_실인형_Idle.png",
+          "exists": true,
+          "inputIndex": 2,
+          "role": "project identity source"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_실인형_Idle.png",
+      "supplementaryInputs": [
+        {
+          "path": "Assets/Art/References/DarkestDungeonVisual/Images/02-FungalWarmCombat.png",
+          "exists": true,
+          "role": "Supplementary common palette/style screenshot; not per-species creature source alone"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "species": "실짜는공작부인",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Boss_실짜는공작부인.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\실짜는공작부인.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\실짜는공작부인.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "direct_related_archetype",
+        "elements": "Countess directly relates to sinister aristocratic female/insect-spider body and mature gown/monster integration."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "The Countess",
+          "declaredInput": "Docs/Production/MonsterSkills-2026-11-05/References/DD-Countess.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\DD-Countess.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [],
+          "sha256AtAudit": "3c2814d7cf4aea658503034da8fb8e1ee36f7329f413e6f0d73559b5209843b3",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실짜는공작부인_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_실짜는공작부인_Idle.png",
+          "exists": true,
+          "inputIndex": 2,
+          "role": "project identity source"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_실짜는공작부인_Idle.png",
+      "supplementaryInputs": [
+        {
+          "path": "Assets/Art/References/DarkestDungeonVisual/Images/02-FungalWarmCombat.png",
+          "exists": true,
+          "role": "Supplementary common palette/style screenshot; not per-species creature source alone"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "species": "쌍두문지기",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Elite_쌍두문지기.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\쌍두문지기.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\쌍두문지기.review.json",
+      "reviewExists": true,
+      "sourceReady": false,
+      "readinessState": "held_sourceReady_false",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "structural_analogy",
+        "elements": "Swine Prince supplies huge frontal ogre mass and heavy limb tension; two-head anatomy is project-specific and needs its own geometry review."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Swine Prince",
+          "declaredInput": "Docs/Production/MonsterSkills-2026-11-05/References/DD-SwinePrince.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\DD-SwinePrince.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [],
+          "sha256AtAudit": "1a7a680d9b30fa41fd5ac8f82b7dd3d0b950efc7a03f231467a7e59f346f7216",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍두문지기_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_쌍두문지기_Idle.png",
+          "exists": true,
+          "inputIndex": 1,
+          "role": "project identity source"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_쌍두문지기_Idle.png",
+      "supplementaryInputs": [],
+      "issues": [
+        "sourceReady_not_true"
+      ]
+    },
+    {
+      "species": "움직이는갑옷",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Elite_움직이는갑옷.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\움직이는갑옷.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\움직이는갑옷.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "direct_related_archetype",
+        "elements": "Current review now names actual DD Crusader isolated knight as first input: full plate, helmet, gauntlet/sword structure directly supports haunted armor without copying surcoat identity."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Crusader (actual user-supplied DD knight)",
+          "declaredInput": "Assets/Art/References/DarkestDungeonVisual/WarriorKnight/01-User-Knight.webp",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\References\\DarkestDungeonVisual\\WarriorKnight\\01-User-Knight.webp",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [],
+          "sha256AtAudit": "ee0077d686416635cdbda731a3e94ae1ca0603ea842ebcca16cd863e29c543d9",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_움직이는갑옷_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_움직이는갑옷_Idle.png",
+          "exists": true,
+          "inputIndex": 1,
+          "role": "project identity source"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_움직이는갑옷_Idle.png",
+      "supplementaryInputs": [],
+      "issues": []
+    },
+    {
+      "species": "철갑사마귀",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Elite_철갑사마귀.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\철갑사마귀.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\철갑사마귀.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "direct_related_archetype",
+        "elements": "Current review now uses actual DD Chevalier first: raptorial arthropod limbs, thorax/joint construction and chitin. Old Esquire variant caveat no longer applies to current sheet."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Chevalier",
+          "declaredInput": "Docs/Production/MonsterSkills-2026-11-05/References/DD-Chevalier.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\DD-Chevalier.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [],
+          "sha256AtAudit": "e184867727cd6f5ba3776a3c8b12e766a1ec04f3c5e9aa4bb6e30b573fcb6d94",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철갑사마귀_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_철갑사마귀_Idle.png",
+          "exists": true,
+          "inputIndex": 1,
+          "role": "project identity source"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_철갑사마귀_Idle.png",
+      "supplementaryInputs": [],
+      "issues": []
+    },
+    {
+      "species": "거미",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Normal_거미.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\거미.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\거미.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "direct_related_archetype",
+        "elements": "Spitter is an actual DD spider: eight-leg layout, swollen abdomen and jaw/face are directly related."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Spitter spider",
+          "declaredInput": "Docs/Production/MonsterSkills-2026-11-05/References/DD-Spider.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\DD-Spider.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [
+            "https://a0.anyrgb.com/pngimg/1424/696/giant-spider-spitter-tarantula-hawk-trope-darkest-dungeon-gargoyle-namuwiki-dungeon-crawl-tv-tropes-protagonist.png"
+          ],
+          "sha256AtAudit": "712e759db58d551fdedf2949628a3e398e423aa1175eed4977aebe3a5a538fe9",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_거미_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_거미_Idle.png",
+          "exists": true,
+          "inputIndex": 1,
+          "role": "project identity source"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_거미_Idle.png",
+      "supplementaryInputs": [],
+      "issues": []
+    },
+    {
+      "species": "경종사냥개",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Normal_경종사냥개.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\경종사냥개.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\경종사냥개.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "direct_related_archetype",
+        "elements": "DD1 Rabid Gnasher directly informs canine muzzle, quadruped anatomy and predatory posture; bell collar remains project identity."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Rabid Gnasher (DD1)",
+          "declaredInput": "Docs/Production/MonsterSkills-2026-11-05/References/DD-Gnasher-DD1.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\DD-Gnasher-DD1.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [],
+          "sha256AtAudit": "15b3b45e2da34c6966886c07b1c5380a937901611d8c2396a48ff799187c32f8",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경종사냥개_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_경종사냥개_Idle.png",
+          "exists": true,
+          "inputIndex": 1,
+          "role": "project identity source"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_경종사냥개_Idle.png",
+      "supplementaryInputs": [],
+      "issues": []
+    },
+    {
+      "species": "고블린사냥꾼",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Normal_고블린사냥꾼.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\고블린사냥꾼.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\고블린사냥꾼.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "structural_analogy",
+        "elements": "Brigand Cutthroat provides hooded armed hunter posture, leather/cloth planes and face menace; goblin ears/spear remain project identity."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Brigand Cutthroat",
+          "declaredInput": "Docs/Production/MonsterSkills-2026-11-05/References/DD-BrigandCutthroat.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\DD-BrigandCutthroat.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [],
+          "sha256AtAudit": "ab56215d3ce1777ca03188c3f84d20d158d98e6bf7e4fc08aec4957d56da5e64",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_고블린사냥꾼_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_고블린사냥꾼_Idle.png",
+          "exists": true,
+          "inputIndex": 1,
+          "role": "project identity source"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_고블린사냥꾼_Idle.png",
+      "supplementaryInputs": [],
+      "issues": []
+    },
+    {
+      "species": "해골전사",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Normal_해골전사.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\해골전사.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\해골전사.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "direct_related_archetype",
+        "elements": "Current review names actual DD Bone Soldier first; skeleton fighter anatomy and sword grip directly related. Identity references preserved Before/Assets backup rather than installed replacement."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Bone Soldier",
+          "declaredInput": "References/DD-BoneSoldier.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\DD-BoneSoldier.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [
+            "https://www.pngfind.com/pngs/m/48-489094_darkest-dungeon-skeleton-soldier-hd-png-download.png"
+          ],
+          "sha256AtAudit": "d9fb28cfc3f2439b31231cc4872975f2c0707fc85a5957c87d2740652dc5f22d",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "Before/Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해골전사_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Before\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_해골전사_Idle.png",
+          "exists": true,
+          "inputIndex": 1,
+          "role": "project identity source"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_해골전사_Idle.png",
+      "supplementaryInputs": [],
+      "issues": []
+    },
+    {
+      "species": "흡혈박쥐",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Normal_흡혈박쥐.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\흡혈박쥐.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\흡혈박쥐.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "structural_analogy",
+        "elements": "Gargoyle is a bat-winged DD creature with membrane wings, claws and dark predatory anatomy; bat body is project-specific."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Gargoyle",
+          "declaredInput": "Docs/Production/MonsterSkills-2026-11-05/References/DD-Gargoyle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\DD-Gargoyle.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [
+            "https://bogleech.com/vgmonsters/dd-gargoyle.png"
+          ],
+          "sha256AtAudit": "a128c6ef37ed68fa55ea924fa23024ea853645d94587b4586a84e85e7729c8de",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_흡혈박쥐_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_흡혈박쥐_Idle.png",
+          "exists": true,
+          "inputIndex": 1,
+          "role": "project identity source"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_흡혈박쥐_Idle.png",
+      "supplementaryInputs": [],
+      "issues": []
+    },
+    {
+      "species": "겨울의일각수",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Boss_겨울의일각수.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\겨울의일각수.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\겨울의일각수.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "structural_analogy",
+        "elements": "Current review now supplies Flesh Hound plus Unclean Giant: elongated horned skull/neck tension plus heavy hide/mass and feet. It remains a non-equine analogy; project hoof/horn identity is separate."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Flesh Hound",
+          "declaredInput": "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-fleshhound.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\dd-fleshhound.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [],
+          "sha256AtAudit": "3c781933beeacc8105b64f1c086b10169ac74eff48f2474dab17d01ffb870b8a",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        },
+        {
+          "ddCreature": "Unclean/Blighted Giant",
+          "declaredInput": "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-uncleangiant.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\dd-uncleangiant.png",
+          "exists": true,
+          "inputIndex": 1,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [],
+          "sha256AtAudit": "e40e41a8c918225530da604528025b375ce8c4c5b0d563654ed400bb4f3cd47e",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "E:/Github/Proj_Behemoth/Assets/Art/Monsters/겨울의일각수/T_Sprite_Monster_겨울의일각수_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Monsters\\겨울의일각수\\T_Sprite_Monster_겨울의일각수_Idle.png",
+          "exists": true,
+          "inputIndex": 2,
+          "role": "project identity source"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Monsters\\겨울의일각수\\T_Sprite_Monster_겨울의일각수_Idle.png",
+      "supplementaryInputs": [],
+      "issues": []
+    },
+    {
+      "species": "수정등딱지",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Boss_수정등딱지.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\수정등딱지.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\수정등딱지.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "structural_analogy",
+        "elements": "Armored crustacean/chitin reference would relate shell mass and joints; pending sheet review determines the actual declared input."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Uca Crusher",
+          "declaredInput": "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-ucacrusher.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\dd-ucacrusher.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [],
+          "sha256AtAudit": "4a1b2ff8635b2294cde748d0e660b08d2a230cc262e18c920c908ddd018f37f2",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "E:/Github/Proj_Behemoth/Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_수정등딱지_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_수정등딱지_Idle.png",
+          "exists": true,
+          "inputIndex": 1,
+          "role": "project identity source"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_수정등딱지_Idle.png",
+      "supplementaryInputs": [],
+      "issues": []
+    },
+    {
+      "species": "폭풍의대붕",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Boss_폭풍의대붕.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\폭풍의대붕.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\폭풍의대붕.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "direct_related_archetype",
+        "elements": "Shrieker is directly related large threatening bird: beak, flight feathers, wing joints and talons."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Shrieker",
+          "declaredInput": "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-shrieker.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\dd-shrieker.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [],
+          "sha256AtAudit": "fdfd95f52f0ddf2d2638419e2ec947c9865e35bd64016d92456ff4099fa318ce",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "E:/Github/Proj_Behemoth/Assets/Art/Monsters/폭풍의대붕/T_Sprite_Monster_폭풍의대붕_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Monsters\\폭풍의대붕\\T_Sprite_Monster_폭풍의대붕_Idle.png",
+          "exists": true,
+          "inputIndex": 1,
+          "role": "project identity source"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Monsters\\폭풍의대붕\\T_Sprite_Monster_폭풍의대붕_Idle.png",
+      "supplementaryInputs": [],
+      "issues": []
+    },
+    {
+      "species": "폭풍해파리",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Boss_폭풍해파리.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\폭풍해파리.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\폭풍해파리.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "direct_related_archetype",
+        "elements": "Deep Stinger is an actual DD jellyfish with bell dome, trailing tentacles and directional underwater pose."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Deep Stinger",
+          "declaredInput": "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-deepstinger.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\dd-deepstinger.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [],
+          "sha256AtAudit": "1d4c37fb7e13339cef16d4a4a41fb151052d2f9309f8ced4fcaa5d1deed03a09",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/Before/Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_폭풍해파리_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Before\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_폭풍해파리_Idle.png",
+          "exists": true,
+          "inputIndex": 1,
+          "role": "project identity source"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_폭풍해파리_Idle.png",
+      "supplementaryInputs": [],
+      "issues": []
+    },
+    {
+      "species": "가면성가수",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Elite_가면성가수.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\가면성가수.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\가면성가수.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "structural_analogy",
+        "elements": "Collector supplies masked/caged ritual silhouette and dark draped body; Esquire supplies theatrical costume/performer tension. No exact masked singer exists in listed sources."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "The Collector",
+          "declaredInput": "References/dd-collector.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\dd-collector.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": "Actual DD creature, opened and supplied as input",
+          "sourceUrls": [
+            "https://bogleech.com/halloween/hall17-darkestdungeon",
+            "https://bogleech.com/vgmonsters/dd-collector.png"
+          ],
+          "sha256AtAudit": "9057522d5cd77520acd5f8e4f606ae4e2d911d54186d76c7997c8f99b0da9bf2",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        },
+        {
+          "ddCreature": "Esquire (current upright pistol/wig variant)",
+          "declaredInput": "References/DD-Esquire.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\DD-Esquire.png",
+          "exists": true,
+          "inputIndex": 1,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": "Actual DD creature, opened and supplied as input",
+          "sourceUrls": [
+            "https://bogleech.com/halloween/hall17-darkestdungeon2",
+            "https://bogleech.com/vgmonsters/dd-esquire.png",
+            "https://bogleech.com/vgmonsters/dd-esquire2.png"
+          ],
+          "sha256AtAudit": "5ea16d056597301670d476ccc090e1906add792b27636f3da3ecbd6ea6d21157",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_가면성가수_Idle.png",
+      "supplementaryInputs": [],
+      "issues": [
+        "Esquire_variant_filename_reused: current upright pistol/wig image is actual DD; historical exact variant remains unverified where no generation hash was recorded."
+      ]
+    },
+    {
+      "species": "거울나방",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Elite_거울나방.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\거울나방.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\거울나방.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "direct_related_archetype",
+        "elements": "Courtesan and Countess Bloodlust are winged insect aristocrats: membrane wing/body integration and insect silhouette are directly related."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Courtesan (insect form)",
+          "declaredInput": "References/dd-courtesan2.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\dd-courtesan2.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": "Actual DD creature, opened and supplied as input",
+          "sourceUrls": [
+            "https://bogleech.com/halloween/hall17-darkestdungeon2"
+          ],
+          "sha256AtAudit": "81fefed7f88da1c449e8ac9c5ff8f6abc399f4487d168fc73a6276f1fe037579",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        },
+        {
+          "ddCreature": "Countess (Bloodlust form)",
+          "declaredInput": "References/dd-countessbloodlust.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\dd-countessbloodlust.png",
+          "exists": true,
+          "inputIndex": 1,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": "Actual DD creature, opened and supplied as input",
+          "sourceUrls": [
+            "https://bogleech.com/halloween/hall17-darkestdungeon2"
+          ],
+          "sha256AtAudit": "7e10c6054167feaff91b0ffe44295726c9d12b6f2dfb3ef71f5fd10768e85062",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_거울나방_Idle.png",
+      "supplementaryInputs": [],
+      "issues": []
+    },
+    {
+      "species": "쌍각파수꾼",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Elite_쌍각파수꾼.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\쌍각파수꾼.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\쌍각파수꾼.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "structural_analogy",
+        "elements": "Current review supplies Unclean Giant and Flesh Hound for horned heavy beast anatomy and dark bulky mass; paired horns/guardian identity remain authored project design."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Unclean/Blighted Giant",
+          "declaredInput": "References/dd-uncleangiant.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\dd-uncleangiant.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [],
+          "sha256AtAudit": "e40e41a8c918225530da604528025b375ce8c4c5b0d563654ed400bb4f3cd47e",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        },
+        {
+          "ddCreature": "Flesh Hound",
+          "declaredInput": "References/dd-fleshhound.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\dd-fleshhound.png",
+          "exists": true,
+          "inputIndex": 1,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [],
+          "sha256AtAudit": "3c781933beeacc8105b64f1c086b10169ac74eff48f2474dab17d01ffb870b8a",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_쌍각파수꾼_Idle.png",
+      "supplementaryInputs": [],
+      "issues": []
+    },
+    {
+      "species": "결정성게",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_결정성게.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\결정성게.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\결정성게.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "structural_analogy",
+        "elements": "Uca Crusher supplies dark shell/chitin material and broad pointed armored forms; six-point crystal urchin silhouette remains authored project identity."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Uca Crusher",
+          "declaredInput": "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-UcaCrusher.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\DD-UcaCrusher.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [],
+          "sha256AtAudit": "4a1b2ff8635b2294cde748d0e660b08d2a230cc262e18c920c908ddd018f37f2",
+          "recordedGenerationHash": "4a1b2ff8635b2294cde748d0e660b08d2a230cc262e18c920c908ddd018f37f2",
+          "generationHashMatchesCurrent": true
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "E:/Github/Proj_Behemoth/Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_결정성게_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_결정성게_Idle.png",
+          "exists": true,
+          "inputIndex": 2,
+          "role": "project identity source"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_결정성게_Idle.png",
+      "supplementaryInputs": [
+        {
+          "path": "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png",
+          "exists": true,
+          "role": "Supplementary common palette/style screenshot; not per-species creature source alone"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "species": "깃바늘정령",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_깃바늘정령.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\깃바늘정령.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\깃바늘정령.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "direct_related_archetype",
+        "elements": "Shrieker directly relates beak, feather grouping, wings and bird talons; ivory mask/flight tips remain project identity."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Shrieker",
+          "declaredInput": "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-shrieker.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\dd-shrieker.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [],
+          "sha256AtAudit": "fdfd95f52f0ddf2d2638419e2ec947c9865e35bd64016d92456ff4099fa318ce",
+          "recordedGenerationHash": "fdfd95f52f0ddf2d2638419e2ec947c9865e35bd64016d92456ff4099fa318ce",
+          "generationHashMatchesCurrent": true
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "E:/Github/Proj_Behemoth/Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_깃바늘정령_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_깃바늘정령_Idle.png",
+          "exists": true,
+          "inputIndex": 2,
+          "role": "project identity source"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_깃바늘정령_Idle.png",
+      "supplementaryInputs": [
+        {
+          "path": "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png",
+          "exists": true,
+          "role": "Supplementary common palette/style screenshot; not per-species creature source alone"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "species": "엄니순례자",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_엄니순례자.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\엄니순례자.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\엄니순례자.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "structural_analogy",
+        "elements": "Unclean Giant supplies heavy staff-bearing posture, loaded back mass, closed hand grip and broad hide/cloth simplification. It is not a walrus; tusk/muzzle anatomy remains project source."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Unclean/Blighted Giant",
+          "declaredInput": "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-uncleangiant.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\dd-uncleangiant.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [],
+          "sha256AtAudit": "e40e41a8c918225530da604528025b375ce8c4c5b0d563654ed400bb4f3cd47e",
+          "recordedGenerationHash": "e40e41a8c918225530da604528025b375ce8c4c5b0d563654ed400bb4f3cd47e",
+          "generationHashMatchesCurrent": true
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "E:/Github/Proj_Behemoth/Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_엄니순례자_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_엄니순례자_Idle.png",
+          "exists": true,
+          "inputIndex": 2,
+          "role": "project identity source"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_엄니순례자_Idle.png",
+      "supplementaryInputs": [
+        {
+          "path": "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png",
+          "exists": true,
+          "role": "Supplementary common palette/style screenshot; not per-species creature source alone"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "species": "장막예언자",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_장막예언자.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\장막예언자.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\장막예언자.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "direct_related_archetype",
+        "elements": "Ascended Witch directly relates robed ritual caster, hidden face and raised-hand silhouette; no staff/halo is copied."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Ascended Witch",
+          "declaredInput": "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-ascendedwitch.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\dd-ascendedwitch.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [],
+          "sha256AtAudit": "1f8498e8cc10643dc658edaa6c972aa660df4e5de96b3a20db8b312098002c7f",
+          "recordedGenerationHash": "1f8498e8cc10643dc658edaa6c972aa660df4e5de96b3a20db8b312098002c7f",
+          "generationHashMatchesCurrent": true
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "E:/Github/Proj_Behemoth/Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_장막예언자_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_장막예언자_Idle.png",
+          "exists": true,
+          "inputIndex": 2,
+          "role": "project identity source"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_장막예언자_Idle.png",
+      "supplementaryInputs": [
+        {
+          "path": "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png",
+          "exists": true,
+          "role": "Supplementary common palette/style screenshot; not per-species creature source alone"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "species": "종토끼",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_종토끼.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\종토끼.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\종토끼.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "structural_analogy",
+        "elements": "DD1 Gnasher provides small mammal body tension and connected fur shadow. Hare ears, bell harness and upright forepaw body plan remain project-specific."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Rabid Gnasher (DD1)",
+          "declaredInput": "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-Gnasher-DD1.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\DD-Gnasher-DD1.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [],
+          "sha256AtAudit": "15b3b45e2da34c6966886c07b1c5380a937901611d8c2396a48ff799187c32f8",
+          "recordedGenerationHash": "15b3b45e2da34c6966886c07b1c5380a937901611d8c2396a48ff799187c32f8",
+          "generationHashMatchesCurrent": true
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "E:/Github/Proj_Behemoth/Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_종토끼_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_종토끼_Idle.png",
+          "exists": true,
+          "inputIndex": 2,
+          "role": "project identity source"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_종토끼_Idle.png",
+      "supplementaryInputs": [
+        {
+          "path": "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png",
+          "exists": true,
+          "role": "Supplementary common palette/style screenshot; not per-species creature source alone"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "species": "달우상",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Boss_달우상.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\달우상.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\달우상.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "structural_analogy",
+        "elements": "Garden Guardian supplies animated ritual stone and Mammoth Cyst the embedded living eye; crescent idol design remains project identity."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Garden Guardian",
+          "declaredInput": "References/dd-gardenguardian.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\dd-gardenguardian.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": "actual related animate DD statuary, FIRST primary input opened",
+          "sourceUrls": [
+            "https://bogleech.com/vgmonsters/dd-gardenguardian.png"
+          ],
+          "sha256AtAudit": "dd11783888c9886f735d58c11926d6ddf86d472b8c7915af31dbd6fb101a607e",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        },
+        {
+          "ddCreature": "Mammoth Cyst",
+          "declaredInput": "References/dd-mammothcyst.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\dd-mammothcyst.png",
+          "exists": true,
+          "inputIndex": 1,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": "actual related DD living-eye creature, primary input opened",
+          "sourceUrls": [
+            "https://bogleech.com/vgmonsters/dd-mammothcyst.png"
+          ],
+          "sha256AtAudit": "cf339990ea26c7ea64c9d165561cc5ec62d7c446a348dff55c93b8db4d995e3e",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_달우상_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_달우상_Idle.png",
+          "exists": true,
+          "inputIndex": 2,
+          "role": "identity-only last reference, opened"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_달우상_Idle.png",
+      "supplementaryInputs": [],
+      "issues": []
+    },
+    {
+      "species": "일식의키메라",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Boss_일식의키메라.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\일식의키메라.png",
+      "sheetExists": false,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\일식의키메라.review.json",
+      "reviewExists": false,
+      "sourceReady": null,
+      "readinessState": "pending_missing_review_or_sourceReady",
+      "documentedNamedActualCreatureInputExists": false,
+      "subjectRelationship": {
+        "kind": "pending_no_actual_input_documented",
+        "elements": "Chimeric/hybrid DD creature should supply coherent mixed anatomy; pending review determines actual cited input."
+      },
+      "ddCreatureInputs": [],
+      "projectIdentityInputs": [],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_일식의키메라_Idle.png",
+      "supplementaryInputs": [],
+      "issues": [
+        "missing_sheet_review",
+        "missing_sheet_png",
+        "sourceReady_not_true",
+        "no_named_actual_DD_creature_input_recorded"
+      ]
+    },
+    {
+      "species": "잿불왕",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Boss_잿불왕.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\잿불왕.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\잿불왕.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "structural_analogy",
+        "elements": "Crowned humanoid/ritual boss reference expected; pending review determines declared actual source."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Necromancer",
+          "declaredInput": "References/dd-necromancer.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\dd-necromancer.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": "actual related undead ritual boss DD, primary FIRST input opened",
+          "sourceUrls": [
+            "https://image.pngaaa.com/53/3896053-middle.png"
+          ],
+          "sha256AtAudit": "ee8562a90509d946c19c29adf96d63cb7d93e2fa342f3069b1dbfa798b715ceb",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_잿불왕_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_잿불왕_Idle.png",
+          "exists": true,
+          "inputIndex": 1,
+          "role": "identity-only last input, opened"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_잿불왕_Idle.png",
+      "supplementaryInputs": [],
+      "issues": []
+    },
+    {
+      "species": "잿불의용",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Boss_잿불의용.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\잿불의용.png",
+      "sheetExists": false,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\잿불의용.review.json",
+      "reviewExists": false,
+      "sourceReady": null,
+      "readinessState": "pending_missing_review_or_sourceReady",
+      "documentedNamedActualCreatureInputExists": false,
+      "subjectRelationship": {
+        "kind": "pending_no_actual_input_documented",
+        "elements": "Crocodilian/Gargoyle can support reptilian jaw/wing anatomy respectively; pending actual review determines which input was supplied."
+      },
+      "ddCreatureInputs": [],
+      "projectIdentityInputs": [],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Monsters\\잿불의용\\T_Sprite_Monster_잿불의용_Idle.png",
+      "supplementaryInputs": [],
+      "issues": [
+        "missing_sheet_review",
+        "missing_sheet_png",
+        "sourceReady_not_true",
+        "no_named_actual_DD_creature_input_recorded"
+      ]
+    },
+    {
+      "species": "해우상",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Boss_해우상.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\해우상.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\해우상.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "direct_related_archetype",
+        "elements": "Garden Guardian is an animated ritual stone statue directly relevant to idol body/material/ritual weight."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Garden Guardian",
+          "declaredInput": "References/dd-gardenguardian.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\dd-gardenguardian.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": "actual related animate ritual statuary DD boss, FIRST primary reference opened",
+          "sourceUrls": [
+            "https://bogleech.com/vgmonsters/dd-gardenguardian.png"
+          ],
+          "sha256AtAudit": "dd11783888c9886f735d58c11926d6ddf86d472b8c7915af31dbd6fb101a607e",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_해우상_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_해우상_Idle.png",
+          "exists": true,
+          "inputIndex": 1,
+          "role": "round sun plaque/three rays/bindings identity source, opened"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_해우상_Idle.png",
+      "supplementaryInputs": [],
+      "issues": []
+    },
+    {
+      "species": "재의대사제",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Elite_재의대사제.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\재의대사제.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\재의대사제.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "direct_related_archetype",
+        "elements": "Necromancer and Collector directly inform tall robed undead spellcaster, scroll/staff/hand hierarchy and hidden face."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Necromancer",
+          "declaredInput": "References/dd-necromancer.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\dd-necromancer.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": "related actual DD ritual undead creature, PRIMARY input, opened",
+          "sourceUrls": [
+            "https://image.pngaaa.com/53/3896053-middle.png"
+          ],
+          "sha256AtAudit": "ee8562a90509d946c19c29adf96d63cb7d93e2fa342f3069b1dbfa798b715ceb",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        },
+        {
+          "ddCreature": "The Collector",
+          "declaredInput": "References/dd-collector.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\dd-collector.png",
+          "exists": true,
+          "inputIndex": 1,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": "actual DD robed undead, PRIMARY style input opened",
+          "sourceUrls": [
+            "https://bogleech.com/halloween/hall17-darkestdungeon",
+            "https://bogleech.com/vgmonsters/dd-collector.png"
+          ],
+          "sha256AtAudit": "9057522d5cd77520acd5f8e4f606ae4e2d911d54186d76c7997c8f99b0da9bf2",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재의대사제_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_재의대사제_Idle.png",
+          "exists": true,
+          "inputIndex": 2,
+          "role": "identity cues only last input, opened"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_재의대사제_Idle.png",
+      "supplementaryInputs": [],
+      "issues": []
+    },
+    {
+      "species": "파계기마수",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Elite_파계기마수.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\파계기마수.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\파계기마수.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "direct_related_archetype",
+        "elements": "Swinetaur directly relates armored centaur anatomy, human torso above heavy quadruped and held polearm tension."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Swinetaur",
+          "declaredInput": "References/dd-swinetaur.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\dd-swinetaur.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": "actual related armored centaur DD original, FIRST primary style/design input, opened",
+          "sourceUrls": [
+            "https://bogleech.com/vgmonsters/dd-swinetaur.png"
+          ],
+          "sha256AtAudit": "a72c920b8f75f8986e7d1592424c455dc6d54d001647e0e185377769b302bbe2",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_파계기마수_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_파계기마수_Idle.png",
+          "exists": true,
+          "inputIndex": 1,
+          "role": "identity-only last input, opened"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_파계기마수_Idle.png",
+      "supplementaryInputs": [],
+      "issues": []
+    },
+    {
+      "species": "핏빛백작",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Elite_핏빛백작.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\핏빛백작.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\핏빛백작.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "direct_related_archetype",
+        "elements": "Esquire directly relates mature vampiric male aristocrat, costume and sinister face/hand language."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Esquire (current upright pistol/wig variant)",
+          "declaredInput": "References/dd-esquire.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\dd-esquire.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": "actual DD related vampire aristocrat, FIRST primary design/drawing reference, opened",
+          "sourceUrls": [
+            "https://bogleech.com/halloween/hall17-darkestdungeon2",
+            "https://bogleech.com/vgmonsters/dd-esquire.png",
+            "https://bogleech.com/vgmonsters/dd-esquire2.png"
+          ],
+          "sha256AtAudit": "5ea16d056597301670d476ccc090e1906add792b27636f3da3ecbd6ea6d21157",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_핏빛백작_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_핏빛백작_Idle.png",
+          "exists": true,
+          "inputIndex": 1,
+          "role": "identity checklist only last input, opened"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_핏빛백작_Idle.png",
+      "supplementaryInputs": [],
+      "issues": [
+        "Esquire_variant_filename_reused: current upright pistol/wig image is actual DD; historical exact variant remains unverified where no generation hash was recorded."
+      ]
+    },
+    {
+      "species": "공허의눈",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_공허의눈.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\공허의눈.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\공허의눈.review.json",
+      "reviewExists": true,
+      "sourceReady": null,
+      "readinessState": "rejected_pending_redraw",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "direct_related_archetype",
+        "elements": "Mammoth Cyst directly relates an embedded giant eye, fleshy stalks and eldritch body mass."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Mammoth Cyst",
+          "declaredInput": "References/dd-mammothcyst.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\dd-mammothcyst.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": "actual DD original image linked from monster article, directly opened",
+          "sourceUrls": [
+            "https://bogleech.com/vgmonsters/dd-mammothcyst.png"
+          ],
+          "sha256AtAudit": "cf339990ea26c7ea64c9d165561cc5ec62d7c446a348dff55c93b8db4d995e3e",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_공허의눈_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_공허의눈_Idle.png",
+          "exists": true,
+          "inputIndex": 1,
+          "role": "installed identity, silhouette and count of four eye stalks, opened"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_공허의눈_Idle.png",
+      "supplementaryInputs": [],
+      "issues": [
+        "sourceReady_not_true"
+      ]
+    },
+    {
+      "species": "뱀수문장",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_뱀수문장.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\뱀수문장.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\뱀수문장.review.json",
+      "reviewExists": true,
+      "sourceReady": null,
+      "readinessState": "rejected_pending_redraw",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "direct_related_archetype",
+        "elements": "Rattler directly supplies snake head, coiled body and fang/jaw construction; guardian equipment remains project identity."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Rattler",
+          "declaredInput": "References/dd-rattler.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\dd-rattler.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": "actual DD original, opened",
+          "sourceUrls": [
+            "https://image.pngaaa.com/120/1262120-middle.png"
+          ],
+          "sha256AtAudit": "441e73a4a31ba2f00e72d2198a7f875ba0af8f399548a5f91f0f656f75995364",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_뱀수문장_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_뱀수문장_Idle.png",
+          "exists": true,
+          "inputIndex": 1,
+          "role": "actual installed identity/geometry, opened"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_뱀수문장_Idle.png",
+      "supplementaryInputs": [],
+      "issues": [
+        "sourceReady_not_true"
+      ]
+    },
+    {
+      "species": "숯불도롱뇽",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_숯불도롱뇽.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\숯불도롱뇽.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\숯불도롱뇽.review.json",
+      "reviewExists": true,
+      "sourceReady": null,
+      "readinessState": "rejected_pending_redraw",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "structural_analogy",
+        "elements": "Gargoyle provides reptilian claws and predatory face; body is biped/winged unlike salamander, so low four-legged geometry must follow project reference."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Gargoyle",
+          "declaredInput": "References/dd-gargoyle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\dd-gargoyle.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": "actual DD original, opened",
+          "sourceUrls": [
+            "https://bogleech.com/vgmonsters/dd-gargoyle.png"
+          ],
+          "sha256AtAudit": "a128c6ef37ed68fa55ea924fa23024ea853645d94587b4586a84e85e7729c8de",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_숯불도롱뇽_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_숯불도롱뇽_Idle.png",
+          "exists": true,
+          "inputIndex": 1,
+          "role": "actual installed identity/geometry, opened"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_숯불도롱뇽_Idle.png",
+      "supplementaryInputs": [],
+      "issues": [
+        "sourceReady_not_true"
+      ]
+    },
+    {
+      "species": "재가고일",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_재가고일.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\재가고일.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\재가고일.review.json",
+      "reviewExists": true,
+      "sourceReady": null,
+      "readinessState": "rejected_pending_redraw",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "direct_related_archetype",
+        "elements": "Gargoyle is exactly the related stone winged clawed monster archetype."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Gargoyle",
+          "declaredInput": "References/dd-gargoyle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\dd-gargoyle.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": "actual DD drawing/design/shadow reference, opened",
+          "sourceUrls": [
+            "https://bogleech.com/vgmonsters/dd-gargoyle.png"
+          ],
+          "sha256AtAudit": "a128c6ef37ed68fa55ea924fa23024ea853645d94587b4586a84e85e7729c8de",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재가고일_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_재가고일_Idle.png",
+          "exists": true,
+          "inputIndex": 1,
+          "role": "current installed identity and body proportions, opened"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_재가고일_Idle.png",
+      "supplementaryInputs": [
+        {
+          "path": "Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png",
+          "exists": true,
+          "role": "Supplementary common palette/style screenshot; not per-species creature source alone"
+        }
+      ],
+      "issues": [
+        "sourceReady_not_true"
+      ]
+    },
+    {
+      "species": "향로망령",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_향로망령.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\향로망령.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\향로망령.review.json",
+      "reviewExists": true,
+      "sourceReady": null,
+      "readinessState": "rejected_pending_redraw",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "direct_related_archetype",
+        "elements": "Collector is robed undead with hidden skeletal face and ritual cage/metal burden; censer chain/action remains project identity."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "The Collector",
+          "declaredInput": "References/dd-collector.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\dd-collector.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": "actual DD original, opened",
+          "sourceUrls": [
+            "https://bogleech.com/halloween/hall17-darkestdungeon",
+            "https://bogleech.com/vgmonsters/dd-collector.png"
+          ],
+          "sha256AtAudit": "9057522d5cd77520acd5f8e4f606ae4e2d911d54186d76c7997c8f99b0da9bf2",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_향로망령_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_향로망령_Idle.png",
+          "exists": true,
+          "inputIndex": 1,
+          "role": "installed identity, opened"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_향로망령_Idle.png",
+      "supplementaryInputs": [
+        {
+          "path": "Sheets/재가고일.png",
+          "exists": true,
+          "role": "layout/alpha reference only, not sole style source"
+        }
+      ],
+      "issues": [
+        "sourceReady_not_true"
+      ]
+    },
+    {
+      "species": "가시등시련수",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_Special_가시등시련수.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\가시등시련수.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\가시등시련수.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "structural_analogy",
+        "elements": "Gargoyle supplies skeletal-faced predator, dense grey hide/stone shadow and claw anatomy; hunchback carapace and dorsal spikes remain project identity."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Gargoyle",
+          "declaredInput": "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-gargoyle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\dd-gargoyle.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [
+            "https://bogleech.com/vgmonsters/dd-gargoyle.png"
+          ],
+          "sha256AtAudit": "a128c6ef37ed68fa55ea924fa23024ea853645d94587b4586a84e85e7729c8de",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "E:/Github/Proj_Behemoth/Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가시등시련수_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_가시등시련수_Idle.png",
+          "exists": true,
+          "inputIndex": 2,
+          "role": "project identity source"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_가시등시련수_Idle.png",
+      "supplementaryInputs": [
+        {
+          "path": "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png",
+          "exists": true,
+          "role": "Supplementary common palette/style screenshot; not per-species creature source alone"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "species": "경량훈련인형",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_Special_경량훈련인형.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\경량훈련인형.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\경량훈련인형.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "structural_analogy",
+        "elements": "Bone Soldier supplies sword-hand axis, humanoid joint articulation and combat posture; no skeletal flesh is transferred to faceless metal practice mannequin."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Bone Soldier",
+          "declaredInput": "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-BoneSoldier.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\DD-BoneSoldier.png",
+          "exists": true,
+          "inputIndex": 1,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [
+            "https://www.pngfind.com/pngs/m/48-489094_darkest-dungeon-skeleton-soldier-hd-png-download.png"
+          ],
+          "sha256AtAudit": "d9fb28cfc3f2439b31231cc4872975f2c0707fc85a5957c87d2740652dc5f22d",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "E:/Github/Proj_Behemoth/Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_경량훈련인형_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_경량훈련인형_Idle.png",
+          "exists": true,
+          "inputIndex": 0,
+          "role": "project identity source"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_경량훈련인형_Idle.png",
+      "supplementaryInputs": [
+        {
+          "path": "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png",
+          "exists": true,
+          "role": "Supplementary common palette/style screenshot; not per-species creature source alone"
+        }
+      ],
+      "issues": [
+        "DD_creature_is_not_first_declared_input; ordering may predate tightened first-input workflow"
+      ]
+    },
+    {
+      "species": "균형훈련인형",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_Special_균형훈련인형.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\균형훈련인형.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\균형훈련인형.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "structural_analogy",
+        "elements": "Bone Soldier supplies balanced armed humanoid posture and credible closed hand/blade relation; blank iron mannequin remains project identity."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Bone Soldier",
+          "declaredInput": "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-BoneSoldier.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\DD-BoneSoldier.png",
+          "exists": true,
+          "inputIndex": 1,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [
+            "https://www.pngfind.com/pngs/m/48-489094_darkest-dungeon-skeleton-soldier-hd-png-download.png"
+          ],
+          "sha256AtAudit": "d9fb28cfc3f2439b31231cc4872975f2c0707fc85a5957c87d2740652dc5f22d",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "E:/Github/Proj_Behemoth/Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_균형훈련인형_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_균형훈련인형_Idle.png",
+          "exists": true,
+          "inputIndex": 0,
+          "role": "project identity source"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_균형훈련인형_Idle.png",
+      "supplementaryInputs": [
+        {
+          "path": "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png",
+          "exists": true,
+          "role": "Supplementary common palette/style screenshot; not per-species creature source alone"
+        }
+      ],
+      "issues": [
+        "DD_creature_is_not_first_declared_input; ordering may predate tightened first-input workflow"
+      ]
+    },
+    {
+      "species": "금먹는두꺼비",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_Special_금먹는두꺼비.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\금먹는두꺼비.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\금먹는두꺼비.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "partial_analogy",
+        "elements": "Esquire supplies sinister clothed humanoid/merchant character and selective cloak ink only. It does not show amphibian anatomy; current hooded frog identity is from live project GUID and must be preserved. Crocodilian could supplement broad wet-hide/jaw mass if a targeted correction is needed."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Esquire (current upright pistol/wig variant)",
+          "declaredInput": "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-Esquire.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\DD-Esquire.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [
+            "https://bogleech.com/halloween/hall17-darkestdungeon2",
+            "https://bogleech.com/vgmonsters/dd-esquire.png",
+            "https://bogleech.com/vgmonsters/dd-esquire2.png"
+          ],
+          "sha256AtAudit": "5ea16d056597301670d476ccc090e1906add792b27636f3da3ecbd6ea6d21157",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "E:/Github/Proj_Behemoth/Assets/Art/Combat/Lore01/T_Sprite_Monster_후드행상변이_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\Lore01\\T_Sprite_Monster_후드행상변이_Idle.png",
+          "exists": true,
+          "inputIndex": 2,
+          "role": "project identity source"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\Lore01\\T_Sprite_Monster_후드행상변이_Idle.png",
+      "supplementaryInputs": [
+        {
+          "path": "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png",
+          "exists": true,
+          "role": "Supplementary common palette/style screenshot; not per-species creature source alone"
+        }
+      ],
+      "issues": [
+        "Esquire_variant_filename_reused: current upright pistol/wig image is actual DD; historical exact variant remains unverified where no generation hash was recorded.",
+        "partial_subject_analogy: Esquire supplies sinister clothed humanoid/merchant character and selective cloak ink only. It does not show amphibian anatomy; current hooded frog identity is from live project GUID and must be preserved. Crocodilian could supplement broad wet-hide/jaw mass if a targeted correction is needed."
+      ]
+    },
+    {
+      "species": "왕관거신",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_Special_왕관거신.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\왕관거신.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\왕관거신.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "structural_analogy",
+        "elements": "Unclean Giant supplies colossal hunched weight and heavy fist/forearm mass; enclosed plate/crown/emblem come from project identity, not the unarmored giant source."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Unclean/Blighted Giant",
+          "declaredInput": "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-BlightedGiant.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\DD-BlightedGiant.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [
+            "https://www.clipartmax.com/png/middle/157-1570764_the-unclean-giant-darkest-dungeon-blighted-giant.png"
+          ],
+          "sha256AtAudit": "3d054c0467b68bfff9e39d2c7913f580c9a27947f06cfd4c8fdbb7fbfd91d567",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "E:/Github/Proj_Behemoth/Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_왕관거신_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_왕관거신_Idle.png",
+          "exists": true,
+          "inputIndex": 2,
+          "role": "project identity source"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_왕관거신_Idle.png",
+      "supplementaryInputs": [
+        {
+          "path": "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png",
+          "exists": true,
+          "role": "Supplementary common palette/style screenshot; not per-species creature source alone"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "species": "중량훈련인형",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_Special_중량훈련인형.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\중량훈련인형.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\중량훈련인형.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "structural_analogy",
+        "elements": "Swinetaur supplies armored weapon windup, closed grip and heavy stance; metal mannequin proportions and head remain project identity rather than pig-centaur anatomy."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Swinetaur",
+          "declaredInput": "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/dd-swinetaur.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\dd-swinetaur.png",
+          "exists": true,
+          "inputIndex": 1,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [
+            "https://bogleech.com/vgmonsters/dd-swinetaur.png"
+          ],
+          "sha256AtAudit": "a72c920b8f75f8986e7d1592424c455dc6d54d001647e0e185377769b302bbe2",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "E:/Github/Proj_Behemoth/Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_중량훈련인형_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_중량훈련인형_Idle.png",
+          "exists": true,
+          "inputIndex": 0,
+          "role": "project identity source"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_중량훈련인형_Idle.png",
+      "supplementaryInputs": [
+        {
+          "path": "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png",
+          "exists": true,
+          "role": "Supplementary common palette/style screenshot; not per-species creature source alone"
+        }
+      ],
+      "issues": [
+        "DD_creature_is_not_first_declared_input; ordering may predate tightened first-input workflow"
+      ]
+    },
+    {
+      "species": "철니미믹",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_Special_철니미믹.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\철니미믹.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\철니미믹.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "structural_analogy",
+        "elements": "Uca Crusher supplies jointed claw tension, biting face and dark organic/armored occlusion. Wooden chest/hinged lid/brass bands are project-specific; no DD chest mimic has been claimed."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Uca Crusher",
+          "declaredInput": "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-UcaCrusher.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\DD-UcaCrusher.png",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [],
+          "sha256AtAudit": "4a1b2ff8635b2294cde748d0e660b08d2a230cc262e18c920c908ddd018f37f2",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "E:/Github/Proj_Behemoth/Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_철니미믹_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_철니미믹_Idle.png",
+          "exists": true,
+          "inputIndex": 2,
+          "role": "project identity source"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\NativeMonsterFrames\\T_Sprite_Monster_철니미믹_Idle.png",
+      "supplementaryInputs": [
+        {
+          "path": "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png",
+          "exists": true,
+          "role": "Supplementary common palette/style screenshot; not per-species creature source alone"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "species": "회수꾼도적",
+      "data": "Assets/Data/Combat/Monsters/Data_Monster_Special_회수꾼도적.asset",
+      "sheetPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\회수꾼도적.png",
+      "sheetExists": true,
+      "reviewPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\Sheets\\회수꾼도적.review.json",
+      "reviewExists": true,
+      "sourceReady": true,
+      "readinessState": "declared_ready",
+      "documentedNamedActualCreatureInputExists": true,
+      "subjectRelationship": {
+        "kind": "direct_related_archetype",
+        "elements": "Named Brigand Cutthroat in screenshot directly relates hooded human dagger bandit and leather/cloth costume. It is a subject-specific combat screenshot, not a generic room-only mood reference."
+      },
+      "ddCreatureInputs": [
+        {
+          "ddCreature": "Brigand Cutthroat in DD1 combat screenshot",
+          "declaredInput": "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-Brigand.jpg",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Docs\\Production\\MonsterSkills-2026-11-05\\References\\DD-Brigand.jpg",
+          "exists": true,
+          "inputIndex": 0,
+          "viewedActualImageDuringAudit": true,
+          "declaredRole": null,
+          "sourceUrls": [
+            "https://imag.malavida.com/mvimgbig/download-fs/darkest-dungeon-39901-4.jpg"
+          ],
+          "sha256AtAudit": "321da872d6b78b1c03c2809b8ecd5f6bcfb4c6d6af8491c147ac0edfc55c52e7",
+          "recordedGenerationHash": null,
+          "generationHashMatchesCurrent": null
+        }
+      ],
+      "projectIdentityInputs": [
+        {
+          "declaredInput": "E:/Github/Proj_Behemoth/Assets/Art/Combat/Lore01/T_Sprite_Monster_회수꾼도적_Idle.png",
+          "resolvedPath": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\Lore01\\T_Sprite_Monster_회수꾼도적_Idle.png",
+          "exists": true,
+          "inputIndex": 2,
+          "role": "project identity source"
+        }
+      ],
+      "currentLiveIdlePng": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\Combat\\Lore01\\T_Sprite_Monster_회수꾼도적_Idle.png",
+      "supplementaryInputs": [
+        {
+          "path": "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png",
+          "exists": true,
+          "role": "Supplementary common palette/style screenshot; not per-species creature source alone"
+        }
+      ],
+      "issues": []
+    }
+  ]
+}

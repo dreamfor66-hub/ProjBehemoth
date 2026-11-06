@@ -1,0 +1,2387 @@
+[
+  {
+    "path": "Assets/Art/Combat/Lore01/T_Sprite_Character_\uae38\ub3d9\ubb34_Attack.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "9f52703df5fdfa0ca39d8135387dc7438751bf12d3108b32b0783054290522a4",
+    "consumers": [
+      "Assets/Data/Characters/Companions/Data_Companion_\ud68c\uc218\uacac.asset",
+      "Assets/Data/Presentation/Animations/CompanionDog.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Monster agent; shared companion dog identity"
+  },
+  {
+    "path": "Assets/Art/Combat/Lore01/T_Sprite_Character_\uae38\ub3d9\ubb34_Idle.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "8091d68310cb04a9c0ce0f9dee1f2a135cc845d6146fc9bcd1d1cf84bbf4ae98",
+    "consumers": [
+      "Assets/Data/Characters/Companions/Data_Companion_\ud68c\uc218\uacac.asset",
+      "Assets/Data/Presentation/Animations/CompanionDog.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Monster agent; shared companion dog identity"
+  },
+  {
+    "path": "Assets/Art/Combat/Lore01/T_Sprite_Character_\ud68c\uc218\uacac_\uc88c\ud5a5_Attack.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "4e6d4b79989cf83df7eadc51e324f987d0f0f40b63fa964ad31c51c9f653c715",
+    "consumers": [
+      "Assets/Data/Characters/Companions/Data_Companion_\ud68c\uc218\uacac.asset",
+      "Assets/Data/Presentation/Animations/Data_Animation_\ud68c\uc218\uacac_\ubc18\ub300\uc2dc\uc810.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Monster agent; shared companion dog identity"
+  },
+  {
+    "path": "Assets/Art/Combat/Lore01/T_Sprite_Character_\ud68c\uc218\uacac_\uc88c\ud5a5_Idle.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "1cdaa0cde4afe7d0e8f863a83597736a55aea389fbc88e542e6a347841744934",
+    "consumers": [
+      "Assets/Data/Characters/Companions/Data_Companion_\ud68c\uc218\uacac.asset",
+      "Assets/Data/Presentation/Animations/Data_Animation_\ud68c\uc218\uacac_\ubc18\ub300\uc2dc\uc810.asset",
+      "Assets/Prefabs/Companions/TrailDog.prefab"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Monster agent; shared companion dog identity"
+  },
+  {
+    "path": "Assets/Art/Combat/Lore01/T_Sprite_Monster_\ud68c\uc218\uafbc\ub3c4\uc801_Attack.png",
+    "category": "WorldEvent",
+    "canvas": [
+      532,
+      532
+    ],
+    "mode": "RGBA",
+    "sha256": "11b010b1ffa533274fe235273a1a753741839e5f988c71b673ed26d90a9e6bed",
+    "consumers": [
+      "Assets/Data/Presentation/Animations/Data_MonsterAnimation_\ud68c\uc218\uafbc\ub3c4\uc801.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Monster agent; combat bandit/disguised merchant"
+  },
+  {
+    "path": "Assets/Art/Combat/Lore01/T_Sprite_Monster_\ud68c\uc218\uafbc\ub3c4\uc801_Dead.png",
+    "category": "WorldEvent",
+    "canvas": [
+      677,
+      677
+    ],
+    "mode": "RGBA",
+    "sha256": "75bddbb0b14208877d516a9f60ab5c5b33acd6e28db232393759199ca9a994a4",
+    "consumers": [
+      "Assets/Data/Presentation/Animations/Data_MonsterAnimation_\ud68c\uc218\uafbc\ub3c4\uc801.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Monster agent; combat bandit/disguised merchant"
+  },
+  {
+    "path": "Assets/Art/Combat/Lore01/T_Sprite_Monster_\ud68c\uc218\uafbc\ub3c4\uc801_Idle.png",
+    "category": "WorldEvent",
+    "canvas": [
+      609,
+      609
+    ],
+    "mode": "RGBA",
+    "sha256": "ab46eee451263543e6ff080cc67568a312a038c4cf43cd4a3c09d9d25a7c09cf",
+    "consumers": [
+      "Assets/Data/Combat/Monsters/Data_Monster_Special_\ud68c\uc218\uafbc\ub3c4\uc801.asset",
+      "Assets/Data/Presentation/Animations/Data_MonsterAnimation_\ud68c\uc218\uafbc\ub3c4\uc801.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Monster agent; combat bandit/disguised merchant"
+  },
+  {
+    "path": "Assets/Art/Combat/Lore01/T_Sprite_Monster_\ud68c\uc218\uafbc\ub3c4\uc801_Ready.png",
+    "category": "WorldEvent",
+    "canvas": [
+      537,
+      537
+    ],
+    "mode": "RGBA",
+    "sha256": "3cf7b5ce9dcbf6be4163e8e8d44f7b35f8f286c223a6f1835b07740a60b6cf20",
+    "consumers": [
+      "Assets/Data/Presentation/Animations/Data_MonsterAnimation_\ud68c\uc218\uafbc\ub3c4\uc801.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Monster agent; combat bandit/disguised merchant"
+  },
+  {
+    "path": "Assets/Art/Combat/Lore01/T_Sprite_Monster_\ud6c4\ub4dc\ud589\uc0c1\ubcc0\uc774_Attack.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1557,
+      1557
+    ],
+    "mode": "RGBA",
+    "sha256": "20811eb7cab7946303f1c0e261e34b0c450183d88b3db99158dc3187b25fd70c",
+    "consumers": [
+      "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_\uae08\uba39\ub294\ub450\uaebc\ube44.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Monster agent; combat bandit/disguised merchant"
+  },
+  {
+    "path": "Assets/Art/Combat/Lore01/T_Sprite_Monster_\ud6c4\ub4dc\ud589\uc0c1\ubcc0\uc774_Dead.png",
+    "category": "WorldEvent",
+    "canvas": [
+      780,
+      780
+    ],
+    "mode": "RGBA",
+    "sha256": "3711104c9369292659a6c9d3c731f806f97517bd8f44617337a9eacaca643565",
+    "consumers": [
+      "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_\uae08\uba39\ub294\ub450\uaebc\ube44.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Monster agent; combat bandit/disguised merchant"
+  },
+  {
+    "path": "Assets/Art/Combat/Lore01/T_Sprite_Monster_\ud6c4\ub4dc\ud589\uc0c1\ubcc0\uc774_Idle.png",
+    "category": "WorldEvent",
+    "canvas": [
+      841,
+      841
+    ],
+    "mode": "RGBA",
+    "sha256": "1b1d6d7257b7aaf55d4883b0a728885fdcfb54bcb406e4a4cd9510d0f54dfca3",
+    "consumers": [
+      "Assets/Data/Combat/Monsters/Data_Monster_Special_\uae08\uba39\ub294\ub450\uaebc\ube44.asset",
+      "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_\uae08\uba39\ub294\ub450\uaebc\ube44.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Monster agent; combat bandit/disguised merchant"
+  },
+  {
+    "path": "Assets/Art/Combat/Lore01/T_Sprite_Monster_\ud6c4\ub4dc\ud589\uc0c1\ubcc0\uc774_Ready.png",
+    "category": "WorldEvent",
+    "canvas": [
+      806,
+      806
+    ],
+    "mode": "RGBA",
+    "sha256": "b7bee6c5d707d1ac630e54c27fa7de37e57950e04fbfb644e8910444507ae587",
+    "consumers": [
+      "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_\uae08\uba39\ub294\ub450\uaebc\ube44.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Monster agent; combat bandit/disguised merchant"
+  },
+  {
+    "path": "Assets/Art/UI/Events/T_UI_Event_Mirror.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1086,
+      1448
+    ],
+    "mode": "RGB",
+    "sha256": "065a5af1d8906aa6396c6c9b8f854824c31f7e5c9878a50c5a048e0c7dcf2340",
+    "consumers": [
+      "Assets/Data/Dungeon/Events/Data_Event_\ub0a0\uc774_\uc544\ub2c8\ub77c_\ubc84\ub987\uc744_\uac04\ub2e4.asset",
+      "Assets/Data/Dungeon/Events/Data_Event_\ub0b4\uc77c\uc758_\ud55c\uc228.asset",
+      "Assets/Data/Dungeon/Events/Data_Event_\ub450_\ubc88\uc9f8_\ub9e5\ubc15.asset",
+      "Assets/Data/Dungeon/Events/Data_Event_\uc18c\ub9ac_\ub098\ub294_\ucabd\uc744_\ubc1b\uccd0\ub77c.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Excluded event or orphan legacy room-object; not in active encounter pool"
+  },
+  {
+    "path": "Assets/Art/UI/Events/T_UI_Event_Pilgrim.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1086,
+      1448
+    ],
+    "mode": "RGB",
+    "sha256": "0285b03bf72bdf74934182a889b078faa083071de1bf0b077e9386a1e5e77046",
+    "consumers": [
+      "Assets/Data/Dungeon/Events/Data_Event_\ubb38\uc774_\uc774\ub984\uc744_\ud2c0\ub9ac\uac8c_\ubd80\ub978\ub2e4.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Excluded event or orphan legacy room-object; not in active encounter pool"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\uae08\ub2c8\uc758\ub3c4\ubc15\uafbc_Front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1063,
+      1479
+    ],
+    "mode": "RGBA",
+    "sha256": "fd6b7e28ec43eb895cdead325cb2557e232c843d68f7ede67df089878f08afa6",
+    "consumers": [
+      "Assets/Data/Dungeon/Events/Data_Event_\uae08\ub2c8\ud328\ub97c_\ud30c\ub294_\uc911\uac1c\uc778.asset",
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uae08\ub2c8\uc758\ub3c4\ubc15\uafbc.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\uae08\ub2c8\uc758\ub3c4\ubc15\uafbc_Rear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      576,
+      932
+    ],
+    "mode": "RGBA",
+    "sha256": "db548c213f06f5031121d9ffdece95e2bacaf41b9f4998f0829e000b9e50910d",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uae08\ub2c8\uc758\ub3c4\ubc15\uafbc.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\uae08\ub2c8\uc758\ub3c4\ubc15\uafbc_Side.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1029,
+      1528
+    ],
+    "mode": "RGBA",
+    "sha256": "7e4a768bbda7e2851ef1a78c0562ef62de707c4ccc986812272f4fc3ec020dcb",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uae08\ub2c8\uc758\ub3c4\ubc15\uafbc.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\uae38\uc704\uc758\ub178\ub9c8\ubc95\uc0ac_Front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "sha256": "9ede448977ad270aa4022cb4861daa7c9bfc613dc07460ce2996a9b328b95376",
+    "consumers": [
+      "Assets/Data/Dungeon/Events/Data_Event_\uadc0\ud658\ub85c\uc758_\uce21\ub7c9\uc0ac.asset",
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uae38\uc704\uc758\ub178\ub9c8\ubc95\uc0ac.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\uae38\uc704\uc758\ub178\ub9c8\ubc95\uc0ac_Rear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "sha256": "7c87acb3b06964f574b208434d3aaea0e34ebe7cc2fa9ecdd0a72b303973139b",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uae38\uc704\uc758\ub178\ub9c8\ubc95\uc0ac.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\uae38\uc704\uc758\ub178\ub9c8\ubc95\uc0ac_Side.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "sha256": "ad4d7982c5b8473486bfe0030f3950b7c85dc540691290f23e0a32fb8fec0e3b",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uae38\uc704\uc758\ub178\ub9c8\ubc95\uc0ac.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\ub178\ub9c8\ubc95\uc0ac\uc758\uc218\uc815\uc9c0\ud321\uc774_Front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      667,
+      864
+    ],
+    "mode": "RGBA",
+    "sha256": "e3c29464ffbd2ce1e22570fbe9e049b1e1de3e11a1855a7de2bb8de0b3d6fd59",
+    "consumers": [
+      "Assets/Data/Dungeon/Events/Data_Event_\uc9c0\ud321\uc774_\ub05d\uc758_\uc218\uc5c5.asset",
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ub178\ub9c8\ubc95\uc0ac\uc758\uc218\uc815\uc9c0\ud321\uc774.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\ub178\ub9c8\ubc95\uc0ac\uc758\uc218\uc815\uc9c0\ud321\uc774_Rear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      638,
+      853
+    ],
+    "mode": "RGBA",
+    "sha256": "a8c61b5f1c019187a2c8cfbf085bf9715bfaa382e76cb3f0d0c28c3dd3f20b93",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ub178\ub9c8\ubc95\uc0ac\uc758\uc218\uc815\uc9c0\ud321\uc774.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\ub178\ub9c8\ubc95\uc0ac\uc758\uc218\uc815\uc9c0\ud321\uc774_Side.png",
+    "category": "WorldEvent",
+    "canvas": [
+      654,
+      864
+    ],
+    "mode": "RGBA",
+    "sha256": "882891a8bd45a2b7a9f01eebe26dae9a8bd7111e0f942b19a68167dac91658d0",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ub178\ub9c8\ubc95\uc0ac\uc758\uc218\uc815\uc9c0\ud321\uc774.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\ub178\ub9c8\ubc95\uc0ac\uc758\ud3bc\uce5c\ucc45_Front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      571,
+      1003
+    ],
+    "mode": "RGBA",
+    "sha256": "48990c0e14ccb6d3042c9013da7922c5e904556468bfa8b32256163d31014dd2",
+    "consumers": [
+      "Assets/Data/Dungeon/Events/Data_Event_\uc131\uc7a5\ud55c_\uc81c\uc790.asset",
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ub178\ub9c8\ubc95\uc0ac\uc758\ud3bc\uce5c\ucc45.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\ub178\ub9c8\ubc95\uc0ac\uc758\ud3bc\uce5c\ucc45_Rear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      470,
+      993
+    ],
+    "mode": "RGBA",
+    "sha256": "0ac49f2dc26c38c1da8b64200c194a84d25ab743b6837b8b58792fc684a80aad",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ub178\ub9c8\ubc95\uc0ac\uc758\ud3bc\uce5c\ucc45.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\ub178\ub9c8\ubc95\uc0ac\uc758\ud3bc\uce5c\ucc45_Side.png",
+    "category": "WorldEvent",
+    "canvas": [
+      478,
+      1001
+    ],
+    "mode": "RGBA",
+    "sha256": "0b027f4d630ab1664846b1541e730cd0a4c8d85491796b7bb38a8c6c2c64d339",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ub178\ub9c8\ubc95\uc0ac\uc758\ud3bc\uce5c\ucc45.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\ub2e4\uce5c\uac15\uc544\uc9c0_Front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "f750c4ae594608b48b6012608dd159f0e3d66b342d3b26f3943ea07776dcc48d",
+    "consumers": [
+      "Assets/Data/Dungeon/Events/Data_Event_\ud68c\uc218\ud45c\ub97c_\ub2e8_\uac1c.asset",
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ub2e4\uce5c\uac15\uc544\uc9c0.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\ub2e4\uce5c\uac15\uc544\uc9c0_Rear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "d154287a0a38ab7832ede70c1edb4550c6f3dde7ec7999676e49e2e775db4067",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ub2e4\uce5c\uac15\uc544\uc9c0.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\ub2e4\uce5c\uac15\uc544\uc9c0_Side.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "77f8e375ad457cc26ad430000fcacdebe1a37f48fc560df8b717f781070e810a",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ub2e4\uce5c\uac15\uc544\uc9c0.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\ubc84\ub824\uc9c4\ud638\uc704\uc6a9\ubcd1_Front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      686,
+      786
+    ],
+    "mode": "RGBA",
+    "sha256": "ea3aa91c6a7cba9b70642f62649d559713dfc34cd066c3187fa1c6fb86cc1fcc",
+    "consumers": [
+      "Assets/Data/Dungeon/Events/Data_Event_\ub04a\uc5b4\uc9c4_\ud638\uc704.asset",
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubc84\ub824\uc9c4\ud638\uc704\uc6a9\ubcd1.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\ubc84\ub824\uc9c4\ud638\uc704\uc6a9\ubcd1_Rear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      503,
+      778
+    ],
+    "mode": "RGBA",
+    "sha256": "32c1a81fa85cdf6f63d184374a42f4c7353e57d3bdbd765709882d10e4514e81",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubc84\ub824\uc9c4\ud638\uc704\uc6a9\ubcd1.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\ubc84\ub824\uc9c4\ud638\uc704\uc6a9\ubcd1_Side.png",
+    "category": "WorldEvent",
+    "canvas": [
+      525,
+      779
+    ],
+    "mode": "RGBA",
+    "sha256": "1abf21d9b0767e13d793fec420f76f399796a97c8d508afbaae2a883d119e123",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubc84\ub824\uc9c4\ud638\uc704\uc6a9\ubcd1.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\ubc88\uac1c\ubcd1\uc7a5\uc218_Front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      899,
+      1748
+    ],
+    "mode": "RGBA",
+    "sha256": "cff97f63386e7d307c05bc9c270086e2d700797a3bf63a9f02f879fd8d304cd7",
+    "consumers": [
+      "Assets/Data/Dungeon/Events/Data_Event_\ubc88\uac1c\ub97c_\ud30c\ub294_\ud589\uc0c1.asset",
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubc88\uac1c\ubcd1\uc7a5\uc218.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\ubc88\uac1c\ubcd1\uc7a5\uc218_Rear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      440,
+      887
+    ],
+    "mode": "RGBA",
+    "sha256": "025ad3e569bbe76be021705f6aec435aea16c521d84d855e5fcd95ee393475bd",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubc88\uac1c\ubcd1\uc7a5\uc218.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\ubc88\uac1c\ubcd1\uc7a5\uc218_Side.png",
+    "category": "WorldEvent",
+    "canvas": [
+      852,
+      1846
+    ],
+    "mode": "RGBA",
+    "sha256": "1b9becc5fb71aabc1097899d1c335408f8cb705058f0bf93c56c52d3ac912dfe",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubc88\uac1c\ubcd1\uc7a5\uc218.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\uc608\uc57d\ubc1b\ub294\uc9d0\uafbc_Front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      833,
+      1888
+    ],
+    "mode": "RGBA",
+    "sha256": "f44f0ecb631750a18a7a75285288ff7a810ee2899eba1dee503fcf34b8defbb9",
+    "consumers": [
+      "Assets/Data/Dungeon/Events/Data_Event_\uc6b4\ubc18\ud2c0\uc758_\uc800\ub2f9.asset",
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc608\uc57d\ubc1b\ub294\uc9d0\uafbc.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\uc608\uc57d\ubc1b\ub294\uc9d0\uafbc_Rear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      422,
+      1003
+    ],
+    "mode": "RGBA",
+    "sha256": "464c98042b59a579e30482702a64f7f8c6c4f74ec903c29c178f4354471aa403",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc608\uc57d\ubc1b\ub294\uc9d0\uafbc.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\uc608\uc57d\ubc1b\ub294\uc9d0\uafbc_Side.png",
+    "category": "WorldEvent",
+    "canvas": [
+      864,
+      1821
+    ],
+    "mode": "RGBA",
+    "sha256": "b910bc11c97995b5904167be1ebdb7ac94ab3e0059719ef17f98475607a59cdc",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc608\uc57d\ubc1b\ub294\uc9d0\uafbc.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\uc720\ud488\uc744\ucc3e\ub294\uc18c\ub144_Front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      604,
+      968
+    ],
+    "mode": "RGBA",
+    "sha256": "7abccdd22f720fe0ae4ca7684383d3247d3c86752c0fe5b7fa34f36a5912bb5b",
+    "consumers": [
+      "Assets/Data/Dungeon/Events/Data_Event_\uadf8_\ub3cc\uc5d0_\uc801\ud78c_\uc774\ub984.asset",
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc720\ud488\uc744\ucc3e\ub294\uc18c\ub144.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\uc720\ud488\uc744\ucc3e\ub294\uc18c\ub144_Rear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      493,
+      1003
+    ],
+    "mode": "RGBA",
+    "sha256": "8f712fb7d1da19a157176d5c9cd4408d1bd194518bd078ea4ba3b74549e40f2e",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc720\ud488\uc744\ucc3e\ub294\uc18c\ub144.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\uc720\ud488\uc744\ucc3e\ub294\uc18c\ub144_Side.png",
+    "category": "WorldEvent",
+    "canvas": [
+      579,
+      1009
+    ],
+    "mode": "RGBA",
+    "sha256": "00fba75cb7b6da7bdcce1a797b848136b3b1b5235ad9553495f1506621351d29",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc720\ud488\uc744\ucc3e\ub294\uc18c\ub144.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\uc774\ub984\ub3cc\uc758\uc21c\ub840\uc790_Front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      533,
+      1020
+    ],
+    "mode": "RGBA",
+    "sha256": "62820a6071ea0bf351b8779e7f15d13d4234974df3d9f2f40aa1eefc21953e21",
+    "consumers": [
+      "Assets/Data/Dungeon/Events/Data_Event_\uc9d0_\ud558\ub098\ub9cc_\ubd80\ud0c1\ud558\ub124.asset",
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc774\ub984\ub3cc\uc758\uc21c\ub840\uc790.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\uc774\ub984\ub3cc\uc758\uc21c\ub840\uc790_Rear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      483,
+      1016
+    ],
+    "mode": "RGBA",
+    "sha256": "40b9945578c1d636501ee84fce35c2a110d52e1fb6d12f9aadeacf114da5c861",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc774\ub984\ub3cc\uc758\uc21c\ub840\uc790.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\uc774\ub984\ub3cc\uc758\uc21c\ub840\uc790_Side.png",
+    "category": "WorldEvent",
+    "canvas": [
+      408,
+      1013
+    ],
+    "mode": "RGBA",
+    "sha256": "405fe620a120ec6573992564bf0c31ab5ee79f4fc5e6b25df58e86e64b6efdd4",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc774\ub984\ub3cc\uc758\uc21c\ub840\uc790.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\uc808\ub9dd\ud55c\uc131\uc9c1\uc790_SeatedFront.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "sha256": "c6f7387ce2889455c878b2cb036ca0e832d0036d876e6dcd6b2f5d754b5d96bf",
+    "consumers": [
+      "Assets/Data/Dungeon/Events/Data_Event_\uaebc\uc9c4_\uae30\ub3c4.asset",
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc131\uc9c1\uc790.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\uc808\ub9dd\ud55c\uc131\uc9c1\uc790_SeatedRear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "sha256": "3c4898d4a57ad7531970d51122f365f8f1457f371baeb69af4b467236c2c369b",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc131\uc9c1\uc790.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\uc808\ub9dd\ud55c\uc131\uc9c1\uc790_SeatedSide.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "sha256": "aace721defb7f3213fef1bf2df93f170058ee2731261aeb730591cb6bf8968ad",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc131\uc9c1\uc790.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\ud589\uc0c1_SeatedFront.png",
+    "category": "WorldEvent",
+    "canvas": [
+      742,
+      793
+    ],
+    "mode": "RGBA",
+    "sha256": "d15c0177068a1a50456ea57c49056348b75d4dfd17fa8b6931f0189b8f20b002",
+    "consumers": [
+      "Assets/Data/Dungeon/NpcApproaches/Data_Event_\ub04a\uc5b4\uc9c4_\uac70\ub798.asset",
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc0c1\uc778.asset",
+      "Assets/Scenes/MainGameScene.unity"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\ud589\uc0c1_SeatedRear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      681,
+      793
+    ],
+    "mode": "RGBA",
+    "sha256": "94494b5fe3828ab8608843c81093022ee8145c921268e58b0f4cf07a8cf9a33f",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc0c1\uc778.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\ud589\uc0c1_SeatedSide.png",
+    "category": "WorldEvent",
+    "canvas": [
+      680,
+      776
+    ],
+    "mode": "RGBA",
+    "sha256": "6c72a259484c0402e0a3cedaea18382a5c84e63c545c7c9bf4289f22c054334b",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc0c1\uc778.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\ud589\uc0c1_SeatedUsedFront.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1378,
+      1141
+    ],
+    "mode": "RGBA",
+    "sha256": "04df9e85fae7f759bf54b27ffdfb870bb635b74c5e8e534cb5a599f5f42b5c29",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ub0a8\uaca8\uc9c4\uc9d0.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\ud589\uc0c1_SeatedUsedRear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1378,
+      1142
+    ],
+    "mode": "RGBA",
+    "sha256": "3e9c3eb3bc3e294cca3ca72828862637e3bb186c39f8ac6c2fae0edda9d195fc",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ub0a8\uaca8\uc9c4\uc9d0.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Character_\ud589\uc0c1_SeatedUsedSide.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1378,
+      1142
+    ],
+    "mode": "RGBA",
+    "sha256": "04353b20b7fd7c92b3b9a3c022a8474638a84844eca20a3ad57d5a17168c3ccc",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ub0a8\uaca8\uc9c4\uc9d0.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Monster_\uae43\ubc1c\uacc1\uc758\uac00\uc2dc\ub4f1\uc9d0\uc2b9_Front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      766,
+      715
+    ],
+    "mode": "RGBA",
+    "sha256": "2f3425b353d7d260c48177602bea6cc513b470b334e2e02f6581077da09a7fc5",
+    "consumers": [
+      "Assets/Data/Dungeon/Events/Data_Event_\uae43\ubc1c\uc744_\uc9c0\ud0a4\ub294_\uc9d0\uc2b9.asset",
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uae43\ubc1c\uacc1\uc758\uac00\uc2dc\ub4f1\uc9d0\uc2b9.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Monster_\uae43\ubc1c\uacc1\uc758\uac00\uc2dc\ub4f1\uc9d0\uc2b9_Rear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      731,
+      711
+    ],
+    "mode": "RGBA",
+    "sha256": "91a901a3892e1604621c1d92adb5b70aec6a6b988e6e0d456cf83d07254046e7",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uae43\ubc1c\uacc1\uc758\uac00\uc2dc\ub4f1\uc9d0\uc2b9.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Monster_\uae43\ubc1c\uacc1\uc758\uac00\uc2dc\ub4f1\uc9d0\uc2b9_Side.png",
+    "category": "WorldEvent",
+    "canvas": [
+      856,
+      707
+    ],
+    "mode": "RGBA",
+    "sha256": "fd116348c4a455af72f5cf680a42986f983375406f5a101ab9dd3389f56e32a5",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uae43\ubc1c\uacc1\uc758\uac00\uc2dc\ub4f1\uc9d0\uc2b9.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Monster_\uae43\ubc1c\uacc1\uc758\uac00\uc2dc\ub4f1\uc9d0\uc2b9_UsedFront.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "sha256": "2726da9c718256af6945cf734389aca629f5351053fdabec3f95161c2cfc3713",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uae43\ubc1c\uacc1\uc758\uac00\uc2dc\ub4f1\uc9d0\uc2b9.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Monster_\ud68c\uc218\uafbc\ub3c4\uc801_Dead.png",
+    "category": "WorldEvent",
+    "canvas": [
+      614,
+      266
+    ],
+    "mode": "RGBA",
+    "sha256": "e18f2dab83bfa1a443837a4aee2373dc6fdf8d0bb06b01f8b0237f7d5e751ccc",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ud68c\uc218\uafbc\ub3c4\uc801.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Monster_\ud68c\uc218\uafbc\ub3c4\uc801_Front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      314,
+      552
+    ],
+    "mode": "RGBA",
+    "sha256": "d9bc4f8266fdd2cf92d2746a9b7a9d02219af97a8a5ea7e255efdffc4baa5958",
+    "consumers": [
+      "Assets/Data/Dungeon/Events/Data_Event_\uc774\ub984_\uc5c6\ub294_\ud68c\uc218\ud45c.asset",
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ud68c\uc218\uafbc\ub3c4\uc801.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Monster_\ud68c\uc218\uafbc\ub3c4\uc801_Rear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      337,
+      555
+    ],
+    "mode": "RGBA",
+    "sha256": "6d1ff299deb1e6cfa5dafab5f37e99658865ca361a3dd68215ba887c0631ac28",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ud68c\uc218\uafbc\ub3c4\uc801.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_Sprite_Monster_\ud68c\uc218\uafbc\ub3c4\uc801_Side.png",
+    "category": "WorldEvent",
+    "canvas": [
+      238,
+      558
+    ],
+    "mode": "RGBA",
+    "sha256": "51e19709c7bc7f4adb9f45ac849776231e11afce74c2d37500a4c12eabc31fe6",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ud68c\uc218\uafbc\ub3c4\uc801.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_Room_B1_Camp.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1672,
+      941
+    ],
+    "mode": "RGB",
+    "sha256": "243aa8ce5e99ff48a909d229891bd59b890ebc96e7bf514f868b4159a14c9559",
+    "consumers": [
+      "Assets/Data/Presentation/Angular/B1.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Background agent; full room transferred"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_Room_B1\uae30\ub85d\ub354\ubbf8\ub0b4\ubd80.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1672,
+      941
+    ],
+    "mode": "RGB",
+    "sha256": "782bd589a345e6390a3a1ee5ddbd2799f6a821e493f525a429867fb7edb8c00b",
+    "consumers": [
+      "Assets/Data/Dungeon/Events/Data_Event_\ubd09\uc778\ub41c_\uad50\ubc94.asset",
+      "Assets/Data/Presentation/RoomThemes/Data_RoomTheme_\ubd09\uc778\uae30\ub85d\uace0.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Background agent; full room transferred"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_Room_B1\ubcf4\uc2a4\ub0b4\ubd80.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1672,
+      941
+    ],
+    "mode": "RGB",
+    "sha256": "61b07d3ce5d951d9865c30b0ecb15f14314b7c47047f879f24f8fa76c7d81d86",
+    "consumers": [
+      "Assets/Data/Presentation/Angular/B1.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Background agent; full room transferred"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_Room_B1\uc6b4\ubc18\ud2c0\ub0b4\ubd80.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1672,
+      941
+    ],
+    "mode": "RGB",
+    "sha256": "3039a7b3b77f9c12c018609dd454b917d74c67f38e8cfcb65f3c1931711cd4b7",
+    "consumers": [
+      "Assets/Data/Dungeon/Events/Data_Event_\uc5b4\ub514\uae4c\uc9c0_\ud480_\uac83\uc778\uac00.asset",
+      "Assets/Data/Presentation/RoomThemes/Data_RoomTheme_\ud6c8\ub828\ubcf4\uad00\uc2e4.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Background agent; full room transferred"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_Room_B2_Camp.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1672,
+      941
+    ],
+    "mode": "RGB",
+    "sha256": "0c31c3eac63dbc4ab2e037c180f912dfed2a976a9d1f7a9961d0cd09df81792e",
+    "consumers": [
+      "Assets/Data/Presentation/Angular/B2.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Background agent; full room transferred"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_Room_B2\uae30\ub85d\ub354\ubbf8\ub0b4\ubd80.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1672,
+      941
+    ],
+    "mode": "RGB",
+    "sha256": "da109ae1a2836cfd55d29408a87848760367db7bf5af34f2ced2458dc068bf1b",
+    "consumers": [
+      "Assets/Data/Dungeon/Events/Data_Event_\ubd09\uc778\ub41c_\uad50\ubc94.asset",
+      "Assets/Data/Presentation/RoomThemes/Data_RoomTheme_\ubd09\uc778\uae30\ub85d\uace0.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Background agent; full room transferred"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_Room_B2\ubcf4\uc2a4\ub0b4\ubd80.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1672,
+      941
+    ],
+    "mode": "RGB",
+    "sha256": "a313abf065b14129a7005742077d7fbdd78152c3a6fdf7fb427101f80866f113",
+    "consumers": [
+      "Assets/Data/Presentation/Angular/B2.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Background agent; full room transferred"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_Room_B2\uc6b4\ubc18\ud2c0\ub0b4\ubd80.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1672,
+      941
+    ],
+    "mode": "RGB",
+    "sha256": "5c0c5de12e15c58b383cce6ce6be0cb8c9dd8c4e6ac133f9d75df73ff929148a",
+    "consumers": [
+      "Assets/Data/Dungeon/Events/Data_Event_\uc5b4\ub514\uae4c\uc9c0_\ud480_\uac83\uc778\uac00.asset",
+      "Assets/Data/Presentation/RoomThemes/Data_RoomTheme_\ud6c8\ub828\ubcf4\uad00\uc2e4.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Background agent; full room transferred"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_Room_B3_Camp.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1672,
+      941
+    ],
+    "mode": "RGB",
+    "sha256": "ca68a82b0c4091ec801208e045a16311f5911310de5c53437383c95759cf305e",
+    "consumers": [
+      "Assets/Data/Presentation/Angular/B3.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Background agent; full room transferred"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_Room_B3\uae30\ub85d\ub354\ubbf8\ub0b4\ubd80.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1672,
+      941
+    ],
+    "mode": "RGB",
+    "sha256": "ec35a1eb2f6bc8802113f9b0e1260ae7f45b1951b6a8a84bcf3475645c4c6a4f",
+    "consumers": [
+      "Assets/Data/Dungeon/Events/Data_Event_\ubd09\uc778\ub41c_\uad50\ubc94.asset",
+      "Assets/Data/Presentation/RoomThemes/Data_RoomTheme_\ubd09\uc778\uae30\ub85d\uace0.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Background agent; full room transferred"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_Room_B3\ubcf4\uc2a4\ub0b4\ubd80.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1672,
+      941
+    ],
+    "mode": "RGB",
+    "sha256": "741a95d37bb8529aeb6934c6ae46e9cef534e976b791245d44075f4353789741",
+    "consumers": [
+      "Assets/Data/Presentation/Angular/B3.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Background agent; full room transferred"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_Room_B3\uc6b4\ubc18\ud2c0\ub0b4\ubd80.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1672,
+      941
+    ],
+    "mode": "RGB",
+    "sha256": "68436115d4974b37937aa23da8162123dab973c1b77203d7bb32c3a66e71f3bd",
+    "consumers": [
+      "Assets/Data/Dungeon/Events/Data_Event_\uc5b4\ub514\uae4c\uc9c0_\ud480_\uac83\uc778\uac00.asset",
+      "Assets/Data/Presentation/RoomThemes/Data_RoomTheme_\ud6c8\ub828\ubcf4\uad00\uc2e4.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Background agent; full room transferred"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Book_Front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1374,
+      1145
+    ],
+    "mode": "RGBA",
+    "sha256": "605fb741a3e7ecc489af4bea5a6630b77cd49e63ecdbe22d2f82ccd80474c11a",
+    "consumers": [
+      "Assets/Data/Dungeon/Events/Data_Event_\ubd09\uc778\ub41c_\uad50\ubc94.asset",
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ub5a0\uc788\ub294\ucc45.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Book_Rear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1374,
+      1145
+    ],
+    "mode": "RGBA",
+    "sha256": "5f517d18d94287f67862d59e687b863324aa88374afcc8d802e46574ec14c189",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ub5a0\uc788\ub294\ucc45.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Book_Side.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1374,
+      1145
+    ],
+    "mode": "RGBA",
+    "sha256": "f7abb06712a0fd4249789fce5041514335bc04b07e4205c9ab1cf318b9d682b3",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ub5a0\uc788\ub294\ucc45.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Book_UsedFront.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1374,
+      1145
+    ],
+    "mode": "RGBA",
+    "sha256": "e004c806dfa6b7cbda3ddd988feb098da341f861e40b372e8f7d8bb940484204",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ub5a0\uc788\ub294\ucc45.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Book_UsedRear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1374,
+      1145
+    ],
+    "mode": "RGBA",
+    "sha256": "76615d9d3c1e98e2b5ab7f168dd5cfe1c0ef1647249551ee31ab4df8e19e6f90",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ub5a0\uc788\ub294\ucc45.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Book_UsedSide.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1374,
+      1145
+    ],
+    "mode": "RGBA",
+    "sha256": "d5dbce0431b010c08a1d68fbe3f8288b8e3cd27bbb062e7b0df8dfe17e40ab3a",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ub5a0\uc788\ub294\ucc45.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Camp_Front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "65607e331110d61fa5b8317079180c7852051b1077764e50305f06dc54266cba",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc57c\uc601\uc9c0.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Camp_Rear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "535ea821a200b3db157aa9d52879bc8b14307b56fd55a138394c509b0e30afc0",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc57c\uc601\uc9c0.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Camp_Side.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "5947076d205d89ca0b6c0ce39b13af0702111a05b09fc569c44029c1c186ccef",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc57c\uc601\uc9c0.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Camp_UsedFront.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "9fec44cab8f3992778b4f790327b99e28c527954f628bcf66266c214efda4d13",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc57c\uc601\uc9c0.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Camp_UsedRear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "ebc912173aa4de7d83d17fb5b77f040ea8483c9fa992164e47f46cfa9e2ecf8e",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc57c\uc601\uc9c0.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Camp_UsedSide.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "e8284a4af64420212b6a10f5f19f83b25bfaa0da241e1f354cb37c1a6dfdd71e",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc57c\uc601\uc9c0.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Chest_Front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "492952f69f541d579299c481e78cad24c5b6daec88a3847632a531f728d510ed",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc0c1\uc790.asset",
+      "Assets/Scenes/MainGameScene.unity"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Chest_Rear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "a51f88a4a731582763d6da1ea3ae2d6bc01ca7e46d6a5eba38e4b4e62d48f85d",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc0c1\uc790.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Chest_Side.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "81a9bd67112be993658366ea453560ddbbc88452dd9d68659b1bdba7f587f5fa",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc0c1\uc790.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Chest_UsedFront.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "623ac5650d5433f4fffbc18f15cb15f4c823d217e15523a9c359f248af6f5b76",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc0c1\uc790.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Chest_UsedRear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "24144f7509286b9c84a2b5421ef9a4e4fd9c236ddd5b63fa967ef5883f2ddcb0",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc0c1\uc790.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Chest_UsedSide.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "6f4c7574a287811e86766424c42d141d8c4bc91e744bd5b2bd4754461254cba5",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc0c1\uc790.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Crate_Front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "sha256": "bee736ef510900843a1e99b2341b3067db8d6eced620c8a138f4f348135d4004",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ub098\ubb34\uc0c1\uc790.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Crate_Rear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "sha256": "4a12e8c6b2117576dac21ab306f70cf040fb566e6f7ed2532e1aafe85e6e2cfb",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ub098\ubb34\uc0c1\uc790.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Crate_Side.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "sha256": "2c5a44b2304b988d1b7e8d0b0532613e1e9f97a925c379e86a5d5063e4afe18b",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ub098\ubb34\uc0c1\uc790.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Door_Front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      926,
+      1699
+    ],
+    "mode": "RGBA",
+    "sha256": "fe1879a0ada829474c09c2d8472df9277f4a58f1109dbef2f3b92fb0880bd824",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc7a0\uae34\ubb38.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Fountain_Front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1324,
+      1188
+    ],
+    "mode": "RGBA",
+    "sha256": "5d9650de22175a0da0c7254f24bc9efcd3f1684309c3ba33d96d8a5fd916e4c4",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubd84\uc218.asset",
+      "Assets/Scenes/MainGameScene.unity"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Fountain_Side.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1324,
+      1188
+    ],
+    "mode": "RGBA",
+    "sha256": "f79153fffd3931524dfd4b7a7b11465e18d7bb2fa19abac5681c246f7a8f2402",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubd84\uc218.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Fountain_UsedFront.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1324,
+      1188
+    ],
+    "mode": "RGBA",
+    "sha256": "8d260eea56970add1f9d394fd0118fce0c0981ad3c559b518a0af5cd013994ec",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubd84\uc218.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Fountain_UsedSide.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1324,
+      1188
+    ],
+    "mode": "RGBA",
+    "sha256": "e83fe6c951beef0ec328836d013a24b6de23e548078fa7ee3e634ac41a98233f",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubd84\uc218.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Fruit_Front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "sha256": "dfff6a7926f1fe3fd09ee9a22c502277072af5d926b22807cdf5013dd02fdc1c",
+    "consumers": [
+      "Assets/Data/Dungeon/Events/Data_Event_\ub3cc\ud2c8\uc758_\ud54f\ub369\uc774.asset",
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc720\ub9ac\ub36e\uac1c.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Fruit_Rear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "sha256": "b6d3891ea1056fc5ce7497e974be100161a9756f347082e23082fcd1306c92b3",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc720\ub9ac\ub36e\uac1c.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Fruit_Side.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "sha256": "d2335cbf4fd993722c269e20c6f9a91460f8b5bd0ba9cf629602d21d2b588797",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc720\ub9ac\ub36e\uac1c.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Fruit_UsedFront.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "sha256": "35254d114c6b1d583ede1e7c1309a0c24c4ac80c68bbf7b7cf135beef408fa69",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc720\ub9ac\ub36e\uac1c.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Fruit_UsedRear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "sha256": "1b80998bee79b640b2dbf6d117386658464fc4aae1138f8badd879db642ccd51",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc720\ub9ac\ub36e\uac1c.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Fruit_UsedSide.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "sha256": "447a6688f0a66cbc1da5b0239f64ba34b555540c32d9cf154fdb77c38d38d8f6",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc720\ub9ac\ub36e\uac1c.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Goddess_Front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "sha256": "e094fc467ee20c7e4fda0a0e432755967eecc236eb58667fcdc0369b3ae2d6e4",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc5ec\uc2e0\uc0c1.asset",
+      "Assets/Scenes/MainGameScene.unity"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Goddess_Side.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "sha256": "c66a4bb51411db43b27bba0eb64bdab352050d713a15953828b0831fc1cfbb1e",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc5ec\uc2e0\uc0c1.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Hourglass_Front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1246,
+      1263
+    ],
+    "mode": "RGBA",
+    "sha256": "de1322056323471dd34a9babb07ec81b518861091da2ef4292873a70a43751a2",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubaa8\ub798\uc2dc\uacc4.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Excluded event or orphan legacy room-object; not in active encounter pool"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Hourglass_Rear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1246,
+      1263
+    ],
+    "mode": "RGBA",
+    "sha256": "7f35ee62f894b1a2c235fadec95a7030dca25a6a4cbc1bd81e8f4ec3f6bcfcca",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubaa8\ub798\uc2dc\uacc4.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Excluded event or orphan legacy room-object; not in active encounter pool"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Hourglass_Side.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1246,
+      1263
+    ],
+    "mode": "RGBA",
+    "sha256": "6afba42bd1f21175001c6aac41fc1a2d54dea647b7284a003a61c86fab3cf8f1",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubaa8\ub798\uc2dc\uacc4.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Excluded event or orphan legacy room-object; not in active encounter pool"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Hourglass_UsedFront.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1246,
+      1263
+    ],
+    "mode": "RGBA",
+    "sha256": "76e5bd0e99a6977f1f13f578a4721d5ad677b40c4dce6b01a5f86ef748a996c8",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubaa8\ub798\uc2dc\uacc4.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Excluded event or orphan legacy room-object; not in active encounter pool"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Hourglass_UsedRear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1246,
+      1263
+    ],
+    "mode": "RGBA",
+    "sha256": "465d26f11f8133b8df8a7da92891a589a625d345b4af05c4f17f6c67baa76a41",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubaa8\ub798\uc2dc\uacc4.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Excluded event or orphan legacy room-object; not in active encounter pool"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Hourglass_UsedSide.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1246,
+      1263
+    ],
+    "mode": "RGBA",
+    "sha256": "66870d20469e8c31f1e1fc2d587b642e626508d525c3e456034b6d07d9227254",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubaa8\ub798\uc2dc\uacc4.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Excluded event or orphan legacy room-object; not in active encounter pool"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Key_Front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1672,
+      941
+    ],
+    "mode": "RGBA",
+    "sha256": "8b7a8d12f1d2b7ee8e678c34ec1fccb27aff7d17b2d23b16d5e8c5774b430759",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc5f4\uc1e0.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Mechanism_Front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "sha256": "5e63852418e3389a952a0dbf83e25d05f55483aa66c1a471e2e8619568225f24",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubcbd\uc7a5\uce58.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Mechanism_Side.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "sha256": "343f50005fa7cffb856d99d501b9af7dd3e19fbd78c8e853d6e5fd389cf9db86",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubcbd\uc7a5\uce58.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Mirror_Front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "sha256": "6c0a6b047de9a44139cfd957016cb14951705d6de316c8c886d73eed3c74cafa",
+    "consumers": [
+      "Assets/Data/Dungeon/Events/Data_Event_\uac70\uc6b8\uc774_\uba3c\uc800_\ubca4\ub2e4.asset",
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uac70\uc6b8.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Excluded event or orphan legacy room-object; not in active encounter pool"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Mirror_Rear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "sha256": "a8e72ca9d2543b74772a9627f8097be88c4d28f7150ead62a709241868e01380",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uac70\uc6b8.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Excluded event or orphan legacy room-object; not in active encounter pool"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Mirror_Side.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "sha256": "f433dc8b10306ed4e72f7d0537d23d62bef028d42b9d2305920fe2b16562e80d",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uac70\uc6b8.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Excluded event or orphan legacy room-object; not in active encounter pool"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Seed_Front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "sha256": "fda60e22f3861a9d56500bbebe952403057d96935c7bfe122b97bde6aea93f95",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc528\uc557.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Excluded event or orphan legacy room-object; not in active encounter pool"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Seed_Rear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "sha256": "092540ad1d5f5743b58ec71d99ba48bead4a967db8190eb5368cbe751a86424a",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc528\uc557.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Excluded event or orphan legacy room-object; not in active encounter pool"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Seed_Side.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "sha256": "675889e9be26a0de758d228fe32fa0d9085abdd6dfc381ed94e145ce2d5097d7",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc528\uc557.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Excluded event or orphan legacy room-object; not in active encounter pool"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Seed_UsedFront.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "sha256": "24420a3e5907f566b768170d339e6028c3839070db4702937562fd58818ca81f",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc528\uc557.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Excluded event or orphan legacy room-object; not in active encounter pool"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Seed_UsedRear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "sha256": "056f9d81b75f4b6032f565ddad905d2f846e5cff479d8619178614864893383a",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc528\uc557.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Excluded event or orphan legacy room-object; not in active encounter pool"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_Seed_UsedSide.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "sha256": "41712e36b248cbdb8d84ddec61c1eee49a3771da10ba9a30af305fe777bb25f2",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc528\uc557.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Excluded event or orphan legacy room-object; not in active encounter pool"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\uae09\ub8cc\uace0\uc758\ube48\ubc30\uc218\uad6c_front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "67692f03b761ffa19abc672195cf7870fa74b5a3d8ad8d7b748fc31dcc2d5ab8",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uae09\ub8cc\uace0\uc758\ube48\ubc30\uc218\uad6c.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\uae09\ub8cc\uace0\uc758\ube48\ubc30\uc218\uad6c_rear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "73b57bf94a9fa78a2ba29b7b95ffcd7952615b76bcc0e32cff1a5cff01a464e6",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uae09\ub8cc\uace0\uc758\ube48\ubc30\uc218\uad6c.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\uae09\ub8cc\uace0\uc758\ube48\ubc30\uc218\uad6c_side.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "140982b0472bbfed097ab71343591a10593ee9a834e79c13c48a21894c177fdd",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uae09\ub8cc\uace0\uc758\ube48\ubc30\uc218\uad6c.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\ubb36\uc778\ud6c8\ub828\uc778\ud615_Front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      604,
+      574
+    ],
+    "mode": "RGBA",
+    "sha256": "3f21c1daf2e5a169980b786490cb0154001c8de6c7ec5edf87745b55a4de054f",
+    "consumers": [
+      "Assets/Data/Dungeon/Events/Data_Event_\uc5b4\ub514\uae4c\uc9c0_\ud480_\uac83\uc778\uac00.asset",
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubb36\uc778\ud6c8\ub828\uc778\ud615.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\ubb36\uc778\ud6c8\ub828\uc778\ud615_Rear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      577,
+      574
+    ],
+    "mode": "RGBA",
+    "sha256": "66b8a9eb674920a6775d3fed7b6b518567f1fb258f14fda7b189187f82d78d48",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubb36\uc778\ud6c8\ub828\uc778\ud615.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\ubb36\uc778\ud6c8\ub828\uc778\ud615_Side.png",
+    "category": "WorldEvent",
+    "canvas": [
+      498,
+      608
+    ],
+    "mode": "RGBA",
+    "sha256": "03fefc89beba02a35421ea700b8e4f54916a8424beddad6a64e0d7f9a1d0502f",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubb36\uc778\ud6c8\ub828\uc778\ud615.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\ubb36\uc778\ud6c8\ub828\uc778\ud615_UsedFront.png",
+    "category": "WorldEvent",
+    "canvas": [
+      582,
+      513
+    ],
+    "mode": "RGBA",
+    "sha256": "ce6b252e839d6c69bb478f066d46a96c987be0addab53f21f2dfc0c11113daf7",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubb36\uc778\ud6c8\ub828\uc778\ud615.asset",
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubb36\uc778\ud6c8\ub828\uc778\ud615_\uc18c\uc9c4.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\ubb36\uc778\ud6c8\ub828\uc778\ud615_UsedRear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      541,
+      512
+    ],
+    "mode": "RGBA",
+    "sha256": "d5b6021973da850dfbfcd70670240e0c5d7cd409adaa876af253d297b7cbb361",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubb36\uc778\ud6c8\ub828\uc778\ud615.asset",
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubb36\uc778\ud6c8\ub828\uc778\ud615_\uc18c\uc9c4.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\ubb36\uc778\ud6c8\ub828\uc778\ud615_UsedSide.png",
+    "category": "WorldEvent",
+    "canvas": [
+      487,
+      516
+    ],
+    "mode": "RGBA",
+    "sha256": "7ac9ee29cff54b4a017fe3796c25d61a680c8afd2c60dfe01379c334950f2164",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubb36\uc778\ud6c8\ub828\uc778\ud615.asset",
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubb36\uc778\ud6c8\ub828\uc778\ud615_\uc18c\uc9c4.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\ubcf4\uc2a4\uc785\uad6c.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "4fc01828bdd1f242639a672c956c0cbecddd1fd426f2ae9fe2e8f258ea27105d",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubcf4\uc2a4\uc785\uad6c.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\ubd84\uc218_rear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1324,
+      1188
+    ],
+    "mode": "RGBA",
+    "sha256": "ce34eee98223ba72f511f20ee068b60630a57a0cac64a538ee04495a761b6f5a",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubd84\uc218.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\ubd84\uc218_usedRear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1324,
+      1188
+    ],
+    "mode": "RGBA",
+    "sha256": "93487fd4e1117f9223f02d81af571b0266f08d19cecc8379b660cced27f5fb21",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubd84\uc218.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\ubd89\uc740\uacc4\uc57d\uc11c_Front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      704,
+      855
+    ],
+    "mode": "RGBA",
+    "sha256": "e5493780b61231dca4fe43ae8bb3bda173de88e15822261b02342f78be0d2aa0",
+    "consumers": [
+      "Assets/Data/Dungeon/Events/Data_Event_\uc9c0\uc6cc\uc9c0\uc9c0_\uc54a\ub294_\uc11c\uc57d.asset",
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubd89\uc740\uacc4\uc57d\uc11c.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Excluded event or orphan legacy room-object; not in active encounter pool"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\ubd89\uc740\uacc4\uc57d\uc11c_Rear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      501,
+      870
+    ],
+    "mode": "RGBA",
+    "sha256": "ad9fae3f825cc7f3af69a0fda90e2a012507e5ba97da707278de35dd17942115",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubd89\uc740\uacc4\uc57d\uc11c.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Excluded event or orphan legacy room-object; not in active encounter pool"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\ubd89\uc740\uacc4\uc57d\uc11c_Side.png",
+    "category": "WorldEvent",
+    "canvas": [
+      597,
+      908
+    ],
+    "mode": "RGBA",
+    "sha256": "77071e118044844dfb67ff75b18986fd8a7047a771c81351ce75646fecab4d3f",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ubd89\uc740\uacc4\uc57d\uc11c.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Excluded event or orphan legacy room-object; not in active encounter pool"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\uc5d8\ub9ac\ud2b8\uc785\uad6c.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1355,
+      1161
+    ],
+    "mode": "RGBA",
+    "sha256": "5c9622eaa746e0d64f54c86c6a94d7bc37bb3982ac32e6fbb4a7af62d67c9a33",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc5d8\ub9ac\ud2b8\uc785\uad6c.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\uc800\uc8fc\ubc1b\uc740\uae08\uace0_Front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "e2507f168bdf47d38a9f1f75652b21bee1480b3ef706ea121f299aa415fce822",
+    "consumers": [
+      "Assets/Data/Dungeon/Events/Data_Event_\uce68\ud558\ud558\ub294_\uae09\ub8cc\uace0.asset",
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc800\uc8fc\ubc1b\uc740\uae08\uace0.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\uc800\uc8fc\ubc1b\uc740\uae08\uace0_Rear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "d7aaa68fea341ec8171f68990d2dca726614c52bff81e859a3693d8a5cd5583d",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc800\uc8fc\ubc1b\uc740\uae08\uace0.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\uc800\uc8fc\ubc1b\uc740\uae08\uace0_Side.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "f3e44c4313b205aa4c4db459407db9914c716c3a0be7e0b7a21b7f0172fb2a4e",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\uc800\uc8fc\ubc1b\uc740\uae08\uace0.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\ud45c\uc2dd\ubd99\uc740\ub450\uafb8\ub7ec\ubbf8_Front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "65d5d270bfd7408ba2c7afa0a5689e48b02cfda9384e18b1da7cda7add75d974",
+    "consumers": [
+      "Assets/Data/Dungeon/Events/Data_Event_\uc608\uc57d\uc790\uc758_\ud45c\uc2dd.asset",
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ud45c\uc2dd\ubd99\uc740\ub450\uafb8\ub7ec\ubbf8.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\ud45c\uc2dd\ubd99\uc740\ub450\uafb8\ub7ec\ubbf8_Rear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "9c6988af9d14aeb020eff9c2a0df718b39b5e19d29a8d655b7b9f2b750b0cbe2",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ud45c\uc2dd\ubd99\uc740\ub450\uafb8\ub7ec\ubbf8.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\ud45c\uc2dd\ubd99\uc740\ub450\uafb8\ub7ec\ubbf8_Side.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "573a3beede7fc0c6232e349d1d02f2ab2c1bc7465869e8c593215407b1551df1",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ud45c\uc2dd\ubd99\uc740\ub450\uafb8\ub7ec\ubbf8.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\ud45c\uc2dd\ubd99\uc740\ub450\uafb8\ub7ec\ubbf8_UsedFront.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "b40d48f48ccacbe1133c9004786c06404df7f562f3027772681ed6ea03987a63",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ud45c\uc2dd\ubd99\uc740\ub450\uafb8\ub7ec\ubbf8.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\ud45c\uc2dd\ubd99\uc740\ub450\uafb8\ub7ec\ubbf8_UsedRear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "9e62174cb1e04e3548d54de961e33d18eaed099e356546da42d498d41f43bfbb",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ud45c\uc2dd\ubd99\uc740\ub450\uafb8\ub7ec\ubbf8.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\ud45c\uc2dd\ubd99\uc740\ub450\uafb8\ub7ec\ubbf8_UsedSide.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "a5d50cb23d49892c6c677ed3b1272416fac0f3ad2ad6e0fa84bb2dd937fd303d",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ud45c\uc2dd\ubd99\uc740\ub450\uafb8\ub7ec\ubbf8.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Active; owned WorldEvent"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\ud68c\uc218\ub300\uc758\uc1e0\ub36b_front.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "094ebf5d07e83c0d525d0841e19fae150a38ce16e4af18dafd963a6d58b7d3af",
+    "consumers": [
+      "Assets/Data/Dungeon/Events/Data_Event_\ub04a\uc5b4\uc9c4_\ud68c\uc218\uc120.asset",
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ud68c\uc218\ub300\uc758\uc1e0\ub36b.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Excluded event or orphan legacy room-object; not in active encounter pool"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\ud68c\uc218\ub300\uc758\uc1e0\ub36b_rear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "e9ba07b4beb711553f1db2639930fca17b2d46f535c80e84a98ebd2c1d18df5c",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ud68c\uc218\ub300\uc758\uc1e0\ub36b.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Excluded event or orphan legacy room-object; not in active encounter pool"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\ud68c\uc218\ub300\uc758\uc1e0\ub36b_side.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "661b9055e8106869ce92b11bd9a1222bf97e8de1f85a6c179c5c4097b41d7d32",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ud68c\uc218\ub300\uc758\uc1e0\ub36b.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Excluded event or orphan legacy room-object; not in active encounter pool"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\ud68c\uc218\ub300\uc758\uc1e0\ub36b_usedFront.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "db194c7ff956e448cfc6761ecf55b546385ea8ae053de761c1638f855cb58331",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ud68c\uc218\ub300\uc758\uc1e0\ub36b.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Excluded event or orphan legacy room-object; not in active encounter pool"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\ud68c\uc218\ub300\uc758\uc1e0\ub36b_usedRear.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "14b43577b94c05971a60d6bcd027ee5ad5e4fe2dc9fda45edb44889017769576",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ud68c\uc218\ub300\uc758\uc1e0\ub36b.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Excluded event or orphan legacy room-object; not in active encounter pool"
+  },
+  {
+    "path": "Assets/Art/World/Exploration/T_UI_World_\ud68c\uc218\ub300\uc758\uc1e0\ub36b_usedSide.png",
+    "category": "WorldEvent",
+    "canvas": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "sha256": "44083994b1fd6fd58d963a33e189397ae896a84a520aa5c3a873d175b89f2fe1",
+    "consumers": [
+      "Assets/Data/Presentation/Exploration/Data_RoomObject_\ud68c\uc218\ub300\uc758\uc1e0\ub36b.asset"
+    ],
+    "status": "REQUIRES_VISUAL_REVIEW",
+    "scopeStatus": "Excluded event or orphan legacy room-object; not in active encounter pool"
+  }
+]

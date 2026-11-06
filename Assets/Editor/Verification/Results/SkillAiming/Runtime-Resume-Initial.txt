@@ -1,0 +1,16 @@
+Revision 5
+Existing Editor; production input Begin/Move/End across live frames. Practice clones only. No DPS/balance suite.
+PASS serialized 열참 is a fixed vertical line
+PASS hold displays the live serialized aim indicator
+PASS pointer movement and traversal while held neither attack nor spend resources
+PASS full-height vertical path is invariant to vertical origin movement
+PASS moving the aim origin preserves the authored Ready/Attack painting pair
+PASS release attacks only the final fixed path and charges MP once
+PASS duplicate release cannot cast twice
+PASS canceled contact is free
+PASS release outside combat cancels
+EXCEPTION System.InvalidOperationException: Sequence contains no matching element
+  at System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] predicate) [0x00011] in <9f5692804bed4122b102b53a993bfd3f>:0 
+  at SkillAimLiveProbe+<Matrix>d__24.MoveNext () [0x00c38] in E:\Github\Proj_Behemoth\Assets\Scripts\Debug\SkillAimLiveProbe.cs:131 
+  at SkillAimLiveProbe+<Safe>d__23.MoveNext () [0x00069] in E:\Github\Proj_Behemoth\Assets\Scripts\Debug\SkillAimLiveProbe.cs:85 
+COMPLETE failures=1

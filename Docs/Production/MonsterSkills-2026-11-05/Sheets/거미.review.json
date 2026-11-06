@@ -1,0 +1,49 @@
+{
+  "species": "거미",
+  "file": "Sheets/거미.png",
+  "sourceReady": true,
+  "generationMode": "built-in image_gen; transparent_background=true",
+  "prompt": "Use case: style-transfer, precise preservation. The FIRST input contact sheet contains the FIVE ABSOLUTE pose/composition/camera/identity authorities, in top row Idle/Ready/Attack, bottom row Stunned/Dead/empty. The SECOND input is actual Darkest Dungeon artwork for DRAWING STYLE ONLY. Do NOT copy its side-view composition, anatomy, pose, outfit or character design. Repaint each of the five existing paintings in the first sheet into the DD hand-ink technique while preserving that image's exact camera yaw/pitch, face direction and pupil gaze, limb positions/bends, torso angle, silhouette proportions, head/body ratio, weapon angles and foreshortening, all overlap order, clothing/equipment construction and pose expression. The monster faces THE VIEWER/player when it does in the original. Never turn it sideways to copy a DD profile. Do not design new poses, no new species proportions, no new equipment, no added mouth/teeth/fingers. Keep exactly each original pose. This is not a redesign. Preserve original intended material colors, improving DD value hierarchy without changing identity. Style transfer means selective expressive thick hand ink, connected internal black shadow masses, broad quiet matte material colors and very sparse softly brushed highlights, no vector bevel tiles and no grain/noise/speckled grime. Mature tension comes from ink/light, not changed anatomy. Output a 1536x1024 transparent production sheet with THREE columns TWO rows: same original cell Idle top-left, Ready top-middle, Attack top-right, Stunned bottom-left, Dead bottom-middle, EMPTY bottom-right. Each whole pose centered inside its 512px cell with transparent gutter, same natural body size between poses, no clipped fingertips/weapon/tail. Do NOT spread or re-angle limbs to fill the cell. Genuine transparent background alpha0, opaque figures; NO glow/halo/fog/cast shadow/vignette/cell separators/text. Keep EXACT original near-frontal view and SIX eyes facing viewer in all live states, gray-olive shell and eight spread limbs. Idle front head beneath layered large abdomen, four legs on each side; Ready front pair lifted high ABOVE head with six other legs bracing, visible lower abdomen; Attack leans larger head/fangs forward toward player and front legs spread into lower corners; Stunned body stays BELLY-DOWN with eight legs spread wide and head drooping/halfclosed main eyes; Dead remains BELLY-DOWN flattened with eight legs curled LOW around shell and all eyes dim, NEVER turn spider upside down or lay it on its side. Preserve each original limb angle, body tilt and head/abdomen proportions exactly. No added hairs or extra eyes.",
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/PoseOriginals/거미/OriginalStates.png",
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-Spider.png"
+  ],
+  "originalPoseReview": {
+    "passed": true,
+    "notes": "Keep EXACT original near-frontal view and SIX eyes facing viewer in all live states, gray-olive shell and eight spread limbs. Idle front head beneath layered large abdomen, four legs on each side; Ready front pair lifted high ABOVE head with six other legs bracing, visible lower abdomen; Attack leans larger head/fangs forward toward player and front legs spread into lower corners; Stunned body stays BELLY-DOWN with eight legs spread wide and head drooping/halfclosed main eyes; Dead remains BELLY-DOWN flattened with eight legs curled LOW around shell and all eyes dim, NEVER turn spider upside down or lay it on its side. Preserve each original limb angle, body tilt and head/abdomen proportions exactly. No added hairs or extra eyes. Direct comparison of individual five originals and generated sheet passed: frontal eyes/body and raised Ready, belly-down spread Stunned, flat belly-down curled Dead retained."
+  },
+  "review": {
+    "drawing": "DD subject ink style compared after generation: connected black masses, selective hand lines, quiet material fields.",
+    "design": "Original identity/proportions/equipment and five original posed silhouettes retained.",
+    "palette": "Original material-color family retained with DD value hierarchy.",
+    "geometry": "All limbs attached; each original state silhouette, facing and overlaps directly checked.",
+    "result": "Source pose review passed; installed runtime pending."
+  },
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "crops": [],
+  "sourceSha256": "b5e4c52dcae1722f532a65323a364ac7bbdc9c24e352f700e1d33bb9686f8fae",
+  "runtimeVerification": {
+    "fiveFramesAndCharge": "History/Full45-2026-11-05/Live.txt",
+    "result": "COMPLETE failures=0",
+    "currentScreens": "Screens/거미-<state>.png",
+    "reviewIndex": "Verification.md",
+    "cameraAuthority": "Frozen original state paintings; DD only controls drawing style."
+  }
+}

@@ -15,19 +15,26 @@ MonoBehaviour:
   exploration: {fileID: 11400000, guid: e7c9efeae993b194896e1c8cde82b038, type: 2}
   minRooms: 20
   maxRooms: 26
+  actRoomRanges:
+  - {x: 26, y: 30}
+  - {x: 30, y: 34}
+  - {x: 34, y: 38}
+  actEliteCounts: 010000000200000002000000
   minimumBossDistance: 7
   minimumChestDistance: 4
   minimumRewardRooms: 2
   minimumFountainRooms: 1
   minimumShopRooms: 1
-  minimumGoddessRooms: 1
+  minimumGoddessRooms: 3
   eliteRoomCount: 1
   chestRoomCount: 1
+  relicChestChance: 0.1
+  mimicChestChance: 0.05
   loopChance: 0.18
   combatRoomRatioMin: 0.35
   combatRoomRatioMax: 0.55
   maxGenerationAttempts: 60
-  eventRoomCount: 2
+  eventRoomCount: 3
   minimumRepeatedFacilityDistance: 4
   firstActOpeningCombats: 3
   firstActServiceDistance: 4

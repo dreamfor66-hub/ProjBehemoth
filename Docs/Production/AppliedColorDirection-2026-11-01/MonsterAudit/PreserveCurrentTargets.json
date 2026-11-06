@@ -1,0 +1,2132 @@
+[
+  {
+    "monster": "실짜는 공작부인",
+    "role": "portrait",
+    "target": "Assets/Art/Enemies/Portraits/Catalog/T_Sprite_Monster_실짜는공작부인_Portrait.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Boss_실짜는공작부인.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_실짜는공작부인.asset",
+    "currentSha256": "95cce75276c263c6d07cb0ddaa159cc61b6bce895e18116879e620725406dcc7",
+    "canvas": [
+      446,
+      445
+    ],
+    "alpha16Bounds": [
+      0,
+      0,
+      446,
+      445
+    ],
+    "contactSheet": "Current-AllPoses-02.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 90.0706,
+      "p85SRGBLuma": 149.5966,
+      "opaqueFractionAbove180": 0.09619553789598091,
+      "medianSaturation": 0.13333333333333333,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "낮은 olive/회보라 몸과 깊은 검정 사이에서 흰 가면·손·실만 초점이 된다. 모든 자세의 큰 몸 면이 밝지 않다.",
+    "constraints": "현재 원화 유지 우선. 실·가면 읽힘을 없애는 전면 노출 저하 금지.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "실짜는 공작부인",
+    "role": "idle",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실짜는공작부인_Idle.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Boss_실짜는공작부인.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_실짜는공작부인.asset",
+    "currentSha256": "c33661751bf13ded3c849dab85de232427b97586e70d8e9e18b518a7a59a2a15",
+    "canvas": [
+      1230,
+      1194
+    ],
+    "alpha16Bounds": [
+      15,
+      4,
+      1220,
+      1190
+    ],
+    "contactSheet": "Current-AllPoses-02.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 90.0706,
+      "p85SRGBLuma": 124.3566,
+      "opaqueFractionAbove180": 0.04486969095899273,
+      "medianSaturation": 0.13076923076923078,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "낮은 olive/회보라 몸과 깊은 검정 사이에서 흰 가면·손·실만 초점이 된다. 모든 자세의 큰 몸 면이 밝지 않다.",
+    "constraints": "현재 원화 유지 우선. 실·가면 읽힘을 없애는 전면 노출 저하 금지.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "실짜는 공작부인",
+    "role": "ready",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실짜는공작부인_Ready.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Boss_실짜는공작부인.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_실짜는공작부인.asset",
+    "currentSha256": "4ac35bbf49196b21d8d62fc83197683ff42e3c7ed90b7450fdc0710a7d66f00f",
+    "canvas": [
+      1230,
+      1195
+    ],
+    "alpha16Bounds": [
+      19,
+      4,
+      1214,
+      1191
+    ],
+    "contactSheet": "Current-AllPoses-02.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 89.0706,
+      "p85SRGBLuma": 121.8592,
+      "opaqueFractionAbove180": 0.05808325415768699,
+      "medianSaturation": 0.1348314606741573,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "낮은 olive/회보라 몸과 깊은 검정 사이에서 흰 가면·손·실만 초점이 된다. 모든 자세의 큰 몸 면이 밝지 않다.",
+    "constraints": "현재 원화 유지 우선. 실·가면 읽힘을 없애는 전면 노출 저하 금지.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "실짜는 공작부인",
+    "role": "attack",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실짜는공작부인_Attack.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Boss_실짜는공작부인.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_실짜는공작부인.asset",
+    "currentSha256": "755e5f68133a40d84e07a0c5b15ef7d2ae78825bb420c3fcf04430ca34c75d73",
+    "canvas": [
+      1230,
+      1213
+    ],
+    "alpha16Bounds": [
+      4,
+      4,
+      1226,
+      1209
+    ],
+    "contactSheet": "Current-AllPoses-02.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 93.21099999999998,
+      "p85SRGBLuma": 122.21219999999998,
+      "opaqueFractionAbove180": 0.07057686610329698,
+      "medianSaturation": 0.1487603305785124,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "낮은 olive/회보라 몸과 깊은 검정 사이에서 흰 가면·손·실만 초점이 된다. 모든 자세의 큰 몸 면이 밝지 않다.",
+    "constraints": "현재 원화 유지 우선. 실·가면 읽힘을 없애는 전면 노출 저하 금지.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "실짜는 공작부인",
+    "role": "dead",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실짜는공작부인_Dead.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Boss_실짜는공작부인.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_실짜는공작부인.asset",
+    "currentSha256": "ac23f20a3dd147326abfe33d8fa28b927299eabd9d3856f43efbfbe640a81791",
+    "canvas": [
+      1230,
+      770
+    ],
+    "alpha16Bounds": [
+      8,
+      4,
+      1222,
+      766
+    ],
+    "contactSheet": "Current-AllPoses-02.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 91.20739999999999,
+      "p85SRGBLuma": 117.6414,
+      "opaqueFractionAbove180": 0.05312875442069817,
+      "medianSaturation": 0.12903225806451613,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "낮은 olive/회보라 몸과 깊은 검정 사이에서 흰 가면·손·실만 초점이 된다. 모든 자세의 큰 몸 면이 밝지 않다.",
+    "constraints": "현재 원화 유지 우선. 실·가면 읽힘을 없애는 전면 노출 저하 금지.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "실짜는 공작부인",
+    "role": "stunned",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_실짜는공작부인_Stunned.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Boss_실짜는공작부인.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_실짜는공작부인.asset",
+    "currentSha256": "57e1cb952ee8780b77cb784c9db03593765ee0248f0da197b011c6333a0e53f5",
+    "canvas": [
+      1128,
+      1030
+    ],
+    "alpha16Bounds": [
+      3,
+      3,
+      1125,
+      1027
+    ],
+    "contactSheet": "Current-AllPoses-02.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 92.42,
+      "p85SRGBLuma": 124.14,
+      "opaqueFractionAbove180": 0.04488993926736102,
+      "medianSaturation": 0.14960629921259844,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "낮은 olive/회보라 몸과 깊은 검정 사이에서 흰 가면·손·실만 초점이 된다. 모든 자세의 큰 몸 면이 밝지 않다.",
+    "constraints": "현재 원화 유지 우선. 실·가면 읽힘을 없애는 전면 노출 저하 금지.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "움직이는 갑옷",
+    "role": "portrait",
+    "target": "Assets/Art/Enemies/Portraits/Catalog/T_Sprite_Monster_움직이는갑옷_Portrait.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Elite_움직이는갑옷.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_움직이는갑옷.asset",
+    "currentSha256": "b6351da01720683b9283ef00e8acd7f8e6714c8c45be6e97a2465eb2069dc4a5",
+    "canvas": [
+      515,
+      514
+    ],
+    "alpha16Bounds": [
+      4,
+      4,
+      511,
+      514
+    ],
+    "contactSheet": "Current-AllPoses-02.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 90.83959999999999,
+      "p85SRGBLuma": 137.54145999999994,
+      "opaqueFractionAbove180": 0.04076346535380998,
+      "medianSaturation": 0.16853932584269662,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "기존 무광 금속/암부가 이미 낮고 얼굴 구멍은 검다. 검과 작은 모서리만 밝아 단일 재료 위계가 있다.",
+    "constraints": "현재 원화 유지 우선. 기존 표면 잡티를 더 늘려 무드를 만들지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "움직이는 갑옷",
+    "role": "idle",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_움직이는갑옷_Idle.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Elite_움직이는갑옷.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_움직이는갑옷.asset",
+    "currentSha256": "334c3d6c7c63f8c48275039f3ba59d98d41bc68eca20d01937ced7d0e61b04f4",
+    "canvas": [
+      1129,
+      1221
+    ],
+    "alpha16Bounds": [
+      311,
+      4,
+      818,
+      1217
+    ],
+    "contactSheet": "Current-AllPoses-02.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 86.91579999999999,
+      "p85SRGBLuma": 133.2568,
+      "opaqueFractionAbove180": 0.03480007814345155,
+      "medianSaturation": 0.1568627450980392,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "기존 무광 금속/암부가 이미 낮고 얼굴 구멍은 검다. 검과 작은 모서리만 밝아 단일 재료 위계가 있다.",
+    "constraints": "현재 원화 유지 우선. 기존 표면 잡티를 더 늘려 무드를 만들지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "움직이는 갑옷",
+    "role": "ready",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_움직이는갑옷_Ready.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Elite_움직이는갑옷.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_움직이는갑옷.asset",
+    "currentSha256": "671280d668297d3ed9ea05bc1145a60964b84011fb6c9a776bfd6ae7684adf89",
+    "canvas": [
+      1129,
+      1242
+    ],
+    "alpha16Bounds": [
+      288,
+      4,
+      885,
+      1238
+    ],
+    "contactSheet": "Current-AllPoses-02.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 96.627,
+      "p85SRGBLuma": 149.89059999999998,
+      "opaqueFractionAbove180": 0.06291865131455575,
+      "medianSaturation": 0.18421052631578946,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "기존 무광 금속/암부가 이미 낮고 얼굴 구멍은 검다. 검과 작은 모서리만 밝아 단일 재료 위계가 있다.",
+    "constraints": "현재 원화 유지 우선. 기존 표면 잡티를 더 늘려 무드를 만들지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "움직이는 갑옷",
+    "role": "attack",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_움직이는갑옷_Attack.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Elite_움직이는갑옷.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_움직이는갑옷.asset",
+    "currentSha256": "e17bdfb79cf490f9ae9e50cd75bb8f9e33e72f3329276e88359f43ae6552a138",
+    "canvas": [
+      1129,
+      1233
+    ],
+    "alpha16Bounds": [
+      4,
+      4,
+      984,
+      1229
+    ],
+    "contactSheet": "Current-AllPoses-02.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 105.98,
+      "p85SRGBLuma": 172.73420000000002,
+      "opaqueFractionAbove180": 0.12094284776731395,
+      "medianSaturation": 0.17857142857142858,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "기존 무광 금속/암부가 이미 낮고 얼굴 구멍은 검다. 검과 작은 모서리만 밝아 단일 재료 위계가 있다.",
+    "constraints": "현재 원화 유지 우선. 기존 표면 잡티를 더 늘려 무드를 만들지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "움직이는 갑옷",
+    "role": "dead",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_움직이는갑옷_Dead.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Elite_움직이는갑옷.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_움직이는갑옷.asset",
+    "currentSha256": "c5dbf7bef8e1fc2d7ffd74d51e6efb4478c7fe9d2158d931a54c0d8cf3fdbdee",
+    "canvas": [
+      1129,
+      753
+    ],
+    "alpha16Bounds": [
+      6,
+      4,
+      1125,
+      749
+    ],
+    "contactSheet": "Current-AllPoses-02.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 91.6992,
+      "p85SRGBLuma": 163.2408,
+      "opaqueFractionAbove180": 0.08994809119413544,
+      "medianSaturation": 0.18867924528301888,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "기존 무광 금속/암부가 이미 낮고 얼굴 구멍은 검다. 검과 작은 모서리만 밝아 단일 재료 위계가 있다.",
+    "constraints": "현재 원화 유지 우선. 기존 표면 잡티를 더 늘려 무드를 만들지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "움직이는 갑옷",
+    "role": "stunned",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_움직이는갑옷_Stunned.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Elite_움직이는갑옷.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_움직이는갑옷.asset",
+    "currentSha256": "dd16de6c29874b496ead488ccfa68b23a631aa691dd4d33144184860e0ab493d",
+    "canvas": [
+      935,
+      1166
+    ],
+    "alpha16Bounds": [
+      3,
+      4,
+      932,
+      1163
+    ],
+    "contactSheet": "Current-AllPoses-02.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 97.631,
+      "p85SRGBLuma": 159.6832,
+      "opaqueFractionAbove180": 0.07648164704506145,
+      "medianSaturation": 0.18571428571428572,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "기존 무광 금속/암부가 이미 낮고 얼굴 구멍은 검다. 검과 작은 모서리만 밝아 단일 재료 위계가 있다.",
+    "constraints": "현재 원화 유지 우선. 기존 표면 잡티를 더 늘려 무드를 만들지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "흡혈박쥐",
+    "role": "portrait",
+    "target": "Assets/Art/Enemies/Portraits/Catalog/T_Sprite_Monster_흡혈박쥐_Portrait.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Normal_흡혈박쥐.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_흡혈박쥐.asset",
+    "currentSha256": "cfe0c9e4c8e5c751e29d0f02cfd19f01caa4988c2a8f62686460b3e903fb8ea7",
+    "canvas": [
+      421,
+      421
+    ],
+    "alpha16Bounds": [
+      0,
+      0,
+      421,
+      421
+    ],
+    "contactSheet": "Current-AllPoses-04.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 47.2086,
+      "p85SRGBLuma": 100.883,
+      "opaqueFractionAbove180": 0.0050874154950935795,
+      "medianSaturation": 0.1724137931034483,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "검은 몸/목과 작은 눈이 이미 낮은 중심을 만들고 날개막만 갈색 회백 면으로 읽힌다. Stunned는 몸 비중이 커져 더 어둡다.",
+    "constraints": "현재 유지 우선. 날개막 전체를 몸처럼 검게 내려 실루엣을 잃지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "흡혈박쥐",
+    "role": "idle",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_흡혈박쥐_Idle.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Normal_흡혈박쥐.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_흡혈박쥐.asset",
+    "currentSha256": "43c5d29d867fc395b15cb38b6aba7f3bfed5d57de16105ba8cabf368ad7b3111",
+    "canvas": [
+      1233,
+      1198
+    ],
+    "alpha16Bounds": [
+      17,
+      4,
+      1229,
+      1195
+    ],
+    "contactSheet": "Current-AllPoses-04.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 92.7582,
+      "p85SRGBLuma": 150.1754,
+      "opaqueFractionAbove180": 0.0021251812584686335,
+      "medianSaturation": 0.2046783625730994,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "검은 몸/목과 작은 눈이 이미 낮은 중심을 만들고 날개막만 갈색 회백 면으로 읽힌다. Stunned는 몸 비중이 커져 더 어둡다.",
+    "constraints": "현재 유지 우선. 날개막 전체를 몸처럼 검게 내려 실루엣을 잃지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "흡혈박쥐",
+    "role": "ready",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_흡혈박쥐_Ready.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Normal_흡혈박쥐.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_흡혈박쥐.asset",
+    "currentSha256": "5237dc990e2f1273070b7bf35d939ba266b906c6272722dc6f8a2d793bebda37",
+    "canvas": [
+      1233,
+      1216
+    ],
+    "alpha16Bounds": [
+      51,
+      3,
+      1207,
+      1212
+    ],
+    "contactSheet": "Current-AllPoses-04.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 105.68599999999999,
+      "p85SRGBLuma": 154.1032,
+      "opaqueFractionAbove180": 0.011112675698697366,
+      "medianSaturation": 0.20218579234972678,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "검은 몸/목과 작은 눈이 이미 낮은 중심을 만들고 날개막만 갈색 회백 면으로 읽힌다. Stunned는 몸 비중이 커져 더 어둡다.",
+    "constraints": "현재 유지 우선. 날개막 전체를 몸처럼 검게 내려 실루엣을 잃지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "흡혈박쥐",
+    "role": "attack",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_흡혈박쥐_Attack.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Normal_흡혈박쥐.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_흡혈박쥐.asset",
+    "currentSha256": "357d7267376a012f4b769449433e746d0ca5c7a86634c2bfc28cde665aaf8da7",
+    "canvas": [
+      1233,
+      1078
+    ],
+    "alpha16Bounds": [
+      4,
+      4,
+      1222,
+      1074
+    ],
+    "contactSheet": "Current-AllPoses-04.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 76.48939999999999,
+      "p85SRGBLuma": 156.74099999999999,
+      "opaqueFractionAbove180": 0.012764966878513076,
+      "medianSaturation": 0.21621621621621623,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "검은 몸/목과 작은 눈이 이미 낮은 중심을 만들고 날개막만 갈색 회백 면으로 읽힌다. Stunned는 몸 비중이 커져 더 어둡다.",
+    "constraints": "현재 유지 우선. 날개막 전체를 몸처럼 검게 내려 실루엣을 잃지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "흡혈박쥐",
+    "role": "dead",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_흡혈박쥐_Dead.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Normal_흡혈박쥐.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_흡혈박쥐.asset",
+    "currentSha256": "7e909d57fd23e8d1ff9303acebf286164e736b53b854cae14318f1cc7073a1c2",
+    "canvas": [
+      1233,
+      670
+    ],
+    "alpha16Bounds": [
+      4,
+      4,
+      1210,
+      666
+    ],
+    "contactSheet": "Current-AllPoses-04.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 89.62979999999999,
+      "p85SRGBLuma": 152.1072,
+      "opaqueFractionAbove180": 0.007669455373529177,
+      "medianSaturation": 0.19101123595505617,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "검은 몸/목과 작은 눈이 이미 낮은 중심을 만들고 날개막만 갈색 회백 면으로 읽힌다. Stunned는 몸 비중이 커져 더 어둡다.",
+    "constraints": "현재 유지 우선. 날개막 전체를 몸처럼 검게 내려 실루엣을 잃지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "흡혈박쥐",
+    "role": "stunned",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_흡혈박쥐_Stunned.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B1_Normal_흡혈박쥐.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_흡혈박쥐.asset",
+    "currentSha256": "a71de69db8a9e1e3dd93aeb99ae533980d0ed0be535fef97d138dac751d771dc",
+    "canvas": [
+      936,
+      1033
+    ],
+    "alpha16Bounds": [
+      3,
+      3,
+      933,
+      1030
+    ],
+    "contactSheet": "Current-AllPoses-04.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 61.0682,
+      "p85SRGBLuma": 136.1754,
+      "opaqueFractionAbove180": 0.002398245854460737,
+      "medianSaturation": 0.21428571428571427,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "검은 몸/목과 작은 눈이 이미 낮은 중심을 만들고 날개막만 갈색 회백 면으로 읽힌다. Stunned는 몸 비중이 커져 더 어둡다.",
+    "constraints": "현재 유지 우선. 날개막 전체를 몸처럼 검게 내려 실루엣을 잃지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "가면 성가수",
+    "role": "portrait",
+    "target": "Assets/Art/Enemies/Portraits/Catalog/T_Sprite_Monster_가면성가수_Portrait.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Elite_가면성가수.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_가면성가수.asset",
+    "currentSha256": "bf68eaf78f2d63f23ee26dbe635e844621e739c9cafe9fc00e9ae716a8743b12",
+    "canvas": [
+      504,
+      505
+    ],
+    "alpha16Bounds": [
+      0,
+      0,
+      504,
+      505
+    ],
+    "contactSheet": "Current-AllPoses-06.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 59.727199999999996,
+      "p85SRGBLuma": 129.3738,
+      "opaqueFractionAbove180": 0.10821093209948181,
+      "medianSaturation": 0.15384615384615385,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "몸과 날개는 낮은 남청/먹색, 작은 가면만 높은 명도로 분리된다. 모든 자세가 같은 큰 값 위계를 가진다.",
+    "constraints": "현재 유지 우선. 가면 밝기를 배경 돌과 같게 맞추지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "가면 성가수",
+    "role": "idle",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가면성가수_Idle.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Elite_가면성가수.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_가면성가수.asset",
+    "currentSha256": "628f05098e454cdbe42bf20805fe6aff8e0a609afdae049a6550d4a473e986be",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      52,
+      33,
+      1214,
+      1226
+    ],
+    "contactSheet": "Current-AllPoses-06.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 51.727199999999996,
+      "p85SRGBLuma": 98.72959999999999,
+      "opaqueFractionAbove180": 0.03484440573926974,
+      "medianSaturation": 0.17391304347826086,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "몸과 날개는 낮은 남청/먹색, 작은 가면만 높은 명도로 분리된다. 모든 자세가 같은 큰 값 위계를 가진다.",
+    "constraints": "현재 유지 우선. 가면 밝기를 배경 돌과 같게 맞추지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "가면 성가수",
+    "role": "ready",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가면성가수_Ready.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Elite_가면성가수.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_가면성가수.asset",
+    "currentSha256": "21716ccfb285a430b4858481ee394b0f27fdb71773acbb2e726577c2600fbb28",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      15,
+      14,
+      1239,
+      1239
+    ],
+    "contactSheet": "Current-AllPoses-06.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 54.4372,
+      "p85SRGBLuma": 84.47048999999865,
+      "opaqueFractionAbove180": 0.029938251902061945,
+      "medianSaturation": 0.16129032258064516,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "몸과 날개는 낮은 남청/먹색, 작은 가면만 높은 명도로 분리된다. 모든 자세가 같은 큰 값 위계를 가진다.",
+    "constraints": "현재 유지 우선. 가면 밝기를 배경 돌과 같게 맞추지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "가면 성가수",
+    "role": "attack",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가면성가수_Attack.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Elite_가면성가수.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_가면성가수.asset",
+    "currentSha256": "49cc415f4993e8447422b67ab85072fe791c490f3d818bd38ab8167651a3fe48",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      8,
+      8,
+      1245,
+      1228
+    ],
+    "contactSheet": "Current-AllPoses-06.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 50.1524,
+      "p85SRGBLuma": 92.86999999999999,
+      "opaqueFractionAbove180": 0.045755493611846484,
+      "medianSaturation": 0.16666666666666666,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "몸과 날개는 낮은 남청/먹색, 작은 가면만 높은 명도로 분리된다. 모든 자세가 같은 큰 값 위계를 가진다.",
+    "constraints": "현재 유지 우선. 가면 밝기를 배경 돌과 같게 맞추지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "가면 성가수",
+    "role": "dead",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_가면성가수_Dead.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Elite_가면성가수.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_가면성가수.asset",
+    "currentSha256": "fa5c9967dfbe60ffab8dcdb452d76990418e1943aa7bd6c0bff5631351076b89",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      20,
+      497,
+      1233,
+      1219
+    ],
+    "contactSheet": "Current-AllPoses-06.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 61.7312,
+      "p85SRGBLuma": 115.16,
+      "opaqueFractionAbove180": 0.04352725059008235,
+      "medianSaturation": 0.18333333333333332,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "몸과 날개는 낮은 남청/먹색, 작은 가면만 높은 명도로 분리된다. 모든 자세가 같은 큰 값 위계를 가진다.",
+    "constraints": "현재 유지 우선. 가면 밝기를 배경 돌과 같게 맞추지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "쌍각 파수꾼",
+    "role": "portrait",
+    "target": "Assets/Art/Enemies/Portraits/Catalog/T_Sprite_Monster_쌍각파수꾼_Portrait.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Elite_쌍각파수꾼.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_쌍각파수꾼.asset",
+    "currentSha256": "578adfa92f86b6e15b62d3bad5f726115062e7c5c77cb8d6f68f4b5c9952c522",
+    "canvas": [
+      630,
+      630
+    ],
+    "alpha16Bounds": [
+      0,
+      0,
+      630,
+      630
+    ],
+    "contactSheet": "Current-AllPoses-07.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 44.3438,
+      "p85SRGBLuma": 110.2412,
+      "opaqueFractionAbove180": 0.11363713452275966,
+      "medianSaturation": 0.24324324324324326,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "dark brown 몸/남청 갈기가 이미 낮고 뿔/발끝만 좁게 ivory로 읽힌다. 네 자세 모두 큰 면은 어둡다.",
+    "constraints": "현재 유지 우선. 실제 뿔 색과 단순 면을 유지, 털 잡티 추가 금지.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "쌍각 파수꾼",
+    "role": "idle",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍각파수꾼_Idle.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Elite_쌍각파수꾼.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_쌍각파수꾼.asset",
+    "currentSha256": "b4e0170f511f57b37b9cdcbf3184ed1b310def3ee1a7c94f4ca63031648f2946",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      140,
+      34,
+      1134,
+      1229
+    ],
+    "contactSheet": "Current-AllPoses-07.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 47.416000000000004,
+      "p85SRGBLuma": 107.24239999999999,
+      "opaqueFractionAbove180": 0.09727722772277228,
+      "medianSaturation": 0.22093023255813954,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "dark brown 몸/남청 갈기가 이미 낮고 뿔/발끝만 좁게 ivory로 읽힌다. 네 자세 모두 큰 면은 어둡다.",
+    "constraints": "현재 유지 우선. 실제 뿔 색과 단순 면을 유지, 털 잡티 추가 금지.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "쌍각 파수꾼",
+    "role": "ready",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍각파수꾼_Ready.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Elite_쌍각파수꾼.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_쌍각파수꾼.asset",
+    "currentSha256": "aadb516486a441f65f2cbcff7b355227921919ae76e46a0c0f83a10353f49b70",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      47,
+      226,
+      1239,
+      1206
+    ],
+    "contactSheet": "Current-AllPoses-07.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 46.647,
+      "p85SRGBLuma": 149.2344,
+      "opaqueFractionAbove180": 0.11814752258309755,
+      "medianSaturation": 0.2311111111111111,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "dark brown 몸/남청 갈기가 이미 낮고 뿔/발끝만 좁게 ivory로 읽힌다. 네 자세 모두 큰 면은 어둡다.",
+    "constraints": "현재 유지 우선. 실제 뿔 색과 단순 면을 유지, 털 잡티 추가 금지.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "쌍각 파수꾼",
+    "role": "attack",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍각파수꾼_Attack.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Elite_쌍각파수꾼.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_쌍각파수꾼.asset",
+    "currentSha256": "feea5a3e09ad452b279425ddc8fd3a26c3bc0f85c1688f9e06b64f77329f1bac",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      46,
+      93,
+      1232,
+      1194
+    ],
+    "contactSheet": "Current-AllPoses-07.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 45.2624,
+      "p85SRGBLuma": 140.3106,
+      "opaqueFractionAbove180": 0.11005239228444975,
+      "medianSaturation": 0.2222222222222222,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "dark brown 몸/남청 갈기가 이미 낮고 뿔/발끝만 좁게 ivory로 읽힌다. 네 자세 모두 큰 면은 어둡다.",
+    "constraints": "현재 유지 우선. 실제 뿔 색과 단순 면을 유지, 털 잡티 추가 금지.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "쌍각 파수꾼",
+    "role": "dead",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_쌍각파수꾼_Dead.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Elite_쌍각파수꾼.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_쌍각파수꾼.asset",
+    "currentSha256": "b5f00f3e11890705dda31b228b9a8fe071f4f3f79ad5b8a4203f986280c09d45",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      34,
+      452,
+      1221,
+      1156
+    ],
+    "contactSheet": "Current-AllPoses-07.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 46.8504,
+      "p85SRGBLuma": 142.8774,
+      "opaqueFractionAbove180": 0.08385089524327952,
+      "medianSaturation": 0.25,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "dark brown 몸/남청 갈기가 이미 낮고 뿔/발끝만 좁게 ivory로 읽힌다. 네 자세 모두 큰 면은 어둡다.",
+    "constraints": "현재 유지 우선. 실제 뿔 색과 단순 면을 유지, 털 잡티 추가 금지.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "결정 성게",
+    "role": "portrait",
+    "target": "Assets/Art/Enemies/Portraits/Catalog/T_Sprite_Monster_결정성게_Portrait.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_결정성게.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_결정성게.asset",
+    "currentSha256": "028ed814b2a1c96d8c688def8a231a047c6eb342985344181d173f4dd4e27048",
+    "canvas": [
+      605,
+      605
+    ],
+    "alpha16Bounds": [
+      0,
+      0,
+      605,
+      605
+    ],
+    "contactSheet": "Current-AllPoses-07.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 34.931799999999996,
+      "p85SRGBLuma": 79.92779999999999,
+      "opaqueFractionAbove180": 0.016949201208237147,
+      "medianSaturation": 0.0851063829787234,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "charcoal 본체와 냉회색 수정, 작은 노랑 눈이 분리되어 새 B2와 같은 낮은 색 영역에 속한다.",
+    "constraints": "현재 유지 우선. 수정/눈의 식별을 지우는 전면 암전 금지.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "결정 성게",
+    "role": "idle",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_결정성게_Idle.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_결정성게.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_결정성게.asset",
+    "currentSha256": "f9ade8f40a1b4a0cc04101ef5cba019f8f64a9cd5b591b915f53f641e3d435c1",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      67,
+      11,
+      1200,
+      1239
+    ],
+    "contactSheet": "Current-AllPoses-07.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 43.6,
+      "p85SRGBLuma": 125.53699999999999,
+      "opaqueFractionAbove180": 0.05455738588994698,
+      "medianSaturation": 0.11538461538461539,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "charcoal 본체와 냉회색 수정, 작은 노랑 눈이 분리되어 새 B2와 같은 낮은 색 영역에 속한다.",
+    "constraints": "현재 유지 우선. 수정/눈의 식별을 지우는 전면 암전 금지.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "결정 성게",
+    "role": "ready",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_결정성게_Ready.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_결정성게.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_결정성게.asset",
+    "currentSha256": "fdd5b4599e374f2302450ad232c49186abd221ce03408cb54a632bed76e2e876",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      52,
+      84,
+      1208,
+      1202
+    ],
+    "contactSheet": "Current-AllPoses-07.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 48.1444,
+      "p85SRGBLuma": 111.96619999999999,
+      "opaqueFractionAbove180": 0.06087148867762583,
+      "medianSaturation": 0.09090909090909091,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "charcoal 본체와 냉회색 수정, 작은 노랑 눈이 분리되어 새 B2와 같은 낮은 색 영역에 속한다.",
+    "constraints": "현재 유지 우선. 수정/눈의 식별을 지우는 전면 암전 금지.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "결정 성게",
+    "role": "attack",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_결정성게_Attack.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_결정성게.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_결정성게.asset",
+    "currentSha256": "4af887dace5a320b19bc9f9d7dd3312611f12c1eb36167ba7da4618f5e3fab5a",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      19,
+      12,
+      1236,
+      1236
+    ],
+    "contactSheet": "Current-AllPoses-07.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 42.288799999999995,
+      "p85SRGBLuma": 131.6866,
+      "opaqueFractionAbove180": 0.04603433109856552,
+      "medianSaturation": 0.15,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "charcoal 본체와 냉회색 수정, 작은 노랑 눈이 분리되어 새 B2와 같은 낮은 색 영역에 속한다.",
+    "constraints": "현재 유지 우선. 수정/눈의 식별을 지우는 전면 암전 금지.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "결정 성게",
+    "role": "dead",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_결정성게_Dead.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_결정성게.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_결정성게.asset",
+    "currentSha256": "2f6bc36b58f5b8037ad071f43061440a12584ac886f9955dfc2cdede103d19f6",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      36,
+      191,
+      1237,
+      1159
+    ],
+    "contactSheet": "Current-AllPoses-07.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 41.3862,
+      "p85SRGBLuma": 97.5398,
+      "opaqueFractionAbove180": 0.032215859800709436,
+      "medianSaturation": 0.11764705882352941,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "charcoal 본체와 냉회색 수정, 작은 노랑 눈이 분리되어 새 B2와 같은 낮은 색 영역에 속한다.",
+    "constraints": "현재 유지 우선. 수정/눈의 식별을 지우는 전면 암전 금지.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "깃바늘 정령",
+    "role": "portrait",
+    "target": "Assets/Art/Enemies/Portraits/Catalog/T_Sprite_Monster_깃바늘정령_Portrait.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_깃바늘정령.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_깃바늘정령.asset",
+    "currentSha256": "16c724de2720b7590e02e83d80cc9c2b7a13c3dc54883e9275b9520f6b145b94",
+    "canvas": [
+      567,
+      567
+    ],
+    "alpha16Bounds": [
+      0,
+      0,
+      567,
+      567
+    ],
+    "contactSheet": "Current-AllPoses-07.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 31.5066,
+      "p85SRGBLuma": 156.1794,
+      "opaqueFractionAbove180": 0.12601656141883696,
+      "medianSaturation": 0.18181818181818182,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "남청 검정 몸과 제한된 ivory 깃 끝이 위계를 만든다. 기존 작은 깃 면 수는 많지만 어둠 부족의 근거는 아니다.",
+    "constraints": "현재 유지 우선. 더 많은 가시/깃/잔선을 추가하지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "깃바늘 정령",
+    "role": "idle",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_깃바늘정령_Idle.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_깃바늘정령.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_깃바늘정령.asset",
+    "currentSha256": "667d7f79a627cb26c3868cf1bf13d0fa56db166770ef883ccbe7a69b5404e3c5",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      17,
+      11,
+      1236,
+      1234
+    ],
+    "contactSheet": "Current-AllPoses-07.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 37.7232,
+      "p85SRGBLuma": 189.89059999999998,
+      "opaqueFractionAbove180": 0.1830056906363166,
+      "medianSaturation": 0.17708333333333334,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "남청 검정 몸과 제한된 ivory 깃 끝이 위계를 만든다. 기존 작은 깃 면 수는 많지만 어둠 부족의 근거는 아니다.",
+    "constraints": "현재 유지 우선. 더 많은 가시/깃/잔선을 추가하지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "깃바늘 정령",
+    "role": "ready",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_깃바늘정령_Ready.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_깃바늘정령.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_깃바늘정령.asset",
+    "currentSha256": "2cd1c325c15c244870b44f0b335bac018bfc0d99c83d2d54bf9e5b2388292b80",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      7,
+      5,
+      1254,
+      1234
+    ],
+    "contactSheet": "Current-AllPoses-07.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 40.72319999999999,
+      "p85SRGBLuma": 197.1032,
+      "opaqueFractionAbove180": 0.183486307346503,
+      "medianSaturation": 0.16595744680851063,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "남청 검정 몸과 제한된 ivory 깃 끝이 위계를 만든다. 기존 작은 깃 면 수는 많지만 어둠 부족의 근거는 아니다.",
+    "constraints": "현재 유지 우선. 더 많은 가시/깃/잔선을 추가하지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "깃바늘 정령",
+    "role": "attack",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_깃바늘정령_Attack.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_깃바늘정령.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_깃바늘정령.asset",
+    "currentSha256": "f5be1838a488998143ff7cbb82a6c236409d5dc551c5cbf481fdc71f84650bbd",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      17,
+      82,
+      1246,
+      1201
+    ],
+    "contactSheet": "Current-AllPoses-07.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 49.8596,
+      "p85SRGBLuma": 194.66879999999998,
+      "opaqueFractionAbove180": 0.23170401342716646,
+      "medianSaturation": 0.183206106870229,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "남청 검정 몸과 제한된 ivory 깃 끝이 위계를 만든다. 기존 작은 깃 면 수는 많지만 어둠 부족의 근거는 아니다.",
+    "constraints": "현재 유지 우선. 더 많은 가시/깃/잔선을 추가하지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "깃바늘 정령",
+    "role": "dead",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_깃바늘정령_Dead.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_깃바늘정령.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_깃바늘정령.asset",
+    "currentSha256": "273884093b7863c60dd1057b15a4fc9fa2a123abd329632d64499eaafa8b6025",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      12,
+      475,
+      1251,
+      1190
+    ],
+    "contactSheet": "Current-AllPoses-07.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 53.4384,
+      "p85SRGBLuma": 201.8774,
+      "opaqueFractionAbove180": 0.20997045275923476,
+      "medianSaturation": 0.17647058823529413,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "남청 검정 몸과 제한된 ivory 깃 끝이 위계를 만든다. 기존 작은 깃 면 수는 많지만 어둠 부족의 근거는 아니다.",
+    "constraints": "현재 유지 우선. 더 많은 가시/깃/잔선을 추가하지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "엄니 순례자",
+    "role": "portrait",
+    "target": "Assets/Art/Enemies/Portraits/Catalog/T_Sprite_Monster_엄니순례자_Portrait.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_엄니순례자.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_엄니순례자.asset",
+    "currentSha256": "0b0a2b83055ac533aa9507a20feee6c0f0af21fa4ee75cbd0451a51af87acbca",
+    "canvas": [
+      630,
+      630
+    ],
+    "alpha16Bounds": [
+      0,
+      44,
+      630,
+      630
+    ],
+    "contactSheet": "Current-AllPoses-08.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 48.120599999999996,
+      "p85SRGBLuma": 105.20859999999999,
+      "opaqueFractionAbove180": 0.083495365563589,
+      "medianSaturation": 0.1111111111111111,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "짙은 회남청 겉옷/갈색 몸에 제한된 ivory 엄니와 천만 밝다. Ready/Attack도 큰 몸 값이 낮게 유지된다.",
+    "constraints": "현재 유지 우선. 엄니를 전부 어둡게 하거나 옷을 새로 복잡하게 하지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "엄니 순례자",
+    "role": "idle",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_엄니순례자_Idle.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_엄니순례자.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_엄니순례자.asset",
+    "currentSha256": "cbeb108c4d932b721729e893a8d28b0cec7e5385f1a962ffb4920123c3c34a1f",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      60,
+      10,
+      1198,
+      1242
+    ],
+    "contactSheet": "Current-AllPoses-08.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 55.92779999999999,
+      "p85SRGBLuma": 141.039,
+      "opaqueFractionAbove180": 0.08207965789541254,
+      "medianSaturation": 0.20179372197309417,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "짙은 회남청 겉옷/갈색 몸에 제한된 ivory 엄니와 천만 밝다. Ready/Attack도 큰 몸 값이 낮게 유지된다.",
+    "constraints": "현재 유지 우선. 엄니를 전부 어둡게 하거나 옷을 새로 복잡하게 하지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "엄니 순례자",
+    "role": "ready",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_엄니순례자_Ready.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_엄니순례자.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_엄니순례자.asset",
+    "currentSha256": "ceb506c917540ce5c9e5b836fee38c3756be67ff7dc267b3ad0072681cb7269f",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      69,
+      6,
+      1206,
+      1242
+    ],
+    "contactSheet": "Current-AllPoses-08.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 47.118,
+      "p85SRGBLuma": 133.1558,
+      "opaqueFractionAbove180": 0.08945225272560095,
+      "medianSaturation": 0.2361111111111111,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "짙은 회남청 겉옷/갈색 몸에 제한된 ivory 엄니와 천만 밝다. Ready/Attack도 큰 몸 값이 낮게 유지된다.",
+    "constraints": "현재 유지 우선. 엄니를 전부 어둡게 하거나 옷을 새로 복잡하게 하지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "엄니 순례자",
+    "role": "attack",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_엄니순례자_Attack.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_엄니순례자.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_엄니순례자.asset",
+    "currentSha256": "e36f3d7fdcdcf8818699d54523e94694dbc4f846e3d67795dbdee241d8cd87d0",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      25,
+      83,
+      1243,
+      1215
+    ],
+    "contactSheet": "Current-AllPoses-08.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 53.9094,
+      "p85SRGBLuma": 131.67159999999998,
+      "opaqueFractionAbove180": 0.08350284333220538,
+      "medianSaturation": 0.2,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "짙은 회남청 겉옷/갈색 몸에 제한된 ivory 엄니와 천만 밝다. Ready/Attack도 큰 몸 값이 낮게 유지된다.",
+    "constraints": "현재 유지 우선. 엄니를 전부 어둡게 하거나 옷을 새로 복잡하게 하지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "엄니 순례자",
+    "role": "dead",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_엄니순례자_Dead.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_엄니순례자.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_엄니순례자.asset",
+    "currentSha256": "16dcfe7e6b4b8d18770b01e450e194e65b74a571662638ac75d1f5dd87f34e8b",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      9,
+      394,
+      1233,
+      1220
+    ],
+    "contactSheet": "Current-AllPoses-08.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 56.5106,
+      "p85SRGBLuma": 128.59019999999998,
+      "opaqueFractionAbove180": 0.08989339306959597,
+      "medianSaturation": 0.20606060606060606,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "짙은 회남청 겉옷/갈색 몸에 제한된 ivory 엄니와 천만 밝다. Ready/Attack도 큰 몸 값이 낮게 유지된다.",
+    "constraints": "현재 유지 우선. 엄니를 전부 어둡게 하거나 옷을 새로 복잡하게 하지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "장막 예언자",
+    "role": "portrait",
+    "target": "Assets/Art/Enemies/Portraits/Catalog/T_Sprite_Monster_장막예언자_Portrait.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_장막예언자.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_장막예언자.asset",
+    "currentSha256": "a0d1aef382c04e0fdb7466d887051572768008368798c7a875630095c10d685f",
+    "canvas": [
+      480,
+      480
+    ],
+    "alpha16Bounds": [
+      0,
+      0,
+      480,
+      480
+    ],
+    "contactSheet": "Current-AllPoses-08.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 32.867599999999996,
+      "p85SRGBLuma": 85.1708,
+      "opaqueFractionAbove180": 0.0018311204742540786,
+      "medianSaturation": 0.25,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "서 있는 자세의 남청 robe와 검은 얼굴이 낮고 손/작은 눈만 밝다. Dead는 펼친 robe가 상대적으로 밝지만 새 광택은 아니다.",
+    "constraints": "현재 유지 우선. Dead의 드러난 천 값만 나중 실제 화면에서 확인; 전체 재생성 불필요.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "장막 예언자",
+    "role": "idle",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_장막예언자_Idle.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_장막예언자.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_장막예언자.asset",
+    "currentSha256": "814b1ebbe43e4d962567d451f2784c978e261bffdae43cc0450580b05c376413",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      107,
+      19,
+      1179,
+      1237
+    ],
+    "contactSheet": "Current-AllPoses-08.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 37.655,
+      "p85SRGBLuma": 90.95819999999999,
+      "opaqueFractionAbove180": 0.02677800713079377,
+      "medianSaturation": 0.23809523809523808,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "서 있는 자세의 남청 robe와 검은 얼굴이 낮고 손/작은 눈만 밝다. Dead는 펼친 robe가 상대적으로 밝지만 새 광택은 아니다.",
+    "constraints": "현재 유지 우선. Dead의 드러난 천 값만 나중 실제 화면에서 확인; 전체 재생성 불필요.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "장막 예언자",
+    "role": "ready",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_장막예언자_Ready.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_장막예언자.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_장막예언자.asset",
+    "currentSha256": "c3dae12be4a9919b7b3cf89fd61c2222e8ad5afaf94c295a2f7c832a9ded2a66",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      92,
+      27,
+      1179,
+      1242
+    ],
+    "contactSheet": "Current-AllPoses-08.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 39.374199999999995,
+      "p85SRGBLuma": 103.6734,
+      "opaqueFractionAbove180": 0.03245206228567491,
+      "medianSaturation": 0.2413793103448276,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "서 있는 자세의 남청 robe와 검은 얼굴이 낮고 손/작은 눈만 밝다. Dead는 펼친 robe가 상대적으로 밝지만 새 광택은 아니다.",
+    "constraints": "현재 유지 우선. Dead의 드러난 천 값만 나중 실제 화면에서 확인; 전체 재생성 불필요.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "장막 예언자",
+    "role": "attack",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_장막예언자_Attack.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_장막예언자.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_장막예언자.asset",
+    "currentSha256": "ca4cfa43ce12542149f0ff757a14ed0944cf1a38278f47db1ca29be8f552d7a0",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      47,
+      32,
+      1216,
+      1225
+    ],
+    "contactSheet": "Current-AllPoses-08.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 43.514599999999994,
+      "p85SRGBLuma": 111.9634,
+      "opaqueFractionAbove180": 0.051545294747546856,
+      "medianSaturation": 0.23880597014925373,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "서 있는 자세의 남청 robe와 검은 얼굴이 낮고 손/작은 눈만 밝다. Dead는 펼친 robe가 상대적으로 밝지만 새 광택은 아니다.",
+    "constraints": "현재 유지 우선. Dead의 드러난 천 값만 나중 실제 화면에서 확인; 전체 재생성 불필요.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "장막 예언자",
+    "role": "dead",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_장막예언자_Dead.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B2_Normal_장막예언자.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_장막예언자.asset",
+    "currentSha256": "e3f1f72344df1db6cc15b29e045ccaf21ba6aa83d067c000e48db63c6c77f03c",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      16,
+      447,
+      1238,
+      1182
+    ],
+    "contactSheet": "Current-AllPoses-08.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 92.7456,
+      "p85SRGBLuma": 132.7468,
+      "opaqueFractionAbove180": 0.0915800413246491,
+      "medianSaturation": 0.17692307692307693,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "서 있는 자세의 남청 robe와 검은 얼굴이 낮고 손/작은 눈만 밝다. Dead는 펼친 robe가 상대적으로 밝지만 새 광택은 아니다.",
+    "constraints": "현재 유지 우선. Dead의 드러난 천 값만 나중 실제 화면에서 확인; 전체 재생성 불필요.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "재의 대사제",
+    "role": "portrait",
+    "target": "Assets/Art/Enemies/Portraits/Catalog/T_Sprite_Monster_재의대사제_Portrait.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Elite_재의대사제.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_재의대사제.asset",
+    "currentSha256": "467fc9b7c75c3d0d4271029864590f7591a7cee6aa3c0d882d1118e2be256c44",
+    "canvas": [
+      567,
+      567
+    ],
+    "alpha16Bounds": [
+      0,
+      0,
+      567,
+      567
+    ],
+    "contactSheet": "Current-AllPoses-10.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 61.782199999999996,
+      "p85SRGBLuma": 142.75419999999997,
+      "opaqueFractionAbove180": 0.10885084823827436,
+      "medianSaturation": 0.15384615384615385,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "robe의 charcoal과 낮은 maroon이 대부분을 차지한다. 뼈 가면/손과 작은 보랏불만 밝아 새B3과 자연스럽게 위계가 나뉜다.",
+    "constraints": "현재 유지 우선. 가면과 손 식별을 없애는 전면 암전 금지.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "재의 대사제",
+    "role": "idle",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재의대사제_Idle.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Elite_재의대사제.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_재의대사제.asset",
+    "currentSha256": "a9164d9eec707014b3b38a25e79f32b12bd362eaa08247644e317d86290c9f25",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      184,
+      6,
+      1219,
+      1234
+    ],
+    "contactSheet": "Current-AllPoses-10.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 60.782199999999996,
+      "p85SRGBLuma": 136.686,
+      "opaqueFractionAbove180": 0.06704996532839741,
+      "medianSaturation": 0.16,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "robe의 charcoal과 낮은 maroon이 대부분을 차지한다. 뼈 가면/손과 작은 보랏불만 밝아 새B3과 자연스럽게 위계가 나뉜다.",
+    "constraints": "현재 유지 우선. 가면과 손 식별을 없애는 전면 암전 금지.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "재의 대사제",
+    "role": "ready",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재의대사제_Ready.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Elite_재의대사제.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_재의대사제.asset",
+    "currentSha256": "9c2d6c7d10a7f4a04433cd3a623f2d6b8605ff9ab003aae38741969c59555b6e",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      157,
+      7,
+      1254,
+      1236
+    ],
+    "contactSheet": "Current-AllPoses-10.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 59.71,
+      "p85SRGBLuma": 145.5324,
+      "opaqueFractionAbove180": 0.06583298030219466,
+      "medianSaturation": 0.18181818181818182,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "robe의 charcoal과 낮은 maroon이 대부분을 차지한다. 뼈 가면/손과 작은 보랏불만 밝아 새B3과 자연스럽게 위계가 나뉜다.",
+    "constraints": "현재 유지 우선. 가면과 손 식별을 없애는 전면 암전 금지.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "재의 대사제",
+    "role": "attack",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재의대사제_Attack.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Elite_재의대사제.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_재의대사제.asset",
+    "currentSha256": "17900c958ea32f2be0e42e6371ace1b4ffb78b3566e334d75e9dab76d8c2cc55",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      11,
+      5,
+      1254,
+      1235
+    ],
+    "contactSheet": "Current-AllPoses-10.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 59.71,
+      "p85SRGBLuma": 150.46939999999998,
+      "opaqueFractionAbove180": 0.08430386040509985,
+      "medianSaturation": 0.1673469387755102,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "robe의 charcoal과 낮은 maroon이 대부분을 차지한다. 뼈 가면/손과 작은 보랏불만 밝아 새B3과 자연스럽게 위계가 나뉜다.",
+    "constraints": "현재 유지 우선. 가면과 손 식별을 없애는 전면 암전 금지.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "재의 대사제",
+    "role": "dead",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_재의대사제_Dead.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Elite_재의대사제.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_재의대사제.asset",
+    "currentSha256": "700bd7ccfa55ecafa09a9d60677a39405e91a42592270930368c1a16a22f3fcc",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      14,
+      348,
+      1249,
+      1189
+    ],
+    "contactSheet": "Current-AllPoses-10.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 55.854400000000005,
+      "p85SRGBLuma": 137.68599999999998,
+      "opaqueFractionAbove180": 0.06939715296855109,
+      "medianSaturation": 0.17218543046357615,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "robe의 charcoal과 낮은 maroon이 대부분을 차지한다. 뼈 가면/손과 작은 보랏불만 밝아 새B3과 자연스럽게 위계가 나뉜다.",
+    "constraints": "현재 유지 우선. 가면과 손 식별을 없애는 전면 암전 금지.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "핏빛 백작",
+    "role": "portrait",
+    "target": "Assets/Art/Enemies/Portraits/Catalog/T_Sprite_Monster_핏빛백작_Portrait.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Elite_핏빛백작.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_핏빛백작.asset",
+    "currentSha256": "a7831e111e51ccbb5bbedcf2114560950b87219044d0da1b3a06cb638f454665",
+    "canvas": [
+      429,
+      429
+    ],
+    "alpha16Bounds": [
+      0,
+      0,
+      429,
+      429
+    ],
+    "contactSheet": "Current-AllPoses-11.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 58.5014,
+      "p85SRGBLuma": 199.266,
+      "opaqueFractionAbove180": 0.20851175966796232,
+      "medianSaturation": 0.1111111111111111,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "큰 charcoal 옷과 낮은 wine-red lining이 배경과 같은 낮은 영역에 속한다. 얼굴/손/셔츠만 밝아 시선 초점이 명확하다.",
+    "constraints": "현재 유지 우선. pale vampire 얼굴 정체성을 배경색에 맞춰 검게 만들지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "핏빛 백작",
+    "role": "idle",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_핏빛백작_Idle.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Elite_핏빛백작.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_핏빛백작.asset",
+    "currentSha256": "95ce6e9b8932b6dd3d2e6c5be6f88e3943f6cf5956d9a07b01a0fb1a6936222b",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      205,
+      20,
+      1085,
+      1227
+    ],
+    "contactSheet": "Current-AllPoses-11.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 50.429199999999994,
+      "p85SRGBLuma": 108.7158,
+      "opaqueFractionAbove180": 0.11587795176158606,
+      "medianSaturation": 0.08955223880597014,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "큰 charcoal 옷과 낮은 wine-red lining이 배경과 같은 낮은 영역에 속한다. 얼굴/손/셔츠만 밝아 시선 초점이 명확하다.",
+    "constraints": "현재 유지 우선. pale vampire 얼굴 정체성을 배경색에 맞춰 검게 만들지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "핏빛 백작",
+    "role": "ready",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_핏빛백작_Ready.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Elite_핏빛백작.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_핏빛백작.asset",
+    "currentSha256": "8fd68dff6efed7bb673cfed47ddf541f8bc79051bde010eb75cd67d3bd83f939",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      152,
+      13,
+      1109,
+      1228
+    ],
+    "contactSheet": "Current-AllPoses-11.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 44.4884,
+      "p85SRGBLuma": 62.429199999999994,
+      "opaqueFractionAbove180": 0.09453811947292837,
+      "medianSaturation": 0.11442786069651742,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "큰 charcoal 옷과 낮은 wine-red lining이 배경과 같은 낮은 영역에 속한다. 얼굴/손/셔츠만 밝아 시선 초점이 명확하다.",
+    "constraints": "현재 유지 우선. pale vampire 얼굴 정체성을 배경색에 맞춰 검게 만들지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "핏빛 백작",
+    "role": "attack",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_핏빛백작_Attack.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Elite_핏빛백작.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_핏빛백작.asset",
+    "currentSha256": "0a0b17acab733febb3effcb578a2bc254a729876a1f0e08ad5deeac037da6958",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      96,
+      20,
+      1160,
+      1225
+    ],
+    "contactSheet": "Current-AllPoses-11.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 48.1444,
+      "p85SRGBLuma": 140.8356,
+      "opaqueFractionAbove180": 0.10933071118616533,
+      "medianSaturation": 0.09905660377358491,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "큰 charcoal 옷과 낮은 wine-red lining이 배경과 같은 낮은 영역에 속한다. 얼굴/손/셔츠만 밝아 시선 초점이 명확하다.",
+    "constraints": "현재 유지 우선. pale vampire 얼굴 정체성을 배경색에 맞춰 검게 만들지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "핏빛 백작",
+    "role": "dead",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_핏빛백작_Dead.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Elite_핏빛백작.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_핏빛백작.asset",
+    "currentSha256": "5829cc08bbc4facb6c1d7482063a6c944f508c88a3c293fa50703074176c56fd",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      20,
+      474,
+      1244,
+      1178
+    ],
+    "contactSheet": "Current-AllPoses-11.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 45.8506,
+      "p85SRGBLuma": 160.55801999999997,
+      "opaqueFractionAbove180": 0.1314284839141133,
+      "medianSaturation": 0.08264462809917356,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "큰 charcoal 옷과 낮은 wine-red lining이 배경과 같은 낮은 영역에 속한다. 얼굴/손/셔츠만 밝아 시선 초점이 명확하다.",
+    "constraints": "현재 유지 우선. pale vampire 얼굴 정체성을 배경색에 맞춰 검게 만들지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "향로 망령",
+    "role": "portrait",
+    "target": "Assets/Art/Enemies/Portraits/Catalog/T_Sprite_Monster_향로망령_Portrait.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_향로망령.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_향로망령.asset",
+    "currentSha256": "8a5d85ed20b8cec3dc05d7d5a3258c8a8b0e2bc6ebd5b1de23d154537ec4950d",
+    "canvas": [
+      580,
+      580
+    ],
+    "alpha16Bounds": [
+      0,
+      26,
+      580,
+      580
+    ],
+    "contactSheet": "Current-AllPoses-13.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 61.17059999999999,
+      "p85SRGBLuma": 134.0494,
+      "opaqueFractionAbove180": 0.09402674753980475,
+      "medianSaturation": 0.07042253521126761,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "robe와 몸의 큰 면은 이미 낮은 charcoal/maroon. 얼굴의 구멍·긴 ivory 돌기·청동 향로가 작고 명확하게 읽힌다.",
+    "constraints": "현재 유지 우선. 얼굴의 밝음이 있다는 이유로 전체 재생성하지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "향로 망령",
+    "role": "idle",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_향로망령_Idle.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_향로망령.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_향로망령.asset",
+    "currentSha256": "22e5b2bdbcd3387e1414cb6e627750431ff552227e972adda946dc952b423da8",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      85,
+      37,
+      1240,
+      1228
+    ],
+    "contactSheet": "Current-AllPoses-13.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 55.5276,
+      "p85SRGBLuma": 128.0924,
+      "opaqueFractionAbove180": 0.05054738169191143,
+      "medianSaturation": 0.07246376811594203,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "robe와 몸의 큰 면은 이미 낮은 charcoal/maroon. 얼굴의 구멍·긴 ivory 돌기·청동 향로가 작고 명확하게 읽힌다.",
+    "constraints": "현재 유지 우선. 얼굴의 밝음이 있다는 이유로 전체 재생성하지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "향로 망령",
+    "role": "ready",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_향로망령_Ready.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_향로망령.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_향로망령.asset",
+    "currentSha256": "8cfad40fd948a8b96547a7d2baf64e42452935e0f0091b072cd5dd84d0a4393e",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      50,
+      43,
+      1243,
+      1224
+    ],
+    "contactSheet": "Current-AllPoses-13.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 54.9318,
+      "p85SRGBLuma": 134.8365599999999,
+      "opaqueFractionAbove180": 0.06393107472735551,
+      "medianSaturation": 0.07407407407407407,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "robe와 몸의 큰 면은 이미 낮은 charcoal/maroon. 얼굴의 구멍·긴 ivory 돌기·청동 향로가 작고 명확하게 읽힌다.",
+    "constraints": "현재 유지 우선. 얼굴의 밝음이 있다는 이유로 전체 재생성하지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "향로 망령",
+    "role": "attack",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_향로망령_Attack.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_향로망령.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_향로망령.asset",
+    "currentSha256": "95ab3365502e4a4a6124f532a7bd4e0109ab945a8bbb3c2d22a9877b6e21a2bb",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      48,
+      59,
+      1231,
+      1213
+    ],
+    "contactSheet": "Current-AllPoses-13.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 68.14439999999999,
+      "p85SRGBLuma": 148.0454,
+      "opaqueFractionAbove180": 0.09579985842515085,
+      "medianSaturation": 0.10526315789473684,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "robe와 몸의 큰 면은 이미 낮은 charcoal/maroon. 얼굴의 구멍·긴 ivory 돌기·청동 향로가 작고 명확하게 읽힌다.",
+    "constraints": "현재 유지 우선. 얼굴의 밝음이 있다는 이유로 전체 재생성하지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "향로 망령",
+    "role": "dead",
+    "target": "Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_향로망령_Dead.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_B3_Normal_향로망령.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_향로망령.asset",
+    "currentSha256": "bede9ae9cf897a5187b560709ab67b3ac5eeb58c0824be394356fdca439bf600",
+    "canvas": [
+      1254,
+      1254
+    ],
+    "alpha16Bounds": [
+      28,
+      321,
+      1231,
+      1174
+    ],
+    "contactSheet": "Current-AllPoses-13.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 60.2166,
+      "p85SRGBLuma": 146.78937999999997,
+      "opaqueFractionAbove180": 0.04680868810890164,
+      "medianSaturation": 0.07246376811594203,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "robe와 몸의 큰 면은 이미 낮은 charcoal/maroon. 얼굴의 구멍·긴 ivory 돌기·청동 향로가 작고 명확하게 읽힌다.",
+    "constraints": "현재 유지 우선. 얼굴의 밝음이 있다는 이유로 전체 재생성하지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "금먹는 두꺼비",
+    "role": "idle",
+    "target": "Assets/Art/Combat/Lore01/T_Sprite_Monster_후드행상변이_Idle.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_Special_금먹는두꺼비.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_금먹는두꺼비.asset",
+    "currentSha256": "1b1d6d7257b7aaf55d4883b0a728885fdcfb54bcb406e4a4cd9510d0f54dfca3",
+    "canvas": [
+      841,
+      841
+    ],
+    "alpha16Bounds": [
+      48,
+      327,
+      792,
+      819
+    ],
+    "contactSheet": "Current-AllPoses-14.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 55.067,
+      "p85SRGBLuma": 111.30499999999999,
+      "opaqueFractionAbove180": 0.015468830976530687,
+      "medianSaturation": 0.30612244897959184,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "dark hood/낮은 brown 가방이 큰 면을 차지한다. 녹색 팔·작은 coin과 입안만 높게 읽혀 새방에서 전신 과노출은 아니다.",
+    "constraints": "현재 유지 우선. Ready/Attack의 pale mouth는 실제 입 벌림 상태이며 형태 재설계 근거 아님.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "금먹는 두꺼비",
+    "role": "ready",
+    "target": "Assets/Art/Combat/Lore01/T_Sprite_Monster_후드행상변이_Ready.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_Special_금먹는두꺼비.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_금먹는두꺼비.asset",
+    "currentSha256": "b7bee6c5d707d1ac630e54c27fa7de37e57950e04fbfb644e8910444507ae587",
+    "canvas": [
+      806,
+      806
+    ],
+    "alpha16Bounds": [
+      47,
+      272,
+      758,
+      784
+    ],
+    "contactSheet": "Current-AllPoses-14.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 55.9948,
+      "p85SRGBLuma": 133.8994,
+      "opaqueFractionAbove180": 0.03356092391351558,
+      "medianSaturation": 0.31125827814569534,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "dark hood/낮은 brown 가방이 큰 면을 차지한다. 녹색 팔·작은 coin과 입안만 높게 읽혀 새방에서 전신 과노출은 아니다.",
+    "constraints": "현재 유지 우선. Ready/Attack의 pale mouth는 실제 입 벌림 상태이며 형태 재설계 근거 아님.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "금먹는 두꺼비",
+    "role": "attack",
+    "target": "Assets/Art/Combat/Lore01/T_Sprite_Monster_후드행상변이_Attack.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_Special_금먹는두꺼비.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_금먹는두꺼비.asset",
+    "currentSha256": "20811eb7cab7946303f1c0e261e34b0c450183d88b3db99158dc3187b25fd70c",
+    "canvas": [
+      1557,
+      1557
+    ],
+    "alpha16Bounds": [
+      81,
+      638,
+      1475,
+      1536
+    ],
+    "contactSheet": "Current-AllPoses-14.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 59.16259999999999,
+      "p85SRGBLuma": 129.3622,
+      "opaqueFractionAbove180": 0.02066669878898847,
+      "medianSaturation": 0.3939393939393939,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "dark hood/낮은 brown 가방이 큰 면을 차지한다. 녹색 팔·작은 coin과 입안만 높게 읽혀 새방에서 전신 과노출은 아니다.",
+    "constraints": "현재 유지 우선. Ready/Attack의 pale mouth는 실제 입 벌림 상태이며 형태 재설계 근거 아님.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "금먹는 두꺼비",
+    "role": "dead",
+    "target": "Assets/Art/Combat/Lore01/T_Sprite_Monster_후드행상변이_Dead.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_Special_금먹는두꺼비.asset",
+    "animation": "Assets/Data/Presentation/NativeMonsterFrames/Data_MonsterAnimation_금먹는두꺼비.asset",
+    "currentSha256": "3711104c9369292659a6c9d3c731f806f97517bd8f44617337a9eacaca643565",
+    "canvas": [
+      780,
+      780
+    ],
+    "alpha16Bounds": [
+      45,
+      393,
+      735,
+      759
+    ],
+    "contactSheet": "Current-AllPoses-14.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 55.9948,
+      "p85SRGBLuma": 115.89049999999963,
+      "opaqueFractionAbove180": 0.030927648157212523,
+      "medianSaturation": 0.27941176470588236,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "dark hood/낮은 brown 가방이 큰 면을 차지한다. 녹색 팔·작은 coin과 입안만 높게 읽혀 새방에서 전신 과노출은 아니다.",
+    "constraints": "현재 유지 우선. Ready/Attack의 pale mouth는 실제 입 벌림 상태이며 형태 재설계 근거 아님.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "회수꾼 도적",
+    "role": "idle",
+    "target": "Assets/Art/Combat/Lore01/T_Sprite_Monster_회수꾼도적_Idle.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_Special_회수꾼도적.asset",
+    "animation": "Assets/Data/Presentation/Animations/Data_MonsterAnimation_회수꾼도적.asset",
+    "currentSha256": "ab46eee451263543e6ff080cc67568a312a038c4cf43cd4a3c09d9d25a7c09cf",
+    "canvas": [
+      609,
+      609
+    ],
+    "alpha16Bounds": [
+      156,
+      55,
+      451,
+      587
+    ],
+    "contactSheet": "Current-AllPoses-15.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 53.2126,
+      "p85SRGBLuma": 76.49439999999998,
+      "opaqueFractionAbove180": 0.03180120298376085,
+      "medianSaturation": 0.07547169811320754,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "큰 charcoal hood/옷과 낮은 brown mantle가 새B1의 큰 명도 영역에 들어간다. 얼굴/손/검날만 밝아 초점이 분리된다.",
+    "constraints": "현재 유지 우선. 옷 주름·그립·칼·얼굴·포즈를 재설계하거나 더럽게 만들지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "회수꾼 도적",
+    "role": "ready",
+    "target": "Assets/Art/Combat/Lore01/T_Sprite_Monster_회수꾼도적_Ready.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_Special_회수꾼도적.asset",
+    "animation": "Assets/Data/Presentation/Animations/Data_MonsterAnimation_회수꾼도적.asset",
+    "currentSha256": "3cf7b5ce9dcbf6be4163e8e8d44f7b35f8f286c223a6f1835b07740a60b6cf20",
+    "canvas": [
+      537,
+      537
+    ],
+    "alpha16Bounds": [
+      34,
+      66,
+      502,
+      515
+    ],
+    "contactSheet": "Current-AllPoses-15.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 48.2126,
+      "p85SRGBLuma": 77.2818,
+      "opaqueFractionAbove180": 0.025145203284598436,
+      "medianSaturation": 0.19718309859154928,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "큰 charcoal hood/옷과 낮은 brown mantle가 새B1의 큰 명도 영역에 들어간다. 얼굴/손/검날만 밝아 초점이 분리된다.",
+    "constraints": "현재 유지 우선. 옷 주름·그립·칼·얼굴·포즈를 재설계하거나 더럽게 만들지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "회수꾼 도적",
+    "role": "attack",
+    "target": "Assets/Art/Combat/Lore01/T_Sprite_Monster_회수꾼도적_Attack.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_Special_회수꾼도적.asset",
+    "animation": "Assets/Data/Presentation/Animations/Data_MonsterAnimation_회수꾼도적.asset",
+    "currentSha256": "11b010b1ffa533274fe235273a1a753741839e5f988c71b673ed26d90a9e6bed",
+    "canvas": [
+      532,
+      532
+    ],
+    "alpha16Bounds": [
+      62,
+      48,
+      470,
+      510
+    ],
+    "contactSheet": "Current-AllPoses-15.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 48.2126,
+      "p85SRGBLuma": 79.9696,
+      "opaqueFractionAbove180": 0.04875012087805822,
+      "medianSaturation": 0.08333333333333333,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "큰 charcoal hood/옷과 낮은 brown mantle가 새B1의 큰 명도 영역에 들어간다. 얼굴/손/검날만 밝아 초점이 분리된다.",
+    "constraints": "현재 유지 우선. 옷 주름·그립·칼·얼굴·포즈를 재설계하거나 더럽게 만들지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  },
+  {
+    "monster": "회수꾼 도적",
+    "role": "dead",
+    "target": "Assets/Art/Combat/Lore01/T_Sprite_Monster_회수꾼도적_Dead.png",
+    "data": "Assets/Data/Combat/Monsters/Data_Monster_Special_회수꾼도적.asset",
+    "animation": "Assets/Data/Presentation/Animations/Data_MonsterAnimation_회수꾼도적.asset",
+    "currentSha256": "75bddbb0b14208877d516a9f60ab5c5b33acd6e28db232393759199ca9a994a4",
+    "canvas": [
+      677,
+      677
+    ],
+    "alpha16Bounds": [
+      40,
+      409,
+      635,
+      655
+    ],
+    "contactSheet": "Current-AllPoses-15.jpg",
+    "diagnostic": {
+      "medianSRGBLuma": 58.127199999999995,
+      "p85SRGBLuma": 79.8474,
+      "opaqueFractionAbove180": 0.03280869614448282,
+      "medianSaturation": 0.25882352941176473,
+      "limitation": "Source-only statistics ignore display scale, lighting/material meaning, transparent geometry and runtime tint; no automated pass/fail."
+    },
+    "priority": "KEEP-current",
+    "finding": "큰 charcoal hood/옷과 낮은 brown mantle가 새B1의 큰 명도 영역에 들어간다. 얼굴/손/검날만 밝아 초점이 분리된다.",
+    "constraints": "현재 유지 우선. 옷 주름·그립·칼·얼굴·포즈를 재설계하거나 더럽게 만들지 않음.",
+    "action": "Preserve current painting unless actual runtime reveals a specific issue"
+  }
+]

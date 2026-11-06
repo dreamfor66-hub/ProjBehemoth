@@ -1,0 +1,2957 @@
+{
+  "eventCount": 26,
+  "activeEventCount": 18,
+  "events": [
+    {
+      "id": "StrayDog",
+      "name": "회수표를 단 개",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Dungeon\\Events\\Data_Event_회수표를_단_개.asset",
+      "excluded": false,
+      "weight": 1,
+      "kind": 2,
+      "illustration": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_다친강아지_Front.png",
+      "worldObject": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_다친강아지.asset",
+      "pages": 2
+    },
+    {
+      "id": "Symbiosis",
+      "name": "두 번째 맥박",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Dungeon\\Events\\Data_Event_두_번째_맥박.asset",
+      "excluded": true,
+      "weight": 1,
+      "kind": null,
+      "illustration": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\UI\\Events\\T_UI_Event_Mirror.png",
+      "worldObject": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_씨앗.asset",
+      "pages": 1
+    },
+    {
+      "id": "Mirror",
+      "name": "거울이 먼저 벤다",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Dungeon\\Events\\Data_Event_거울이_먼저_벤다.asset",
+      "excluded": true,
+      "weight": 1,
+      "kind": 0,
+      "illustration": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Mirror_Front.png",
+      "worldObject": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_거울.asset",
+      "pages": 4
+    },
+    {
+      "id": "Contract",
+      "name": "지워지지 않는 서약",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Dungeon\\Events\\Data_Event_지워지지_않는_서약.asset",
+      "excluded": true,
+      "weight": 1,
+      "kind": 0,
+      "illustration": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_붉은계약서_Front.png",
+      "worldObject": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_붉은계약서.asset",
+      "pages": 1
+    },
+    {
+      "id": "Pilgrim",
+      "name": "짐 하나만 부탁하네",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Dungeon\\Events\\Data_Event_짐_하나만_부탁하네.asset",
+      "excluded": false,
+      "weight": 0.35,
+      "kind": 1,
+      "illustration": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_이름돌의순례자_Front.png",
+      "worldObject": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_이름돌의순례자.asset",
+      "pages": 1
+    },
+    {
+      "id": "LostBeliever",
+      "name": "그 돌에 적힌 이름",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Dungeon\\Events\\Data_Event_그_돌에_적힌_이름.asset",
+      "excluded": false,
+      "weight": 0.35,
+      "kind": 1,
+      "illustration": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_유품을찾는소년_Front.png",
+      "worldObject": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_유품을찾는소년.asset",
+      "pages": 3
+    },
+    {
+      "id": "Hourglass",
+      "name": "내일의 한숨",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Dungeon\\Events\\Data_Event_내일의_한숨.asset",
+      "excluded": true,
+      "weight": 1,
+      "kind": null,
+      "illustration": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\UI\\Events\\T_UI_Event_Mirror.png",
+      "worldObject": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_모래시계.asset",
+      "pages": 2
+    },
+    {
+      "id": "StormBottle",
+      "name": "번개를 파는 행상",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Dungeon\\Events\\Data_Event_번개를_파는_행상.asset",
+      "excluded": false,
+      "weight": 0.35,
+      "kind": 1,
+      "illustration": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_번개병장수_Front.png",
+      "worldObject": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_번개병장수.asset",
+      "pages": 1
+    },
+    {
+      "id": "AmberSeed",
+      "name": "돌틈의 핏덩이",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Dungeon\\Events\\Data_Event_돌틈의_핏덩이.asset",
+      "excluded": false,
+      "weight": 1,
+      "kind": 0,
+      "illustration": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Fruit_Front.png",
+      "worldObject": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_유리덮개.asset",
+      "pages": 1
+    },
+    {
+      "id": "Bell",
+      "name": "소리 나는 쪽을 받쳐라",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Dungeon\\Events\\Data_Event_소리_나는_쪽을_받쳐라.asset",
+      "excluded": true,
+      "weight": 1,
+      "kind": null,
+      "illustration": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\UI\\Events\\T_UI_Event_Mirror.png",
+      "worldObject": "None",
+      "pages": 3
+    },
+    {
+      "id": "Banner",
+      "name": "깃발을 지키는 짐승",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Dungeon\\Events\\Data_Event_깃발을_지키는_짐승.asset",
+      "excluded": false,
+      "weight": 1,
+      "kind": 3,
+      "illustration": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Monster_깃발곁의가시등짐승_Front.png",
+      "worldObject": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_깃발곁의가시등짐승.asset",
+      "pages": 1
+    },
+    {
+      "id": "Tooth",
+      "name": "금니패를 파는 중개인",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Dungeon\\Events\\Data_Event_금니패를_파는_중개인.asset",
+      "excluded": false,
+      "weight": 0.35,
+      "kind": 1,
+      "illustration": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_금니의도박꾼_Front.png",
+      "worldObject": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_금니의도박꾼.asset",
+      "pages": 1
+    },
+    {
+      "id": "Training",
+      "name": "어디까지 풀 것인가",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Dungeon\\Events\\Data_Event_어디까지_풀_것인가.asset",
+      "excluded": false,
+      "weight": 1,
+      "kind": 3,
+      "illustration": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_묶인훈련인형_Front.png",
+      "worldObject": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_묶인훈련인형.asset",
+      "pages": 1
+    },
+    {
+      "id": "Scholar",
+      "name": "봉인된 교범",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Dungeon\\Events\\Data_Event_봉인된_교범.asset",
+      "excluded": false,
+      "weight": 1,
+      "kind": 0,
+      "illustration": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Book_Front.png",
+      "worldObject": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_떠있는책.asset",
+      "pages": 1
+    },
+    {
+      "id": "Forge",
+      "name": "날이 아니라 버릇을 간다",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Dungeon\\Events\\Data_Event_날이_아니라_버릇을_간다.asset",
+      "excluded": true,
+      "weight": 1,
+      "kind": null,
+      "illustration": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\UI\\Events\\T_UI_Event_Mirror.png",
+      "worldObject": "None",
+      "pages": 2
+    },
+    {
+      "id": "Well",
+      "name": "침하하는 급료고",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Dungeon\\Events\\Data_Event_침하하는_급료고.asset",
+      "excluded": false,
+      "weight": 1,
+      "kind": 0,
+      "illustration": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_저주받은금고_Front.png",
+      "worldObject": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_저주받은금고.asset",
+      "pages": 1
+    },
+    {
+      "id": "Investment",
+      "name": "운반틀의 저당",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Dungeon\\Events\\Data_Event_운반틀의_저당.asset",
+      "excluded": false,
+      "weight": 0.35,
+      "kind": 1,
+      "illustration": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_예약받는짐꾼_Front.png",
+      "worldObject": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_예약받는짐꾼.asset",
+      "pages": 1
+    },
+    {
+      "id": "Delivery",
+      "name": "예약자의 표식",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Dungeon\\Events\\Data_Event_예약자의_표식.asset",
+      "excluded": false,
+      "weight": 5,
+      "kind": 0,
+      "illustration": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_표식붙은두꾸러미_Front.png",
+      "worldObject": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_표식붙은두꾸러미.asset",
+      "pages": 1
+    },
+    {
+      "id": "MasterTrial",
+      "name": "문이 이름을 틀리게 부른다",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Dungeon\\Events\\Data_Event_문이_이름을_틀리게_부른다.asset",
+      "excluded": true,
+      "weight": 0.3,
+      "kind": null,
+      "illustration": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\UI\\Events\\T_UI_Event_Pilgrim.png",
+      "worldObject": "None",
+      "pages": 3
+    },
+    {
+      "id": "Shelter",
+      "name": "끊어진 호위",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Dungeon\\Events\\Data_Event_끊어진_호위.asset",
+      "excluded": false,
+      "weight": 0.35,
+      "kind": 1,
+      "illustration": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_버려진호위용병_Front.png",
+      "worldObject": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_버려진호위용병.asset",
+      "pages": 1
+    },
+    {
+      "id": "MagicTeacherFirst",
+      "name": "귀환로의 측량사",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Dungeon\\Events\\Data_Event_귀환로의_측량사.asset",
+      "excluded": false,
+      "weight": 0.6,
+      "kind": 1,
+      "illustration": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_길위의노마법사_Front.png",
+      "worldObject": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_길위의노마법사.asset",
+      "pages": 5
+    },
+    {
+      "id": "MagicTeacherReturn",
+      "name": "성장한 제자",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Dungeon\\Events\\Data_Event_성장한_제자.asset",
+      "excluded": false,
+      "weight": 0.8,
+      "kind": 1,
+      "illustration": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_노마법사의펼친책_Front.png",
+      "worldObject": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_노마법사의펼친책.asset",
+      "pages": 13
+    },
+    {
+      "id": "MagicTeacherAdvanced",
+      "name": "지팡이 끝의 수업",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Dungeon\\Events\\Data_Event_지팡이_끝의_수업.asset",
+      "excluded": false,
+      "weight": 0.8,
+      "kind": 1,
+      "illustration": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_노마법사의수정지팡이_Front.png",
+      "worldObject": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_노마법사의수정지팡이.asset",
+      "pages": 3
+    },
+    {
+      "id": "QuietPrayer",
+      "name": "꺼진 기도",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Dungeon\\Events\\Data_Event_꺼진_기도.asset",
+      "excluded": false,
+      "weight": 0.35,
+      "kind": 1,
+      "illustration": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_절망한성직자_SeatedFront.png",
+      "worldObject": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_성직자.asset",
+      "pages": 1
+    },
+    {
+      "id": "RecoveryCutpurse",
+      "name": "이름 없는 회수표",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Dungeon\\Events\\Data_Event_이름_없는_회수표.asset",
+      "excluded": false,
+      "weight": 1.2,
+      "kind": 3,
+      "illustration": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Monster_회수꾼도적_Front.png",
+      "worldObject": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_회수꾼도적.asset",
+      "pages": 1
+    },
+    {
+      "id": "SalvageTrap",
+      "name": "끊어진 회수선",
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Dungeon\\Events\\Data_Event_끊어진_회수선.asset",
+      "excluded": true,
+      "weight": 1,
+      "kind": 0,
+      "illustration": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_회수대의쇠덫_front.png",
+      "worldObject": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_회수대의쇠덫.asset",
+      "pages": 4
+    }
+  ],
+  "worlds": [
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_다친강아지.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_다친강아지_Front.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_다친강아지_Side.png"
+        },
+        {
+          "field": "rear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_다친강아지_Rear.png"
+        },
+        {
+          "field": "usedFront",
+          "path": null
+        },
+        {
+          "field": "usedSide",
+          "path": null
+        },
+        {
+          "field": "usedRear",
+          "path": null
+        }
+      ],
+      "height": 185
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_이름돌의순례자.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_이름돌의순례자_Front.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_이름돌의순례자_Side.png"
+        },
+        {
+          "field": "rear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_이름돌의순례자_Rear.png"
+        },
+        {
+          "field": "usedFront",
+          "path": null
+        },
+        {
+          "field": "usedSide",
+          "path": null
+        },
+        {
+          "field": "usedRear",
+          "path": null
+        }
+      ],
+      "height": 400
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_유품을찾는소년.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_유품을찾는소년_Front.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_유품을찾는소년_Side.png"
+        },
+        {
+          "field": "rear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_유품을찾는소년_Rear.png"
+        },
+        {
+          "field": "usedFront",
+          "path": null
+        },
+        {
+          "field": "usedSide",
+          "path": null
+        },
+        {
+          "field": "usedRear",
+          "path": null
+        }
+      ],
+      "height": 300
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_번개병장수.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_번개병장수_Front.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_번개병장수_Side.png"
+        },
+        {
+          "field": "rear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_번개병장수_Rear.png"
+        },
+        {
+          "field": "usedFront",
+          "path": null
+        },
+        {
+          "field": "usedSide",
+          "path": null
+        },
+        {
+          "field": "usedRear",
+          "path": null
+        }
+      ],
+      "height": 400
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_유리덮개.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Fruit_Front.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Fruit_Side.png"
+        },
+        {
+          "field": "rear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Fruit_Rear.png"
+        },
+        {
+          "field": "usedFront",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Fruit_UsedFront.png"
+        },
+        {
+          "field": "usedSide",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Fruit_UsedSide.png"
+        },
+        {
+          "field": "usedRear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Fruit_UsedRear.png"
+        }
+      ],
+      "height": 400
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_깃발곁의가시등짐승.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Monster_깃발곁의가시등짐승_Front.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Monster_깃발곁의가시등짐승_Side.png"
+        },
+        {
+          "field": "rear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Monster_깃발곁의가시등짐승_Rear.png"
+        },
+        {
+          "field": "usedFront",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Monster_깃발곁의가시등짐승_UsedFront.png"
+        },
+        {
+          "field": "usedSide",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Monster_깃발곁의가시등짐승_UsedFront.png"
+        },
+        {
+          "field": "usedRear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Monster_깃발곁의가시등짐승_UsedFront.png"
+        }
+      ],
+      "height": 350
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_금니의도박꾼.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_금니의도박꾼_Front.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_금니의도박꾼_Side.png"
+        },
+        {
+          "field": "rear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_금니의도박꾼_Rear.png"
+        },
+        {
+          "field": "usedFront",
+          "path": null
+        },
+        {
+          "field": "usedSide",
+          "path": null
+        },
+        {
+          "field": "usedRear",
+          "path": null
+        }
+      ],
+      "height": 350
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_묶인훈련인형.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_묶인훈련인형_Front.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_묶인훈련인형_Side.png"
+        },
+        {
+          "field": "rear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_묶인훈련인형_Rear.png"
+        },
+        {
+          "field": "usedFront",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_묶인훈련인형_UsedFront.png"
+        },
+        {
+          "field": "usedSide",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_묶인훈련인형_UsedSide.png"
+        },
+        {
+          "field": "usedRear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_묶인훈련인형_UsedRear.png"
+        }
+      ],
+      "height": 350
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_묶인훈련인형_소진.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_묶인훈련인형_UsedFront.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_묶인훈련인형_UsedSide.png"
+        },
+        {
+          "field": "rear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_묶인훈련인형_UsedRear.png"
+        },
+        {
+          "field": "usedFront",
+          "path": null
+        },
+        {
+          "field": "usedSide",
+          "path": null
+        },
+        {
+          "field": "usedRear",
+          "path": null
+        }
+      ],
+      "height": 330
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_떠있는책.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Book_Front.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Book_Side.png"
+        },
+        {
+          "field": "rear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Book_Rear.png"
+        },
+        {
+          "field": "usedFront",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Book_UsedFront.png"
+        },
+        {
+          "field": "usedSide",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Book_UsedSide.png"
+        },
+        {
+          "field": "usedRear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Book_UsedRear.png"
+        }
+      ],
+      "height": 300
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_저주받은금고.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_저주받은금고_Front.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_저주받은금고_Side.png"
+        },
+        {
+          "field": "rear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_저주받은금고_Rear.png"
+        },
+        {
+          "field": "usedFront",
+          "path": null
+        },
+        {
+          "field": "usedSide",
+          "path": null
+        },
+        {
+          "field": "usedRear",
+          "path": null
+        }
+      ],
+      "height": 290
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_급료고의빈배수구.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_급료고의빈배수구_front.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_급료고의빈배수구_side.png"
+        },
+        {
+          "field": "rear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_급료고의빈배수구_rear.png"
+        },
+        {
+          "field": "usedFront",
+          "path": null
+        },
+        {
+          "field": "usedSide",
+          "path": null
+        },
+        {
+          "field": "usedRear",
+          "path": null
+        }
+      ],
+      "height": 130.41618
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_예약받는짐꾼.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_예약받는짐꾼_Front.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_예약받는짐꾼_Side.png"
+        },
+        {
+          "field": "rear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_예약받는짐꾼_Rear.png"
+        },
+        {
+          "field": "usedFront",
+          "path": null
+        },
+        {
+          "field": "usedSide",
+          "path": null
+        },
+        {
+          "field": "usedRear",
+          "path": null
+        }
+      ],
+      "height": 400
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_표식붙은두꾸러미.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_표식붙은두꾸러미_Front.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_표식붙은두꾸러미_Side.png"
+        },
+        {
+          "field": "rear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_표식붙은두꾸러미_Rear.png"
+        },
+        {
+          "field": "usedFront",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_표식붙은두꾸러미_UsedFront.png"
+        },
+        {
+          "field": "usedSide",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_표식붙은두꾸러미_UsedSide.png"
+        },
+        {
+          "field": "usedRear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_표식붙은두꾸러미_UsedRear.png"
+        }
+      ],
+      "height": 180
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_버려진호위용병.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_버려진호위용병_Front.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_버려진호위용병_Side.png"
+        },
+        {
+          "field": "rear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_버려진호위용병_Rear.png"
+        },
+        {
+          "field": "usedFront",
+          "path": null
+        },
+        {
+          "field": "usedSide",
+          "path": null
+        },
+        {
+          "field": "usedRear",
+          "path": null
+        }
+      ],
+      "height": 340
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_길위의노마법사.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_길위의노마법사_Front.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_길위의노마법사_Side.png"
+        },
+        {
+          "field": "rear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_길위의노마법사_Rear.png"
+        },
+        {
+          "field": "usedFront",
+          "path": null
+        },
+        {
+          "field": "usedSide",
+          "path": null
+        },
+        {
+          "field": "usedRear",
+          "path": null
+        }
+      ],
+      "height": 400
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_노마법사의펼친책.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_노마법사의펼친책_Front.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_노마법사의펼친책_Side.png"
+        },
+        {
+          "field": "rear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_노마법사의펼친책_Rear.png"
+        },
+        {
+          "field": "usedFront",
+          "path": null
+        },
+        {
+          "field": "usedSide",
+          "path": null
+        },
+        {
+          "field": "usedRear",
+          "path": null
+        }
+      ],
+      "height": 400
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_노마법사의수정지팡이.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_노마법사의수정지팡이_Front.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_노마법사의수정지팡이_Side.png"
+        },
+        {
+          "field": "rear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_노마법사의수정지팡이_Rear.png"
+        },
+        {
+          "field": "usedFront",
+          "path": null
+        },
+        {
+          "field": "usedSide",
+          "path": null
+        },
+        {
+          "field": "usedRear",
+          "path": null
+        }
+      ],
+      "height": 400
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_성직자.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_절망한성직자_SeatedFront.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_절망한성직자_SeatedSide.png"
+        },
+        {
+          "field": "rear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_절망한성직자_SeatedRear.png"
+        },
+        {
+          "field": "usedFront",
+          "path": null
+        },
+        {
+          "field": "usedSide",
+          "path": null
+        },
+        {
+          "field": "usedRear",
+          "path": null
+        }
+      ],
+      "height": 280
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_회수꾼도적.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Monster_회수꾼도적_Front.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Monster_회수꾼도적_Side.png"
+        },
+        {
+          "field": "rear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Monster_회수꾼도적_Rear.png"
+        },
+        {
+          "field": "usedFront",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Monster_회수꾼도적_Dead.png"
+        },
+        {
+          "field": "usedSide",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Monster_회수꾼도적_Dead.png"
+        },
+        {
+          "field": "usedRear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Monster_회수꾼도적_Dead.png"
+        }
+      ],
+      "height": 400
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_상자.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Chest_Front.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Chest_Side.png"
+        },
+        {
+          "field": "rear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Chest_Rear.png"
+        },
+        {
+          "field": "usedFront",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Chest_UsedFront.png"
+        },
+        {
+          "field": "usedSide",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Chest_UsedSide.png"
+        },
+        {
+          "field": "usedRear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Chest_UsedRear.png"
+        }
+      ],
+      "height": 250
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_여신상.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Goddess_Front.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Goddess_Side.png"
+        },
+        {
+          "field": "rear",
+          "path": null
+        },
+        {
+          "field": "usedFront",
+          "path": null
+        },
+        {
+          "field": "usedSide",
+          "path": null
+        },
+        {
+          "field": "usedRear",
+          "path": null
+        }
+      ],
+      "height": 550
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_분수.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Fountain_Front.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Fountain_Side.png"
+        },
+        {
+          "field": "rear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_분수_rear.png"
+        },
+        {
+          "field": "usedFront",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Fountain_UsedFront.png"
+        },
+        {
+          "field": "usedSide",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Fountain_UsedSide.png"
+        },
+        {
+          "field": "usedRear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_분수_usedRear.png"
+        }
+      ],
+      "height": 260
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_상인.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_행상_SeatedFront.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_행상_SeatedSide.png"
+        },
+        {
+          "field": "rear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_행상_SeatedRear.png"
+        },
+        {
+          "field": "usedFront",
+          "path": null
+        },
+        {
+          "field": "usedSide",
+          "path": null
+        },
+        {
+          "field": "usedRear",
+          "path": null
+        }
+      ],
+      "height": 340
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_남겨진짐.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_행상_SeatedUsedFront.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_행상_SeatedUsedSide.png"
+        },
+        {
+          "field": "rear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_행상_SeatedUsedRear.png"
+        },
+        {
+          "field": "usedFront",
+          "path": null
+        },
+        {
+          "field": "usedSide",
+          "path": null
+        },
+        {
+          "field": "usedRear",
+          "path": null
+        }
+      ],
+      "height": 160
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_야영지.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Camp_Front.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Camp_Side.png"
+        },
+        {
+          "field": "rear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Camp_Rear.png"
+        },
+        {
+          "field": "usedFront",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Camp_UsedFront.png"
+        },
+        {
+          "field": "usedSide",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Camp_UsedSide.png"
+        },
+        {
+          "field": "usedRear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Camp_UsedRear.png"
+        }
+      ],
+      "height": 190
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_열쇠.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Key_Front.png"
+        },
+        {
+          "field": "side",
+          "path": null
+        },
+        {
+          "field": "rear",
+          "path": null
+        },
+        {
+          "field": "usedFront",
+          "path": null
+        },
+        {
+          "field": "usedSide",
+          "path": null
+        },
+        {
+          "field": "usedRear",
+          "path": null
+        }
+      ],
+      "height": 40
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_벽장치.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Mechanism_Front.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Mechanism_Side.png"
+        },
+        {
+          "field": "rear",
+          "path": null
+        },
+        {
+          "field": "usedFront",
+          "path": null
+        },
+        {
+          "field": "usedSide",
+          "path": null
+        },
+        {
+          "field": "usedRear",
+          "path": null
+        }
+      ],
+      "height": 220
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_잠긴문.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Door_Front.png"
+        },
+        {
+          "field": "side",
+          "path": null
+        },
+        {
+          "field": "rear",
+          "path": null
+        },
+        {
+          "field": "usedFront",
+          "path": null
+        },
+        {
+          "field": "usedSide",
+          "path": null
+        },
+        {
+          "field": "usedRear",
+          "path": null
+        }
+      ],
+      "height": 580
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_나무상자.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Crate_Front.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Crate_Side.png"
+        },
+        {
+          "field": "rear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Crate_Rear.png"
+        },
+        {
+          "field": "usedFront",
+          "path": null
+        },
+        {
+          "field": "usedSide",
+          "path": null
+        },
+        {
+          "field": "usedRear",
+          "path": null
+        }
+      ],
+      "height": 185
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_비밀벽.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Angular\\Restoration01\\B1-Walls.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Angular\\Restoration01\\B1-Walls.png"
+        },
+        {
+          "field": "rear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Angular\\Restoration01\\B1-Walls.png"
+        },
+        {
+          "field": "usedFront",
+          "path": null
+        },
+        {
+          "field": "usedSide",
+          "path": null
+        },
+        {
+          "field": "usedRear",
+          "path": null
+        }
+      ],
+      "height": 270
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_엘리트입구.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_엘리트입구.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_엘리트입구.png"
+        },
+        {
+          "field": "rear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_엘리트입구.png"
+        },
+        {
+          "field": "usedFront",
+          "path": null
+        },
+        {
+          "field": "usedSide",
+          "path": null
+        },
+        {
+          "field": "usedRear",
+          "path": null
+        }
+      ],
+      "height": 400
+    },
+    {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Data\\Presentation\\Exploration\\Data_RoomObject_보스입구.asset",
+      "fields": [
+        {
+          "field": "front",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_보스입구.png"
+        },
+        {
+          "field": "side",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_보스입구.png"
+        },
+        {
+          "field": "rear",
+          "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_보스입구.png"
+        },
+        {
+          "field": "usedFront",
+          "path": null
+        },
+        {
+          "field": "usedSide",
+          "path": null
+        },
+        {
+          "field": "usedRear",
+          "path": null
+        }
+      ],
+      "height": 400
+    }
+  ],
+  "images": {
+    "Art\\World\\Exploration\\T_Sprite_Character_다친강아지_Front.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_다친강아지_Front.png",
+      "owners": [
+        {
+          "owner": "StrayDog",
+          "role": "illustration"
+        },
+        {
+          "owner": "Data_RoomObject_다친강아지",
+          "role": "front"
+        },
+        {
+          "owner": "StrayDog",
+          "role": "page illustration"
+        },
+        {
+          "owner": "StrayDog",
+          "role": "page illustration"
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_다친강아지_Side.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_다친강아지_Side.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_다친강아지",
+          "role": "side"
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_다친강아지_Rear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_다친강아지_Rear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_다친강아지",
+          "role": "rear"
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_이름돌의순례자_Front.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_이름돌의순례자_Front.png",
+      "owners": [
+        {
+          "owner": "Pilgrim",
+          "role": "illustration"
+        },
+        {
+          "owner": "Data_RoomObject_이름돌의순례자",
+          "role": "front"
+        },
+        {
+          "owner": "Pilgrim",
+          "role": "page illustration"
+        }
+      ],
+      "size": [
+        533,
+        1020
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_이름돌의순례자_Side.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_이름돌의순례자_Side.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_이름돌의순례자",
+          "role": "side"
+        }
+      ],
+      "size": [
+        408,
+        1013
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_이름돌의순례자_Rear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_이름돌의순례자_Rear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_이름돌의순례자",
+          "role": "rear"
+        }
+      ],
+      "size": [
+        483,
+        1016
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_유품을찾는소년_Front.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_유품을찾는소년_Front.png",
+      "owners": [
+        {
+          "owner": "LostBeliever",
+          "role": "illustration"
+        },
+        {
+          "owner": "Data_RoomObject_유품을찾는소년",
+          "role": "front"
+        },
+        {
+          "owner": "LostBeliever",
+          "role": "page illustration"
+        },
+        {
+          "owner": "LostBeliever",
+          "role": "page illustration"
+        },
+        {
+          "owner": "LostBeliever",
+          "role": "page illustration"
+        }
+      ],
+      "size": [
+        604,
+        968
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_유품을찾는소년_Side.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_유품을찾는소년_Side.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_유품을찾는소년",
+          "role": "side"
+        }
+      ],
+      "size": [
+        579,
+        1009
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_유품을찾는소년_Rear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_유품을찾는소년_Rear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_유품을찾는소년",
+          "role": "rear"
+        }
+      ],
+      "size": [
+        493,
+        1003
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_번개병장수_Front.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_번개병장수_Front.png",
+      "owners": [
+        {
+          "owner": "StormBottle",
+          "role": "illustration"
+        },
+        {
+          "owner": "Data_RoomObject_번개병장수",
+          "role": "front"
+        },
+        {
+          "owner": "StormBottle",
+          "role": "page illustration"
+        }
+      ],
+      "size": [
+        899,
+        1748
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_번개병장수_Side.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_번개병장수_Side.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_번개병장수",
+          "role": "side"
+        }
+      ],
+      "size": [
+        852,
+        1846
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_번개병장수_Rear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_번개병장수_Rear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_번개병장수",
+          "role": "rear"
+        }
+      ],
+      "size": [
+        440,
+        887
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Fruit_Front.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Fruit_Front.png",
+      "owners": [
+        {
+          "owner": "AmberSeed",
+          "role": "illustration"
+        },
+        {
+          "owner": "Data_RoomObject_유리덮개",
+          "role": "front"
+        },
+        {
+          "owner": "AmberSeed",
+          "role": "page illustration"
+        }
+      ],
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Fruit_Side.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Fruit_Side.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_유리덮개",
+          "role": "side"
+        }
+      ],
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Fruit_Rear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Fruit_Rear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_유리덮개",
+          "role": "rear"
+        }
+      ],
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Fruit_UsedFront.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Fruit_UsedFront.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_유리덮개",
+          "role": "usedFront"
+        }
+      ],
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Fruit_UsedSide.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Fruit_UsedSide.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_유리덮개",
+          "role": "usedSide"
+        }
+      ],
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Fruit_UsedRear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Fruit_UsedRear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_유리덮개",
+          "role": "usedRear"
+        }
+      ],
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Monster_깃발곁의가시등짐승_Front.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Monster_깃발곁의가시등짐승_Front.png",
+      "owners": [
+        {
+          "owner": "Banner",
+          "role": "illustration"
+        },
+        {
+          "owner": "Data_RoomObject_깃발곁의가시등짐승",
+          "role": "front"
+        },
+        {
+          "owner": "Banner",
+          "role": "page illustration"
+        }
+      ],
+      "size": [
+        766,
+        715
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Monster_깃발곁의가시등짐승_Side.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Monster_깃발곁의가시등짐승_Side.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_깃발곁의가시등짐승",
+          "role": "side"
+        }
+      ],
+      "size": [
+        856,
+        707
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Monster_깃발곁의가시등짐승_Rear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Monster_깃발곁의가시등짐승_Rear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_깃발곁의가시등짐승",
+          "role": "rear"
+        }
+      ],
+      "size": [
+        731,
+        711
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Monster_깃발곁의가시등짐승_UsedFront.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Monster_깃발곁의가시등짐승_UsedFront.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_깃발곁의가시등짐승",
+          "role": "usedFront"
+        },
+        {
+          "owner": "Data_RoomObject_깃발곁의가시등짐승",
+          "role": "usedSide"
+        },
+        {
+          "owner": "Data_RoomObject_깃발곁의가시등짐승",
+          "role": "usedRear"
+        }
+      ],
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_금니의도박꾼_Front.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_금니의도박꾼_Front.png",
+      "owners": [
+        {
+          "owner": "Tooth",
+          "role": "illustration"
+        },
+        {
+          "owner": "Data_RoomObject_금니의도박꾼",
+          "role": "front"
+        },
+        {
+          "owner": "Tooth",
+          "role": "page illustration"
+        }
+      ],
+      "size": [
+        1063,
+        1479
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_금니의도박꾼_Side.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_금니의도박꾼_Side.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_금니의도박꾼",
+          "role": "side"
+        }
+      ],
+      "size": [
+        1029,
+        1528
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_금니의도박꾼_Rear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_금니의도박꾼_Rear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_금니의도박꾼",
+          "role": "rear"
+        }
+      ],
+      "size": [
+        576,
+        932
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_묶인훈련인형_Front.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_묶인훈련인형_Front.png",
+      "owners": [
+        {
+          "owner": "Training",
+          "role": "illustration"
+        },
+        {
+          "owner": "Data_RoomObject_묶인훈련인형",
+          "role": "front"
+        },
+        {
+          "owner": "Training",
+          "role": "page illustration"
+        }
+      ],
+      "size": [
+        604,
+        574
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_묶인훈련인형_Side.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_묶인훈련인형_Side.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_묶인훈련인형",
+          "role": "side"
+        }
+      ],
+      "size": [
+        498,
+        608
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_묶인훈련인형_Rear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_묶인훈련인형_Rear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_묶인훈련인형",
+          "role": "rear"
+        }
+      ],
+      "size": [
+        577,
+        574
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_묶인훈련인형_UsedFront.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_묶인훈련인형_UsedFront.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_묶인훈련인형",
+          "role": "usedFront"
+        },
+        {
+          "owner": "Data_RoomObject_묶인훈련인형_소진",
+          "role": "front"
+        }
+      ],
+      "size": [
+        582,
+        513
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_묶인훈련인형_UsedSide.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_묶인훈련인형_UsedSide.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_묶인훈련인형",
+          "role": "usedSide"
+        },
+        {
+          "owner": "Data_RoomObject_묶인훈련인형_소진",
+          "role": "side"
+        }
+      ],
+      "size": [
+        487,
+        516
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_묶인훈련인형_UsedRear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_묶인훈련인형_UsedRear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_묶인훈련인형",
+          "role": "usedRear"
+        },
+        {
+          "owner": "Data_RoomObject_묶인훈련인형_소진",
+          "role": "rear"
+        }
+      ],
+      "size": [
+        541,
+        512
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Book_Front.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Book_Front.png",
+      "owners": [
+        {
+          "owner": "Scholar",
+          "role": "illustration"
+        },
+        {
+          "owner": "Data_RoomObject_떠있는책",
+          "role": "front"
+        },
+        {
+          "owner": "Scholar",
+          "role": "page illustration"
+        }
+      ],
+      "size": [
+        1374,
+        1145
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Book_Side.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Book_Side.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_떠있는책",
+          "role": "side"
+        }
+      ],
+      "size": [
+        1374,
+        1145
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Book_Rear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Book_Rear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_떠있는책",
+          "role": "rear"
+        }
+      ],
+      "size": [
+        1374,
+        1145
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Book_UsedFront.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Book_UsedFront.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_떠있는책",
+          "role": "usedFront"
+        }
+      ],
+      "size": [
+        1374,
+        1145
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Book_UsedSide.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Book_UsedSide.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_떠있는책",
+          "role": "usedSide"
+        }
+      ],
+      "size": [
+        1374,
+        1145
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Book_UsedRear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Book_UsedRear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_떠있는책",
+          "role": "usedRear"
+        }
+      ],
+      "size": [
+        1374,
+        1145
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_저주받은금고_Front.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_저주받은금고_Front.png",
+      "owners": [
+        {
+          "owner": "Well",
+          "role": "illustration"
+        },
+        {
+          "owner": "Data_RoomObject_저주받은금고",
+          "role": "front"
+        },
+        {
+          "owner": "Well",
+          "role": "page illustration"
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_저주받은금고_Side.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_저주받은금고_Side.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_저주받은금고",
+          "role": "side"
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_저주받은금고_Rear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_저주받은금고_Rear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_저주받은금고",
+          "role": "rear"
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_급료고의빈배수구_front.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_급료고의빈배수구_front.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_급료고의빈배수구",
+          "role": "front"
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_급료고의빈배수구_side.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_급료고의빈배수구_side.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_급료고의빈배수구",
+          "role": "side"
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_급료고의빈배수구_rear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_급료고의빈배수구_rear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_급료고의빈배수구",
+          "role": "rear"
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_예약받는짐꾼_Front.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_예약받는짐꾼_Front.png",
+      "owners": [
+        {
+          "owner": "Investment",
+          "role": "illustration"
+        },
+        {
+          "owner": "Data_RoomObject_예약받는짐꾼",
+          "role": "front"
+        },
+        {
+          "owner": "Investment",
+          "role": "page illustration"
+        }
+      ],
+      "size": [
+        833,
+        1888
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_예약받는짐꾼_Side.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_예약받는짐꾼_Side.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_예약받는짐꾼",
+          "role": "side"
+        }
+      ],
+      "size": [
+        864,
+        1821
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_예약받는짐꾼_Rear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_예약받는짐꾼_Rear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_예약받는짐꾼",
+          "role": "rear"
+        }
+      ],
+      "size": [
+        422,
+        1003
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_표식붙은두꾸러미_Front.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_표식붙은두꾸러미_Front.png",
+      "owners": [
+        {
+          "owner": "Delivery",
+          "role": "illustration"
+        },
+        {
+          "owner": "Data_RoomObject_표식붙은두꾸러미",
+          "role": "front"
+        },
+        {
+          "owner": "Delivery",
+          "role": "page illustration"
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_표식붙은두꾸러미_Side.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_표식붙은두꾸러미_Side.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_표식붙은두꾸러미",
+          "role": "side"
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_표식붙은두꾸러미_Rear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_표식붙은두꾸러미_Rear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_표식붙은두꾸러미",
+          "role": "rear"
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_표식붙은두꾸러미_UsedFront.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_표식붙은두꾸러미_UsedFront.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_표식붙은두꾸러미",
+          "role": "usedFront"
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_표식붙은두꾸러미_UsedSide.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_표식붙은두꾸러미_UsedSide.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_표식붙은두꾸러미",
+          "role": "usedSide"
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_표식붙은두꾸러미_UsedRear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_표식붙은두꾸러미_UsedRear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_표식붙은두꾸러미",
+          "role": "usedRear"
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_버려진호위용병_Front.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_버려진호위용병_Front.png",
+      "owners": [
+        {
+          "owner": "Shelter",
+          "role": "illustration"
+        },
+        {
+          "owner": "Data_RoomObject_버려진호위용병",
+          "role": "front"
+        },
+        {
+          "owner": "Shelter",
+          "role": "page illustration"
+        }
+      ],
+      "size": [
+        686,
+        786
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_버려진호위용병_Side.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_버려진호위용병_Side.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_버려진호위용병",
+          "role": "side"
+        }
+      ],
+      "size": [
+        525,
+        779
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_버려진호위용병_Rear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_버려진호위용병_Rear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_버려진호위용병",
+          "role": "rear"
+        }
+      ],
+      "size": [
+        503,
+        778
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_길위의노마법사_Front.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_길위의노마법사_Front.png",
+      "owners": [
+        {
+          "owner": "MagicTeacherFirst",
+          "role": "illustration"
+        },
+        {
+          "owner": "Data_RoomObject_길위의노마법사",
+          "role": "front"
+        },
+        {
+          "owner": "MagicTeacherFirst",
+          "role": "page illustration"
+        },
+        {
+          "owner": "MagicTeacherFirst",
+          "role": "page illustration"
+        },
+        {
+          "owner": "MagicTeacherFirst",
+          "role": "page illustration"
+        },
+        {
+          "owner": "MagicTeacherFirst",
+          "role": "page illustration"
+        },
+        {
+          "owner": "MagicTeacherFirst",
+          "role": "page illustration"
+        }
+      ],
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_길위의노마법사_Side.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_길위의노마법사_Side.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_길위의노마법사",
+          "role": "side"
+        }
+      ],
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_길위의노마법사_Rear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_길위의노마법사_Rear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_길위의노마법사",
+          "role": "rear"
+        }
+      ],
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_노마법사의펼친책_Front.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_노마법사의펼친책_Front.png",
+      "owners": [
+        {
+          "owner": "MagicTeacherReturn",
+          "role": "illustration"
+        },
+        {
+          "owner": "Data_RoomObject_노마법사의펼친책",
+          "role": "front"
+        },
+        {
+          "owner": "MagicTeacherReturn",
+          "role": "page illustration"
+        },
+        {
+          "owner": "MagicTeacherReturn",
+          "role": "page illustration"
+        },
+        {
+          "owner": "MagicTeacherReturn",
+          "role": "page illustration"
+        },
+        {
+          "owner": "MagicTeacherReturn",
+          "role": "page illustration"
+        },
+        {
+          "owner": "MagicTeacherReturn",
+          "role": "page illustration"
+        },
+        {
+          "owner": "MagicTeacherReturn",
+          "role": "page illustration"
+        },
+        {
+          "owner": "MagicTeacherReturn",
+          "role": "page illustration"
+        },
+        {
+          "owner": "MagicTeacherReturn",
+          "role": "page illustration"
+        },
+        {
+          "owner": "MagicTeacherReturn",
+          "role": "page illustration"
+        },
+        {
+          "owner": "MagicTeacherReturn",
+          "role": "page illustration"
+        },
+        {
+          "owner": "MagicTeacherReturn",
+          "role": "page illustration"
+        },
+        {
+          "owner": "MagicTeacherReturn",
+          "role": "page illustration"
+        },
+        {
+          "owner": "MagicTeacherReturn",
+          "role": "page illustration"
+        }
+      ],
+      "size": [
+        571,
+        1003
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_노마법사의펼친책_Side.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_노마법사의펼친책_Side.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_노마법사의펼친책",
+          "role": "side"
+        }
+      ],
+      "size": [
+        478,
+        1001
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_노마법사의펼친책_Rear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_노마법사의펼친책_Rear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_노마법사의펼친책",
+          "role": "rear"
+        }
+      ],
+      "size": [
+        470,
+        993
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_노마법사의수정지팡이_Front.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_노마법사의수정지팡이_Front.png",
+      "owners": [
+        {
+          "owner": "MagicTeacherAdvanced",
+          "role": "illustration"
+        },
+        {
+          "owner": "Data_RoomObject_노마법사의수정지팡이",
+          "role": "front"
+        },
+        {
+          "owner": "MagicTeacherAdvanced",
+          "role": "page illustration"
+        },
+        {
+          "owner": "MagicTeacherAdvanced",
+          "role": "page illustration"
+        },
+        {
+          "owner": "MagicTeacherAdvanced",
+          "role": "page illustration"
+        }
+      ],
+      "size": [
+        667,
+        864
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_노마법사의수정지팡이_Side.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_노마법사의수정지팡이_Side.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_노마법사의수정지팡이",
+          "role": "side"
+        }
+      ],
+      "size": [
+        654,
+        864
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_노마법사의수정지팡이_Rear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_노마법사의수정지팡이_Rear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_노마법사의수정지팡이",
+          "role": "rear"
+        }
+      ],
+      "size": [
+        638,
+        853
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_절망한성직자_SeatedFront.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_절망한성직자_SeatedFront.png",
+      "owners": [
+        {
+          "owner": "QuietPrayer",
+          "role": "illustration"
+        },
+        {
+          "owner": "Data_RoomObject_성직자",
+          "role": "front"
+        },
+        {
+          "owner": "QuietPrayer",
+          "role": "page illustration"
+        }
+      ],
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_절망한성직자_SeatedSide.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_절망한성직자_SeatedSide.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_성직자",
+          "role": "side"
+        }
+      ],
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_절망한성직자_SeatedRear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_절망한성직자_SeatedRear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_성직자",
+          "role": "rear"
+        }
+      ],
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Monster_회수꾼도적_Front.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Monster_회수꾼도적_Front.png",
+      "owners": [
+        {
+          "owner": "RecoveryCutpurse",
+          "role": "illustration"
+        },
+        {
+          "owner": "Data_RoomObject_회수꾼도적",
+          "role": "front"
+        },
+        {
+          "owner": "RecoveryCutpurse",
+          "role": "page illustration"
+        }
+      ],
+      "size": [
+        314,
+        552
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Monster_회수꾼도적_Side.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Monster_회수꾼도적_Side.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_회수꾼도적",
+          "role": "side"
+        }
+      ],
+      "size": [
+        238,
+        558
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Monster_회수꾼도적_Rear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Monster_회수꾼도적_Rear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_회수꾼도적",
+          "role": "rear"
+        }
+      ],
+      "size": [
+        337,
+        555
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Monster_회수꾼도적_Dead.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Monster_회수꾼도적_Dead.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_회수꾼도적",
+          "role": "usedFront"
+        },
+        {
+          "owner": "Data_RoomObject_회수꾼도적",
+          "role": "usedSide"
+        },
+        {
+          "owner": "Data_RoomObject_회수꾼도적",
+          "role": "usedRear"
+        }
+      ],
+      "size": [
+        614,
+        266
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Chest_Front.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Chest_Front.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_상자",
+          "role": "front"
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Chest_Side.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Chest_Side.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_상자",
+          "role": "side"
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Chest_Rear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Chest_Rear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_상자",
+          "role": "rear"
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Chest_UsedFront.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Chest_UsedFront.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_상자",
+          "role": "usedFront"
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Chest_UsedSide.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Chest_UsedSide.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_상자",
+          "role": "usedSide"
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Chest_UsedRear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Chest_UsedRear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_상자",
+          "role": "usedRear"
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Goddess_Front.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Goddess_Front.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_여신상",
+          "role": "front"
+        }
+      ],
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Goddess_Side.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Goddess_Side.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_여신상",
+          "role": "side"
+        }
+      ],
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Fountain_Front.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Fountain_Front.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_분수",
+          "role": "front"
+        }
+      ],
+      "size": [
+        1324,
+        1188
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Fountain_Side.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Fountain_Side.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_분수",
+          "role": "side"
+        }
+      ],
+      "size": [
+        1324,
+        1188
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_분수_rear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_분수_rear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_분수",
+          "role": "rear"
+        }
+      ],
+      "size": [
+        1324,
+        1188
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Fountain_UsedFront.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Fountain_UsedFront.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_분수",
+          "role": "usedFront"
+        }
+      ],
+      "size": [
+        1324,
+        1188
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Fountain_UsedSide.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Fountain_UsedSide.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_분수",
+          "role": "usedSide"
+        }
+      ],
+      "size": [
+        1324,
+        1188
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_분수_usedRear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_분수_usedRear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_분수",
+          "role": "usedRear"
+        }
+      ],
+      "size": [
+        1324,
+        1188
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_행상_SeatedFront.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_행상_SeatedFront.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_상인",
+          "role": "front"
+        }
+      ],
+      "size": [
+        742,
+        793
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_행상_SeatedSide.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_행상_SeatedSide.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_상인",
+          "role": "side"
+        }
+      ],
+      "size": [
+        680,
+        776
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_행상_SeatedRear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_행상_SeatedRear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_상인",
+          "role": "rear"
+        }
+      ],
+      "size": [
+        681,
+        793
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_행상_SeatedUsedFront.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_행상_SeatedUsedFront.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_남겨진짐",
+          "role": "front"
+        }
+      ],
+      "size": [
+        1378,
+        1141
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_행상_SeatedUsedSide.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_행상_SeatedUsedSide.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_남겨진짐",
+          "role": "side"
+        }
+      ],
+      "size": [
+        1378,
+        1142
+      ]
+    },
+    "Art\\World\\Exploration\\T_Sprite_Character_행상_SeatedUsedRear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_Sprite_Character_행상_SeatedUsedRear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_남겨진짐",
+          "role": "rear"
+        }
+      ],
+      "size": [
+        1378,
+        1142
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Camp_Front.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Camp_Front.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_야영지",
+          "role": "front"
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Camp_Side.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Camp_Side.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_야영지",
+          "role": "side"
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Camp_Rear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Camp_Rear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_야영지",
+          "role": "rear"
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Camp_UsedFront.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Camp_UsedFront.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_야영지",
+          "role": "usedFront"
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Camp_UsedSide.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Camp_UsedSide.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_야영지",
+          "role": "usedSide"
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Camp_UsedRear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Camp_UsedRear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_야영지",
+          "role": "usedRear"
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Key_Front.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Key_Front.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_열쇠",
+          "role": "front"
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Mechanism_Front.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Mechanism_Front.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_벽장치",
+          "role": "front"
+        }
+      ],
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Mechanism_Side.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Mechanism_Side.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_벽장치",
+          "role": "side"
+        }
+      ],
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Door_Front.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Door_Front.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_잠긴문",
+          "role": "front"
+        }
+      ],
+      "size": [
+        926,
+        1699
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Crate_Front.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Crate_Front.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_나무상자",
+          "role": "front"
+        }
+      ],
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Crate_Side.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Crate_Side.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_나무상자",
+          "role": "side"
+        }
+      ],
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_Crate_Rear.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_Crate_Rear.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_나무상자",
+          "role": "rear"
+        }
+      ],
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    "Art\\World\\Angular\\Restoration01\\B1-Walls.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Angular\\Restoration01\\B1-Walls.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_비밀벽",
+          "role": "front"
+        },
+        {
+          "owner": "Data_RoomObject_비밀벽",
+          "role": "side"
+        },
+        {
+          "owner": "Data_RoomObject_비밀벽",
+          "role": "rear"
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_엘리트입구.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_엘리트입구.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_엘리트입구",
+          "role": "front"
+        },
+        {
+          "owner": "Data_RoomObject_엘리트입구",
+          "role": "side"
+        },
+        {
+          "owner": "Data_RoomObject_엘리트입구",
+          "role": "rear"
+        }
+      ],
+      "size": [
+        1355,
+        1161
+      ]
+    },
+    "Art\\World\\Exploration\\T_UI_World_보스입구.png": {
+      "path": "E:\\Github\\Proj_Behemoth\\Assets\\Art\\World\\Exploration\\T_UI_World_보스입구.png",
+      "owners": [
+        {
+          "owner": "Data_RoomObject_보스입구",
+          "role": "front"
+        },
+        {
+          "owner": "Data_RoomObject_보스입구",
+          "role": "side"
+        },
+        {
+          "owner": "Data_RoomObject_보스입구",
+          "role": "rear"
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ]
+    }
+  }
+}

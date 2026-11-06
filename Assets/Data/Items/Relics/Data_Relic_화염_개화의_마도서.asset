@@ -18,15 +18,13 @@ MonoBehaviour:
     lastText: "\uD654\uC5FC \uAC1C\uD654\uC758 \uB9C8\uB3C4\uC11C"
   - propertyPath: description
     key: data.equipmentdata.tome_firebloom.description
-    lastText: "\uCCB4\uB825 \uBE44\uC728\uC774 \uAC00\uC7A5 \uB0AE\uC740 \uC801 \uC8FC\uC704\uC5D0
-      \uD3ED\uBC1C\uD55C\uB2E4. \uBC18\uACBD \uC548\uC758 \uC801\uC744 \uD568\uAED8
-      \uACF5\uACA9\uD55C\uB2E4."
+    lastText: "\uC9C0\uC815\uD55C \uC704\uCE58\uC5D0 \uD3ED\uBC1C\uC744 \uC77C\uC73C\uCF1C
+      \uC6D0\uD615 \uBC94\uC704 \uC548\uC758 \uC801\uC744 \uD568\uAED8 \uACF5\uACA9\uD569\uB2C8\uB2E4."
   textOwnerGuid: c3b4cfaa851b1d341af693c62e38624f
   id: Tome_FireBloom
   displayName: "\uD654\uC5FC \uAC1C\uD654\uC758 \uB9C8\uB3C4\uC11C"
-  description: "\uCCB4\uB825 \uBE44\uC728\uC774 \uAC00\uC7A5 \uB0AE\uC740 \uC801
-    \uC8FC\uC704\uC5D0 \uD3ED\uBC1C\uD55C\uB2E4. \uBC18\uACBD \uC548\uC758 \uC801\uC744
-    \uD568\uAED8 \uACF5\uACA9\uD55C\uB2E4."
+  description: "\uC9C0\uC815\uD55C \uC704\uCE58\uC5D0 \uD3ED\uBC1C\uC744 \uC77C\uC73C\uCF1C
+    \uC6D0\uD615 \uBC94\uC704 \uC548\uC758 \uC801\uC744 \uD568\uAED8 \uACF5\uACA9\uD569\uB2C8\uB2E4."
   icon: {fileID: 21300000, guid: 9787a8cc199acec4199a927fa0e1ff55, type: 3}
   scope: 0
   exclusiveCharacter: 0
@@ -51,6 +49,20 @@ MonoBehaviour:
     target: 0
     effects:
     - effectType: 2
+      hit:
+        hitId: 0
+        damage:
+          basis: 0
+          amount: 0
+          variables: []
+          count: 1
+          maximum: 0
+          multiplyByBuffStacks: 0
+          scale: 0
+          scaleRatio: 0
+          guardAmount: -1
+        hitFxType: 1
+        hitApplyBuff: []
       effectMagnitude: 0
       effectCount: 1
       effectAngle: 0
@@ -93,6 +105,20 @@ MonoBehaviour:
     target: 0
     effects:
     - effectType: 12
+      hit:
+        hitId: 0
+        damage:
+          basis: 0
+          amount: 0
+          variables: []
+          count: 1
+          maximum: 0
+          multiplyByBuffStacks: 0
+          scale: 0
+          scaleRatio: 0
+          guardAmount: -1
+        hitFxType: 1
+        hitApplyBuff: []
       effectMagnitude: 0
       effectCount: 1
       effectAngle: 0
@@ -138,6 +164,20 @@ MonoBehaviour:
   targetType: 0
   effect:
     effectType: 2
+    hit:
+      hitId: 0
+      damage:
+        basis: 0
+        amount: 0
+        variables: []
+        count: 1
+        maximum: 0
+        multiplyByBuffStacks: 0
+        scale: 0
+        scaleRatio: 0
+        guardAmount: -1
+      hitFxType: 1
+      hitApplyBuff: []
     effectMagnitude: 0
     effectCount: 1
     effectAngle: 0

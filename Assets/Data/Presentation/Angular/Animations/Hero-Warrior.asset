@@ -21,7 +21,7 @@ MonoBehaviour:
   attackLeftToRight: {fileID: 21300000, guid: a98f1209e5db405d95ba99a6ecb15118, type: 3}
   dead: {fileID: 0}
   canvasScale: 1.1292576
-  canvasPaddingPixels: {x: 724, y: 0, z: 724, w: 218}
+  canvasPaddingPixels: {x: 724, y: 800, z: 724, w: 818}
   illustratedMotion: 0
   illustratedLayout: 1
   combatPositionOffset: {x: 0, y: 0}
@@ -34,3 +34,7 @@ MonoBehaviour:
   strikeScale: {x: 1, y: 1}
   strikeSeconds: 0.3
   tightPoseFrames: 0
+  readyTopToBottom: {fileID: 21300000, guid: 996914d6b5ad4cf9af5d4b27a90ceb83, type: 3}
+  attackTopToBottom: {fileID: 21300000, guid: 1fc9eb40323340dd845a709ae8ddc0a1, type: 3}
+  readyBottomToTop: {fileID: 21300000, guid: 5659f2db52874da2b934a376d71508bd, type: 3}
+  attackBottomToTop: {fileID: 21300000, guid: 027ee03d0f734d4eb741d98fa04d4c15, type: 3}

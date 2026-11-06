@@ -25,9 +25,13 @@ namespace DungeonSlash
             var packsEnabled = normalCount >= stage.easyCombatCount && playerLevel >= stage.minimumPackLevel && random.NextDouble() < stage.packChance;
             var pool = type == RoomEncounterType.Elite ? stage.elites : type == RoomEncounterType.Boss ? stage.bosses : packsEnabled ? stage.hardCombats : stage.earlyCombats;
             if (!elitesSeen.TryGetValue(act, out var used)) elitesSeen[act] = used = new HashSet<string>();
-            var maxCount = !packsEnabled ? 1 : act == 1 || normalCount < stage.tripleCombatCount ? 2 : 3;
-            var candidates = pool.Where(item => item != null && item.members.Any(member => member.monster != null) && (!normal || item.members.Count <= maxCount) && (type != RoomEncounterType.Elite || !used.Contains(item.id))).ToArray();
-            if (normal && candidates.Length == 0) candidates = stage.earlyCombats.Where(item => item != null && item.members.Count == 1).ToArray();
+            var maxCount = !packsEnabled ? 1 : normalCount < stage.tripleCombatCount ? 2 : 3;
+            var candidates = pool.Where(item => item != null && item.members.Any(member => member.monster != null) && (!normal || item.members.Count <= maxCount && playerLevel >= item.minimumPlayerLevel
+                && (content.progressionSettings == null || item.members.Sum(member => member.monster != null ? member.monster.experienceReward : 0) <= content.progressionSettings.RequirementForLevel(playerLevel + 1)))
+                && (type != RoomEncounterType.Elite || !used.Contains(item.id))).ToArray();
+            if (normal && candidates.Length == 0) candidates = stage.earlyCombats.Concat(stage.hardCombats).Distinct()
+                .Where(item => item != null && item.members.Count == 1 && item.members[0].monster != null && playerLevel >= item.minimumPlayerLevel
+                    && (content.progressionSettings == null || item.members[0].monster.experienceReward <= content.progressionSettings.RequirementForLevel(playerLevel + 1))).ToArray();
             if (candidates.Length == 0) return null;
             var selected = candidates[random.Next(candidates.Length)]; assigned[key] = selected;
             if (type == RoomEncounterType.Elite) used.Add(selected.id);

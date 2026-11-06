@@ -103,8 +103,8 @@ public sealed class ActOneGrowthLiveProbe : MonoBehaviour
                             if(spell!=null)
                             {
                                 casting+=Time.deltaTime;
-                                if(casting>=spell.Data.castingSeconds*combat.Player.SpellCastingFor(spell.Data))
-                                {combat.TryCastSpell(spell.Data.defaultSlot,casting,NormalSegment(enemies,slashes++));casting=0;}
+                                if(casting>=0f)
+                                {combat.TryCastSpell(SwipeDirection.Left,casting,NormalSegment(enemies,slashes++));casting=0;}
                             }
                             else {casting=0;combat.ExecuteAttack(NormalSegment(enemies,slashes++),false);}
                         }

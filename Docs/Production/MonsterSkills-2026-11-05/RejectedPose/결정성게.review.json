@@ -1,0 +1,60 @@
+{
+  "species": "결정성게",
+  "file": "Sheets/결정성게.png",
+  "sourceReady": false,
+  "generationMode": "built-in image_gen; transparent_background=true",
+  "prompt": "Use case: style-transfer. Asset type: 2D GAME ENEMY five-pose production sprite sheet, landscape 1536x1024 exactly, TRUE transparent alpha.\nFirst input is actual Darkest Dungeon RELATED creature art controlling hand drawing, severe mature character design, ink and material simplification. Second input actual DD1 combat controls palette/value hierarchy. LAST input current game identity/silhouette/view only. Do NOT retain its vector facets or uniformly outlined cells; paint entirely in first image's selective hand ink and large black occlusions.\nRedraw same identity so context-free it belongs in a Darkest Dungeon sequel. Selective broad hand-ink outlines and large connected interior black masses, only two or three broad muted material planes. Mature menace/weight, NO smooth clean vector facets, NO 3D modeling, no micro cracks, tiny scratches, surface noise or many teeth in contours. Lit face/equipment edges local, most unlit surfaces almost black.\nLAYOUT STRICT: Three columns x two rows, equal 512x512 cells. Top row: Idle / Ready / Attack. Bottom row: Stunned / Dead / EMPTY. Exactly FIVE distinct individually drawn WHOLE BODY poses. Standing scale/camera/body proportions same in all poses; painted anticipation and painted impact rather than rotating/squashing one image. Body entirely within own cell including weapons, plenty transparent gutters, no drawing across 512/1024px divisions or horizontal512 line. No grid lines, captions, UI, no border, no ground shadows, no smoke/aura/glow/dust. All unpainted background pixels genuinely alpha0, not an opaque checkerboard. Lower-right cell wholly empty transparent.\nSubject LAST identity: CRYSTAL URCHIN, a floating compact spheroidal rocky monster with dark charcoal roughly natural shell, two narrow pale-gold slit eyes and small dark angular mouth, EXACTLY SIX broad blue-grey crystal cones evenly distributed around body (top, top-left, top-right, bottom-left, bottom-right, bottom). NO arms/legs/tail/large pincers. Preserve six-point silhouette and spherical mass. Related DD Uca art governs severe carapace rendering, selective hand-ink and deep body occlusion, not crab limbs or red coloration. Crystal surfaces should have two or three broad quiet planes per spike, not many gemstone facets, muted grey-blue only upper edge lit. Organic dangerous compact creature, not geometric toy. IDLE spikes evenly tense, READY upper spikes draw inward framing narrowed eyes and body braced tilt painted naturally, ATTACK frontal burst posture with side spikes projected outward and mouth open (all spikes stay connected; no projectile specks); STUNNED eyes half shut, body canted to side with spikes slack; DEAD sphere resting on side eyes dark and a single intact crystal-spiked body. Five original poses, no scaling substitute.",
+  "references": [
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-UcaCrusher.png",
+    "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png",
+    "E:/Github/Proj_Behemoth/Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_결정성게_Idle.png"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024,
+    "states": [
+      [
+        "Idle",
+        "Ready",
+        "Attack"
+      ],
+      [
+        "Stunned",
+        "Dead",
+        "Empty"
+      ]
+    ]
+  },
+  "review": {
+    "drawing": "Reviewed actual related DD FIRST reference beside complete sheet. Selective broad hand ink, connected large black mass, quiet desaturated material planes; source clean vector facet lighting replaced.",
+    "design": "Preserves compact spherical rocky mass, six broad grey-blue crystal points, slit gold eyes; no invented limbs. Related DD Uca carapace ink used without adding crustacean anatomy.",
+    "geometry": "Six points connected to body in active poses, whole body within cells; dark dead shell remains one intact form.",
+    "palette": "Deep grey-black body/robe and restrained cool slate or brown material color; local ivory face/equipment highlights. No uniform bright polish.",
+    "sourceVisualReview": "passes source art review; installed-size/runtime composition pending root"
+  },
+  "crops": [],
+  "alphaAnalysis": {
+    "size": [
+      1536,
+      1024
+    ],
+    "zeroFraction": 0.6842269897460938,
+    "emptyCellVisiblePixelCount_gt16": 0
+  },
+  "referenceSha256": {
+    "E:/Github/Proj_Behemoth/Docs/Production/MonsterSkills-2026-11-05/References/DD-UcaCrusher.png": "4a1b2ff8635b2294cde748d0e660b08d2a230cc262e18c920c908ddd018f37f2",
+    "E:/Github/Proj_Behemoth/Assets/Art/References/DarkestDungeonVisual/Images/03-ColdRuinsCombat.png": "25bdaa56efd136cb77015c3c3344387e094c92d3c26507ffe551c1da09912ff5",
+    "E:/Github/Proj_Behemoth/Assets/Art/Combat/NativeMonsterFrames/T_Sprite_Monster_결정성게_Idle.png": "f9ade8f40a1b4a0cc04101ef5cba019f8f64a9cd5b591b915f53f641e3d435c1"
+  },
+  "originalPoseReview": {
+    "passed": false,
+    "notes": "Rejected after direct original-vs-candidate five-state camera/gaze/pose comparison. Latest rule: DD is drawing style ONLY.",
+    "failedStates": {
+      "Ready": "Original sphere rotated with upper-left crystal leading, eyes centered; candidate different spike arrangement.",
+      "Attack": "Original slight forward/front shift with same six-point volume, not enlarged side-spike burst; candidate mouth opens and reshapes spike ring.",
+      "Dead": "Original low frontal face closed and spikes splayed around dome; candidate turns face away and lies sideways."
+    }
+  }
+}

@@ -13,9 +13,11 @@ namespace DungeonSlash
         {
             public Vector2 Start, Latest, AttackStart;
             public SwordSwingDirection Swing;
+            public bool SwingLocked;
             public float Held;
             public bool Guard, Eligible, Charged, Capturing, Consumed, PlayerOrigin, Spell, WaitingRecovery;
             public int ChargeLevel = 1, Target = -1;
+            public SpellData Skill;
             public float StillSince = -1f;
             public readonly SwipeGestureAnalyzer Analyzer = new();
             public readonly TargetTraversalConfirmation Traversal = new();
@@ -27,14 +29,16 @@ namespace DungeonSlash
         public Vector2 ChargeOrigin { get; private set; }
         public bool TryGetAttackPointer(out Vector2 position)
         {
-            var contact=contacts.Values.FirstOrDefault(c=>!c.Guard&&!c.Spell&&!c.Consumed);
+            var contact=contacts.Values.FirstOrDefault(c=>!c.Guard&&!c.Consumed);
             position=contact!=null?contact.Latest:Vector2.zero;return contact!=null;
         }
         public float CastingSeconds { get; private set; }
         public bool IsChargingAction => State is PointerGestureState.Charging or PointerGestureState.Charged or PointerGestureState.SecondCharging or PointerGestureState.SecondCharged;
-        public bool IsPreparingAttack => combat?.Player != null && combat.Player.CanStartCharge() && contacts.Values.Any(contact => !contact.Consumed && !contact.Guard && !contact.Spell && !contact.WaitingRecovery);
-        // Latch at press, not at the moving pointer: the painted Ready must lead to its own Attack.
-        public SwordSwingDirection PreparingSwing => contacts.Values.FirstOrDefault(contact=>!contact.Consumed&&!contact.Guard&&!contact.Spell)?.Swing??SwordSwingDirection.RightToLeft;
+        public SpellData PreparingSkill => contacts.Values.FirstOrDefault(contact => contact.Spell && !contact.Consumed && !contact.Guard)?.Skill;
+        public bool IsPreparingAttack => combat?.Player != null && combat.Player.IsAlive && !combat.Player.HoldingGuard && contacts.Values.Any(contact => !contact.Consumed && !contact.Guard && (contact.Spell ? contact.Skill != null : combat.Player.CanStartCharge() && !contact.WaitingRecovery));
+        // Predict the Ready from the press side; latch the first deliberate stroke.
+        // Crossing the target or lifting another finger cannot change that contact's pose.
+        public SwordSwingDirection PreparingSwing => contacts.Values.FirstOrDefault(contact=>!contact.Consumed&&!contact.Guard)?.Swing??SwordSwingDirection.RightToLeft;
         public bool IsGuardKeyHeld
         {
             get
@@ -59,7 +63,7 @@ namespace DungeonSlash
                 return Input.GetKey(KeyCode.LeftShift)||Input.GetKey(KeyCode.RightShift);
             }
         }
-        public bool IsCastingHeld => IsSpellKeyHeld || contacts.TryGetValue(-2,out var right) && right.Spell&&!right.Consumed;
+        public bool IsCastingHeld => false;
         public bool IsGuardHeld => contacts.Values.Any(contact => contact.Guard && !contact.Consumed) || IsGuardKeyHeld;
         public void Configure(CombatSceneView scene, CombatController controller) { sceneView = scene; combat = controller; }
         private void Awake() => Input.simulateMouseWithTouches = false;
@@ -68,6 +72,9 @@ namespace DungeonSlash
         private void Update()
         {
             if (combat == null || combat.Player == null || !combat.IsActive || combat.InputPaused) { CancelAll(); return; }
+            if (Input.GetKeyDown(KeyCode.Escape)) CancelAll();
+            if (Input.mouseScrollDelta.y != 0 && !contacts.Values.Any(contact => contact.Spell && !contact.Consumed))
+                combat.Run.CycleSkill(Input.mouseScrollDelta.y > 0 ? -1 : 1);
             // Apply keyboard defense before processing this frame's offensive samples.
             if (IsGuardKeyHeld) ApplyGuard(true);
             if (Input.touchCount > 0)
@@ -90,7 +97,7 @@ namespace DungeonSlash
             }
             var held = IsGuardHeld;
             ApplyGuard(held);
-            if (IsCastingHeld && combat.Run.Spellbook.Count > 0) CastingSeconds += Time.deltaTime; else CastingSeconds = 0;
+            CastingSeconds = 0;
             RefreshState();
         }
         private bool OverButton(Vector2 position)
@@ -98,17 +105,19 @@ namespace DungeonSlash
             if (EventSystem.current == null) return false;
             var hits = new List<RaycastResult>();
             EventSystem.current.RaycastAll(new PointerEventData(EventSystem.current) { position = position }, hits);
-            return hits.Any(hit => hit.gameObject.GetComponentInParent<Button>() != null);
+            return hits.Any(hit => hit.gameObject.GetComponentInParent<Button>() != null
+                && !(combat != null && combat.IsActive && hit.gameObject.GetComponentInParent<CompanionView>() != null));
         }
         private void Begin(int id, Vector2 screen)
         {
             if (OverButton(screen) || !sceneView.TryScreenToLogical(screen, null, out var position)) return;
-            var spell = id == -2 || IsSpellKeyHeld;
+            var spell = id == -2;
             var guard = !spell && IsGuardKeyHeld;
             var onPlayer = combat.IsPointerInsidePlayerBody(position);
             var contact = new Contact { Start = position, Latest = position, Guard = guard, PlayerOrigin=onPlayer, Spell=spell, Eligible = !spell && !guard && combat.Player.CanStartCharge() };
             contact.WaitingRecovery=!spell&&!guard&&!combat.Player.CanStartCharge();
-            contact.Swing=position.x<sceneView.LogicalArea.rect.center.x?SwordSwingDirection.LeftToRight:SwordSwingDirection.RightToLeft;
+            contact.Skill = spell ? combat.Run.SelectedSkill : null;
+            contact.Swing = SwordSwingDirectionUtility.FromVector(sceneView.MonsterPosition - position);
             contact.Analyzer.Reset(position, Time.unscaledTime); contacts[id] = contact;
             if (guard) ApplyGuard(true);
             else if (!spell && IsGuardHeld) contact.Consumed = true;
@@ -118,15 +127,17 @@ namespace DungeonSlash
             if (!contacts.TryGetValue(id, out var contact) || contact.Consumed) return;
             RectTransformUtility.ScreenPointToLocalPointInRectangle(sceneView.LogicalArea, screen, sceneView.UiCamera, out var current);
             var previous = contact.Latest; contact.Latest = current; contact.Held += Time.deltaTime;
-            if (contact.Spell) return;
             if (contact.Guard) return;
-            if (contact.PlayerOrigin && combat.IsDownwardGuardGesture(contact.Start,current))
+            if (!contact.Spell && contact.PlayerOrigin && combat.IsDownwardGuardGesture(contact.Start,current))
             {contact.Guard=true;contact.Eligible=false;contact.Capturing=false;ApplyGuard(true);return;}
             if (IsGuardHeld) { contact.Consumed=true; return; }
+            // Skills aim continuously and commit only on release. Pointer speed and
+            // traversal never rotate, resize, or trigger their authored attack area.
+            if (contact.Spell) return;
             var player = combat.Player;
             // A held contact survives recovery, but none of that blocked time counts as charge.
             // Re-arm from the current pointer position when offense becomes available again.
-            if (!player.CanStartCharge())
+            if (!contact.Spell && !player.CanStartCharge())
             {
                 contact.WaitingRecovery=true;contact.Held=0;contact.Eligible=contact.Charged=contact.Capturing=false;
                 contact.ChargeLevel=1;contact.Analyzer.Reset(current,Time.unscaledTime);contact.Traversal.Reset();return;
@@ -134,12 +145,20 @@ namespace DungeonSlash
             if (contact.WaitingRecovery)
             {
                 contact.WaitingRecovery=false;contact.Start=contact.Latest=current;contact.Held=0;
+                contact.Swing = SwordSwingDirectionUtility.FromVector(sceneView.MonsterPosition - current);
+                contact.SwingLocked = false;
                 contact.Eligible=true;contact.Charged=contact.Capturing=false;contact.ChargeLevel=1;
                 contact.Analyzer.Reset(current,Time.unscaledTime);contact.Traversal.Reset();return;
             }
+            var stroke = current - contact.Start;
+            if (!contact.SwingLocked && stroke.magnitude > player.ChargeTolerance)
+            {
+                contact.Swing = SwordSwingDirectionUtility.FromVector(stroke);
+                contact.SwingLocked = true;
+            }
             if (contact.Capturing) { if (ConfirmTraversal(contact, previous, current)) Commit(contact); return; }
             contact.Analyzer.AddSample(current, Time.unscaledTime, player.SwipeSampleWindowSeconds);
-            if (contact.Eligible)
+            if (contact.Eligible && !contact.Spell)
             {
                 if (contact.Held >= player.CurrentChargeDuration) contact.Charged = true;
                 if (player.DoubleChargeEnabled && contact.Held >= player.CurrentChargeDuration * 2f) contact.ChargeLevel = 2;
@@ -154,15 +173,16 @@ namespace DungeonSlash
         private void End(int id, Vector2 screen, bool canceled)
         {
             if (!contacts.TryGetValue(id, out var contact)) return;
+            if (!canceled && !contact.Consumed) Move(id, screen);
             RectTransformUtility.ScreenPointToLocalPointInRectangle(sceneView.LogicalArea, screen, sceneView.UiCamera, out var released);
             contact.Latest = released;
             if (!canceled && !contact.Consumed)
             {
-                if (contact.Spell && (id==-2 || IsSpellKeyHeld))
+                if (contact.Spell)
                 {
-                    var stroke=released-contact.Start;
-                    if(stroke.magnitude>=combat.Player.Data.Variables.spellSwipeDistance)
-                        combat.TryCastSpell(CombatController.ResolveDirection(stroke),CastingSeconds,new AttackSegment(contact.Start,released,0));
+                    if (!OverButton(screen) && sceneView.TryScreenToLogical(screen, null, out var aim) && !IsGuardHeld)
+                        combat.TryUseSkill(contact.Skill, aim, contact.Swing);
+                    contact.Consumed = true;
                 }
                 else if (contact.Capturing) Commit(contact);
             }
@@ -189,7 +209,9 @@ namespace DungeonSlash
         private void Commit(Contact contact)
         {
             if (IsGuardHeld || contact.Consumed) return;
-            combat.ExecuteAttack(new AttackSegment(contact.AttackStart, contact.Latest, combat.Player.SegmentWidth), contact.Charged, contact.ChargeLevel,contact.Swing);
+            var segment = new AttackSegment(contact.AttackStart, contact.Latest, combat.Player.SegmentWidth);
+            if (contact.Spell) combat.TryUseSkill(contact.Skill, segment, contact.Swing);
+            else combat.ExecuteAttack(segment, contact.Charged, contact.ChargeLevel,contact.Swing);
             contact.Consumed = true;
         }
         private void RefreshState()
@@ -215,13 +237,21 @@ namespace DungeonSlash
         {
             if (held)
             {
-                foreach (var c in contacts.Values.Where(c => !c.Guard && !c.Spell))
+                foreach (var c in contacts.Values.Where(c => !c.Guard))
                 { c.Consumed=true; c.Eligible=c.Charged=c.Capturing=false; c.Held=0; c.Traversal.Reset(); }
                 ChargeProgress=SecondChargeProgress=0;
             }
             combat.SetManualGuard(held);
         }
-        public AttackSegment? SpellAim {get{var c=contacts.Values.FirstOrDefault(c=>c.Spell&&!c.Consumed);return c==null?null:new AttackSegment(c.Start,c.Latest,0);}}
+        public SkillAimState SkillAim
+        {
+            get
+            {
+                var contact = contacts.Values.FirstOrDefault(item => item.Spell && !item.Consumed && !item.Guard);
+                return contact?.Skill != null ? combat.BuildSkillAim(contact.Skill, contact.Latest) : null;
+            }
+        }
+        public AttackSegment? SpellAim => SkillAim?.Segment;
         public void ResetCasting() => CastingSeconds = 0;
     }
 }

@@ -7,12 +7,12 @@ namespace DungeonSlash
     {
         public EquipmentData Item { get; }
         public PerkData Perk { get; }
-        public ShopOffer(EquipmentData item) => Item = item;
-        public ShopOffer(PerkData perk) => Perk = perk;
+        public ShopOffer(EquipmentData item, float priceMultiplier = 1) { Item = item; Price = Mathf.Max(0, Mathf.RoundToInt((item != null ? item.price : 0) * priceMultiplier)); }
+        public ShopOffer(PerkData perk, float priceMultiplier = 1) { Perk = perk; Price = Mathf.Max(0, Mathf.RoundToInt((perk != null ? perk.shopPrice : 0) * priceMultiplier)); }
         public string DisplayName => Perk != null ? Perk.displayName : Item != null ? Item.displayName : string.Empty;
         public string Description => Perk != null ? Perk.description : Item != null ? Item.description : string.Empty;
         public Sprite Icon => Perk != null ? Perk.icon : Item != null ? Item.icon : null;
-        public int Price => Perk != null ? Perk.shopPrice : Item != null ? Item.price : 0;
+        public int Price { get; }
         public bool Purchased { get; internal set; }
     }
 }
