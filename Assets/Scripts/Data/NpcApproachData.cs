@@ -28,6 +28,7 @@ namespace DungeonSlash
         [Range(1, 3)] public int concealedMinAct = 2;
         public string combatAnnouncementKey;
         public string victoryTextKey;
+        public HitData openingHit = new() { damage = new HitDamage { basis = DamageBasis.Weapon, amount = 1 }, hitFxType = HitFxType.Strong };
         public RoomObjectData aftermath;
         public bool removeAfterCombat = true;
         public EncounterData CombatIdentity(int seed, int roomId, int act)

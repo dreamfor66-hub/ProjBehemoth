@@ -31,6 +31,7 @@ namespace DungeonSlash
                 expansionView.ShowMessage(GameText.Get("ui.gameflowexpansion.44d9a674"), GameText.Get("ui.gameflowexpansion.2d68940e"), AfterRoomResolution); return;
             }
             var current = activeEvent;
+            if(TryNpcInfamyReaction(room,current))return;
             activeStoryIllustration = current.illustration;
             room.StoryInvestigated = true;
             if (current.pages.Count > 0) { ShowEventSequence(room, current); return; }
@@ -47,9 +48,11 @@ namespace DungeonSlash
                     Description = option.description,
                     Requirements = string.Join(" · ",costs.Concat(unavailable==null?Array.Empty<string>():new[]{unavailable})),
                     PreviewItem = option.effects.Select(e=>e.relic).FirstOrDefault(r=>r!=null),
+                    PreviewTitle=option.title, PreviewDescription=PreviewEventRewards(current,option),
                     Enabled = unavailable == null,
                     Selected = () =>
                     {
+                        if(option.hostility==EventHostility.Plunder){PlunderNpc(room,current,option);return;}
                         if (!RandomEventSystem.Pay(option, runController.State)) { ShowRandomEvent(room); return; }
                         // Resolve once, including when this choice opens a reward selector or a battle.
                         room.IsCleared = !option.KeepsEncounterAvailable;
@@ -61,7 +64,7 @@ namespace DungeonSlash
                     }
                 };
             }).ToArray();
-            expansionView.ShowModal(current.displayName, current.narrative, options, current.illustration);
+            expansionView.ShowModal(current.displayName, current.narrative, options, current.illustration,illustratedEvent:true);
         }
         private void ApplyEventEffects(RandomEventData story, IReadOnlyList<EventEffect> effects, int index, List<string> messages)
         {
@@ -72,6 +75,9 @@ namespace DungeonSlash
             Action next = () => ApplyEventEffects(story, effects, index + 1, messages);
             switch (effect.kind)
             {
+                case EventEffectKind.Perk:
+                    if(effect.perk!=null&&runController.TryGrantPerk(effect.perk))messages.Add(effect.perk.displayName);
+                    break;
                 case EventEffectKind.LearnSpell:
                     if (effect.spell != null) { expansionView.OfferSpell(effect.spell, accepted => { if (accepted) { messages.Add(GameText.Format("ui.event.learnedspell", effect.spell.displayName)); next(); } else expansionView.ShowMessage(story.displayName, GameText.Get("ui.event.lessondeclined"), AfterRoomResolution); }); return; }
                     break;
@@ -140,6 +146,7 @@ namespace DungeonSlash
                     RecordRoomMonsters(combatController.Enemies.Select(e => e.Data));
                     combatController.BeginCombatPresentation();
                     State = GameFlowState.Combat;
+                    if(effect.openingHit!=null){combatController.BeginPreparedCombat();combatController.ResolveOpeningHit(effect.openingHit);return;}
                     expansionView.ShowMessage(effect.encounter.displayName, effect.encounter.hint, () => { combatController.BeginPreparedCombat(); }); return;
                 case EventEffectKind.SacrificeRelic:
                     var owned = run.EquippedItems.Where(item => item.scope == RelicScope.Shared && item.grantedSpell == null).ToArray();

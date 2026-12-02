@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a9ec4614746190240b97bdb3797cc6f2, type: 3}
+  m_Name: "Data_Attack_\uD6C4\uB4DC\uD589\uC0C1_Charge_\uAE30\uC2B5_\uCC0C\uB974\uAE30"
+  m_EditorClassIdentifier: 
+  textKeys:
+  - propertyPath: displayName
+    key: "data.monsterattackdata.data_attack_merchant_charge_\uAE30\uC2B5\uCC0C\uB974\uAE30.displayname"
+    lastText: "\uAE30\uC2B5 \uCC0C\uB974\uAE30"
+  textOwnerGuid: 22f4d6a6c4f9a0640b51b2f1608b75f7
+  type: 1
+  displayName: "\uAE30\uC2B5 \uCC0C\uB974\uAE30"
+  hit:
+    hitId: 0
+    damage:
+      basis: 0
+      amount: 30
+      variables: []
+      count: 1
+      maximum: 0
+      multiplyByBuffStacks: 0
+      scale: 0
+      scaleRatio: 0
+      guardAmount: 65
+    hitFxType: 2
+    hitApplyBuff: []
+  windupDuration: 0.75
+  recoveryDuration: 0.9
+  guardable: 1
+  requiredSupportId: 
+  chargeTimeLimit: 2.7
+  chargeWeakPoints:
+  - id: padlock
+    localPosition: {x: 0, y: -5}
+    hitRadius: 45
+    requiredChargeHits: 1
+    optional: 0
+  combatMechanics:
+    directionalGuard:
+      enabled: 0
+      breakByAttackWay: 1
+      maxGuard: 72
+      rebuildDelay: 5
+      rebuildPerSecond: 24
+    healOnUnguardedHit: 0
+    hitCount: 1
+    followupDelay: 0.25
+  chargeSummonMechanics:
+    openingSummons: []
+    summonOnFailedCharge: {fileID: 0}
+    healOnFailedChargeWhileSummonAlive: 0

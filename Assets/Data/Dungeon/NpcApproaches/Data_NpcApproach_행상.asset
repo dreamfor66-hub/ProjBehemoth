@@ -16,11 +16,25 @@ MonoBehaviour:
   narrativeKey: ui.npc.approach.merchant.rear
   eventResponses: []
   standaloneResponse: {fileID: 11400000, guid: e62230cd06fd7694a8f6fd5d06e409d3, type: 2}
-  encounter: {fileID: 0}
+  encounter: {fileID: 11400000, guid: 11a0d9a29e3054f45a22114c191208bd, type: 2}
   concealedEncounter: {fileID: 11400000, guid: c8cdb9767907c0a4aab040bdfd438c77, type: 2}
   concealedChance: 0.05
   concealedMinAct: 2
   combatAnnouncementKey: ui.npc.approach.merchant.reveal
   victoryTextKey: ui.npc.approach.merchant.victory
-  aftermath: {fileID: 0}
-  removeAfterCombat: 1
+  openingHit:
+    hitId: 0
+    damage:
+      basis: 1
+      amount: 1
+      variables: []
+      count: 1
+      maximum: 0
+      multiplyByBuffStacks: 0
+      scale: 0
+      scaleRatio: 0
+      guardAmount: -1
+    hitFxType: 2
+    hitApplyBuff: []
+  aftermath: {fileID: 11400000, guid: 8af8a3590dc84241839c61343f511f3f, type: 2}
+  removeAfterCombat: 0

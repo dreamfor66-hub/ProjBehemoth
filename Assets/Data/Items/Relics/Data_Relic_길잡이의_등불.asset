@@ -18,13 +18,15 @@ MonoBehaviour:
     lastText: "\uAE38\uC7A1\uC774\uC758 \uB4F1\uBD88"
   - propertyPath: description
     key: data.equipmentdata.guidingwisp.description
-    lastText: "\uCC28\uC9C0 \uC801\uC911\uACFC \uC8FC\uBB38 \uBC1C\uB3D9\uC5D0 \uC704\uC2B5\uC774
-      \uD53C\uD574 6\uC744 \uB354\uD55C\uB2E4."
+    lastText: "\uCC28\uC9C0 \uC801\uC911\uACFC \uC2A4\uD0AC \uBC1C\uB3D9\uC5D0 \uC704\uC2B5\uC774
+      \uC77C\uBC18 \uBB34\uAE30 \uD53C\uD574\uC758 55%\uB9CC\uD07C \uCD94\uAC00 \uACF5\uACA9\uD569\uB2C8\uB2E4.
+      \uBB34\uAE30 \uC131\uC7A5\uC774 \uC704\uC2B5\uC758 \uD53C\uD574\uB3C4 \uAC15\uD654\uD569\uB2C8\uB2E4."
   textOwnerGuid: 18be5b53cf7152041bc7a008f62a3aad
   id: GuidingWisp
   displayName: "\uAE38\uC7A1\uC774\uC758 \uB4F1\uBD88"
-  description: "\uCC28\uC9C0 \uC801\uC911\uACFC \uC8FC\uBB38 \uBC1C\uB3D9\uC5D0 \uC704\uC2B5\uC774
-    \uD53C\uD574 6\uC744 \uB354\uD55C\uB2E4."
+  description: "\uCC28\uC9C0 \uC801\uC911\uACFC \uC2A4\uD0AC \uBC1C\uB3D9\uC5D0 \uC704\uC2B5\uC774
+    \uC77C\uBC18 \uBB34\uAE30 \uD53C\uD574\uC758 55%\uB9CC\uD07C \uCD94\uAC00 \uACF5\uACA9\uD569\uB2C8\uB2E4.
+    \uBB34\uAE30 \uC131\uC7A5\uC774 \uC704\uC2B5\uC758 \uD53C\uD574\uB3C4 \uAC15\uD654\uD569\uB2C8\uB2E4."
   icon: {fileID: 21300000, guid: 07660f1d8fb3f7442b8c7b8d2be657b7, type: 3}
   scope: 3
   exclusiveCharacter: 0
@@ -53,13 +55,13 @@ MonoBehaviour:
         hitId: 0
         damage:
           basis: 2
-          amount: 6
+          amount: 0
           variables: []
           count: 1
           maximum: 0
           multiplyByBuffStacks: 0
-          scale: 0
-          scaleRatio: 0
+          scale: 1
+          scaleRatio: 0.55
           guardAmount: -1
         hitFxType: 0
         hitApplyBuff: []
@@ -109,13 +111,13 @@ MonoBehaviour:
         hitId: 0
         damage:
           basis: 2
-          amount: 6
+          amount: 0
           variables: []
           count: 1
           maximum: 0
           multiplyByBuffStacks: 0
-          scale: 0
-          scaleRatio: 0
+          scale: 1
+          scaleRatio: 0.55
           guardAmount: -1
         hitFxType: 0
         hitApplyBuff: []
@@ -164,6 +166,20 @@ MonoBehaviour:
   targetType: 0
   effect:
     effectType: 2
+    hit:
+      hitId: 0
+      damage:
+        basis: 0
+        amount: 0
+        variables: []
+        count: 1
+        maximum: 0
+        multiplyByBuffStacks: 0
+        scale: 0
+        scaleRatio: 0
+        guardAmount: -1
+      hitFxType: 1
+      hitApplyBuff: []
     effectMagnitude: 0
     effectCount: 1
     effectAngle: 0

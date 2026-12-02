@@ -1,0 +1,362 @@
+{
+    "failures": 0,
+    "cases": [
+        {
+            "name": "tank and configurable FX are runtime clones",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "painted camera layers configured without HUD root",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "player ordinary and charged attacks select authored Weak/Strong HitFx",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "ordinary real player hit damages without emphasis",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "charged real player hit zooms, rolls and slows",
+            "passed": true,
+            "zoom": 1.159999966621399,
+            "roll": -0.846792995929718,
+            "speed": 0.07999999821186066
+        },
+        {
+            "name": "HUD remains fixed during camera emphasis",
+            "passed": true,
+            "zoom": 1.159999966621399,
+            "roll": -0.846792995929718,
+            "speed": 0.07999999821186066
+        },
+        {
+            "name": "authored player Attack painting holds through hit slow",
+            "passed": true,
+            "zoom": 1.159999966621399,
+            "roll": -1.4146157503128052,
+            "speed": 0.07999999821186066
+        },
+        {
+            "name": "recovery and pose clocks advance with combat slow",
+            "passed": true,
+            "zoom": 1.159999966621399,
+            "roll": -1.4146157503128052,
+            "speed": 0.07999999821186066
+        },
+        {
+            "name": "global Time.timeScale stays unchanged",
+            "passed": true,
+            "zoom": 1.159999966621399,
+            "roll": -1.4146157503128052,
+            "speed": 0.07999999821186066
+        },
+        {
+            "name": "emphasis and slow automatically return to baseline",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "real normal monster attack selects MonsterStrike emphasis",
+            "passed": true,
+            "zoom": 1.1200000047683716,
+            "roll": 1.1813288927078248,
+            "speed": 0.10000000149011612
+        },
+        {
+            "name": "authored monster Attack painting holds through hit slow",
+            "passed": true,
+            "zoom": 1.115395188331604,
+            "roll": 1.9232521057128907,
+            "speed": 1.0
+        },
+        {
+            "name": "real monster charged attack selects MonsterHeavy emphasis",
+            "passed": true,
+            "zoom": 1.2000000476837159,
+            "roll": 1.1102187633514405,
+            "speed": 0.05999999865889549
+        },
+        {
+            "name": "per HitFx enabled=false suppresses the entire emphasis",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "slow works independently with zoom and roll disabled",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 0.07999999821186066
+        },
+        {
+            "name": "zoom works independently with roll and slow disabled",
+            "passed": true,
+            "zoom": 1.159999966621399,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "roll works independently with zoom and slow disabled",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": -0.8305834531784058,
+            "speed": 1.0
+        },
+        {
+            "name": "camera inverse and real screen coordinate round trip: (0.00, 0.00)",
+            "passed": true,
+            "zoom": 1.159999966621399,
+            "roll": -0.8650723099708557,
+            "speed": 0.07999999821186066
+        },
+        {
+            "name": "camera inverse and real screen coordinate round trip: (0.00, -47.17)",
+            "passed": true,
+            "zoom": 1.159999966621399,
+            "roll": -0.8650723099708557,
+            "speed": 0.07999999821186066
+        },
+        {
+            "name": "camera inverse and real screen coordinate round trip: (0.00, -370.00)",
+            "passed": true,
+            "zoom": 1.159999966621399,
+            "roll": -0.8650723099708557,
+            "speed": 0.07999999821186066
+        },
+        {
+            "name": "player painting bounds and selection remain reachable through the transformed camera",
+            "passed": true,
+            "zoom": 1.159999966621399,
+            "roll": -0.8650723099708557,
+            "speed": 0.07999999821186066
+        },
+        {
+            "name": "fixed companion-style painting uses canonical selection without camera motion",
+            "passed": true,
+            "zoom": 1.159999966621399,
+            "roll": -0.8650723099708557,
+            "speed": 0.07999999821186066
+        },
+        {
+            "name": "camera rebasing preserves multiframe swipe distance and timing history",
+            "passed": true,
+            "zoom": 1.159999966621399,
+            "roll": -0.8650723099708557,
+            "speed": 0.07999999821186066
+        },
+        {
+            "name": "gameplay pause holds emphasis and simulation without consuming the beat",
+            "passed": true,
+            "zoom": 1.159999966621399,
+            "roll": -0.8650723099708557,
+            "speed": 0.07999999821186066
+        },
+        {
+            "name": "unpause completes and restores the beat",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "fixed physical screen contact during zoom creates no synthetic swipe or guard",
+            "passed": true,
+            "zoom": 1.2000000476837159,
+            "roll": 1.449831247329712,
+            "speed": 0.05999999865889549
+        },
+        {
+            "name": "downward guard press enters guard before overlapping contacts",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "overlap cycle 0: second contact preserves held guard",
+            "passed": true,
+            "zoom": 1.1760302782058716,
+            "roll": 0.9241588711738586,
+            "speed": 0.05999999865889549
+        },
+        {
+            "name": "overlap cycle 0: guard lift releases while second finger remains",
+            "passed": true,
+            "zoom": 1.1999315023422242,
+            "roll": 1.0496399402618409,
+            "speed": 0.05999999865889549
+        },
+        {
+            "name": "overlap cycle 0: guard repress works without clearing other finger",
+            "passed": true,
+            "zoom": 1.2000000476837159,
+            "roll": 1.0627665519714356,
+            "speed": 0.05999999865889549
+        },
+        {
+            "name": "overlap cycle 0: other finger lift preserves guard",
+            "passed": true,
+            "zoom": 1.2000000476837159,
+            "roll": 1.1102584600448609,
+            "speed": 0.05999999865889549
+        },
+        {
+            "name": "overlap cycle 1: second contact preserves held guard",
+            "passed": true,
+            "zoom": 1.2000000476837159,
+            "roll": 1.1723346710205079,
+            "speed": 0.05999999865889549
+        },
+        {
+            "name": "overlap cycle 1: guard lift releases while second finger remains",
+            "passed": true,
+            "zoom": 1.2000000476837159,
+            "roll": 1.2558528184890748,
+            "speed": 0.05999999865889549
+        },
+        {
+            "name": "overlap cycle 1: guard repress works without clearing other finger",
+            "passed": true,
+            "zoom": 1.2000000476837159,
+            "roll": 1.3549704551696778,
+            "speed": 0.05999999865889549
+        },
+        {
+            "name": "overlap cycle 1: other finger lift preserves guard",
+            "passed": true,
+            "zoom": 1.2000000476837159,
+            "roll": 1.4750406742095948,
+            "speed": 0.05999999865889549
+        },
+        {
+            "name": "overlap cycle 2: second contact preserves held guard",
+            "passed": true,
+            "zoom": 1.2000000476837159,
+            "roll": 1.6062713861465455,
+            "speed": 0.05999999865889549
+        },
+        {
+            "name": "overlap cycle 2: guard lift releases while second finger remains",
+            "passed": true,
+            "zoom": 1.2000000476837159,
+            "roll": 1.7704066038131714,
+            "speed": 0.05999999865889549
+        },
+        {
+            "name": "overlap cycle 2: guard repress works without clearing other finger",
+            "passed": true,
+            "zoom": 1.2000000476837159,
+            "roll": 1.9333056211471558,
+            "speed": 0.05999999865889549
+        },
+        {
+            "name": "overlap cycle 2: other finger lift preserves guard",
+            "passed": true,
+            "zoom": 1.2000000476837159,
+            "roll": 2.0842490196228029,
+            "speed": 0.05999999865889549
+        },
+        {
+            "name": "last guard contact release leaves no stuck guard",
+            "passed": true,
+            "zoom": 1.2000000476837159,
+            "roll": 2.2346019744873049,
+            "speed": 0.05999999865889549
+        },
+        {
+            "name": "overlapping hits choose strongest beat without cumulative zoom or multiplied slow",
+            "passed": true,
+            "zoom": 1.2000000476837159,
+            "roll": 1.1491541862487794,
+            "speed": 0.05999999865889549
+        },
+        {
+            "name": "explicit reset restores camera and simulation immediately",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "outgoing charge absorbed by monster guard still uses its authored HitFx emphasis",
+            "passed": true,
+            "zoom": 1.159999966621399,
+            "roll": -0.8324075937271118,
+            "speed": 0.07999999821186066
+        },
+        {
+            "name": "weak-point-only charge impact still uses its authored HitFx emphasis",
+            "passed": true,
+            "zoom": 1.159999966621399,
+            "roll": -0.9082682728767395,
+            "speed": 0.07999999821186066
+        },
+        {
+            "name": "controller disable cancels emphasis",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "final real charged hit enters victory while retaining impact",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 0.07999999821186066
+        },
+        {
+            "name": "final-kill presentation completes and restores camera/slow",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "encounter reset leaves normal camera and simulation",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "all cases preserve global time scale",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "production asset unchanged: HitFxTable",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "production asset unchanged: Data_Character_워리어",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        }
+    ]
+}

@@ -38,10 +38,13 @@ MonoBehaviour:
       \uC608\uC57D \uBB3C\uD488 \uBC1C\uACAC \uAC00\uB2A5"
   - propertyPath: options.Array.data[1].title
     key: data.randomeventdata.investment.options.1.title
-    lastText: "\uC57D \uAFB8\uB7EC\uBBF8\uB97C \uBE7C\uC557\uB294\uB2E4."
+    lastText: "\uC8FD\uC774\uACE0 \uB0A8\uC740 \uBB3C\uAC74\uC744 \uBAA8\uB450 \uCC59\uAE34\uB2E4"
   - propertyPath: options.Array.data[1].description
     key: data.randomeventdata.investment.options.1.description
-    lastText: "\uD68C\uBCF5 \uD3EC\uC158 \uD68D\uB4DD"
+    lastText: "\uC774 \uC0AC\uB78C\uC774 \uC9C0\uB2CC \uC0AC\uAC74 \uBCF4\uC0C1\uACFC
+      \uCD94\uAC00 \uACE8\uB4DC\uB97C \uC5BB\uC2B5\uB2C8\uB2E4. \uC545\uBA85\uC774
+      \uD37C\uC838 \uC774\uD6C4 \uC0AC\uB78C\uB4E4\uACFC \uB9CC\uB0A0 \uAE30\uD68C\uAC00
+      \uC904\uACE0, \uC0C1\uB300\uAC00 \uB3C4\uB9DD\uCE60 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
   - propertyPath: options.Array.data[0].resultText
     key: data.randomeventdata.investment.options.0.resulttext
     lastText: "\uD45C\uC2DD\uC744 \uC815\uD558\uACE0 \uC120\uBD88 \uC6B4\uC784\uC744
@@ -84,10 +87,13 @@ MonoBehaviour:
       \uACE0\uCCD0 \uBA54\uACE0 \uAE38\uC744 \uB5A0\uB0AC\uB2E4."
   - propertyPath: pages.Array.data[0].options.Array.data[1].title
     key: data.randomeventdata.investment.pages.0.options.1.title
-    lastText: "\uC57D \uAFB8\uB7EC\uBBF8\uB97C \uBE7C\uC557\uB294\uB2E4."
+    lastText: "\uC8FD\uC774\uACE0 \uB0A8\uC740 \uBB3C\uAC74\uC744 \uBAA8\uB450 \uCC59\uAE34\uB2E4"
   - propertyPath: pages.Array.data[0].options.Array.data[1].description
     key: data.randomeventdata.investment.pages.0.options.1.description
-    lastText: "\uD68C\uBCF5 \uD3EC\uC158 \uD68D\uB4DD"
+    lastText: "\uC774 \uC0AC\uB78C\uC774 \uC9C0\uB2CC \uC0AC\uAC74 \uBCF4\uC0C1\uACFC
+      \uCD94\uAC00 \uACE8\uB4DC\uB97C \uC5BB\uC2B5\uB2C8\uB2E4. \uC545\uBA85\uC774
+      \uD37C\uC838 \uC774\uD6C4 \uC0AC\uB78C\uB4E4\uACFC \uB9CC\uB0A0 \uAE30\uD68C\uAC00
+      \uC904\uACE0, \uC0C1\uB300\uAC00 \uB3C4\uB9DD\uCE60 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
   - propertyPath: pages.Array.data[0].options.Array.data[1].resultText
     key: data.randomeventdata.investment.pages.0.options.1.resulttext
     lastText: "\uC6B4\uBC18\uD2C0\uC758 \uC57D \uAFB8\uB7EC\uBBF8\uB97C \uC6C0\uCF1C\uC950\uACE0
@@ -127,6 +133,7 @@ MonoBehaviour:
     \uAD6C\uC5ED\uC5D0 \uBB3C\uAC74\uC744 \uB193\uB294\uB2E4. \uACF5\uC9DC \uD638\uC758\uAC00
     \uC544\uB2C8\uB77C \uC2E0\uC6A9\uACFC \uB0A9\uD488 \uC2DC\uAC04\uC744 \uC9C0\uD0A4\uB294
     \uC9C1\uC5C5\uC801 \uC120\uD0DD\uC774\uB2E4."
+  plunderBonusGold: 20
   roomLayout: 0
   roomInteriors:
   - {fileID: 0}
@@ -162,6 +169,7 @@ MonoBehaviour:
   forbiddenFlag: 
   options:
   - title: "\uC6B4\uC784\uC744 \uB0B4\uACE0 \uC7A5\uBE44\uB97C \uC608\uC57D\uD55C\uB2E4."
+    hostility: 0
     description: "\uACE8\uB4DC 25 \uC9C0\uBD88 \xB7 \uB2E4\uC74C \uB9C9\uC5D0\uC11C
       \uC608\uC57D \uBB3C\uD488 \uBC1C\uACAC \uAC00\uB2A5"
     goldCost: 25
@@ -191,14 +199,33 @@ MonoBehaviour:
     - kind: 8
       relic: {fileID: 0}
       spell: {fileID: 0}
+      perk: {fileID: 0}
       spellPool: []
       spellChoiceCount: 3
       encounter: {fileID: 0}
       flag: DeliveryWaiting
       amount: 0
       stat: 4
-  - title: "\uC57D \uAFB8\uB7EC\uBBF8\uB97C \uBE7C\uC557\uB294\uB2E4."
-    description: "\uD68C\uBCF5 \uD3EC\uC158 \uD68D\uB4DD"
+      openingHit:
+        hitId: 0
+        damage:
+          basis: 0
+          amount: 0
+          variables: []
+          count: 1
+          maximum: 0
+          multiplyByBuffStacks: 0
+          scale: 0
+          scaleRatio: 0
+          guardAmount: -1
+        hitFxType: 1
+        hitApplyBuff: []
+  - title: "\uC8FD\uC774\uACE0 \uB0A8\uC740 \uBB3C\uAC74\uC744 \uBAA8\uB450 \uCC59\uAE34\uB2E4"
+    hostility: 1
+    description: "\uC774 \uC0AC\uB78C\uC774 \uC9C0\uB2CC \uC0AC\uAC74 \uBCF4\uC0C1\uACFC
+      \uCD94\uAC00 \uACE8\uB4DC\uB97C \uC5BB\uC2B5\uB2C8\uB2E4. \uC545\uBA85\uC774
+      \uD37C\uC838 \uC774\uD6C4 \uC0AC\uB78C\uB4E4\uACFC \uB9CC\uB0A0 \uAE30\uD68C\uAC00
+      \uC904\uACE0, \uC0C1\uB300\uAC00 \uB3C4\uB9DD\uCE60 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
     goldCost: 0
     hpCost: 0
     maxHpCost: 0
@@ -225,13 +252,29 @@ MonoBehaviour:
     - kind: 16
       relic: {fileID: 0}
       spell: {fileID: 0}
+      perk: {fileID: 0}
       spellPool: []
       spellChoiceCount: 3
       encounter: {fileID: 0}
       flag: 
       amount: 0
       stat: 4
+      openingHit:
+        hitId: 0
+        damage:
+          basis: 0
+          amount: 0
+          variables: []
+          count: 1
+          maximum: 0
+          multiplyByBuffStacks: 0
+          scale: 0
+          scaleRatio: 0
+          guardAmount: -1
+        hitFxType: 1
+        hitApplyBuff: []
   - title: "\uB5A0\uB09C\uB2E4."
+    hostility: 0
     description: 
     goldCost: 0
     hpCost: 0
@@ -269,6 +312,7 @@ MonoBehaviour:
     illustration: {fileID: 21300000, guid: 70ecafd1be7fb284a99e468795331f5d, type: 3}
     options:
     - title: "\uC6B4\uC784\uC744 \uB0B4\uACE0 \uC7A5\uBE44\uB97C \uC608\uC57D\uD55C\uB2E4."
+      hostility: 0
       description: "\uACE8\uB4DC 25 \uC9C0\uBD88 \xB7 \uB2E4\uC74C \uB9C9\uC5D0\uC11C
         \uC608\uC57D \uBB3C\uD488 \uBC1C\uACAC \uAC00\uB2A5"
       goldCost: 25
@@ -298,14 +342,33 @@ MonoBehaviour:
       - kind: 8
         relic: {fileID: 0}
         spell: {fileID: 0}
+        perk: {fileID: 0}
         spellPool: []
         spellChoiceCount: 3
         encounter: {fileID: 0}
         flag: DeliveryWaiting
         amount: 0
         stat: 4
-    - title: "\uC57D \uAFB8\uB7EC\uBBF8\uB97C \uBE7C\uC557\uB294\uB2E4."
-      description: "\uD68C\uBCF5 \uD3EC\uC158 \uD68D\uB4DD"
+        openingHit:
+          hitId: 0
+          damage:
+            basis: 0
+            amount: 0
+            variables: []
+            count: 1
+            maximum: 0
+            multiplyByBuffStacks: 0
+            scale: 0
+            scaleRatio: 0
+            guardAmount: -1
+          hitFxType: 1
+          hitApplyBuff: []
+    - title: "\uC8FD\uC774\uACE0 \uB0A8\uC740 \uBB3C\uAC74\uC744 \uBAA8\uB450 \uCC59\uAE34\uB2E4"
+      hostility: 1
+      description: "\uC774 \uC0AC\uB78C\uC774 \uC9C0\uB2CC \uC0AC\uAC74 \uBCF4\uC0C1\uACFC
+        \uCD94\uAC00 \uACE8\uB4DC\uB97C \uC5BB\uC2B5\uB2C8\uB2E4. \uC545\uBA85\uC774
+        \uD37C\uC838 \uC774\uD6C4 \uC0AC\uB78C\uB4E4\uACFC \uB9CC\uB0A0 \uAE30\uD68C\uAC00
+        \uC904\uACE0, \uC0C1\uB300\uAC00 \uB3C4\uB9DD\uCE60 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
       goldCost: 0
       hpCost: 0
       maxHpCost: 0
@@ -332,13 +395,29 @@ MonoBehaviour:
       - kind: 16
         relic: {fileID: 0}
         spell: {fileID: 0}
+        perk: {fileID: 0}
         spellPool: []
         spellChoiceCount: 3
         encounter: {fileID: 0}
         flag: 
         amount: 0
         stat: 4
+        openingHit:
+          hitId: 0
+          damage:
+            basis: 0
+            amount: 0
+            variables: []
+            count: 1
+            maximum: 0
+            multiplyByBuffStacks: 0
+            scale: 0
+            scaleRatio: 0
+            guardAmount: -1
+          hitFxType: 1
+          hitApplyBuff: []
     - title: "\uB5A0\uB09C\uB2E4."
+      hostility: 0
       description: 
       goldCost: 0
       hpCost: 0

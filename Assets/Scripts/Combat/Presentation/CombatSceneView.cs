@@ -17,6 +17,12 @@ namespace DungeonSlash
         [SerializeField] private float multiMonsterDepth = 65f;
         [SerializeField] private Vector2 twoMonsterOffset = new Vector2(230f, -35f);
         public Image criticalFlash;
+        [Tooltip("확대·회전할 배경/배우/충돌 연출 레이어. HUD와 메뉴는 포함하지 않습니다.")]
+        public RectTransform[] impactCameraLayers = System.Array.Empty<RectTransform>();
+        private CombatImpactEmphasis impactEmphasis;
+        public CombatImpactEmphasis ImpactEmphasis => impactEmphasis;
+        public float SimulationScale => impactEmphasis != null ? impactEmphasis.SimulationScale : 1f;
+        public RectTransform ImpactPaintingRoot => logicalArea.Find("CombatEffects") as RectTransform ?? logicalArea;
         private float flashUntil;
         private float flashStarted;
         private float flashPeak;
@@ -39,7 +45,30 @@ namespace DungeonSlash
         private void Awake()
         {
             CacheLogicalAreaRestPosition();
+            ConfigureImpactEmphasis();
         }
+
+        private void ConfigureImpactEmphasis()
+        {
+            if (logicalArea == null) return;
+            impactEmphasis = GetComponent<CombatImpactEmphasis>();
+            if (impactEmphasis == null) impactEmphasis = gameObject.AddComponent<CombatImpactEmphasis>();
+            impactEmphasis.Configure(logicalArea, impactCameraLayers);
+        }
+
+        public void TickImpactEmphasis(float unscaledDeltaTime)
+        {
+            if (impactEmphasis == null) ConfigureImpactEmphasis();
+            impactEmphasis?.Tick(unscaledDeltaTime);
+        }
+        public void TriggerImpactEmphasis(HitEmphasisProfile profile, Vector2 focus)
+        {
+            if (impactEmphasis == null) ConfigureImpactEmphasis();
+            impactEmphasis?.Trigger(profile, focus);
+        }
+        public void ResetImpactEmphasis() => impactEmphasis?.Reset();
+        public Vector2 PresentationToLogical(Vector2 point) => impactEmphasis != null ? impactEmphasis.InversePoint(point) : point;
+        public Vector2 LogicalToPresentation(Vector2 point) => impactEmphasis != null ? impactEmphasis.TransformPoint(point) : point;
 
         private void Update()
         {
@@ -55,6 +84,7 @@ namespace DungeonSlash
         private void OnDisable()
         {
             ResetCameraShake();
+            ResetImpactEmphasis();
             if(criticalFlash!=null)criticalFlash.enabled=false;
         }
 
@@ -74,6 +104,7 @@ namespace DungeonSlash
             playerAnchor = player;
             monsterAnchor = monster;
             CacheLogicalAreaRestPosition();
+            ConfigureImpactEmphasis();
         }
 
         /// <summary>Briefly offsets the combat space without moving surrounding menus or popups.</summary>
@@ -198,7 +229,10 @@ namespace DungeonSlash
         {
             uiCamera=uiCamera!=null?uiCamera:UiCamera;
             if (RectTransformUtility.ScreenPointToLocalPointInRectangle(logicalArea, screenPoint, uiCamera, out position))
-                return RectTransformUtility.RectangleContainsScreenPoint(logicalArea, screenPoint, uiCamera);
+            {
+                position = PresentationToLogical(position);
+                return logicalArea.rect.Contains(position);
+            }
             return false;
         }
     }

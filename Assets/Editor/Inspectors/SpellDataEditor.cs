@@ -10,6 +10,7 @@ namespace DungeonSlash.EditorTools
     {
         public override void OnInspectorGUI()
         {
+            ((HitFxTable)target).BindEditorRows();
             base.OnInspectorGUI();
             if (!((HitFxTable)target).TryValidate(out var error)) EditorGUILayout.HelpBox(error, MessageType.Error);
         }

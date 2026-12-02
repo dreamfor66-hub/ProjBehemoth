@@ -26,5 +26,19 @@ MonoBehaviour:
   concealedMinAct: 2
   combatAnnouncementKey: 
   victoryTextKey: 
+  openingHit:
+    hitId: 0
+    damage:
+      basis: 1
+      amount: 1
+      variables: []
+      count: 1
+      maximum: 0
+      multiplyByBuffStacks: 0
+      scale: 0
+      scaleRatio: 0
+      guardAmount: -1
+    hitFxType: 2
+    hitApplyBuff: []
   aftermath: {fileID: 0}
   removeAfterCombat: 1

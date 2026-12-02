@@ -26,6 +26,20 @@ MonoBehaviour:
   combatAnimation: {fileID: 11400000, guid: 9308dd8a387889944b69bb80dbb2d01a, type: 2}
   encounterHint: "\uC7A5\uB9C9\uC774 \uC5F4\uB9B4 \uB54C \uB098\uD0C0\uB098\uB294
     \uC57D\uC810\uC744 \uB04A\uC790."
+  counterHit:
+    hitId: 0
+    damage:
+      basis: 0
+      amount: 9
+      variables: []
+      count: 1
+      maximum: 0
+      multiplyByBuffStacks: 0
+      scale: 0
+      scaleRatio: 0
+      guardAmount: 10
+    hitFxType: 0
+    hitApplyBuff: []
   pattern: 0
   supportId: 
   diesWithLeader: 0
@@ -34,7 +48,7 @@ MonoBehaviour:
   useOrbit: 0
   orbitRadius: 170
   orbitSpeed: 0.55
-  maxHp: 440
+  maxHp: 630
   normalAttackInterval: 1.5
   chargeInterval: 7
   stunDuration: 3.2

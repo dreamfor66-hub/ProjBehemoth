@@ -87,11 +87,13 @@ MonoBehaviour:
     lastText: 
   - propertyPath: pages.Array.data[1].options.Array.data[1].title
     key: data.randomeventdata.magicteacherfirst.pages.1.options.1.title
-    lastText: "\uB2F5\uB840 \uB300\uC2E0 \uC9C0\uB3C4 \uB9E4\uC785\uAE08\uC744 \uB0B4\uB193\uC73C\uB77C\uACE0
-      \uD55C\uB2E4."
+    lastText: "\uC8FD\uC774\uACE0 \uB0A8\uC740 \uBB3C\uAC74\uC744 \uBAA8\uB450 \uCC59\uAE34\uB2E4"
   - propertyPath: pages.Array.data[1].options.Array.data[1].description
     key: data.randomeventdata.magicteacherfirst.pages.1.options.1.description
-    lastText: 
+    lastText: "\uC774 \uC0AC\uB78C\uC774 \uC9C0\uB2CC \uC0AC\uAC74 \uBCF4\uC0C1\uACFC
+      \uCD94\uAC00 \uACE8\uB4DC\uB97C \uC5BB\uC2B5\uB2C8\uB2E4. \uC545\uBA85\uC774
+      \uD37C\uC838 \uC774\uD6C4 \uC0AC\uB78C\uB4E4\uACFC \uB9CC\uB0A0 \uAE30\uD68C\uAC00
+      \uC904\uACE0, \uC0C1\uB300\uAC00 \uB3C4\uB9DD\uCE60 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
   - propertyPath: pages.Array.data[1].options.Array.data[1].resultText
     key: data.randomeventdata.magicteacherfirst.pages.1.options.1.resulttext
     lastText: "\uAD50\uBCF8\uC744 \uB0B4\uBBF8\uB294 \uC190\uC744 \uBC00\uC5B4 \uB193\uACE0
@@ -207,6 +209,7 @@ MonoBehaviour:
     \uB3D9\uC77C \uC778\uBB3C\uC774\uB2E4. \uBB34\uB2A5\uD55C \uBD88\uC7A5\uB09C/\uACF5\uAC04
     \uAC11\uC791\uC2A4\uB7F0 \uB4F1\uC7A5/\uD6C4\uBC29 \uC2B5\uACA9 \uC804\uC81C\uB294
     \uC5C6\uB2E4."
+  plunderBonusGold: 20
   roomLayout: 0
   roomInteriors:
   - {fileID: 0}
@@ -240,6 +243,7 @@ MonoBehaviour:
   forbiddenFlag: 
   options:
   - title: "\uBC29\uAE08 \uC9C0\uB098\uC628 \uBC29\uD5A5\uC744 \uC9DA\uC5B4 \uC900\uB2E4."
+    hostility: 0
     description: 
     goldCost: 0
     hpCost: 0
@@ -262,6 +266,7 @@ MonoBehaviour:
     requirements: []
     effects: []
   - title: "\uAE38\uC744 \uACC4\uC18D \uAC04\uB2E4."
+    hostility: 0
     description: 
     goldCost: 0
     hpCost: 0
@@ -297,6 +302,7 @@ MonoBehaviour:
     illustration: {fileID: 21300000, guid: ca3727e3e5cea34439960899dd65dc58, type: 3}
     options:
     - title: "\uBC29\uAE08 \uC9C0\uB098\uC628 \uBC29\uD5A5\uC744 \uC9DA\uC5B4 \uC900\uB2E4."
+      hostility: 0
       description: 
       goldCost: 0
       hpCost: 0
@@ -319,6 +325,7 @@ MonoBehaviour:
       requirements: []
       effects: []
     - title: "\uAE38\uC744 \uACC4\uC18D \uAC04\uB2E4."
+      hostility: 0
       description: 
       goldCost: 0
       hpCost: 0
@@ -353,6 +360,7 @@ MonoBehaviour:
     illustration: {fileID: 21300000, guid: ca3727e3e5cea34439960899dd65dc58, type: 3}
     options:
     - title: "\uBC30\uC6CC \uBCF4\uACE0 \uC2F6\uB2E4\uACE0 \uD55C\uB2E4."
+      hostility: 0
       description: 
       goldCost: 0
       hpCost: 0
@@ -374,9 +382,12 @@ MonoBehaviour:
       revisitTextKey: 
       requirements: []
       effects: []
-    - title: "\uB2F5\uB840 \uB300\uC2E0 \uC9C0\uB3C4 \uB9E4\uC785\uAE08\uC744 \uB0B4\uB193\uC73C\uB77C\uACE0
-        \uD55C\uB2E4."
-      description: 
+    - title: "\uC8FD\uC774\uACE0 \uB0A8\uC740 \uBB3C\uAC74\uC744 \uBAA8\uB450 \uCC59\uAE34\uB2E4"
+      hostility: 1
+      description: "\uC774 \uC0AC\uB78C\uC774 \uC9C0\uB2CC \uC0AC\uAC74 \uBCF4\uC0C1\uACFC
+        \uCD94\uAC00 \uACE8\uB4DC\uB97C \uC5BB\uC2B5\uB2C8\uB2E4. \uC545\uBA85\uC774
+        \uD37C\uC838 \uC774\uD6C4 \uC0AC\uB78C\uB4E4\uACFC \uB9CC\uB0A0 \uAE30\uD68C\uAC00
+        \uC904\uACE0, \uC0C1\uB300\uAC00 \uB3C4\uB9DD\uCE60 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
       goldCost: 0
       hpCost: 0
       maxHpCost: 0
@@ -406,21 +417,51 @@ MonoBehaviour:
       - kind: 5
         relic: {fileID: 0}
         spell: {fileID: 0}
+        perk: {fileID: 0}
         spellPool: []
         spellChoiceCount: 3
         encounter: {fileID: 0}
         flag: 
         amount: 25
         stat: 0
+        openingHit:
+          hitId: 0
+          damage:
+            basis: 0
+            amount: 0
+            variables: []
+            count: 1
+            maximum: 0
+            multiplyByBuffStacks: 0
+            scale: 0
+            scaleRatio: 0
+            guardAmount: -1
+          hitFxType: 1
+          hitApplyBuff: []
       - kind: 8
         relic: {fileID: 0}
         spell: {fileID: 0}
+        perk: {fileID: 0}
         spellPool: []
         spellChoiceCount: 3
         encounter: {fileID: 0}
         flag: RobbedFieldScholar
         amount: 0
         stat: 0
+        openingHit:
+          hitId: 0
+          damage:
+            basis: 0
+            amount: 0
+            variables: []
+            count: 1
+            maximum: 0
+            multiplyByBuffStacks: 0
+            scale: 0
+            scaleRatio: 0
+            guardAmount: -1
+          hitFxType: 1
+          hitApplyBuff: []
     routes: []
   - narrative: "\uB178\uC778\uC774 \uC9C0\uB3C4\uD310\uC744 \uAC00\uBC29\uC5D0 \uB123\uACE0
       \uC587\uC740 \uAD50\uBCF8\uC744 \uD3BC\uCE5C\uB2E4.\n\n\u201C\uCCAB \uC8FC\uBB38\uC740
@@ -431,6 +472,7 @@ MonoBehaviour:
     illustration: {fileID: 21300000, guid: ca3727e3e5cea34439960899dd65dc58, type: 3}
     options:
     - title: "\uAD50\uBCF8\uC5D0\uC11C \uBC30\uC6B8 \uC8FC\uBB38\uC744 \uACE0\uB978\uB2E4."
+      hostility: 0
       description: 
       goldCost: 0
       hpCost: 0
@@ -460,6 +502,7 @@ MonoBehaviour:
       - kind: 4
         relic: {fileID: 0}
         spell: {fileID: 0}
+        perk: {fileID: 0}
         spellPool:
         - {fileID: 11400000, guid: fee773feed6f55743b7a6ebb9bb8e1aa, type: 2}
         - {fileID: 11400000, guid: b5628e2176861b947869198ac7b4693b, type: 2}
@@ -474,16 +517,46 @@ MonoBehaviour:
         flag: TeacherFirstSpell
         amount: 0
         stat: 0
+        openingHit:
+          hitId: 0
+          damage:
+            basis: 0
+            amount: 0
+            variables: []
+            count: 1
+            maximum: 0
+            multiplyByBuffStacks: 0
+            scale: 0
+            scaleRatio: 0
+            guardAmount: -1
+          hitFxType: 1
+          hitApplyBuff: []
       - kind: 8
         relic: {fileID: 0}
         spell: {fileID: 0}
+        perk: {fileID: 0}
         spellPool: []
         spellChoiceCount: 3
         encounter: {fileID: 0}
         flag: TeacherLesson1
         amount: 0
         stat: 0
+        openingHit:
+          hitId: 0
+          damage:
+            basis: 0
+            amount: 0
+            variables: []
+            count: 1
+            maximum: 0
+            multiplyByBuffStacks: 0
+            scale: 0
+            scaleRatio: 0
+            guardAmount: -1
+          hitFxType: 1
+          hitApplyBuff: []
     - title: "\uAE38\uC744 \uACC4\uC18D \uAC04\uB2E4."
+      hostility: 0
       description: 
       goldCost: 0
       hpCost: 0
@@ -516,6 +589,7 @@ MonoBehaviour:
     illustration: {fileID: 21300000, guid: ca3727e3e5cea34439960899dd65dc58, type: 3}
     options:
     - title: "\uAD50\uBCF8\uC5D0\uC11C \uBC30\uC6B8 \uC8FC\uBB38\uC744 \uACE0\uB978\uB2E4."
+      hostility: 0
       description: 
       goldCost: 0
       hpCost: 0
@@ -545,6 +619,7 @@ MonoBehaviour:
       - kind: 4
         relic: {fileID: 0}
         spell: {fileID: 0}
+        perk: {fileID: 0}
         spellPool:
         - {fileID: 11400000, guid: fee773feed6f55743b7a6ebb9bb8e1aa, type: 2}
         - {fileID: 11400000, guid: b5628e2176861b947869198ac7b4693b, type: 2}
@@ -559,16 +634,46 @@ MonoBehaviour:
         flag: TeacherFirstSpell
         amount: 0
         stat: 0
+        openingHit:
+          hitId: 0
+          damage:
+            basis: 0
+            amount: 0
+            variables: []
+            count: 1
+            maximum: 0
+            multiplyByBuffStacks: 0
+            scale: 0
+            scaleRatio: 0
+            guardAmount: -1
+          hitFxType: 1
+          hitApplyBuff: []
       - kind: 8
         relic: {fileID: 0}
         spell: {fileID: 0}
+        perk: {fileID: 0}
         spellPool: []
         spellChoiceCount: 3
         encounter: {fileID: 0}
         flag: TeacherLesson1
         amount: 0
         stat: 0
+        openingHit:
+          hitId: 0
+          damage:
+            basis: 0
+            amount: 0
+            variables: []
+            count: 1
+            maximum: 0
+            multiplyByBuffStacks: 0
+            scale: 0
+            scaleRatio: 0
+            guardAmount: -1
+          hitFxType: 1
+          hitApplyBuff: []
     - title: "\uAE38\uC744 \uACC4\uC18D \uAC04\uB2E4."
+      hostility: 0
       description: 
       goldCost: 0
       hpCost: 0
@@ -600,6 +705,7 @@ MonoBehaviour:
     illustration: {fileID: 21300000, guid: ca3727e3e5cea34439960899dd65dc58, type: 3}
     options:
     - title: "\uC601\uCC3D\uC744 \uB530\uB77C \uD55C\uB2E4."
+      hostility: 0
       description: 
       goldCost: 0
       hpCost: 0

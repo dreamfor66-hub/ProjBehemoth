@@ -1,0 +1,126 @@
+Existing Unity Editor, scoped whole-pillar/door verification only.
+PASS two saved ordinary pillar Images
+PASS pillars draw above door objects
+PASS pillars do not intercept interaction
+Screen 2560x1440; backdrop (0.00, -16.37)..(2560.00, 1505.47); canvas ScreenSpaceCamera
+FAIL B2-Walls overlay aligns with original pixels; max RGB delta=5 samples=112
+PASS B2-Walls matching independent PNGs selected
+PASS T_UI_Room_B2_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_B2_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+PASS B3-Walls overlay aligns with original pixels; max RGB delta=1 samples=112
+PASS B3-Walls matching independent PNGs selected
+PASS T_UI_Room_B3_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_B3_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+FAIL B1-Walls overlay aligns with original pixels; max RGB delta=11 samples=112
+PASS B1-Walls matching independent PNGs selected
+PASS T_UI_Room_B1_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_B1_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+PASS T_UI_Room_B1_물자보관칸 overlay aligns with original pixels; max RGB delta=2 samples=112
+PASS T_UI_Room_B1_물자보관칸 matching independent PNGs selected
+PASS T_UI_Room_B1_물자보관칸_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_B1_물자보관칸_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+PASS T_UI_Room_B1_옛경비실 overlay aligns with original pixels; max RGB delta=2 samples=112
+PASS T_UI_Room_B1_옛경비실 matching independent PNGs selected
+PASS T_UI_Room_B1_옛경비실_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_B1_옛경비실_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+PASS T_UI_Room_B1_폐성급료고 overlay aligns with original pixels; max RGB delta=2 samples=112
+PASS T_UI_Room_B1_폐성급료고 matching independent PNGs selected
+PASS T_UI_Room_B1_폐성급료고_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_B1_폐성급료고_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+PASS T_UI_Room_B1_혈근번식실 overlay aligns with original pixels; max RGB delta=2 samples=112
+PASS T_UI_Room_B1_혈근번식실 matching independent PNGs selected
+PASS T_UI_Room_B1_혈근번식실_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_B1_혈근번식실_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+FAIL T_UI_Room_B2_물자보관칸 overlay aligns with original pixels; max RGB delta=9 samples=112
+PASS T_UI_Room_B2_물자보관칸 matching independent PNGs selected
+PASS T_UI_Room_B2_물자보관칸_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_B2_물자보관칸_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+PASS T_UI_Room_B2_서약실 overlay aligns with original pixels; max RGB delta=2 samples=112
+PASS T_UI_Room_B2_서약실 matching independent PNGs selected
+PASS T_UI_Room_B2_서약실_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_B2_서약실_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+FAIL T_UI_Room_B2_옛경비실 overlay aligns with original pixels; max RGB delta=5 samples=112
+PASS T_UI_Room_B2_옛경비실 matching independent PNGs selected
+PASS T_UI_Room_B2_옛경비실_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_B2_옛경비실_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+PASS T_UI_Room_B2_폐성급료고 overlay aligns with original pixels; max RGB delta=2 samples=112
+PASS T_UI_Room_B2_폐성급료고 matching independent PNGs selected
+PASS T_UI_Room_B2_폐성급료고_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_B2_폐성급료고_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+PASS T_UI_Room_B2_혈근번식실 overlay aligns with original pixels; max RGB delta=2 samples=112
+PASS T_UI_Room_B2_혈근번식실 matching independent PNGs selected
+PASS T_UI_Room_B2_혈근번식실_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_B2_혈근번식실_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+FAIL T_UI_Room_B3_물자보관칸 overlay aligns with original pixels; max RGB delta=6 samples=112
+PASS T_UI_Room_B3_물자보관칸 matching independent PNGs selected
+PASS T_UI_Room_B3_물자보관칸_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_B3_물자보관칸_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+PASS T_UI_Room_B3_서약실 overlay aligns with original pixels; max RGB delta=2 samples=112
+PASS T_UI_Room_B3_서약실 matching independent PNGs selected
+PASS T_UI_Room_B3_서약실_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_B3_서약실_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+FAIL T_UI_Room_B3_옛경비실 overlay aligns with original pixels; max RGB delta=4 samples=112
+PASS T_UI_Room_B3_옛경비실 matching independent PNGs selected
+PASS T_UI_Room_B3_옛경비실_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_B3_옛경비실_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+PASS T_UI_Room_B3_폐성급료고 overlay aligns with original pixels; max RGB delta=2 samples=112
+PASS T_UI_Room_B3_폐성급료고 matching independent PNGs selected
+PASS T_UI_Room_B3_폐성급료고_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_B3_폐성급료고_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+PASS T_UI_Room_B3_혈근번식실 overlay aligns with original pixels; max RGB delta=2 samples=112
+PASS T_UI_Room_B3_혈근번식실 matching independent PNGs selected
+PASS T_UI_Room_B3_혈근번식실_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_B3_혈근번식실_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+FAIL T_UI_Room_공용_서약실 overlay aligns with original pixels; max RGB delta=4 samples=112
+PASS T_UI_Room_공용_서약실 matching independent PNGs selected
+PASS T_UI_Room_공용_서약실_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_공용_서약실_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+FAIL T_UI_Room_B1_Camp overlay aligns with original pixels; max RGB delta=14 samples=112
+PASS T_UI_Room_B1_Camp matching independent PNGs selected
+PASS T_UI_Room_B1_Camp_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_B1_Camp_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+FAIL T_UI_Room_B1기록더미내부 overlay aligns with original pixels; max RGB delta=6 samples=112
+PASS T_UI_Room_B1기록더미내부 matching independent PNGs selected
+PASS T_UI_Room_B1기록더미내부_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_B1기록더미내부_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+PASS T_UI_Room_B1보스내부 overlay aligns with original pixels; max RGB delta=2 samples=112
+PASS T_UI_Room_B1보스내부 matching independent PNGs selected
+PASS T_UI_Room_B1보스내부_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_B1보스내부_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+PASS T_UI_Room_B1운반틀내부 overlay aligns with original pixels; max RGB delta=3 samples=112
+PASS T_UI_Room_B1운반틀내부 matching independent PNGs selected
+PASS T_UI_Room_B1운반틀내부_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_B1운반틀내부_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+FAIL T_UI_Room_B2_Camp overlay aligns with original pixels; max RGB delta=5 samples=112
+PASS T_UI_Room_B2_Camp matching independent PNGs selected
+PASS T_UI_Room_B2_Camp_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_B2_Camp_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+FAIL T_UI_Room_B2기록더미내부 overlay aligns with original pixels; max RGB delta=10 samples=112
+PASS T_UI_Room_B2기록더미내부 matching independent PNGs selected
+PASS T_UI_Room_B2기록더미내부_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_B2기록더미내부_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+FAIL T_UI_Room_B2보스내부 overlay aligns with original pixels; max RGB delta=4 samples=112
+PASS T_UI_Room_B2보스내부 matching independent PNGs selected
+PASS T_UI_Room_B2보스내부_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_B2보스내부_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+FAIL T_UI_Room_B2운반틀내부 overlay aligns with original pixels; max RGB delta=4 samples=112
+PASS T_UI_Room_B2운반틀내부 matching independent PNGs selected
+PASS T_UI_Room_B2운반틀내부_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_B2운반틀내부_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+PASS T_UI_Room_B3_Camp overlay aligns with original pixels; max RGB delta=2 samples=112
+PASS T_UI_Room_B3_Camp matching independent PNGs selected
+PASS T_UI_Room_B3_Camp_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_B3_Camp_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+PASS T_UI_Room_B3기록더미내부 overlay aligns with original pixels; max RGB delta=2 samples=112
+PASS T_UI_Room_B3기록더미내부 matching independent PNGs selected
+PASS T_UI_Room_B3기록더미내부_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_B3기록더미내부_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+PASS T_UI_Room_B3보스내부 overlay aligns with original pixels; max RGB delta=1 samples=112
+PASS T_UI_Room_B3보스내부 matching independent PNGs selected
+PASS T_UI_Room_B3보스내부_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_B3보스내부_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+PASS T_UI_Room_B3운반틀내부 overlay aligns with original pixels; max RGB delta=1 samples=112
+PASS T_UI_Room_B3운반틀내부 matching independent PNGs selected
+PASS T_UI_Room_B3운반틀내부_PillarLeft whole shaft/plinth occludes doors; 2278 samples, max RGB delta=0
+PASS T_UI_Room_B3운반틀내부_PillarRight whole shaft/plinth occludes doors; 2536 samples, max RGB delta=0
+COMPLETE 123 checks, 13 failures, 30 actual Game captures.

@@ -37,11 +37,6 @@ namespace DungeonSlash
             var lines = SplitEventParagraphs(page.narrative);
             var illustration = page.illustration != null ? page.illustration : story.illustration;
             activeStoryIllustration = illustration;
-            if (!story.illustratedPopup && lineIndex < lines.Length - 1)
-            {
-                expansionView.ShowModal(story.displayName, lines[lineIndex], new[] { new PresentationChoice { Title = GameText.Get("ui.event.continue"), Selected = () => ShowEventPage(room, story, index, lineIndex + 1) } }, illustration);
-                return;
-            }
             var choices = page.options.Select(option =>
             {
                 var unavailable = RandomEventSystem.UnavailableReason(option, runController.State);
@@ -55,9 +50,11 @@ namespace DungeonSlash
                 {
                     Title = option.title, Description = option.description, Requirements=string.Join(" · ",new[]{string.Join(" · ",costs),option.failurePage<0?unavailable:null}.Where(s=>!string.IsNullOrWhiteSpace(s))),
                     PreviewItem=option.effects.Select(e=>e.relic).FirstOrDefault(r=>r!=null),
+                    PreviewTitle=option.title, PreviewDescription=PreviewEventRewards(story,option),
                     Enabled = unavailable == null || option.failurePage >= 0,
                     Selected = () =>
                     {
+                        if(option.hostility==EventHostility.Plunder){PlunderNpc(room,story,option);return;}
                         if (unavailable != null && option.failurePage >= 0) { ShowEventPage(room, story, option.failurePage); return; }
                         if (!RandomEventSystem.Pay(option, runController.State)) { ShowEventPage(room, story, index, lineIndex); return; }
                         if (option.nextPage >= 0) { ShowEventPage(room, story, option.nextPage); return; }
@@ -69,7 +66,7 @@ namespace DungeonSlash
                 };
             }).ToArray();
             if (choices.Length == 0) choices = new[] { new PresentationChoice { Title = GameText.Get("ui.event.leave"), Selected = () => { AfterRoomResolution(); } } };
-            expansionView.ShowModal(story.displayName, story.illustratedPopup ? page.narrative : lines.LastOrDefault() ?? "", choices, illustration, illustratedEvent:story.illustratedPopup);
+            expansionView.ShowModal(story.displayName, page.narrative, choices, illustration, illustratedEvent:true);
         }
 
         private static string[] SplitEventParagraphs(string text) =>

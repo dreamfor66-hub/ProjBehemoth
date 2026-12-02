@@ -21,6 +21,9 @@ namespace DungeonSlash
     {
         public const int ExclusiveLimit = 3;
         public int Seed { get; set; }
+        public int NpcInfamy { get; private set; }
+        public HashSet<string> InfamyObservedRooms { get; } = new();
+        public void CommitNpcMurder() => NpcInfamy++;
         public int ExclusiveCount => EquippedItems.Count(item => item.scope == RelicScope.Exclusive);
         public IReadOnlyList<SpellRuntime> Spellbook => spellbook;
         private readonly List<SpellRuntime> spellbook = new();

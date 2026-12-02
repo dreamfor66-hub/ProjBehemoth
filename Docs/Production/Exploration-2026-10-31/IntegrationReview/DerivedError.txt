@@ -1,8 +1,11 @@
-System.IO.InvalidDataException: No aperture interior in B1-Forward
-  at ExplorationArtPreparation.Contour (UnityEngine.Sprite sprite, UnityEngine.Rect placement, UnityEngine.Sprite walls) [0x00690] in E:\Github\Proj_Behemoth\Assets\Editor\Presentation\ExplorationArtPreparation.cs:201 
-  at ExplorationArtPreparation+<>c__DisplayClass7_0.<Poll>b__16 (UnityEngine.Sprite s, System.Int32 i) [0x00000] in E:\Github\Proj_Behemoth\Assets\Editor\Presentation\ExplorationArtPreparation.cs:69 
-  at System.Linq.Enumerable+<SelectIterator>d__154`2[TSource,TResult].MoveNext () [0x0005a] in <9f5692804bed4122b102b53a993bfd3f>:0 
-  at System.Collections.Generic.LargeArrayBuilder`1[T].AddRange (System.Collections.Generic.IEnumerable`1[T] items) [0x0003d] in <9f5692804bed4122b102b53a993bfd3f>:0 
-  at System.Collections.Generic.EnumerableHelpers.ToArray[T] (System.Collections.Generic.IEnumerable`1[T] source) [0x00033] in <9f5692804bed4122b102b53a993bfd3f>:0 
-  at System.Linq.Enumerable.ToArray[TSource] (System.Collections.Generic.IEnumerable`1[T] source) [0x00018] in <9f5692804bed4122b102b53a993bfd3f>:0 
-  at ExplorationArtPreparation.Poll () [0x005b5] in E:\Github\Proj_Behemoth\Assets\Editor\Presentation\ExplorationArtPreparation.cs:69 
+System.IO.IOException: Sharing violation on path E:\Github\Proj_Behemoth\Assets\Art\World\Exploration\T_Sprite_Monster_깃발곁의가시등짐승_Front.png
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <152439c387994a8da523328132967f8d>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize) [0x00000] in <152439c387994a8da523328132967f8d>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare,int)
+  at System.IO.File.ReadAllBytes (System.String path) [0x00000] in <152439c387994a8da523328132967f8d>:0 
+  at ExplorationArtPreparation.Read (UnityEngine.Sprite sprite) [0x0000b] in E:\Github\Proj_Behemoth\Assets\Editor\Presentation\ExplorationArtPreparation.cs:150 
+  at ExplorationArtPreparation.Geometry (UnityEngine.Sprite sprite) [0x00001] in E:\Github\Proj_Behemoth\Assets\Editor\Presentation\ExplorationArtPreparation.cs:155 
+  at (wrapper delegate-invoke) System.Func`2[UnityEngine.Sprite,DungeonSlash.RoomObjectData+PaintingGeometry].invoke_TResult_T(UnityEngine.Sprite)
+  at System.Linq.Enumerable+SelectEnumerableIterator`2[TSource,TResult].ToArray () [0x0001d] in <9f5692804bed4122b102b53a993bfd3f>:0 
+  at System.Linq.Enumerable.ToArray[TSource] (System.Collections.Generic.IEnumerable`1[T] source) [0x0001f] in <9f5692804bed4122b102b53a993bfd3f>:0 
+  at ExplorationArtPreparation.Poll () [0x0051a] in E:\Github\Proj_Behemoth\Assets\Editor\Presentation\ExplorationArtPreparation.cs:61 

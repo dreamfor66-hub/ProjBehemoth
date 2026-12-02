@@ -65,7 +65,7 @@ namespace DungeonSlash
                 {
                     var elapsed = 0f;
                     while (elapsed < interval && IsActive && Player.IsAlive && serial == encounterSerial)
-                    { yield return null; if (!InputPaused) elapsed += Time.deltaTime; }
+                    { yield return null; if (!InputPaused) elapsed += CombatDeltaTime; }
                 }
                 while (InputPaused && IsActive && serial == encounterSerial) yield return null;
                 if (!IsActive || !Player.IsAlive || serial != encounterSerial) yield break;

@@ -69,7 +69,7 @@ namespace DungeonSlash
         }
         public void SetFocused(bool focused)
         {
-            button.image.color=focused?new Color32(75,74,96,255):new Color32(25,27,45,255);
+            button.image.color=focused?new Color32(150,118,56,255):new Color32(34,31,25,255);
             if(title!=null)title.color=focused?new Color32(243,230,191,255):new Color32(164,154,145,255);
         }
         private void SetDescriptionVisible(bool visible)

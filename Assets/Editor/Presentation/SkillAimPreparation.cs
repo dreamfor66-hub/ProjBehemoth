@@ -11,12 +11,17 @@ internal static class SkillAimPreparation
 {
     internal const string Folder = "Assets/Editor/Verification/Results/SkillAiming/";
     static bool prepared;
-    static SkillAimPreparation() { EditorApplication.delayCall += Prepare; EditorSceneManager.sceneOpened += (_, _) => { prepared = false; EditorApplication.delayCall += Prepare; }; }
+    // Saved guides do not need rebuilding when another scene opens. In
+    // particular, temporary additive migration scenes must not trigger saves.
+    static SkillAimPreparation() { EditorApplication.delayCall += Prepare; }
     internal static void Prepare()
     {
         if (EditorApplication.isCompiling || EditorApplication.isUpdating || EditorApplication.isPlayingOrWillChangePlaymode)
         { EditorApplication.delayCall += Prepare; return; }
         if (prepared) return;
+        // Never save unrelated, unsaved designer edits as part of preparation.
+        for (var index = 0; index < UnityEngine.SceneManagement.SceneManager.sceneCount; index++)
+            if (UnityEngine.SceneManagement.SceneManager.GetSceneAt(index).isDirty) return;
         try
         {
             Directory.CreateDirectory(Folder);

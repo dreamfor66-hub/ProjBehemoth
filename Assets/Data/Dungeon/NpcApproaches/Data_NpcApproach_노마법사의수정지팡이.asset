@@ -18,7 +18,7 @@ MonoBehaviour:
   - story: {fileID: 11400000, guid: 439941bfed097b44d8d55e5c147841f5, type: 2}
     narrativeKey: ui.npc.approach.rear.MagicTeacherAdvanced
     page: 0
-    option: 4
+    option: 1
   standaloneResponse: {fileID: 0}
   encounter: {fileID: 0}
   concealedEncounter: {fileID: 0}
@@ -26,5 +26,19 @@ MonoBehaviour:
   concealedMinAct: 2
   combatAnnouncementKey: 
   victoryTextKey: 
+  openingHit:
+    hitId: 0
+    damage:
+      basis: 1
+      amount: 1
+      variables: []
+      count: 1
+      maximum: 0
+      multiplyByBuffStacks: 0
+      scale: 0
+      scaleRatio: 0
+      guardAmount: -1
+    hitFxType: 2
+    hitApplyBuff: []
   aftermath: {fileID: 0}
   removeAfterCombat: 1

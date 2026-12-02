@@ -95,6 +95,7 @@ MonoBehaviour:
     \uB2E4\uC2DC \uB300\uCE58\uD560 \uC218 \uC788\uB2E4. \uAE30\uD68C\uAC00 \uC0AC\uB77C\uC9C0\uB294
     \uC774\uC720\uB97C \uC5B5\uC9C0\uB85C \uB9CC\uB4E4\uC9C0 \uC54A\uB294 \uC0DD\uBB3C
     \uC870\uC6B0\uB2E4."
+  plunderBonusGold: 20
   roomLayout: 0
   roomInteriors:
   - {fileID: 0}
@@ -128,6 +129,7 @@ MonoBehaviour:
   forbiddenFlag: 
   options:
   - title: "\uC9D0\uC2B9\uC744 \uBB3C\uB9AC\uCE58\uACE0 \uAE43\uBC1C\uC744 \uCC59\uAE34\uB2E4."
+    hostility: 2
     description: "\uC804\uD22C \xB7 \uC774\uB984 \uC5C6\uB294 \uAE43\uBC1C \uD68D\uB4DD"
     goldCost: 0
     hpCost: 0
@@ -155,22 +157,53 @@ MonoBehaviour:
     - kind: 10
       relic: {fileID: 0}
       spell: {fileID: 0}
+      perk: {fileID: 0}
       spellPool: []
       spellChoiceCount: 3
       encounter: {fileID: 11400000, guid: 8e2ac49e164162e4591bcc10fb9e74f4, type: 2}
       flag: 
       amount: 0
       stat: 4
+      openingHit:
+        hitId: 0
+        damage:
+          basis: 1
+          amount: 1
+          variables: []
+          count: 1
+          maximum: 0
+          multiplyByBuffStacks: 0
+          scale: 0
+          scaleRatio: 0
+          guardAmount: -1
+        hitFxType: 2
+        hitApplyBuff: []
     - kind: 0
       relic: {fileID: 11400000, guid: cf4e12e645d3eae4d9a03ea14d37137f, type: 2}
       spell: {fileID: 0}
+      perk: {fileID: 0}
       spellPool: []
       spellChoiceCount: 3
       encounter: {fileID: 0}
       flag: 
       amount: 0
       stat: 4
+      openingHit:
+        hitId: 0
+        damage:
+          basis: 0
+          amount: 0
+          variables: []
+          count: 1
+          maximum: 0
+          multiplyByBuffStacks: 0
+          scale: 0
+          scaleRatio: 0
+          guardAmount: -1
+        hitFxType: 1
+        hitApplyBuff: []
   - title: "\uC9D0\uC2B9\uC758 \uC601\uC5ED\uC744 \uD53C\uD574 \uC9C0\uB098\uAC04\uB2E4."
+    hostility: 0
     description: 
     goldCost: 0
     hpCost: 0
@@ -206,6 +239,7 @@ MonoBehaviour:
     illustration: {fileID: 21300000, guid: 71b1b0a9f3441914d9baa814dfaf6311, type: 3}
     options:
     - title: "\uC9D0\uC2B9\uC744 \uBB3C\uB9AC\uCE58\uACE0 \uAE43\uBC1C\uC744 \uCC59\uAE34\uB2E4."
+      hostility: 2
       description: "\uC804\uD22C \xB7 \uC774\uB984 \uC5C6\uB294 \uAE43\uBC1C \uD68D\uB4DD"
       goldCost: 0
       hpCost: 0
@@ -233,22 +267,53 @@ MonoBehaviour:
       - kind: 10
         relic: {fileID: 0}
         spell: {fileID: 0}
+        perk: {fileID: 0}
         spellPool: []
         spellChoiceCount: 3
         encounter: {fileID: 11400000, guid: 8e2ac49e164162e4591bcc10fb9e74f4, type: 2}
         flag: 
         amount: 0
         stat: 4
+        openingHit:
+          hitId: 0
+          damage:
+            basis: 1
+            amount: 1
+            variables: []
+            count: 1
+            maximum: 0
+            multiplyByBuffStacks: 0
+            scale: 0
+            scaleRatio: 0
+            guardAmount: -1
+          hitFxType: 2
+          hitApplyBuff: []
       - kind: 0
         relic: {fileID: 11400000, guid: cf4e12e645d3eae4d9a03ea14d37137f, type: 2}
         spell: {fileID: 0}
+        perk: {fileID: 0}
         spellPool: []
         spellChoiceCount: 3
         encounter: {fileID: 0}
         flag: 
         amount: 0
         stat: 4
+        openingHit:
+          hitId: 0
+          damage:
+            basis: 0
+            amount: 0
+            variables: []
+            count: 1
+            maximum: 0
+            multiplyByBuffStacks: 0
+            scale: 0
+            scaleRatio: 0
+            guardAmount: -1
+          hitFxType: 1
+          hitApplyBuff: []
     - title: "\uC9D0\uC2B9\uC758 \uC601\uC5ED\uC744 \uD53C\uD574 \uC9C0\uB098\uAC04\uB2E4."
+      hostility: 0
       description: 
       goldCost: 0
       hpCost: 0

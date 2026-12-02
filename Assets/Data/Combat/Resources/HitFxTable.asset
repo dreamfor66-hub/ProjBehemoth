@@ -11,33 +11,117 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 408e9206327c49d49f7a72eb71a45746, type: 3}
   m_Name: HitFxTable
-  m_EditorClassIdentifier: ''
+  m_EditorClassIdentifier: 
   entries:
   - type: 0
+    emphasis:
+      enabled: 0
+      zoomEnabled: 1
+      zoomMultiplier: 1.12
+      rollEnabled: 1
+      rollDegrees: -2
+      zoomInSeconds: 0.06
+      holdSeconds: 0.3
+      recoverySeconds: 0.24
+      slowEnabled: 1
+      slowScale: 0.08
+      slowSeconds: 0.34
     impactShake: 0
     impactDuration: 0
     flash: 0
     heavySlash: 0
     slashWidthMultiplier: 1
+    impactPainting: {fileID: 0}
+    paintingSize: 360
+    paintingLifetime: 0.32
+    releasePainting: {fileID: 0}
+    releaseSize: 150
+    releaseLifetime: 0.2
   - type: 1
+    emphasis:
+      enabled: 0
+      zoomEnabled: 1
+      zoomMultiplier: 1.12
+      rollEnabled: 1
+      rollDegrees: -2
+      zoomInSeconds: 0.06
+      holdSeconds: 0.3
+      recoverySeconds: 0.24
+      slowEnabled: 1
+      slowScale: 0.08
+      slowSeconds: 0.34
     impactShake: 0
     impactDuration: 0.18
     flash: 0
     heavySlash: 0
     slashWidthMultiplier: 1
+    impactPainting: {fileID: 0}
+    paintingSize: 360
+    paintingLifetime: 0.32
+    releasePainting: {fileID: 0}
+    releaseSize: 150
+    releaseLifetime: 0.2
   - type: 2
+    emphasis:
+      enabled: 1
+      zoomEnabled: 1
+      zoomMultiplier: 1.16
+      rollEnabled: 1
+      rollDegrees: -2.2
+      zoomInSeconds: 0.06
+      holdSeconds: 0.38
+      recoverySeconds: 0.24
+      slowEnabled: 1
+      slowScale: 0.08
+      slowSeconds: 0.42
     impactShake: 7
     impactDuration: 0.18
     flash: 0.04
     heavySlash: 1
     slashWidthMultiplier: 1.5
+    impactPainting: {fileID: 0}
+    paintingSize: 360
+    paintingLifetime: 0.32
+    releasePainting: {fileID: 0}
+    releaseSize: 150
+    releaseLifetime: 0.2
   - type: 3
+    emphasis:
+      enabled: 1
+      zoomEnabled: 1
+      zoomMultiplier: 1.22
+      rollEnabled: 1
+      rollDegrees: -3
+      zoomInSeconds: 0.06
+      holdSeconds: 0.52
+      recoverySeconds: 0.3
+      slowEnabled: 1
+      slowScale: 0.06
+      slowSeconds: 0.56
     impactShake: 14
     impactDuration: 0.2
     flash: 0.09
     heavySlash: 1
     slashWidthMultiplier: 2.4
+    impactPainting: {fileID: 0}
+    paintingSize: 360
+    paintingLifetime: 0.32
+    releasePainting: {fileID: 0}
+    releaseSize: 150
+    releaseLifetime: 0.2
   - type: 4
+    emphasis:
+      enabled: 0
+      zoomEnabled: 1
+      zoomMultiplier: 1.12
+      rollEnabled: 1
+      rollDegrees: -2
+      zoomInSeconds: 0.06
+      holdSeconds: 0.3
+      recoverySeconds: 0.24
+      slowEnabled: 1
+      slowScale: 0.08
+      slowSeconds: 0.34
     impactShake: 0
     impactDuration: 0.18
     flash: 0
@@ -50,6 +134,18 @@ MonoBehaviour:
     releaseSize: 150
     releaseLifetime: 0.2
   - type: 5
+    emphasis:
+      enabled: 0
+      zoomEnabled: 1
+      zoomMultiplier: 1.12
+      rollEnabled: 1
+      rollDegrees: -2
+      zoomInSeconds: 0.06
+      holdSeconds: 0.3
+      recoverySeconds: 0.24
+      slowEnabled: 1
+      slowScale: 0.08
+      slowSeconds: 0.34
     impactShake: 0
     impactDuration: 0.18
     flash: 0
@@ -62,6 +158,18 @@ MonoBehaviour:
     releaseSize: 150
     releaseLifetime: 0.2
   - type: 6
+    emphasis:
+      enabled: 0
+      zoomEnabled: 1
+      zoomMultiplier: 1.12
+      rollEnabled: 1
+      rollDegrees: -2
+      zoomInSeconds: 0.06
+      holdSeconds: 0.3
+      recoverySeconds: 0.24
+      slowEnabled: 1
+      slowScale: 0.08
+      slowSeconds: 0.34
     impactShake: 0
     impactDuration: 0.18
     flash: 0
@@ -74,6 +182,18 @@ MonoBehaviour:
     releaseSize: 150
     releaseLifetime: 0.2
   - type: 7
+    emphasis:
+      enabled: 0
+      zoomEnabled: 1
+      zoomMultiplier: 1.12
+      rollEnabled: 1
+      rollDegrees: -2
+      zoomInSeconds: 0.06
+      holdSeconds: 0.3
+      recoverySeconds: 0.24
+      slowEnabled: 1
+      slowScale: 0.08
+      slowSeconds: 0.34
     impactShake: 0
     impactDuration: 0.18
     flash: 0
@@ -86,6 +206,18 @@ MonoBehaviour:
     releaseSize: 150
     releaseLifetime: 0.2
   - type: 8
+    emphasis:
+      enabled: 0
+      zoomEnabled: 1
+      zoomMultiplier: 1.12
+      rollEnabled: 1
+      rollDegrees: -2
+      zoomInSeconds: 0.06
+      holdSeconds: 0.3
+      recoverySeconds: 0.24
+      slowEnabled: 1
+      slowScale: 0.08
+      slowSeconds: 0.34
     impactShake: 0
     impactDuration: 0.18
     flash: 0
@@ -98,6 +230,18 @@ MonoBehaviour:
     releaseSize: 150
     releaseLifetime: 0.2
   - type: 9
+    emphasis:
+      enabled: 0
+      zoomEnabled: 1
+      zoomMultiplier: 1.12
+      rollEnabled: 1
+      rollDegrees: -2
+      zoomInSeconds: 0.06
+      holdSeconds: 0.3
+      recoverySeconds: 0.24
+      slowEnabled: 1
+      slowScale: 0.08
+      slowSeconds: 0.34
     impactShake: 0
     impactDuration: 0.18
     flash: 0
@@ -110,6 +254,18 @@ MonoBehaviour:
     releaseSize: 150
     releaseLifetime: 0.2
   - type: 10
+    emphasis:
+      enabled: 0
+      zoomEnabled: 1
+      zoomMultiplier: 1.12
+      rollEnabled: 1
+      rollDegrees: -2
+      zoomInSeconds: 0.06
+      holdSeconds: 0.3
+      recoverySeconds: 0.24
+      slowEnabled: 1
+      slowScale: 0.08
+      slowSeconds: 0.34
     impactShake: 0
     impactDuration: 0.18
     flash: 0
@@ -121,3 +277,52 @@ MonoBehaviour:
     releasePainting: {fileID: 0}
     releaseSize: 150
     releaseLifetime: 0.2
+  - type: 11
+    emphasis:
+      enabled: 1
+      zoomEnabled: 1
+      zoomMultiplier: 1.12
+      rollEnabled: 1
+      rollDegrees: 2
+      zoomInSeconds: 0.06
+      holdSeconds: 0.32
+      recoverySeconds: 0.24
+      slowEnabled: 1
+      slowScale: 0.1
+      slowSeconds: 0.36
+    impactShake: 0
+    impactDuration: 0.18
+    flash: 0
+    heavySlash: 0
+    slashWidthMultiplier: 1
+    impactPainting: {fileID: 0}
+    paintingSize: 360
+    paintingLifetime: 0.32
+    releasePainting: {fileID: 0}
+    releaseSize: 150
+    releaseLifetime: 0.2
+  - type: 12
+    emphasis:
+      enabled: 1
+      zoomEnabled: 1
+      zoomMultiplier: 1.2
+      rollEnabled: 1
+      rollDegrees: 3
+      zoomInSeconds: 0.06
+      holdSeconds: 0.48
+      recoverySeconds: 0.3
+      slowEnabled: 1
+      slowScale: 0.06
+      slowSeconds: 0.52
+    impactShake: 0
+    impactDuration: 0.18
+    flash: 0
+    heavySlash: 0
+    slashWidthMultiplier: 1
+    impactPainting: {fileID: 0}
+    paintingSize: 360
+    paintingLifetime: 0.32
+    releasePainting: {fileID: 0}
+    releaseSize: 150
+    releaseLifetime: 0.2
+  emphasisVersion: 2

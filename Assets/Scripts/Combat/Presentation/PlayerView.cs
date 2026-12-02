@@ -26,6 +26,8 @@ namespace DungeonSlash
         public ArcadePresentation presentation;
         private CombatSpriteAnimator animator;
         private float attackUntil;
+        public System.Func<float> CombatClock { get; set; }
+        private float PoseTime => CombatClock != null ? CombatClock() : Time.time;
         private SwordSwingDirection attackSwing;
         private CombatVisualState attackPose = CombatVisualState.Attack;
         public bool PreparingAttack { get; set; }
@@ -49,7 +51,7 @@ namespace DungeonSlash
             attackPose=pose;
             attackSwing=direction;
             var duration=animator!=null&&animator.library!=null?animator.library.attackPoseSeconds:.3f;
-            attackUntil=Time.time+Mathf.Max(.01f,duration);
+            attackUntil=PoseTime+Mathf.Max(.01f,duration);
             if(animator!=null)animator.Play(animator.library,attackPose,true,attackSwing);
         }
         public Vector2 GuardBodySize=>animator!=null&&animator.Available?new Vector2(520,360)*ImageSizeMultiplier:root.rect.size;
@@ -138,7 +140,7 @@ namespace DungeonSlash
                     var readyState = CombatVisualState.Ready;
                     var readyDirection = PreparingSwing;
                     if (PreparingSkill != null) PreparingSkill.ResolveReadyPose(out readyState, out readyDirection);
-                    animator.Play(runtime.Data.combatAnimation,Time.time<attackUntil?attackPose:runtime.IsGuarding?CombatVisualState.Guard:preparing?readyState:CombatVisualState.Idle,false,Time.time<attackUntil?attackSwing:readyDirection);
+                    animator.Play(runtime.Data.combatAnimation,PoseTime<attackUntil?attackPose:runtime.IsGuarding?CombatVisualState.Guard:preparing?readyState:CombatVisualState.Idle,false,PoseTime<attackUntil?attackSwing:readyDirection);
                 }
                 if (head != null) head.enabled = false;
             }

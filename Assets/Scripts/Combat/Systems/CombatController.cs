@@ -134,6 +134,7 @@ namespace DungeonSlash
 
         public void ResetEncounter()
         {
+            sceneView?.ResetImpactEmphasis();
             foreach (var buffs in companionBuffs.Values) buffs.EndCombat();
             companionBuffs.Clear();
             reinforcementTimers.Clear();
@@ -209,6 +210,7 @@ namespace DungeonSlash
             encounterFloor = Mathf.Max(1, floor);
             if (run.CurrentAct != encounterFloor) { run.CurrentAct = encounterFloor; run.NormalCombatsInAct = 0; }
             sceneView?.ResetCameraShake();
+            sceneView?.ResetImpactEmphasis();
             run?.Player?.ResetAttackCooldown();
             var combatStartEffect = run?.BeginCombat() ?? default;
             showedConcealed = run?.Awareness.IsConcealed == true;
@@ -320,6 +322,8 @@ namespace DungeonSlash
 
         private void Update()
         {
+            sceneView?.TickImpactEmphasis(InputPaused ? 0 : Time.unscaledDeltaTime);
+            combatPresentationTime += CombatDeltaTime;
             if (run == null) return;
             if (playerView != null)
             {
@@ -336,7 +340,7 @@ namespace DungeonSlash
                 return;
             }
 
-            var deltaTime = Time.deltaTime;
+            var deltaTime = CombatDeltaTime;
             var chargeGuard = Player != null && Player.ChargeGuardEnabled && input != null && input.IsChargingAction;
             Player.SetChargeGuard(chargeGuard);
             Player.Tick(deltaTime);
@@ -556,7 +560,7 @@ namespace DungeonSlash
                     {
                         var elapsed=0f;
                         while(elapsed<attack.HitInterval && IsActive && Player.IsAlive && version==playerAttackVersion)
-                        { yield return null; if(!InputPaused)elapsed+=Time.deltaTime; }
+                        { yield return null; elapsed+=CombatDeltaTime; }
                         while(InputPaused && IsActive)yield return null;
                     }
                     if(!IsActive || !Player.IsAlive || Player.HoldingGuard || version!=playerAttackVersion)yield break;
@@ -596,9 +600,11 @@ namespace DungeonSlash
         private bool ApplyPlayerAttack(AttackSegment segment, bool charged, float damageMultiplier, TriggerAttackType attackType, bool resolveWeakPoints, bool isDirectAttack, int chainDepth, HitData authoredHit = null)
         {
             var hitAny = false;
+            var selectedHit = authoredHit ?? (charged ? Player.Data.chargeHit : Player.Data.normalHit);
             foreach (var monster in activeMonsters.Where(monster => monster.Runtime.IsAlive))
             {
                 var runtime = monster.Runtime;
+                var weakPointConnected = false;
                 // Resolve weak points before body damage so a lethal charged slash still bursts the lock-on it crossed.
                 if (resolveWeakPoints && charged && runtime.State == MonsterState.Charging)
                 {
@@ -608,6 +614,7 @@ namespace DungeonSlash
                         var applied = false;
                         applied = point.ApplyChargeHit();
                         if (!applied) continue;
+                        weakPointConnected = true;
                         ShowWeakPointChargeHit(monster, point, previousRemainingHits);
                         Player.RestoreShield(Player.ShieldOnWeakPoint);
                         if (point.IsDestroyed) ShowWeakPointBreak(monster,point);
@@ -620,7 +627,7 @@ namespace DungeonSlash
                         HoldWeakPointViewsForImpact(monster);
                     }
                 }
-            if (runtime.Data.IntersectsBody(segment, monster.Position, monster.VisualScale))
+                if (runtime.Data.IntersectsBody(segment, monster.Position, monster.VisualScale))
                 {
                     var baseDamage = (charged ? Player.ChargeAttackDamage : Player.NormalAttackDamage) * damageMultiplier * GetDirectAttackDamageMultiplier(segment, isDirectAttack);
                     if (isDirectAttack) baseDamage = ModifyDirectDamage(monster, segment, charged, baseDamage);
@@ -636,6 +643,9 @@ namespace DungeonSlash
                         if (guardBroken)
                             ShowDamage(monster.Position + new Vector2(0f, 42f), GameText.Get("ui.combatcontroller.8e353679"), new Color(.48f, 1f, 1f));
                         ShakeCombat(guardBroken ? 5f : 2.5f, .07f);
+                        // A connected guard impact has no damage-pipeline callback.
+                        PresentHitFx(selectedHit, BuildAttackContext(segment, attackType, charged, monster)
+                            .WithActor(run.Buffs, runtime.Buffs));
                         continue;
                     }
 
@@ -647,7 +657,7 @@ namespace DungeonSlash
                     baseDamage*=Mathf.Max(0,1+hitPacket.DamageBonus);
                     hitAny = true;
                     ShakeCombat(charged ? 8f : 3.5f, charged ? .13f : .08f);
-                    var hitResult = HitPipeline.Attack(new HitRequest(authoredHit ?? (charged ? Player.Data.chargeHit : Player.Data.normalHit), runtime.Buffs, baseDamage, run: run, actor: run.Buffs, context: hitContext, random: criticalRandom, apply: !InfiniteBattleEnabled)).Monster;
+                    var hitResult = HitPipeline.Attack(new HitRequest(selectedHit, runtime.Buffs, baseDamage, run: run, actor: run.Buffs, context: hitContext, random: criticalRandom, apply: !InfiniteBattleEnabled)).Monster;
                     var dealtDamage = hitResult.Damage;
                     // Update immediately: the final hit must visibly empty the HP gauge before its impact hold.
                     monster.View?.Bind(runtime);
@@ -660,6 +670,12 @@ namespace DungeonSlash
                     ResolveQueuedAbilities(chainDepth);
                     if (!runtime.IsAlive) ReportKill(runtime, BuildAttackContext(segment, attackType, charged, monster, dealtDamage));
                     if (isDirectAttack) OnExpandedDirectHit(monster, segment, charged, dealtDamage);
+                }
+                else if (weakPointConnected)
+                {
+                    // Exposed weak points can sit beyond the authored body shape.
+                    PresentHitFx(selectedHit, BuildAttackContext(segment, attackType, charged, monster)
+                        .WithActor(run.Buffs, runtime.Buffs));
                 }
 
             }
@@ -799,6 +815,7 @@ namespace DungeonSlash
             runtime.Buffs.Run=run;
             runtime.DelayActions(initialActionDelay);
             var view = Instantiate(monsterPrefab, monsterSpawnRoot);
+            view.CombatClock = () => CombatPresentationTime;
             view.Root.anchoredPosition = position - sceneView.MonsterPosition;
             view.Root.localScale = Vector3.one * runtime.VisualScale;
             view.ResetOpacity();
@@ -821,6 +838,8 @@ namespace DungeonSlash
         private void EnsurePlayerView()
         {
             if (playerView == null) playerView = Instantiate(playerPrefab, playerSpawnRoot);
+            playerView.CombatClock = () => CombatPresentationTime;
+            if (attackLine != null) attackLine.CombatClock = () => CombatPresentationTime;
             playerView.gameObject.SetActive(true);
         }
 
@@ -851,6 +870,7 @@ namespace DungeonSlash
             var progress = input == null ? 0f : input.ChargeProgress;
             var secondProgress = input == null ? 0f : input.SecondChargeProgress;
             var origin = input == null ? Vector2.zero : input.ChargeOrigin;
+            origin = sceneView.LogicalToPresentation(origin);
             hud.Bind(IsActive ? Player : null, null, gesture, progress, origin, secondProgress);
         }
 
@@ -999,6 +1019,7 @@ namespace DungeonSlash
 
         private void CompleteFinish(CombatResult result)
         {
+            sceneView?.ResetImpactEmphasis();
             if (result.PlayerDied) PresentDefeat();
             else
             {
@@ -1013,6 +1034,7 @@ namespace DungeonSlash
         /// <summary>Keep the final enemy composition and authored pose beneath the death overlay.</summary>
         public void PresentDefeat()
         {
+            sceneView?.ResetImpactEmphasis();
             IsActive = false;
             StopAllCoroutines();
             resolvingAttackSequence = false;

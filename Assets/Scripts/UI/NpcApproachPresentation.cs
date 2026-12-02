@@ -56,7 +56,8 @@ namespace DungeonSlash
             BeginEventPhase(); State = GameFlowState.RoomEvent;
             expansionView.ShowModal(room.Story != null ? room.Story.displayName : GameText.Get(response.titleKey), GameText.Get(narrativeKey), new[]
             {
-                new PresentationChoice { Title = GameText.Get("ui.npc.approach.ambush"), Description = hostile?.description,
+                new PresentationChoice { Title = GameText.Get("ui.npc.approach.ambush"), Description = hostile?.description??GameText.Get("ui.npc.approach.ambush.hint"),
+                    PreviewTitle=hostile?.title,PreviewDescription=hostile!=null?PreviewEventRewards(room.Story??response.standaloneResponse,hostile):null,
                     Enabled = unavailable == null, Requirements = unavailable,
                     Selected = () => ExecuteRearApproach(room, art, response, hostile) },
                 new PresentationChoice { Title = GameText.Get("ui.npc.approach.talk"), Selected = () =>
@@ -75,6 +76,7 @@ namespace DungeonSlash
             GetRoomMemory(room).BeginConversation();
             if (hostile != null)
             {
+                if(hostile.hostility==EventHostility.Plunder){PlunderNpc(room,room.Story??response.standaloneResponse,hostile);return;}
                 if (!RandomEventSystem.Pay(hostile, runController.State)) { ShowNavigation(); return; }
                 var story = room.Story != null ? room.Story : response.standaloneResponse;
                 activeEvent = story; activeStoryIllustration = story.illustration;
@@ -94,11 +96,13 @@ namespace DungeonSlash
             room.ObjectAftermath = response.aftermath; room.ObjectUsed = response.aftermath != null;
             if (room.Type == RoomEncounterType.Shop) GetRoomMemory(room).MarkMerchantDeparted();
             explorationView?.SetVisible(false);
-            eventCombatCompleted = () => expansionView.ShowMessage(GameText.Get(response.titleKey), GameText.Get(response.victoryTextKey), AfterRoomResolution);
+            dungeonController.HideNavigation();
+            eventCombatCompleted = () => { runController.State.CommitNpcMurder(); expansionView.ShowMessage(GameText.Get(response.titleKey), GameText.Get(response.victoryTextKey), AfterRoomResolution); };
             combatController.PrepareFixedEncounter(runController.State, encounter, dungeonController.Floor);
             RecordRoomMonsters(combatController.Enemies.Select(enemy => enemy.Data));
             combatController.BeginCombatPresentation(); State = GameFlowState.Combat;
-            expansionView.ShowMessage(encounter.displayName, GameText.Get(response.combatAnnouncementKey), () => combatController.BeginPreparedCombat());
+            combatController.BeginPreparedCombat();
+            combatController.ResolveOpeningHit(response.openingHit);
         }
     }
 }

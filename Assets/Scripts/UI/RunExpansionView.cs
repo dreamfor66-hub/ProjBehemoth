@@ -21,6 +21,7 @@ namespace DungeonSlash
         public bool Enabled = true;
         public Action Selected;
         public EquipmentData PreviewItem;
+        public string PreviewTitle, PreviewDescription;
         public string Requirements;
     }
     public sealed partial class RunExpansionView : MonoBehaviour
@@ -184,6 +185,12 @@ namespace DungeonSlash
             modalIllustration.sprite = illustration; modalIllustration.color = Color.white; modalIllustration.enabled = illustration != null;
             if (changedIllustration && illustration != null) transition?.Reveal();
             currentChoices = options.ToArray(); page = 0; DrawChoices();
+            if(illustratedEvent)
+            {
+                var reveal=modalNarrative.GetComponent<EventNarrativeReveal>()??modalNarrative.gameObject.AddComponent<EventNarrativeReveal>();
+                modalNarrative.raycastTarget=true; reveal.Restart();
+            }
+            else { modalNarrative.GetComponent<EventNarrativeReveal>()?.Complete(); modalNarrative.maxVisibleCharacters=int.MaxValue; }
             if (narrativeScroll != null)
             {
                 narrativeScroll.StopMovement();
@@ -193,18 +200,29 @@ namespace DungeonSlash
         private void DrawChoices()
         {
             var rows=ActiveChoices;
-            var pages = Mathf.Max(1, Mathf.CeilToInt((float)currentChoices.Length / rows.Length));
-            page = Mathf.Clamp(page, 0, pages - 1);
-            previousPage.gameObject.SetActive(pages > 1); nextPage.gameObject.SetActive(pages > 1);
-            previousPage.interactable = page > 0; nextPage.interactable = page < pages - 1;
-            pageLabel.text = pages > 1 ? GameText.Format("ui.runexpansionview.5d4342db", page + 1, pages) : "";
-            var list = currentChoices.Skip(page * rows.Length).Take(rows.Length).ToArray();
+            if (currentChoices.Length > rows.Length)
+            {
+                var expanded = rows.ToList();
+                while (expanded.Count < currentChoices.Length)
+                {
+                    var source=rows[0]; var clone=Instantiate(source.button.gameObject,source.button.transform.parent);
+                    var texts=clone.GetComponentsInChildren<TextMeshProUGUI>(true);
+                    expanded.Add(new ExpansionChoiceButton { button=clone.GetComponent<Button>(),
+                        title=texts.First(t=>t.name==source.title.name), description=texts.First(t=>t.name==source.description.name),
+                        icon=clone.GetComponentsInChildren<Image>(true).First(t=>t.name==source.icon.name) });
+                }
+                rows=expanded.ToArray();
+                if(portraitEvent)portraitChoices=rows;else if(denseOptions)compactChoices=rows;else choices=rows;
+            }
+            page = 0;
+            previousPage.gameObject.SetActive(false); nextPage.gameObject.SetActive(false); pageLabel.text="";
+            var list = currentChoices;
             for (var i = 0; i < rows.Length; i++)
             {
                 var button = rows[i]; button.button.gameObject.SetActive(i < list.Length);
                 if (i >= list.Length) continue;
                 var option = list[i]; button.title.text = "> "+option.Title; button.description.text = (string.IsNullOrWhiteSpace(option.Requirements)?"":"<color=#A49A91>"+GameText.Format("ui.feedback.condition",option.Requirements)+"</color>\n")+(option.Description ?? "");
-                var preview=button.button.GetComponent<ChoicePreview>()??button.button.gameObject.AddComponent<ChoicePreview>();preview.Bind(tooltip,option.PreviewItem,option.Title,button.description.text);
+                var preview=button.button.GetComponent<ChoicePreview>()??button.button.gameObject.AddComponent<ChoicePreview>();preview.Bind(tooltip,option.PreviewItem,option.PreviewTitle??option.Title,option.PreviewDescription??button.description.text);
                 if(option.Summary!=null)button.description.text=option.Summary;
                 var descriptionSize=button.description.GetComponent<TypographyRoleBinding>()?.designSize??40;
                 button.description.enableAutoSizing = !compact; button.description.fontSizeMin = compact?descriptionSize:18; button.description.fontSizeMax = compact?descriptionSize:20; button.description.fontSize=compact?descriptionSize:20;
@@ -217,7 +235,7 @@ namespace DungeonSlash
                     button.title.color=option.Enabled?new Color32(224,212,182,255):new Color32(125,121,113,255);
                     button.description.color=option.Enabled?new Color32(201,193,173,255):new Color32(125,121,113,255);
                 }
-                button.button.onClick.RemoveAllListeners(); button.button.onClick.AddListener(() => { HideModal(); option.Selected?.Invoke(); });
+                button.button.onClick.RemoveAllListeners(); button.button.onClick.AddListener(() => { if(!option.Enabled)return;tooltip?.Hide();HideModal();option.Selected?.Invoke(); });
             }
             LayoutNarrative(list.Length);
         }

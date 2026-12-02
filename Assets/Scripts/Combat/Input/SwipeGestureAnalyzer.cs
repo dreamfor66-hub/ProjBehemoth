@@ -43,6 +43,14 @@ namespace DungeonSlash
                 samples.RemoveAt(0);
         }
 
+        // Camera motion changes the coordinate origin, not the physical stroke
+        // or its sample times. Preserve its distance/speed history while rebasing.
+        public void Translate(Vector2 offset)
+        {
+            for (var index = 0; index < samples.Count; index++)
+                samples[index] = new PointerSample(samples[index].Position + offset, samples[index].Time);
+        }
+
         public bool TryGetGesture(float minimumDistance, float minimumSpeed, float minimumDirectionalConsistency, out SwipeGesture gesture)
         {
             gesture = default;

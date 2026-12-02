@@ -1,0 +1,48 @@
+Scoped existing-Editor runtime check. Real ExecuteAttack/ApplyMonsterAttack, cloned tank/profile data, no balance suite.
+PASS tank and configurable FX are runtime clones
+PASS painted camera layers configured without HUD root
+FAIL player ordinary and charged attacks select authored Weak/Strong HitFx
+PASS ordinary real player hit damages without emphasis
+FAIL charged real player hit zooms, rolls and slows
+PASS HUD remains fixed during camera emphasis
+FAIL authored player Attack painting holds through hit slow
+FAIL recovery and pose clocks advance with combat slow
+PASS global Time.timeScale stays unchanged
+PASS emphasis and slow automatically return to baseline
+FAIL real normal monster attack selects MonsterStrike emphasis
+FAIL authored monster Attack painting holds through hit slow
+FAIL real monster charged attack selects MonsterHeavy emphasis
+PASS per HitFx enabled=false suppresses the entire emphasis
+FAIL slow works independently with zoom and roll disabled
+FAIL zoom works independently with roll and slow disabled
+FAIL roll works independently with zoom and slow disabled
+PASS camera inverse and real screen coordinate round trip: (0.00, 0.00)
+PASS camera inverse and real screen coordinate round trip: (0.00, -47.17)
+PASS camera inverse and real screen coordinate round trip: (0.00, -442.00)
+PASS gameplay pause holds emphasis and simulation without consuming the beat
+PASS unpause completes and restores the beat
+PASS fixed physical screen contact during zoom creates no synthetic swipe or guard
+PASS downward guard press enters guard before overlapping contacts
+PASS overlap cycle 0: second contact preserves held guard
+PASS overlap cycle 0: guard lift releases while second finger remains
+PASS overlap cycle 0: guard repress works without clearing other finger
+PASS overlap cycle 0: other finger lift preserves guard
+PASS overlap cycle 1: second contact preserves held guard
+PASS overlap cycle 1: guard lift releases while second finger remains
+PASS overlap cycle 1: guard repress works without clearing other finger
+PASS overlap cycle 1: other finger lift preserves guard
+PASS overlap cycle 2: second contact preserves held guard
+PASS overlap cycle 2: guard lift releases while second finger remains
+PASS overlap cycle 2: guard repress works without clearing other finger
+PASS overlap cycle 2: other finger lift preserves guard
+PASS last guard contact release leaves no stuck guard
+PASS overlapping hits choose strongest beat without cumulative zoom or multiplied slow
+PASS explicit reset restores camera and simulation immediately
+PASS controller disable cancels emphasis
+PASS final real charged hit enters victory while retaining impact
+PASS final-kill presentation completes and restores camera/slow
+PASS encounter reset leaves normal camera and simulation
+PASS all cases preserve global time scale
+PASS production asset unchanged: HitFxTable
+PASS production asset unchanged: Data_Character_워리어
+COMPLETE failures=10; captures require separate visual review.

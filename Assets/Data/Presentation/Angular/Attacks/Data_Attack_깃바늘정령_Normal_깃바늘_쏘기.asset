@@ -19,8 +19,20 @@ MonoBehaviour:
   textOwnerGuid: c8a31c3ca05382341b69f39fd1cbd4a4
   type: 0
   displayName: "\uAE43\uBC14\uB298 \uC3D8\uAE30"
-  damage: 10.8
-  shieldDamage: 10.8
+  hit:
+    hitId: 0
+    damage:
+      basis: 0
+      amount: 10.8
+      variables: []
+      count: 1
+      maximum: 0
+      multiplyByBuffStacks: 0
+      scale: 0
+      scaleRatio: 0
+      guardAmount: 98
+    hitFxType: 11
+    hitApplyBuff: []
   windupDuration: 0.682
   recoveryDuration: 0.5
   guardable: 1

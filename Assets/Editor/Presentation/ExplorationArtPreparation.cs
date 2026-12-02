@@ -13,17 +13,26 @@ internal static class ExplorationArtPreparation
     const string Report = "Docs/Production/Exploration-2026-10-31/IntegrationReview/";
     static double next;
     static string last;
+    static bool inputsChanged = true;
     [Serializable] sealed class LayoutSet { public Layout[] floors; }
     [Serializable] sealed class Layout { public string asset; public Frame[] doorways; public Vector2[] walls, corners; }
     [Serializable] struct Frame { public float x, y, width, height; public Rect Rect => new(x, y, width, height); }
-    static ExplorationArtPreparation() => EditorApplication.update += Poll;
+    static ExplorationArtPreparation()
+    {
+        EditorApplication.projectChanged += () => inputsChanged = true;
+        EditorApplication.update += Poll;
+    }
     static void Poll()
     {
         if (EditorApplication.isCompiling || EditorApplication.isUpdating || EditorApplication.isPlayingOrWillChangePlaymode || EditorApplication.timeSinceStartup < next) return;
         next = EditorApplication.timeSinceStartup + 3;
         if (!Directory.Exists("Assets/Art/World/Exploration") || !Directory.Exists(Report)) return;
-        PrepareApertureShadows();
         const string layoutRequest = "Docs/Production/Exploration-2026-10-31/BackgroundRevision/Layout.request";
+        // Idle editing only checks the explicit request file. Asset searches,
+        // dependency hashing and geometry work run after actual project changes.
+        if (!inputsChanged && !File.Exists(layoutRequest)) return;
+        inputsChanged = false;
+        PrepareApertureShadows();
         if (File.Exists(layoutRequest))
         {
             var layout = JsonUtility.FromJson<LayoutSet>(File.ReadAllText(layoutRequest));
@@ -45,7 +54,7 @@ internal static class ExplorationArtPreparation
         var companions = AssetDatabase.FindAssets("t:CompanionData").Select(g => AssetDatabase.LoadAssetAtPath<CompanionData>(AssetDatabase.GUIDToAssetPath(g))).Where(c=>c!=null).ToArray();
         var paths = Directory.GetFiles("Assets/Art/World/Exploration", "*.png")
             .Concat(floors.SelectMany(f => f.openings.Concat(RoomPaintings(f))).Select(AssetDatabase.GetAssetPath))
-            .Concat(companions.SelectMany(CompanionPaintings).Select(AssetDatabase.GetAssetPath)).Distinct().OrderBy(p => p);
+            .Concat(companions.SelectMany(CompanionPaintings).Select(AssetDatabase.GetAssetPath)).Distinct().OrderBy(p => p).ToArray();
         var signature = "integration-v14-import-aware-local-exposure\n" + string.Join("\n", paths.Select(p => p + ":" + File.GetLastWriteTimeUtc(p).Ticks + ":" + new FileInfo(p).Length))
             + "\n" + string.Join("\n", paths.Select(path => "imported:" + path.Replace('\\', '/') + ":" + AssetDatabase.GetAssetDependencyHash(path.Replace('\\', '/'))))
             + "\n" + string.Join("\n", floors.Select(f => f.name + ":" + string.Join(";", (f.openingPlacement ?? Array.Empty<Rect>()).Select(r => r.x + "," + r.y + "," + r.width + "," + r.height))))
@@ -84,7 +93,7 @@ internal static class ExplorationArtPreparation
         var backdrop=UnityEngine.Object.FindObjectsByType<StageBackdropView>(FindObjectsInactive.Include,FindObjectsSortMode.None).FirstOrDefault(b=>b.gameObject.scene.path=="Assets/Scenes/MainGameScene.unity");
         if(backdrop==null||backdrop.doorLayers==null)return;
         var scene=backdrop.gameObject.scene;
-        if(scene.path!="Assets/Scenes/MainGameScene.unity")return;
+        if(scene.path!="Assets/Scenes/MainGameScene.unity" || scene.isDirty)return;
         var shadows=new RoomApertureShadow[backdrop.doorLayers.Length];var changed=!File.Exists(Report+"ApertureShadowsInstalled.txt");
         for(var i=0;i<shadows.Length;i++)
         {

@@ -1,0 +1,327 @@
+{
+    "failures": 10,
+    "cases": [
+        {
+            "name": "tank and configurable FX are runtime clones",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "painted camera layers configured without HUD root",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "player ordinary and charged attacks select authored Weak/Strong HitFx",
+            "passed": false,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "ordinary real player hit damages without emphasis",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "charged real player hit zooms, rolls and slows",
+            "passed": false,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "HUD remains fixed during camera emphasis",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "authored player Attack painting holds through hit slow",
+            "passed": false,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "recovery and pose clocks advance with combat slow",
+            "passed": false,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "global Time.timeScale stays unchanged",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "emphasis and slow automatically return to baseline",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "real normal monster attack selects MonsterStrike emphasis",
+            "passed": false,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "authored monster Attack painting holds through hit slow",
+            "passed": false,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "real monster charged attack selects MonsterHeavy emphasis",
+            "passed": false,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "per HitFx enabled=false suppresses the entire emphasis",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "slow works independently with zoom and roll disabled",
+            "passed": false,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "zoom works independently with roll and slow disabled",
+            "passed": false,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "roll works independently with zoom and slow disabled",
+            "passed": false,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "camera inverse and real screen coordinate round trip: (0.00, 0.00)",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "camera inverse and real screen coordinate round trip: (0.00, -47.17)",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "camera inverse and real screen coordinate round trip: (0.00, -442.00)",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "gameplay pause holds emphasis and simulation without consuming the beat",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "unpause completes and restores the beat",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "fixed physical screen contact during zoom creates no synthetic swipe or guard",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "downward guard press enters guard before overlapping contacts",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "overlap cycle 0: second contact preserves held guard",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "overlap cycle 0: guard lift releases while second finger remains",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "overlap cycle 0: guard repress works without clearing other finger",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "overlap cycle 0: other finger lift preserves guard",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "overlap cycle 1: second contact preserves held guard",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "overlap cycle 1: guard lift releases while second finger remains",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "overlap cycle 1: guard repress works without clearing other finger",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "overlap cycle 1: other finger lift preserves guard",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "overlap cycle 2: second contact preserves held guard",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "overlap cycle 2: guard lift releases while second finger remains",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "overlap cycle 2: guard repress works without clearing other finger",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "overlap cycle 2: other finger lift preserves guard",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "last guard contact release leaves no stuck guard",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "overlapping hits choose strongest beat without cumulative zoom or multiplied slow",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "explicit reset restores camera and simulation immediately",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "controller disable cancels emphasis",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "final real charged hit enters victory while retaining impact",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "final-kill presentation completes and restores camera/slow",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "encounter reset leaves normal camera and simulation",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "all cases preserve global time scale",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "production asset unchanged: HitFxTable",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        },
+        {
+            "name": "production asset unchanged: Data_Character_워리어",
+            "passed": true,
+            "zoom": 1.0,
+            "roll": 0.0,
+            "speed": 1.0
+        }
+    ]
+}

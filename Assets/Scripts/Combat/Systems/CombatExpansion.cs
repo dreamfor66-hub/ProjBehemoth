@@ -110,7 +110,7 @@ namespace DungeonSlash
         {
             var serial = encounterSerial;
             var elapsed = 0f;
-            while (elapsed < delay && IsActive && serial == encounterSerial) { yield return null; if (!InputPaused) elapsed += Time.deltaTime; }
+            while (elapsed < delay && IsActive && serial == encounterSerial) { yield return null; if (!InputPaused) elapsed += CombatDeltaTime; }
             if (!IsActive || serial != encounterSerial) yield break;
             ApplySkillHit(spell, origin, ratio, recipient);
         }

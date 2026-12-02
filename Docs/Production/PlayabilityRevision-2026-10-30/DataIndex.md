@@ -100,6 +100,8 @@ Unity 메뉴 `Behemoth/데이터 찾기`에서 한국어명, 기존 영문명, I
 |MonsterAttackData|연속 중갑 돌진| / TrialGuardian_Normal|Assets/Data/Combat/Attacks/Data_Attack_경량훈련인형_Normal_연속_중갑_돌진.asset|
 |MonsterAttackData|급소 찌르기| / Data_Attack_회수꾼도적_Charge|Assets/Data/Combat/Attacks/Data_Attack_회수꾼도적_Charge_급소_찌르기.asset|
 |MonsterAttackData|그늘 베기| / Data_Attack_회수꾼도적_Normal|Assets/Data/Combat/Attacks/Data_Attack_회수꾼도적_Normal_그늘_베기.asset|
+|MonsterAttackData|기습 찌르기| / Data_Attack_Merchant_Charge_기습찌르기|Assets/Data/Combat/Attacks/Data_Attack_후드행상_Charge_기습_찌르기.asset|
+|MonsterAttackData|주머니칼 베기| / Data_Attack_Merchant_Normal_주머니칼|Assets/Data/Combat/Attacks/Data_Attack_후드행상_Normal_주머니칼_베기.asset|
 |BuffData|가속| / HorizontalFlow|Assets/Data/Combat/Buffs/Data_Buff_가속.asset|
 |BuffData|검세 회수| / SwordRecovery|Assets/Data/Combat/Buffs/Data_Buff_검세_회수.asset|
 |BuffData|격노| / Fury|Assets/Data/Combat/Buffs/Data_Buff_격노.asset|
@@ -200,6 +202,7 @@ Unity 메뉴 `Behemoth/데이터 찾기`에서 한국어명, 기존 영문명, I
 |MonsterData|중량 훈련 인형| / TrainingHeavy|Assets/Data/Combat/Monsters/Data_Monster_Special_중량훈련인형.asset|
 |MonsterData|철니 미믹| / Data_Monster_Special_Minion_Mimic|Assets/Data/Combat/Monsters/Data_Monster_Special_철니미믹.asset|
 |MonsterData|회수꾼 도적| / Data_Monster_Special_회수꾼도적|Assets/Data/Combat/Monsters/Data_Monster_Special_회수꾼도적.asset|
+|MonsterData|후드 행상| / Data_Monster_Special_후드행상|Assets/Data/Combat/Monsters/Data_Monster_Special_후드행상.asset|
 |GameContent|게임 콘텐츠 목록| / GameContent|Assets/Data/Data_GameContent_게임_콘텐츠_목록.asset|
 |EncounterData|가면 성가수|WispChoir / WispChoir|Assets/Data/Dungeon/Encounters/Data_Encounter_가면성가수.asset|
 |EncounterData|가시등 시련수|Trial / Trial|Assets/Data/Dungeon/Encounters/Data_Encounter_가시등_시련수.asset|
@@ -285,6 +288,7 @@ Unity 메뉴 `Behemoth/데이터 찾기`에서 한국어명, 기존 영문명, I
 |RandomEventData|침하하는 급료고|Well / Well|Assets/Data/Dungeon/Events/Data_Event_침하하는_급료고.asset|
 |RandomEventData|회수표를 단 개|StrayDog / StrayDog|Assets/Data/Dungeon/Events/Data_Event_회수표를_단_개.asset|
 |EncounterData|금먹는 두꺼비|MerchantConcealedIdentity / Data_Encounter_행상의본색|Assets/Data/Dungeon/NpcApproaches/Data_Encounter_금먹는_두꺼비.asset|
+|EncounterData|후드 행상|MerchantHumanIdentity / Data_Encounter_후드행상|Assets/Data/Dungeon/NpcApproaches/Data_Encounter_후드_행상.asset|
 |RandomEventData|끊어진 거래|MerchantRearAmbush / Data_EventResponse_행상기습|Assets/Data/Dungeon/NpcApproaches/Data_Event_끊어진_거래.asset|
 |StageSetData|서리의 성소|Frost / Frost|Assets/Data/Dungeon/Stages/Data_Stage_서리의_성소.asset|
 |StageSetData|영혼의 잿더미|Ash / Ash|Assets/Data/Dungeon/Stages/Data_Stage_영혼의_잿더미.asset|

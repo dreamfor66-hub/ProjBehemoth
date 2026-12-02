@@ -144,6 +144,7 @@ MonoBehaviour:
     \uC885\uC774\uAC00 \uBA85\uD655\uD558\uB2E4. \uC77D\uC9C0 \uC54A\uACE0 \uB454
     \uC815\uC0C1 \uCC45\uC744 \uC18C\uC9C4 \uCC98\uB9AC\uD558\uB294 \uBAA8\uC21C\uC740
     \uC5C6\uB2E4."
+  plunderBonusGold: 20
   roomLayout: 1
   roomInteriors:
   - {fileID: 21300000, guid: 0cf1e887c40a42f47b861c9caad9fa24, type: 3}
@@ -181,6 +182,7 @@ MonoBehaviour:
   options:
   - title: "\uBAB8\uC5D0 \uC775\uD78C \uAE30\uC220\uACFC \uAC80\uC220 \uB3C4\uD574\uB97C
       \uB9DE\uCDB0 \uBCF8\uB2E4."
+    hostility: 0
     description: "\uBCF4\uC720 \uB2A5\uB825 \uD558\uB098 \uAC15\uD654"
     goldCost: 0
     hpCost: 0
@@ -210,13 +212,29 @@ MonoBehaviour:
     - kind: 13
       relic: {fileID: 0}
       spell: {fileID: 0}
+      perk: {fileID: 0}
       spellPool: []
       spellChoiceCount: 3
       encounter: {fileID: 0}
       flag: 
       amount: 0
       stat: 4
+      openingHit:
+        hitId: 0
+        damage:
+          basis: 0
+          amount: 0
+          variables: []
+          count: 1
+          maximum: 0
+          multiplyByBuffStacks: 0
+          scale: 0
+          scaleRatio: 0
+          guardAmount: -1
+        hitFxType: 1
+        hitApplyBuff: []
   - title: "\uD53C\uB97C \uB5A8\uC5B4\uB728\uB824 \uC601\uCC3D\uC744 \uC77D\uB294\uB2E4."
+    hostility: 0
     description: "\uCCB4\uB825 9 \uC9C0\uBD88 \xB7 \uC8FC\uBB38 \uD558\uB098 \uC2B5\uB4DD"
     goldCost: 0
     hpCost: 9
@@ -246,13 +264,29 @@ MonoBehaviour:
     - kind: 4
       relic: {fileID: 0}
       spell: {fileID: 0}
+      perk: {fileID: 0}
       spellPool: []
       spellChoiceCount: 3
       encounter: {fileID: 0}
       flag: 
       amount: 0
       stat: 4
+      openingHit:
+        hitId: 0
+        damage:
+          basis: 0
+          amount: 0
+          variables: []
+          count: 1
+          maximum: 0
+          multiplyByBuffStacks: 0
+          scale: 0
+          scaleRatio: 0
+          guardAmount: -1
+        hitFxType: 1
+        hitApplyBuff: []
   - title: "\uC885\uC774\uB97C \uCC22\uACE0 \uC190\uC744 \uBE7C\uB0B8\uB2E4."
+    hostility: 0
     description: "\uBCF4\uC0C1 \uC5C6\uC774 \uAD50\uBC94 \uD30C\uAD34"
     goldCost: 0
     hpCost: 0
@@ -295,6 +329,7 @@ MonoBehaviour:
     options:
     - title: "\uBAB8\uC5D0 \uC775\uD78C \uAE30\uC220\uACFC \uAC80\uC220 \uB3C4\uD574\uB97C
         \uB9DE\uCDB0 \uBCF8\uB2E4."
+      hostility: 0
       description: "\uBCF4\uC720 \uB2A5\uB825 \uD558\uB098 \uAC15\uD654"
       goldCost: 0
       hpCost: 0
@@ -324,13 +359,29 @@ MonoBehaviour:
       - kind: 13
         relic: {fileID: 0}
         spell: {fileID: 0}
+        perk: {fileID: 0}
         spellPool: []
         spellChoiceCount: 3
         encounter: {fileID: 0}
         flag: 
         amount: 0
         stat: 4
+        openingHit:
+          hitId: 0
+          damage:
+            basis: 0
+            amount: 0
+            variables: []
+            count: 1
+            maximum: 0
+            multiplyByBuffStacks: 0
+            scale: 0
+            scaleRatio: 0
+            guardAmount: -1
+          hitFxType: 1
+          hitApplyBuff: []
     - title: "\uD53C\uB97C \uB5A8\uC5B4\uB728\uB824 \uC601\uCC3D\uC744 \uC77D\uB294\uB2E4."
+      hostility: 0
       description: "\uCCB4\uB825 9 \uC9C0\uBD88 \xB7 \uC8FC\uBB38 \uD558\uB098 \uC2B5\uB4DD"
       goldCost: 0
       hpCost: 9
@@ -360,13 +411,29 @@ MonoBehaviour:
       - kind: 4
         relic: {fileID: 0}
         spell: {fileID: 0}
+        perk: {fileID: 0}
         spellPool: []
         spellChoiceCount: 3
         encounter: {fileID: 0}
         flag: 
         amount: 0
         stat: 4
+        openingHit:
+          hitId: 0
+          damage:
+            basis: 0
+            amount: 0
+            variables: []
+            count: 1
+            maximum: 0
+            multiplyByBuffStacks: 0
+            scale: 0
+            scaleRatio: 0
+            guardAmount: -1
+          hitFxType: 1
+          hitApplyBuff: []
     - title: "\uC885\uC774\uB97C \uCC22\uACE0 \uC190\uC744 \uBE7C\uB0B8\uB2E4."
+      hostility: 0
       description: "\uBCF4\uC0C1 \uC5C6\uC774 \uAD50\uBC94 \uD30C\uAD34"
       goldCost: 0
       hpCost: 0

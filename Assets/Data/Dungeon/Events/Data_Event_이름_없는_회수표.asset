@@ -127,6 +127,7 @@ MonoBehaviour:
     \uD45C\uC2DD\uACFC \uB300\uBE44\uB41C\uB2E4. \uCCAB \uB9C9\uC758 \uC0AC\uB78C\uD615
     \uC801\uB300 \uC870\uC6B0\uC774\uBA70 \uB300\uD654 NPC\uC758 \uC99D\uAC00\uB85C
     \uACC4\uC0B0\uD558\uC9C0 \uC54A\uB294\uB2E4."
+  plunderBonusGold: 20
   roomLayout: 0
   roomInteriors:
   - {fileID: 0}
@@ -160,6 +161,7 @@ MonoBehaviour:
   forbiddenFlag: 
   options:
   - title: "\uCE7C\uC744 \uBF51\uC740 \uC190\uBD80\uD130 \uBCA4\uB2E4."
+    hostility: 2
     description: "\uC804\uD22C \xB7 \uC2B9\uB9AC \uC2DC \uACE8\uB4DC +20"
     goldCost: 0
     hpCost: 0
@@ -187,22 +189,53 @@ MonoBehaviour:
     - kind: 10
       relic: {fileID: 0}
       spell: {fileID: 0}
+      perk: {fileID: 0}
       spellPool: []
       spellChoiceCount: 3
       encounter: {fileID: 11400000, guid: 26abb17044a960d448c44982606abad8, type: 2}
       flag: 
       amount: 0
       stat: 0
+      openingHit:
+        hitId: 0
+        damage:
+          basis: 1
+          amount: 1
+          variables: []
+          count: 1
+          maximum: 0
+          multiplyByBuffStacks: 0
+          scale: 0
+          scaleRatio: 0
+          guardAmount: -1
+        hitFxType: 2
+        hitApplyBuff: []
     - kind: 5
       relic: {fileID: 0}
       spell: {fileID: 0}
+      perk: {fileID: 0}
       spellPool: []
       spellChoiceCount: 3
       encounter: {fileID: 0}
       flag: 
       amount: 20
       stat: 0
+      openingHit:
+        hitId: 0
+        damage:
+          basis: 0
+          amount: 0
+          variables: []
+          count: 1
+          maximum: 0
+          multiplyByBuffStacks: 0
+          scale: 0
+          scaleRatio: 0
+          guardAmount: -1
+        hitFxType: 1
+        hitApplyBuff: []
   - title: "\uB3D9\uC804\uC744 \uB358\uC9C0\uACE0 \uAC70\uB9AC\uB97C \uBC8C\uB9B0\uB2E4."
+    hostility: 0
     description: "\uACE8\uB4DC 15 \uC9C0\uBD88"
     goldCost: 15
     hpCost: 0
@@ -229,6 +262,7 @@ MonoBehaviour:
     effects: []
   - title: "\uC190\uB05D\uC5D0 \uB9C8\uB825\uC744 \uBAA8\uC544 \uBAA9\uC904\uC744
       \uACA8\uB208\uB2E4."
+    hostility: 0
     description: "\uC2E4\uC81C\uB85C \uC8FC\uBB38\uC744 \uC0AC\uC6A9\uD55C \uACBD\uD5D8
       \uD544\uC694"
     goldCost: 0
@@ -274,6 +308,7 @@ MonoBehaviour:
     illustration: {fileID: 21300000, guid: eaa90a19765d0d841a7109170854b714, type: 3}
     options:
     - title: "\uCE7C\uC744 \uBF51\uC740 \uC190\uBD80\uD130 \uBCA4\uB2E4."
+      hostility: 2
       description: "\uC804\uD22C \xB7 \uC2B9\uB9AC \uC2DC \uACE8\uB4DC +20"
       goldCost: 0
       hpCost: 0
@@ -301,22 +336,53 @@ MonoBehaviour:
       - kind: 10
         relic: {fileID: 0}
         spell: {fileID: 0}
+        perk: {fileID: 0}
         spellPool: []
         spellChoiceCount: 3
         encounter: {fileID: 11400000, guid: 26abb17044a960d448c44982606abad8, type: 2}
         flag: 
         amount: 0
         stat: 0
+        openingHit:
+          hitId: 0
+          damage:
+            basis: 1
+            amount: 1
+            variables: []
+            count: 1
+            maximum: 0
+            multiplyByBuffStacks: 0
+            scale: 0
+            scaleRatio: 0
+            guardAmount: -1
+          hitFxType: 2
+          hitApplyBuff: []
       - kind: 5
         relic: {fileID: 0}
         spell: {fileID: 0}
+        perk: {fileID: 0}
         spellPool: []
         spellChoiceCount: 3
         encounter: {fileID: 0}
         flag: 
         amount: 20
         stat: 0
+        openingHit:
+          hitId: 0
+          damage:
+            basis: 0
+            amount: 0
+            variables: []
+            count: 1
+            maximum: 0
+            multiplyByBuffStacks: 0
+            scale: 0
+            scaleRatio: 0
+            guardAmount: -1
+          hitFxType: 1
+          hitApplyBuff: []
     - title: "\uB3D9\uC804\uC744 \uB358\uC9C0\uACE0 \uAC70\uB9AC\uB97C \uBC8C\uB9B0\uB2E4."
+      hostility: 0
       description: "\uACE8\uB4DC 15 \uC9C0\uBD88"
       goldCost: 15
       hpCost: 0
@@ -343,6 +409,7 @@ MonoBehaviour:
       effects: []
     - title: "\uC190\uB05D\uC5D0 \uB9C8\uB825\uC744 \uBAA8\uC544 \uBAA9\uC904\uC744
         \uACA8\uB208\uB2E4."
+      hostility: 0
       description: "\uC2E4\uC81C\uB85C \uC8FC\uBB38\uC744 \uC0AC\uC6A9\uD55C \uACBD\uD5D8
         \uD544\uC694"
       goldCost: 0

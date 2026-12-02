@@ -11,6 +11,7 @@ namespace DungeonSlash
         private GameFlowController flow;
         private ExplorationView exploration;
         private CombatController combat;
+        private CombatSceneView cameraScene;
         private PlayerView player;
         private CombatSpriteAnimator playerPainting;
         private readonly Vector3[] playerCorners=new Vector3[4];
@@ -29,6 +30,7 @@ namespace DungeonSlash
             backdrop = FindFirstObjectByType<StageBackdropView>();
             flow = FindFirstObjectByType<GameFlowController>(); exploration = FindFirstObjectByType<ExplorationView>();
             combat=FindFirstObjectByType<CombatController>();rightSide=true;layoutRoom=null;
+            cameraScene=FindFirstObjectByType<CombatSceneView>();
             if (body != null && data.combatSprite != null)
             {
                 var art=body.GetComponent<UnityEngine.UI.Image>();art.sprite=data.combatSprite;art.enabled=true;art.color=Color.white;art.preserveAspect=true;
@@ -115,7 +117,7 @@ namespace DungeonSlash
                 // Share the actual player's near camera plane and zoom. Its image is
                 // waist-cropped, so the companion's lower legs may also leave the frame.
                 var flank=playerFrame.width*.46f;
-                var pan=(Vector2)stage.InverseTransformVector(player.CameraFramingDisplacement);
+                var pan=StageLocalVector(stage,player.Root,player.CameraFramingDisplacement);
                 var navigationSize=playerFrame.size/Mathf.Max(.01f,player.CameraFramingZoom);
                 var navigationBottom=playerFrame.center.y-pan.y-navigationSize.y*.5f;
                 var baseGround=Mathf.Clamp((navigationBottom-stage.rect.yMin)/stage.rect.height,-.06f,.01f);
@@ -126,8 +128,8 @@ namespace DungeonSlash
                 var minimumInkHeight=MinimumLivePoseHeight(playerFrame.width/640f);
                 var canvas=GetComponentInParent<Canvas>().rootCanvas;
                 var camera=canvas.renderMode==RenderMode.ScreenSpaceOverlay?null:canvas.worldCamera;
-                if(RectTransformUtility.ScreenPointToLocalPointInRectangle(stage,new Vector2(Screen.width*.5f,0),camera,out var bottom))
-                    groundY=Mathf.Max(groundY,bottom.y-minimumInkHeight*.70f);
+                if(RectTransformUtility.ScreenPointToWorldPointInRectangle(stage,new Vector2(Screen.width*.5f,0),camera,out var bottomWorld))
+                    groundY=Mathf.Max(groundY,StageLocalPoint(stage,null,bottomWorld).y-minimumInkHeight*.70f);
                 var ground=(groundY-stage.rect.yMin)/stage.rect.height;
                 left=new Vector2((playerFrame.center.x-flank-stage.rect.xMin)/stage.rect.width,ground);
                 right=new Vector2((playerFrame.center.x+flank-stage.rect.xMin)/stage.rect.width,ground);
@@ -141,7 +143,9 @@ namespace DungeonSlash
                 rightSide=(data.forwardAnimation!=null||data.oppositeAnimation!=null)&&(fighting||FloorOverlap(right)<=FloorOverlap(left));
             }
             var support=rightSide?right:left;
-            transform.position=stage.TransformPoint(stage.rect.min+Vector2.Scale(stage.rect.size,support));
+            // Companions live in the fixed gameplay-message layer. Derive their
+            // original layout from the stage without inheriting the impact camera.
+            transform.position=CanonicalWorldPoint(stage,stage.TransformPoint(stage.rect.min+Vector2.Scale(stage.rect.size,support)));
             var art=body.GetComponent<UnityEngine.UI.Image>();
             if(animator!=null)animator.Play(ActiveAnimation,State);
             art.raycastTarget=flow!=null&&flow.State==GameFlowState.DungeonNavigation&&!flow.IsPlayRecordInspection;
@@ -158,7 +162,7 @@ namespace DungeonSlash
                 foreach(var slot in exploration.slots)
                 {
                     if(!slot.gameObject.activeInHierarchy||slot.BoundData==null||slot.BoundData.wallMounted||slot.BoundData.roomInterior)continue;
-                    var p=(Vector2)stage.InverseTransformPoint(slot.transform.position);p=Vector2.Scale(p-stage.rect.min,new Vector2(1/stage.rect.width,1/stage.rect.height));
+                    var p=StageLocalPoint(stage,slot.transform,slot.transform.position);p=Vector2.Scale(p-stage.rect.min,new Vector2(1/stage.rect.width,1/stage.rect.height));
                     if(Mathf.Abs(p.y-candidate.y)>.065f)continue;
                     var propWidth=((RectTransform)slot.transform).rect.width/stage.rect.width;
                     score+=Mathf.Max(0,(dogWidth+propWidth)*.5f+.015f-Mathf.Abs(p.x-candidate.x));
@@ -193,8 +197,25 @@ namespace DungeonSlash
             var min=new Vector2(float.PositiveInfinity,float.PositiveInfinity);
             var max=new Vector2(float.NegativeInfinity,float.NegativeInfinity);
             foreach(var corner in playerCorners)
-            {var p=(Vector2)stage.InverseTransformPoint(corner);min=Vector2.Min(min,p);max=Vector2.Max(max,p);}
+            {var p=StageLocalPoint(stage,playerPainting.transform,corner);min=Vector2.Min(min,p);max=Vector2.Max(max,p);}
             frame=Rect.MinMaxRect(min.x,min.y,max.x,max.y);return frame.width>0&&frame.height>0;
+        }
+        private Vector3 CanonicalWorldPoint(Transform source,Vector3 world)
+        {
+            var emphasis=cameraScene!=null?cameraScene.ImpactEmphasis:null;
+            return emphasis!=null?emphasis.CanonicalWorldPoint(source,world):world;
+        }
+        private Vector2 StageLocalPoint(RectTransform stage,Transform source,Vector3 world)
+        {
+            world=CanonicalWorldPoint(source,world);
+            var emphasis=cameraScene!=null?cameraScene.ImpactEmphasis:null;
+            if(emphasis!=null)world=emphasis.PresentedWorldPoint(stage,world);
+            return stage.InverseTransformPoint(world);
+        }
+        private Vector2 StageLocalVector(RectTransform stage,Transform source,Vector3 vector)
+        {
+            var origin=stage.position;
+            return StageLocalPoint(stage,source,origin+vector)-StageLocalPoint(stage,source,origin);
         }
     }
 }

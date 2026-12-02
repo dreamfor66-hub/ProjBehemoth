@@ -21,6 +21,8 @@ namespace DungeonSlash
         [SerializeField] private Image image;
         [SerializeField] private CapsuleCastGraphic hitCast;
         [SerializeField] private float visibleSeconds = .55f;
+        public System.Func<float> CombatClock { get; set; }
+        private float PresentationTime => CombatClock != null ? CombatClock() : Time.unscaledTime;
         private float hideAt;
         [SerializeField] private SlashRibbonEffect ribbon;
         [SerializeField] private bool showCollisionPreview;
@@ -46,9 +48,9 @@ namespace DungeonSlash
             ConfigureCast(hitCast.rectTransform, hitCast, segment);
             image.enabled = true;
             hitCast.enabled = showCollisionPreview;
-            strokeCharged = charged; startedAt = Time.unscaledTime;
+            strokeCharged = charged; startedAt = PresentationTime;
             ribbon.enabled = true; ribbon.SetStroke(charged, 0);
-            hideAt = Time.unscaledTime + visibleSeconds;
+            hideAt = PresentationTime + visibleSeconds;
         }
 
         public void ShowSkill(AttackSegment segment, HitFxEntry fx)
@@ -70,13 +72,13 @@ namespace DungeonSlash
                 Image = root.GetComponent<Image>(),
                 CastRect = castObject.GetComponent<RectTransform>(),
                 Cast = castObject.GetComponent<CapsuleCastGraphic>(),
-                HideAt = Time.unscaledTime + visibleSeconds
+                HideAt = PresentationTime + visibleSeconds
             };
             auxiliary.Image.sprite = image.sprite;
             auxiliary.Image.type = image.type;
             auxiliary.Image.raycastTarget = false;
             auxiliary.Ribbon = root.AddComponent<SlashRibbonEffect>();
-            auxiliary.StartedAt = Time.unscaledTime; auxiliary.Charged = charged;
+            auxiliary.StartedAt = PresentationTime; auxiliary.Charged = charged;
             var color = charged ? new Color(1f, .77f, .16f, alpha) : new Color(.35f, .9f, 1f, alpha);
             ConfigureCast(auxiliary.CastRect, auxiliary.Cast, segment);
             ConfigureLine(auxiliary.Rect, auxiliary.Image, segment, color);
@@ -89,9 +91,9 @@ namespace DungeonSlash
         public void KeepVisibleFor(float seconds)
         {
             if (image == null || !image.enabled) return;
-            hideAt = Mathf.Max(hideAt, Time.unscaledTime + Mathf.Max(0f, seconds));
+            hideAt = Mathf.Max(hideAt, PresentationTime + Mathf.Max(0f, seconds));
             foreach (var auxiliary in auxiliaryLines)
-                auxiliary.HideAt = Mathf.Max(auxiliary.HideAt, Time.unscaledTime + Mathf.Max(0f, seconds));
+                auxiliary.HideAt = Mathf.Max(auxiliary.HideAt, PresentationTime + Mathf.Max(0f, seconds));
         }
 
         public void Hide()
@@ -109,8 +111,8 @@ namespace DungeonSlash
         private void Update()
         {
             if (image != null && image.enabled && ribbon != null)
-                ribbon.SetStroke(strokeCharged, Mathf.InverseLerp(startedAt, hideAt, Time.unscaledTime));
-            if (image != null && image.enabled && Time.unscaledTime >= hideAt)
+                ribbon.SetStroke(strokeCharged, Mathf.InverseLerp(startedAt, hideAt, PresentationTime));
+            if (image != null && image.enabled && PresentationTime >= hideAt)
             {
                 image.enabled = false;
                 if (hitCast != null) hitCast.enabled = false;
@@ -119,8 +121,8 @@ namespace DungeonSlash
             {
                 var auxiliary = auxiliaryLines[index];
                 if (auxiliary?.Ribbon != null && auxiliary.Ribbon.enabled)
-                    auxiliary.Ribbon.SetStroke(auxiliary.Charged, Mathf.InverseLerp(auxiliary.StartedAt, auxiliary.HideAt, Time.unscaledTime));
-                if (auxiliary?.Rect == null || Time.unscaledTime < auxiliary.HideAt) continue;
+                    auxiliary.Ribbon.SetStroke(auxiliary.Charged, Mathf.InverseLerp(auxiliary.StartedAt, auxiliary.HideAt, PresentationTime));
+                if (auxiliary?.Rect == null || PresentationTime < auxiliary.HideAt) continue;
                 Destroy(auxiliary.Rect.gameObject);
                 if (auxiliary.CastRect != null) Destroy(auxiliary.CastRect.gameObject);
                 auxiliaryLines.RemoveAt(index);
@@ -164,7 +166,7 @@ namespace DungeonSlash
                 path.Image.color = color;
                 path.Ribbon.enabled = false;
                 path.Cast.color = new Color(color.r, color.g, color.b, .16f);
-                path.HideAt = Time.unscaledTime + .35f;
+                path.HideAt = PresentationTime + .35f;
             }
         }
 

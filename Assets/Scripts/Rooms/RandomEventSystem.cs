@@ -18,7 +18,8 @@ namespace DungeonSlash
                 && item.options.Any(option => UnavailableReason(option, run) == null)
                 && (string.IsNullOrEmpty(item.forbiddenFlag) || !run.EventFlags.Contains(item.forbiddenFlag))).ToArray();
             if (candidates.Length == 0) return null;
-            var scored = candidates.Select(item => new { item, score = -Math.Log(Math.Max(.00001, random.NextDouble())) / (item.weight * (history.Contains(item.id) ? .2 : 1)) }).OrderBy(pair => pair.score).First().item;
+            var scored = candidates.Select(item => new { item, score = -Math.Log(Math.Max(.00001, random.NextDouble())) / (item.weight * (history.Contains(item.id) ? .2 : 1)
+                * (item.encounterKind==EventEncounterKind.Person ? 1.0/(1.0+run.NpcInfamy*.5) : 1)) }).OrderBy(pair => pair.score).First().item;
             run.SeenEvents.Add(scored.id);
             PlayerPrefs.SetString(HistoryKey, string.Join("|", history.Where(id => !string.IsNullOrEmpty(id) && id != scored.id).Append(scored.id).TakeLast(24)));
             return scored;

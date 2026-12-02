@@ -13,13 +13,15 @@ MonoBehaviour:
   m_Name: "Data_ActGrowthBudget_3\uB9C9_\uC131\uC7A5_\uC608\uC0B0"
   m_EditorClassIdentifier: 
   act: 3
-  designIntent: "\uC77C\uBC18 \uBAAC\uC2A4\uD130 XP\uC640 \uB808\uBCA8\uBCC4 \uC99D\uAC00
-    \uC694\uAD6C\uB7C9 \uC720\uC9C0. \uC815\uC6081/2/2 \uC720\uBB3C, \uBCF4\uC2A4+1
-    \uBCC4\uB3C4. \uB9C9\uB2F9 \uD37D10~12/\uC720\uBB3C3~4 \uBAA9\uD45C\uB294 \uB7F0
-    \uBCF4\uC7A5\uC774 \uC544\uB2D8. seed7 \uC804\uCCB4 \uC77C\uBC18\uBC29 \uD0D0\uC0C9
-    \uACBD\uB85C\uC640 \uC5EC\uC2E0\uC0C1 \uC218 \uC2E4\uCE21; \uC774\uBCA4\uD2B8\xB7\uAD6C\uB9E4\uB294
-    \uBBF8\uC2E4\uCE21 \uC218\uB77D \uAC00\uC815. \uBC29 \uD655\uB300\uC758 \uCCB4\uB825/\uD53C\uB85C\uC640
-    \uB2E4\uCCB4 \uC555\uBC15 \uAC00\uCE58\uB294 \uAC80\uC99D \uB300\uAE30."
+  designIntent: "2026-11-07: \uC2B9\uC778\uB41C 1\uB9C9\uC740 \uBCF4\uC874. \uC774\uC804
+    \uB9C9 \uCDA9\uBD84\uD55C \uC131\uC7A5\uC73C\uB85C \uC9C4\uC785\uD574\uB3C4 \uCD08\uBC18\uC5D0\uB294
+    \uAC00\uB4DC \uCD08\uACFC \uD53C\uD574\uB97C \uBC1B\uC744 \uC218 \uC788\uACE0,
+    \uD604\uC7AC \uB9C9 \uC131\uC7A5\uC73C\uB85C \uC774\uB97C \uC5B5\uC81C\uD55C
+    \uB4A4 \uD53C\uB85C \uAD00\uB9AC\uAC00 \uC911\uC2EC\uC774 \uB41C\uB2E4. \uC800\uC131\uC7A5
+    \uC9C4\uC785\uC740 \uAC00\uB4DC \uC555\uBC15\uACFC \uAE34 \uC804\uD22C\uB85C
+    \uB354 \uD070 \uC18C\uBAA8. \uAD6C\uCCB4\uC801\uC778 \uC800\uC7A5 \uBE4C\uB4DC\uC758
+    \uC2E4\uC81C \uC804\uD22C \uBE44\uAD50 \uADFC\uAC70\uB294 ActProgressionUX-2026-11-07
+    \uAE30\uB85D."
   stage: {fileID: 11400000, guid: 1c2a013dbb28b6845b06438ab3bba8c1, type: 2}
   normalCombatOpportunities: 18
   eliteCombatOpportunities: 2
@@ -30,7 +32,191 @@ MonoBehaviour:
   requiredUnits: 20
   requiredOffenseUnits: 3.5
   requiredHealthUnits: 1
-  referenceBuilds: []
+  referenceBuilds:
+  - label: "3\uB9C9 Opening UnderBudget / \uC2E4\uC81C \uD37D12"
+    checkpoint: 0
+    scenario: 0
+    acquisitionBasis: "MainGameScene \uCF58\uD150\uCE20\uC758 \uC804\uC0AC \uD68D\uB4DD
+      \uAC00\uB2A5 \uD37D\uB9CC \uC0AC\uC6A9. \uB9C9\uB2F9 \uD37D 10~12\uAC1C/\uC720\uBB3C
+      3~4\uAC1C \uAE30\uD68C\uC758 \uC804\uCCB4 \uD0D0\uC0C9 \uACBD\uB85C \uAC00\uC815.
+      \uCD08\uBC18/\uC911\uBC18/\uBCF4\uC2A4 \uC804 100/75/55 \uD53C\uB85C. \uACE0\uC815\uB41C
+      \uD68D\uB4DD \uC120\uD0DD\uC774\uBA70 \uCD5C\uC801 \uC870\uD569/\uBAA8\uB4E0
+      \uB7F0\uC744 \uB300\uD45C\uD558\uC9C0 \uC54A\uC74C."
+    experience: 255
+    shopGold: 0
+    fatigue: 100
+    perks:
+    - perk: {fileID: 11400000, guid: 7e8b0c5719ee0f342b66ee6be1ea4f0d, type: 2}
+      stacks: 2
+      fromEvent: 1
+    - perk: {fileID: 11400000, guid: 0211e23b612598f46a6e3f0551350bfb, type: 2}
+      stacks: 2
+      fromEvent: 1
+    - perk: {fileID: 11400000, guid: ebe459f16308427458c8f9c053154d53, type: 2}
+      stacks: 2
+      fromEvent: 1
+    - perk: {fileID: 11400000, guid: 1b0200c3693963d4ba70f78264ed493a, type: 2}
+      stacks: 2
+      fromEvent: 1
+    - perk: {fileID: 11400000, guid: 0229f2607bf993843a3e0350e06146c2, type: 2}
+      stacks: 1
+      fromEvent: 1
+    - perk: {fileID: 11400000, guid: 4fd90ef57cc98354aade07afbcfecc41, type: 2}
+      stacks: 1
+      fromEvent: 1
+    - perk: {fileID: 11400000, guid: 5c3be7e136fd16d4f9d5a03a64447412, type: 2}
+      stacks: 1
+      fromEvent: 1
+    - perk: {fileID: 11400000, guid: 89214ec1467450b47ad94ebbe8fa3840, type: 2}
+      stacks: 1
+      fromEvent: 1
+    relics:
+    - {fileID: 11400000, guid: cecaad1338cd0c945a1e6daf10d27360, type: 2}
+    - {fileID: 11400000, guid: 52e81ec7b4bc7f549bbaa4977e8a1bcf, type: 2}
+  - label: "3\uB9C9 Opening Required / \uC2E4\uC81C \uD37D22"
+    checkpoint: 0
+    scenario: 1
+    acquisitionBasis: "MainGameScene \uCF58\uD150\uCE20\uC758 \uC804\uC0AC \uD68D\uB4DD
+      \uAC00\uB2A5 \uD37D\uB9CC \uC0AC\uC6A9. \uB9C9\uB2F9 \uD37D 10~12\uAC1C/\uC720\uBB3C
+      3~4\uAC1C \uAE30\uD68C\uC758 \uC804\uCCB4 \uD0D0\uC0C9 \uACBD\uB85C \uAC00\uC815.
+      \uCD08\uBC18/\uC911\uBC18/\uBCF4\uC2A4 \uC804 100/75/55 \uD53C\uB85C. \uACE0\uC815\uB41C
+      \uD68D\uB4DD \uC120\uD0DD\uC774\uBA70 \uCD5C\uC801 \uC870\uD569/\uBAA8\uB4E0
+      \uB7F0\uC744 \uB300\uD45C\uD558\uC9C0 \uC54A\uC74C."
+    experience: 1174
+    shopGold: 0
+    fatigue: 100
+    perks:
+    - perk: {fileID: 11400000, guid: 7e8b0c5719ee0f342b66ee6be1ea4f0d, type: 2}
+      stacks: 4
+      fromEvent: 1
+    - perk: {fileID: 11400000, guid: 0211e23b612598f46a6e3f0551350bfb, type: 2}
+      stacks: 4
+      fromEvent: 1
+    - perk: {fileID: 11400000, guid: ebe459f16308427458c8f9c053154d53, type: 2}
+      stacks: 3
+      fromEvent: 1
+    - perk: {fileID: 11400000, guid: 1b0200c3693963d4ba70f78264ed493a, type: 2}
+      stacks: 3
+      fromEvent: 1
+    - perk: {fileID: 11400000, guid: 0229f2607bf993843a3e0350e06146c2, type: 2}
+      stacks: 2
+      fromEvent: 1
+    - perk: {fileID: 11400000, guid: 4fd90ef57cc98354aade07afbcfecc41, type: 2}
+      stacks: 2
+      fromEvent: 1
+    - perk: {fileID: 11400000, guid: 5c3be7e136fd16d4f9d5a03a64447412, type: 2}
+      stacks: 2
+      fromEvent: 1
+    - perk: {fileID: 11400000, guid: 89214ec1467450b47ad94ebbe8fa3840, type: 2}
+      stacks: 2
+      fromEvent: 1
+    relics:
+    - {fileID: 11400000, guid: cecaad1338cd0c945a1e6daf10d27360, type: 2}
+    - {fileID: 11400000, guid: 52e81ec7b4bc7f549bbaa4977e8a1bcf, type: 2}
+    - {fileID: 11400000, guid: b2fff78e36118a146a86277c7df9f15c, type: 2}
+    - {fileID: 11400000, guid: 60b31cc5b4c3fe84e9bdc4710825d3c0, type: 2}
+    - {fileID: 11400000, guid: 18be5b53cf7152041bc7a008f62a3aad, type: 2}
+    - {fileID: 11400000, guid: 28e5f569230b63a4291eed5f5613b62f, type: 2}
+    - {fileID: 11400000, guid: dd3a544af7c2565458956e4afc9da4bc, type: 2}
+    - {fileID: 11400000, guid: 97a1b223e4d0496498f2ba6d097f0c8c, type: 2}
+  - label: "3\uB9C9 Middle Required / \uC2E4\uC81C \uD37D27"
+    checkpoint: 1
+    scenario: 1
+    acquisitionBasis: "MainGameScene \uCF58\uD150\uCE20\uC758 \uC804\uC0AC \uD68D\uB4DD
+      \uAC00\uB2A5 \uD37D\uB9CC \uC0AC\uC6A9. \uB9C9\uB2F9 \uD37D 10~12\uAC1C/\uC720\uBB3C
+      3~4\uAC1C \uAE30\uD68C\uC758 \uC804\uCCB4 \uD0D0\uC0C9 \uACBD\uB85C \uAC00\uC815.
+      \uCD08\uBC18/\uC911\uBC18/\uBCF4\uC2A4 \uC804 100/75/55 \uD53C\uB85C. \uACE0\uC815\uB41C
+      \uD68D\uB4DD \uC120\uD0DD\uC774\uBA70 \uCD5C\uC801 \uC870\uD569/\uBAA8\uB4E0
+      \uB7F0\uC744 \uB300\uD45C\uD558\uC9C0 \uC54A\uC74C."
+    experience: 2114
+    shopGold: 0
+    fatigue: 75
+    perks:
+    - perk: {fileID: 11400000, guid: 7e8b0c5719ee0f342b66ee6be1ea4f0d, type: 2}
+      stacks: 5
+      fromEvent: 1
+    - perk: {fileID: 11400000, guid: 0211e23b612598f46a6e3f0551350bfb, type: 2}
+      stacks: 5
+      fromEvent: 1
+    - perk: {fileID: 11400000, guid: ebe459f16308427458c8f9c053154d53, type: 2}
+      stacks: 5
+      fromEvent: 1
+    - perk: {fileID: 11400000, guid: 1b0200c3693963d4ba70f78264ed493a, type: 2}
+      stacks: 4
+      fromEvent: 1
+    - perk: {fileID: 11400000, guid: 0229f2607bf993843a3e0350e06146c2, type: 2}
+      stacks: 2
+      fromEvent: 1
+    - perk: {fileID: 11400000, guid: 4fd90ef57cc98354aade07afbcfecc41, type: 2}
+      stacks: 2
+      fromEvent: 1
+    - perk: {fileID: 11400000, guid: 5c3be7e136fd16d4f9d5a03a64447412, type: 2}
+      stacks: 2
+      fromEvent: 1
+    - perk: {fileID: 11400000, guid: 89214ec1467450b47ad94ebbe8fa3840, type: 2}
+      stacks: 2
+      fromEvent: 1
+    relics:
+    - {fileID: 11400000, guid: cecaad1338cd0c945a1e6daf10d27360, type: 2}
+    - {fileID: 11400000, guid: 52e81ec7b4bc7f549bbaa4977e8a1bcf, type: 2}
+    - {fileID: 11400000, guid: b2fff78e36118a146a86277c7df9f15c, type: 2}
+    - {fileID: 11400000, guid: 60b31cc5b4c3fe84e9bdc4710825d3c0, type: 2}
+    - {fileID: 11400000, guid: 18be5b53cf7152041bc7a008f62a3aad, type: 2}
+    - {fileID: 11400000, guid: 28e5f569230b63a4291eed5f5613b62f, type: 2}
+    - {fileID: 11400000, guid: dd3a544af7c2565458956e4afc9da4bc, type: 2}
+    - {fileID: 11400000, guid: 97a1b223e4d0496498f2ba6d097f0c8c, type: 2}
+    - {fileID: 11400000, guid: 1790a073e65483d43b161f308fd1fdc6, type: 2}
+    - {fileID: 11400000, guid: 8b38d71c4c546b8499683289e1a94130, type: 2}
+  - label: "3\uB9C9 PreBoss Required / \uC2E4\uC81C \uD37D33"
+    checkpoint: 2
+    scenario: 1
+    acquisitionBasis: "MainGameScene \uCF58\uD150\uCE20\uC758 \uC804\uC0AC \uD68D\uB4DD
+      \uAC00\uB2A5 \uD37D\uB9CC \uC0AC\uC6A9. \uB9C9\uB2F9 \uD37D 10~12\uAC1C/\uC720\uBB3C
+      3~4\uAC1C \uAE30\uD68C\uC758 \uC804\uCCB4 \uD0D0\uC0C9 \uACBD\uB85C \uAC00\uC815.
+      \uCD08\uBC18/\uC911\uBC18/\uBCF4\uC2A4 \uC804 100/75/55 \uD53C\uB85C. \uACE0\uC815\uB41C
+      \uD68D\uB4DD \uC120\uD0DD\uC774\uBA70 \uCD5C\uC801 \uC870\uD569/\uBAA8\uB4E0
+      \uB7F0\uC744 \uB300\uD45C\uD558\uC9C0 \uC54A\uC74C."
+    experience: 3836
+    shopGold: 0
+    fatigue: 55
+    perks:
+    - perk: {fileID: 11400000, guid: 7e8b0c5719ee0f342b66ee6be1ea4f0d, type: 2}
+      stacks: 5
+      fromEvent: 1
+    - perk: {fileID: 11400000, guid: 0211e23b612598f46a6e3f0551350bfb, type: 2}
+      stacks: 5
+      fromEvent: 1
+    - perk: {fileID: 11400000, guid: ebe459f16308427458c8f9c053154d53, type: 2}
+      stacks: 5
+      fromEvent: 1
+    - perk: {fileID: 11400000, guid: 1b0200c3693963d4ba70f78264ed493a, type: 2}
+      stacks: 5
+      fromEvent: 1
+    - perk: {fileID: 11400000, guid: 0229f2607bf993843a3e0350e06146c2, type: 2}
+      stacks: 3
+      fromEvent: 1
+    - perk: {fileID: 11400000, guid: 4fd90ef57cc98354aade07afbcfecc41, type: 2}
+      stacks: 4
+      fromEvent: 1
+    - perk: {fileID: 11400000, guid: 5c3be7e136fd16d4f9d5a03a64447412, type: 2}
+      stacks: 3
+      fromEvent: 1
+    - perk: {fileID: 11400000, guid: 89214ec1467450b47ad94ebbe8fa3840, type: 2}
+      stacks: 3
+      fromEvent: 1
+    relics:
+    - {fileID: 11400000, guid: cecaad1338cd0c945a1e6daf10d27360, type: 2}
+    - {fileID: 11400000, guid: 52e81ec7b4bc7f549bbaa4977e8a1bcf, type: 2}
+    - {fileID: 11400000, guid: b2fff78e36118a146a86277c7df9f15c, type: 2}
+    - {fileID: 11400000, guid: 60b31cc5b4c3fe84e9bdc4710825d3c0, type: 2}
+    - {fileID: 11400000, guid: 18be5b53cf7152041bc7a008f62a3aad, type: 2}
+    - {fileID: 11400000, guid: 28e5f569230b63a4291eed5f5613b62f, type: 2}
+    - {fileID: 11400000, guid: dd3a544af7c2565458956e4afc9da4bc, type: 2}
+    - {fileID: 11400000, guid: 97a1b223e4d0496498f2ba6d097f0c8c, type: 2}
+    - {fileID: 11400000, guid: 1790a073e65483d43b161f308fd1fdc6, type: 2}
+    - {fileID: 11400000, guid: 8b38d71c4c546b8499683289e1a94130, type: 2}
+    - {fileID: 11400000, guid: 9e2f0a152b8c8cf4993eb84b44adbf96, type: 2}
+    - {fileID: 11400000, guid: 251b2119fa9ca6742b3bc1c938732151, type: 2}
   referenceOffenseAllocation: 0.8
   damageBonusPerOffenseUnit: 0.1
   healthPerDefenseUnit: 10

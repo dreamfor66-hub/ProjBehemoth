@@ -12,6 +12,7 @@ namespace DungeonSlash
         private sealed class Contact
         {
             public Vector2 Start, Latest, AttackStart;
+            public Vector2 LastScreen;
             public SwordSwingDirection Swing;
             public bool SwingLocked;
             public float Held;
@@ -73,6 +74,11 @@ namespace DungeonSlash
         {
             if (combat == null || combat.Player == null || !combat.IsActive || combat.InputPaused) { CancelAll(); return; }
             if (Input.GetKeyDown(KeyCode.Escape)) CancelAll();
+            if (!contacts.Values.Any(contact => contact.Spell && !contact.Consumed)
+                && !(EventSystem.current?.currentSelectedGameObject?.GetComponent<TMPro.TMP_InputField>() is { isFocused: true }))
+                for (var slot = 0; slot < 3; slot++)
+                    if (Input.GetKeyDown((KeyCode)((int)KeyCode.Alpha1 + slot)) || Input.GetKeyDown((KeyCode)((int)KeyCode.Keypad1 + slot)))
+                        combat.Run.SelectSkill(slot);
             if (Input.mouseScrollDelta.y != 0 && !contacts.Values.Any(contact => contact.Spell && !contact.Consumed))
                 combat.Run.CycleSkill(Input.mouseScrollDelta.y > 0 ? -1 : 1);
             // Apply keyboard defense before processing this frame's offensive samples.
@@ -114,7 +120,7 @@ namespace DungeonSlash
             var spell = id == -2;
             var guard = !spell && IsGuardKeyHeld;
             var onPlayer = combat.IsPointerInsidePlayerBody(position);
-            var contact = new Contact { Start = position, Latest = position, Guard = guard, PlayerOrigin=onPlayer, Spell=spell, Eligible = !spell && !guard && combat.Player.CanStartCharge() };
+            var contact = new Contact { Start = position, Latest = position, LastScreen = screen, Guard = guard, PlayerOrigin=onPlayer, Spell=spell, Eligible = !spell && !guard && combat.Player.CanStartCharge() };
             contact.WaitingRecovery=!spell&&!guard&&!combat.Player.CanStartCharge();
             contact.Skill = spell ? combat.Run.SelectedSkill : null;
             contact.Swing = SwordSwingDirectionUtility.FromVector(sceneView.MonsterPosition - position);
@@ -125,8 +131,20 @@ namespace DungeonSlash
         private void Move(int id, Vector2 screen)
         {
             if (!contacts.TryGetValue(id, out var contact) || contact.Consumed) return;
-            RectTransformUtility.ScreenPointToLocalPointInRectangle(sceneView.LogicalArea, screen, sceneView.UiCamera, out var current);
-            var previous = contact.Latest; contact.Latest = current; contact.Held += Time.deltaTime;
+            // Rebase the existing stroke at the same physical screen position.
+            // Camera travel must never manufacture a swipe or a downward guard.
+            sceneView.TryScreenToLogical(contact.LastScreen, sceneView.UiCamera, out var rebased);
+            var cameraShift = rebased - contact.Latest;
+            if (cameraShift.sqrMagnitude > .0001f)
+            {
+                contact.Start += cameraShift;
+                contact.AttackStart += cameraShift;
+                contact.Latest = rebased;
+                contact.Analyzer.Translate(cameraShift);
+            }
+            sceneView.TryScreenToLogical(screen, sceneView.UiCamera, out var current);
+            contact.LastScreen = screen;
+            var previous = contact.Latest; contact.Latest = current; contact.Held += combat.CombatDeltaTime;
             if (contact.Guard) return;
             if (!contact.Spell && contact.PlayerOrigin && combat.IsDownwardGuardGesture(contact.Start,current))
             {contact.Guard=true;contact.Eligible=false;contact.Capturing=false;ApplyGuard(true);return;}
@@ -174,7 +192,7 @@ namespace DungeonSlash
         {
             if (!contacts.TryGetValue(id, out var contact)) return;
             if (!canceled && !contact.Consumed) Move(id, screen);
-            RectTransformUtility.ScreenPointToLocalPointInRectangle(sceneView.LogicalArea, screen, sceneView.UiCamera, out var released);
+            sceneView.TryScreenToLogical(screen, sceneView.UiCamera, out var released);
             contact.Latest = released;
             if (!canceled && !contact.Consumed)
             {

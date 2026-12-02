@@ -61,6 +61,7 @@ namespace DungeonSlash
             if (title != null) title.text = itemName;
             if (description != null) description.text = itemDescription;
             panel.SetActive(true);
+            panel.transform.parent.SetAsLastSibling();
             panel.transform.SetAsLastSibling();
             title?.GetComponent<TypographyRoleBinding>()?.Apply();
             description?.GetComponent<TypographyRoleBinding>()?.Apply();

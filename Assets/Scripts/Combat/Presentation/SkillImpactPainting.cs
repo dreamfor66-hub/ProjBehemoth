@@ -41,7 +41,7 @@ namespace DungeonSlash
         void Update()
         {
             if (combat != null && combat.InputPaused) return;
-            elapsed += Time.unscaledDeltaTime;
+            elapsed += combat != null ? combat.CombatDeltaTime : Time.deltaTime;
             var progress = Mathf.Clamp01(elapsed / lifetime);
             // The decisive silhouette is complete on the first frame. Hold it
             // briefly, then fade without stretching, rotating or moving it.

@@ -39,7 +39,7 @@ namespace DungeonSlash
         }
         void PlaceLogical(Vector2 logical)
         {
-            var p=(Vector2)graphic.transform.parent.InverseTransformPoint(scene.LogicalArea.TransformPoint(logical));
+            var p=(Vector2)graphic.transform.parent.InverseTransformPoint(scene.LogicalArea.TransformPoint(scene.LogicalToPresentation(logical)));
             Place(p+(placement==AttackCooldownPlacement.Pointer?pointerOffset:Vector2.zero));
         }
         void Place(Vector2 p)

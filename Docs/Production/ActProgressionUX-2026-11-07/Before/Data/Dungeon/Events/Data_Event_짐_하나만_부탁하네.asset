@@ -1,0 +1,530 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ed321eba234b304691035266cf67c31, type: 3}
+  m_Name: "Data_Event_\uC9D0_\uD558\uB098\uB9CC_\uBD80\uD0C1\uD558\uB124"
+  m_EditorClassIdentifier: 
+  textKeys:
+  - propertyPath: displayName
+    key: data.randomeventdata.pilgrim.displayname
+    lastText: "\uC9D0 \uD558\uB098\uB9CC \uBD80\uD0C1\uD558\uB124"
+  - propertyPath: narrative
+    key: data.randomeventdata.pilgrim.narrative
+    lastText: "\uB178\uC778\uC774 \uB3CC\uC790\uB8E8\uB97C \uB0B4\uB824\uB193\uACE0
+      \uD5C8\uB9AC\uB97C \uD3B8\uB2E4. \uC790\uB8E8 \uC548\uC758 \uB3CC\uB9C8\uB2E4
+      \uC774\uB984\uACFC \uB0A0\uC9DC\uAC00 \uC9E7\uAC8C \uC0C8\uACA8\uC838 \uC788\uB2E4.
+      \uC791\uC740 \uC720\uD488\uB4E4\uC740 \uCC9C\uC5D0 \uB530\uB85C \uC2F8\uC600\uB2E4.\n\n\u201C\uBAB8\uC744
+      \uBABB \uBE7C\uB0B4\uBA74 \uC774\uB984\uC774\uB77C\uB3C4 \uAC00\uC838\uAC00\uC57C\uC9C0.
+      \uBC16\uC5D0\uC11C\uB294 \uC774\uAC78 \uBCF4\uACE0 \uADC0\uD658\uAE08\uC744
+      \uB0B4\uC8FC\uAC70\uB4E0.\u201D\n\n\uADF8\uAC00 \uBAA9\uC758 \uB2F3\uC740 \uD68C\uC218\uD45C\uB97C
+      \uBCF4\uC5EC \uC900\uB2E4.\n\n\u201C\uC774\uBC88\uC5D4 \uC9D0\uC774 \uBB34\uAC81\uAD70.
+      \uC5EC\uBE44\uB97C \uC880 \uBCF4\uD0DC \uC8FC\uACA0\uB098. \uC774 \uD45C\uC7A5\uC740
+      \uB300\uC2E0 \uB9E1\uACA8\uB3C4 \uC88B\uB124. \uB098\uB294 \uB2E4\uC74C \uC9D0\uC5D0
+      \uC0C8\uB85C \uBC1B\uC73C\uBA74 \uB3FC.\u201D"
+  - propertyPath: options.Array.data[0].title
+    key: data.randomeventdata.pilgrim.options.0.title
+    lastText: "\uC5EC\uBE44\uB97C \uBCF4\uD0E0\uB2E4"
+  - propertyPath: options.Array.data[0].description
+    key: data.randomeventdata.pilgrim.options.0.description
+    lastText: "\uC21C\uB840\uC790\uC758 \uC11C\uC57D \uD68D\uB4DD"
+  - propertyPath: options.Array.data[1].title
+    key: data.randomeventdata.pilgrim.options.1.title
+    lastText: "\uD5C8\uB9AC\uC758 \uC5EC\uBE44\uB97C \uAC15\uC81C\uB85C \uAC70\uB454\uB2E4."
+  - propertyPath: options.Array.data[1].description
+    key: data.randomeventdata.pilgrim.options.1.description
+    lastText: "\uACE8\uB4DC +18"
+  - propertyPath: options.Array.data[2].title
+    key: data.randomeventdata.pilgrim.options.2.title
+    lastText: "\uD68C\uC218\uACAC\uC5D0\uAC8C \uC548\uC804\uD55C \uCABD \uB0C4\uC0C8\uB97C
+      \uB9E1\uAC8C \uD55C\uB2E4."
+  - propertyPath: options.Array.data[2].description
+    key: data.randomeventdata.pilgrim.options.2.description
+    lastText: "\uC21C\uB840\uC790\uC758 \uC11C\uC57D \uD68D\uB4DD \xB7 \uCCB4\uB825
+      +12"
+  - propertyPath: options.Array.data[0].resultText
+    key: data.randomeventdata.pilgrim.options.0.resulttext
+    lastText: "\uC21C\uB840\uC790\uB294 \uC5EC\uBE44\uB97C \uBC1B\uC544 \uD488\uC5D0
+      \uB123\uACE0 \uC791\uC740 \uD45C\uC2DD\uC744 \uAC74\uB138\uB2E4. \uB3CC\uC790\uB8E8\uB97C
+      \uACE0\uCCD0 \uBA58 \uADF8\uAC00 \uB3CC\uC544\uAC08 \uAE38\uB85C \uD5A5\uD588\uB2E4."
+  - propertyPath: options.Array.data[1].resultText
+    key: data.randomeventdata.pilgrim.options.1.resulttext
+    lastText: "\uB178\uC778\uC774 \uB3CC\uC790\uB8E8\uB97C \uACE0\uCCD0 \uC7A1\uB294
+      \uC0AC\uC774 \uD5C8\uB9AC\uC758 \uC5EC\uBE44\uC8FC\uBA38\uB2C8\uB97C \uAC70\uB480\uB2E4.
+      \uBE48 \uD5C8\uB9AC\uB97C \uB9CC\uC9C4 \uADF8\uAC00 \uB098\uB97C \uBD24\uB2E4.
+      \u201C\uADF8 \uC0AC\uB78C\uB4E4 \uBAAB\uC740 \uC190\uB300\uC9C0 \uB9D0\uAC8C.\u201D
+      \uADF8\uB294 \uB3CC\uC790\uB8E8\uB9CC \uB04C\uC5B4\uC548\uACE0 \uB0B4 \uACC1\uC744
+      \uD53C\uD574 \uB5A0\uB0AC\uB2E4."
+  - propertyPath: options.Array.data[2].resultText
+    key: data.randomeventdata.pilgrim.options.2.resulttext
+    lastText: "\uD68C\uC218\uACAC\uC774 \uB04A\uAE34 \uACE0\uC090\uC640 \uD1B5\uB85C
+      \uBC14\uB2E5\uC744 \uBC88\uAC08\uC544 \uB9E1\uC558\uB2E4. \uB178\uC778\uC740
+      \uB140\uC11D\uC774 \uD0DD\uD55C \uCABD\uC758 \uBA3C\uC9C0\uC640 \uBC1C\uC790\uAD6D\uC744
+      \uC0B4\uD53C\uACE0 \uACE0\uAC1C\uB97C \uB044\uB355\uC778\uB2E4. \uB0B4 \uC0C1\uCC98\uC5D0
+      \uB0A8\uC740 \uC5F0\uACE0\uB97C \uB098\uB220 \uBC14\uB974\uACE0 \uD68C\uC218\uD45C\uC7A5\uC744
+      \uAC74\uB138\uB2E4. \uAC1C\uB97C \uB0B4 \uACC1\uC5D0 \uB3CC\uB824\uB193\uACE0,
+      \uADF8\uAC00 \uC790\uB8E8\uB97C \uBA54\uACE0 \uCC9C\uCC9C\uD788 \uB5A0\uB0AC\uB2E4."
+  - propertyPath: pages.Array.data[0].narrative
+    key: data.randomeventdata.pilgrim.pages.0.narrative
+    lastText: "\uB178\uC778\uC774 \uB3CC\uC790\uB8E8\uB97C \uB0B4\uB824\uB193\uACE0
+      \uD5C8\uB9AC\uB97C \uD3B8\uB2E4. \uC790\uB8E8 \uC548\uC758 \uB3CC\uB9C8\uB2E4
+      \uC774\uB984\uACFC \uB0A0\uC9DC\uAC00 \uC9E7\uAC8C \uC0C8\uACA8\uC838 \uC788\uB2E4.
+      \uC791\uC740 \uC720\uD488\uB4E4\uC740 \uCC9C\uC5D0 \uB530\uB85C \uC2F8\uC600\uB2E4.\n\n\u201C\uBAB8\uC744
+      \uBABB \uBE7C\uB0B4\uBA74 \uC774\uB984\uC774\uB77C\uB3C4 \uAC00\uC838\uAC00\uC57C\uC9C0.
+      \uBC16\uC5D0\uC11C\uB294 \uC774\uAC78 \uBCF4\uACE0 \uADC0\uD658\uAE08\uC744
+      \uB0B4\uC8FC\uAC70\uB4E0.\u201D\n\n\uADF8\uAC00 \uBAA9\uC758 \uB2F3\uC740 \uD68C\uC218\uD45C\uB97C
+      \uBCF4\uC5EC \uC900\uB2E4.\n\n\u201C\uC774\uBC88\uC5D4 \uC9D0\uC774 \uBB34\uAC81\uAD70.
+      \uC5EC\uBE44\uB97C \uC880 \uBCF4\uD0DC \uC8FC\uACA0\uB098. \uC774 \uD45C\uC7A5\uC740
+      \uB300\uC2E0 \uB9E1\uACA8\uB3C4 \uC88B\uB124. \uB098\uB294 \uB2E4\uC74C \uC9D0\uC5D0
+      \uC0C8\uB85C \uBC1B\uC73C\uBA74 \uB3FC.\u201D"
+  - propertyPath: pages.Array.data[0].options.Array.data[0].title
+    key: data.randomeventdata.pilgrim.pages.0.options.0.title
+    lastText: "\uC5EC\uBE44\uB97C \uBCF4\uD0E0\uB2E4"
+  - propertyPath: pages.Array.data[0].options.Array.data[0].description
+    key: data.randomeventdata.pilgrim.pages.0.options.0.description
+    lastText: "\uC21C\uB840\uC790\uC758 \uC11C\uC57D \uD68D\uB4DD"
+  - propertyPath: pages.Array.data[0].options.Array.data[0].resultText
+    key: data.randomeventdata.pilgrim.pages.0.options.0.resulttext
+    lastText: "\uC21C\uB840\uC790\uB294 \uC5EC\uBE44\uB97C \uBC1B\uC544 \uD488\uC5D0
+      \uB123\uACE0 \uC791\uC740 \uD45C\uC2DD\uC744 \uAC74\uB138\uB2E4. \uB3CC\uC790\uB8E8\uB97C
+      \uACE0\uCCD0 \uBA58 \uADF8\uAC00 \uB3CC\uC544\uAC08 \uAE38\uB85C \uD5A5\uD588\uB2E4."
+  - propertyPath: pages.Array.data[0].options.Array.data[1].title
+    key: data.randomeventdata.pilgrim.pages.0.options.1.title
+    lastText: "\uD5C8\uB9AC\uC758 \uC5EC\uBE44\uB97C \uAC15\uC81C\uB85C \uAC70\uB454\uB2E4."
+  - propertyPath: pages.Array.data[0].options.Array.data[1].description
+    key: data.randomeventdata.pilgrim.pages.0.options.1.description
+    lastText: "\uACE8\uB4DC +18"
+  - propertyPath: pages.Array.data[0].options.Array.data[1].resultText
+    key: data.randomeventdata.pilgrim.pages.0.options.1.resulttext
+    lastText: "\uB178\uC778\uC774 \uB3CC\uC790\uB8E8\uB97C \uACE0\uCCD0 \uC7A1\uB294
+      \uC0AC\uC774 \uD5C8\uB9AC\uC758 \uC5EC\uBE44\uC8FC\uBA38\uB2C8\uB97C \uAC70\uB480\uB2E4.
+      \uBE48 \uD5C8\uB9AC\uB97C \uB9CC\uC9C4 \uADF8\uAC00 \uB098\uB97C \uBD24\uB2E4.
+      \u201C\uADF8 \uC0AC\uB78C\uB4E4 \uBAAB\uC740 \uC190\uB300\uC9C0 \uB9D0\uAC8C.\u201D
+      \uADF8\uB294 \uB3CC\uC790\uB8E8\uB9CC \uB04C\uC5B4\uC548\uACE0 \uB0B4 \uACC1\uC744
+      \uD53C\uD574 \uB5A0\uB0AC\uB2E4."
+  - propertyPath: pages.Array.data[0].options.Array.data[2].title
+    key: data.randomeventdata.pilgrim.pages.0.options.2.title
+    lastText: "\uD68C\uC218\uACAC\uC5D0\uAC8C \uC548\uC804\uD55C \uCABD \uB0C4\uC0C8\uB97C
+      \uB9E1\uAC8C \uD55C\uB2E4."
+  - propertyPath: pages.Array.data[0].options.Array.data[2].description
+    key: data.randomeventdata.pilgrim.pages.0.options.2.description
+    lastText: "\uC21C\uB840\uC790\uC758 \uC11C\uC57D \uD68D\uB4DD \xB7 \uCCB4\uB825
+      +12"
+  - propertyPath: pages.Array.data[0].options.Array.data[2].resultText
+    key: data.randomeventdata.pilgrim.pages.0.options.2.resulttext
+    lastText: "\uD68C\uC218\uACAC\uC774 \uB04A\uAE34 \uACE0\uC090\uC640 \uD1B5\uB85C
+      \uBC14\uB2E5\uC744 \uBC88\uAC08\uC544 \uB9E1\uC558\uB2E4. \uB178\uC778\uC740
+      \uB140\uC11D\uC774 \uD0DD\uD55C \uCABD\uC758 \uBA3C\uC9C0\uC640 \uBC1C\uC790\uAD6D\uC744
+      \uC0B4\uD53C\uACE0 \uACE0\uAC1C\uB97C \uB044\uB355\uC778\uB2E4. \uB0B4 \uC0C1\uCC98\uC5D0
+      \uB0A8\uC740 \uC5F0\uACE0\uB97C \uB098\uB220 \uBC14\uB974\uACE0 \uD68C\uC218\uD45C\uC7A5\uC744
+      \uAC74\uB138\uB2E4. \uAC1C\uB97C \uB0B4 \uACC1\uC5D0 \uB3CC\uB824\uB193\uACE0,
+      \uADF8\uAC00 \uC790\uB8E8\uB97C \uBA54\uACE0 \uCC9C\uCC9C\uD788 \uB5A0\uB0AC\uB2E4."
+  - propertyPath: pages.Array.data[0].options.Array.data[3].title
+    key: data.randomeventdata.pilgrim.pages.0.options.3.title
+    lastText: "\uB5A0\uB09C\uB2E4."
+  - propertyPath: pages.Array.data[0].options.Array.data[3].description
+    key: data.randomeventdata.pilgrim.pages.0.options.3.description
+    lastText: 
+  - propertyPath: pages.Array.data[0].options.Array.data[3].resultText
+    key: data.randomeventdata.pilgrim.pages.0.options.3.resulttext
+    lastText: "\uB354 \uB2E4\uAC00\uAC00\uC9C0 \uC54A\uACE0 \uAE38\uC744 \uBE44\uCF30\uB2E4.
+      \uC544\uC9C1 \uACB0\uC815\uC744 \uB0B4\uB9AC\uC9C0\uB294 \uC54A\uC558\uB2E4."
+  - propertyPath: options.Array.data[3].title
+    key: "data.randomeventdata.data_event_\uC9D0_\uD558\uB098\uB9CC_\uBD80\uD0C1\uD558\uB124.options.3.title"
+    lastText: "\uB5A0\uB09C\uB2E4."
+  - propertyPath: options.Array.data[3].description
+    key: "data.randomeventdata.data_event_\uC9D0_\uD558\uB098\uB9CC_\uBD80\uD0C1\uD558\uB124.options.3.description"
+    lastText: 
+  - propertyPath: options.Array.data[3].resultText
+    key: "data.randomeventdata.data_event_\uC9D0_\uD558\uB098\uB9CC_\uBD80\uD0C1\uD558\uB124.options.3.resulttext"
+    lastText: "\uB354 \uB2E4\uAC00\uAC00\uC9C0 \uC54A\uACE0 \uAE38\uC744 \uBE44\uCF30\uB2E4.
+      \uC544\uC9C1 \uACB0\uC815\uC744 \uB0B4\uB9AC\uC9C0\uB294 \uC54A\uC558\uB2E4."
+  textOwnerGuid: 044a1d8b41194c549b8ddf358bb40c65
+  id: Pilgrim
+  displayName: "\uC9D0 \uD558\uB098\uB9CC \uBD80\uD0C1\uD558\uB124"
+  discovery: 1
+  worldObject: {fileID: 11400000, guid: f79b1422a01ac4d46a8d92821be61945, type: 2}
+  encounterKind: 1
+  authoringLore: "\uADC0\uD658 \uACC4\uC57D\uC5D0 \uB530\uB77C \uC2E0\uC6D0\uACFC
+    \uC720\uD488\uC744 \uD68C\uC218\uD558\uB294 \uB299\uC740 \uC2E4\uBB34\uC790.
+    \uC0B4\uC544 \uB3CC\uC544\uC624\uC9C0 \uBABB\uD55C \uC774\uB4E4\uC758 \uC774\uB984\uC774
+    \uBCF4\uC0C1 \uBA85\uBD80\uC5D0\uC11C \uC0AC\uB77C\uC9C0\uC9C0 \uC54A\uB3C4\uB85D
+    \uB3CC\uACFC \uC720\uD488\uC744 \uAC00\uC871\uC5D0\uAC8C \uAC00\uC838\uAC04\uB2E4.
+    \uC2DC\uC2E0\uC744 \uBE7C\uB0BC \uC218 \uC5C6\uC5C8\uB358 \uD0D3\uC5D0 \uC774\uBC88
+    \uC9D0\uC740 \uD2B9\uD788 \uAC00\uBCCD\uACE0 \uB9C8\uC74C\uC740 \uBB34\uAC81\uB2E4.
+    \uB3CC\uC544\uAC08 \uC6B4\uC784\uACFC \uC548\uC804\uD55C \uAE38\uC744 \uAD6C\uD558\uBA70,
+    \uC774\uB984\uD45C\uB97C \uD6D4\uCCD0 \uB2E8 \uAC00\uC9DC \uD68C\uC218\uAFBC\uACFC
+    \uB300\uBE44\uB41C\uB2E4."
+  roomLayout: 0
+  roomInteriors:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  roomTheme: {fileID: 0}
+  excludedFromRandomPool: 0
+  narrative: "\uB178\uC778\uC774 \uB3CC\uC790\uB8E8\uB97C \uB0B4\uB824\uB193\uACE0
+    \uD5C8\uB9AC\uB97C \uD3B8\uB2E4. \uC790\uB8E8 \uC548\uC758 \uB3CC\uB9C8\uB2E4
+    \uC774\uB984\uACFC \uB0A0\uC9DC\uAC00 \uC9E7\uAC8C \uC0C8\uACA8\uC838 \uC788\uB2E4.
+    \uC791\uC740 \uC720\uD488\uB4E4\uC740 \uCC9C\uC5D0 \uB530\uB85C \uC2F8\uC600\uB2E4.\n\n\u201C\uBAB8\uC744
+    \uBABB \uBE7C\uB0B4\uBA74 \uC774\uB984\uC774\uB77C\uB3C4 \uAC00\uC838\uAC00\uC57C\uC9C0.
+    \uBC16\uC5D0\uC11C\uB294 \uC774\uAC78 \uBCF4\uACE0 \uADC0\uD658\uAE08\uC744 \uB0B4\uC8FC\uAC70\uB4E0.\u201D\n\n\uADF8\uAC00
+    \uBAA9\uC758 \uB2F3\uC740 \uD68C\uC218\uD45C\uB97C \uBCF4\uC5EC \uC900\uB2E4.\n\n\u201C\uC774\uBC88\uC5D4
+    \uC9D0\uC774 \uBB34\uAC81\uAD70. \uC5EC\uBE44\uB97C \uC880 \uBCF4\uD0DC \uC8FC\uACA0\uB098.
+    \uC774 \uD45C\uC7A5\uC740 \uB300\uC2E0 \uB9E1\uACA8\uB3C4 \uC88B\uB124. \uB098\uB294
+    \uB2E4\uC74C \uC9D0\uC5D0 \uC0C8\uB85C \uBC1B\uC73C\uBA74 \uB3FC.\u201D"
+  illustration: {fileID: 21300000, guid: 0640b813254b6dc438986781fd7620a5, type: 3}
+  accent: {r: 0.65, g: 0.8, b: 0.65, a: 1}
+  illustratedPopup: 1
+  minAct: 1
+  maxAct: 3
+  weight: 0.35
+  minNormalCombatsInAct: 0
+  referenceUrl: https://op.gg/ko/slay-the-spire2/events/TheLegendsWereTrue
+  referenceExperience: "\uD604\uC7AC \uC790\uC6D0\uC744 \uBBF8\uB798 \uC778\uC5F0\uC5D0
+    \uD22C\uC790\uD558\uAC70\uB098 \uB2F9\uC7A5 \uD68C\uBCF5\uC744 \uC120\uD0DD.\n\uC11C\uC0AC/\uC5F0\uCD9C:
+    Docs/Production/EventSequences-Castle.md\n\uC11C\uC0AC/\uC5F0\uCD9C: Docs/Production/EventSequences-Castle.md\n2026-11-01
+    encounter reconstruction: observable subject, real occupation/purpose, authored
+    physical ending or an unresolved NPC postponement. Original choices may be replaced;
+    see EncounterReconstruction-2026-11-01/Review.md."
+  requiredFlag: 
+  forbiddenFlag: 
+  options:
+  - title: "\uC5EC\uBE44\uB97C \uBCF4\uD0E0\uB2E4"
+    description: "\uC21C\uB840\uC790\uC758 \uC11C\uC57D \uD68D\uB4DD"
+    goldCost: 25
+    hpCost: 0
+    maxHpCost: 0
+    consumeHealingPotion: 0
+    requiredPower: 0
+    requiredRelic: {fileID: 0}
+    requiredPerk: 
+    requiredFlag: 
+    supply: {fileID: 0}
+    supplyCost: 0
+    nextPage: -1
+    failurePage: -1
+    resultText: "\uC21C\uB840\uC790\uB294 \uC5EC\uBE44\uB97C \uBC1B\uC544 \uD488\uC5D0
+      \uB123\uACE0 \uC791\uC740 \uD45C\uC2DD\uC744 \uAC74\uB138\uB2E4. \uB3CC\uC790\uB8E8\uB97C
+      \uACE0\uCCD0 \uBA58 \uADF8\uAC00 \uB3CC\uC544\uAC08 \uAE38\uB85C \uD5A5\uD588\uB2E4."
+    resultingWorldObject: {fileID: 0}
+    removeWorldObject: 1
+    useWorldObject: 0
+    leaveUnresolved: 0
+    revisitTextKey: ui.encounter.revisit.Pilgrim.0.0
+    requirements: []
+    effects:
+    - kind: 0
+      relic: {fileID: 11400000, guid: 3a6e8f90b4471ea4dab5aeb6d4053371, type: 2}
+      spell: {fileID: 0}
+      spellPool: []
+      spellChoiceCount: 3
+      encounter: {fileID: 0}
+      flag: 
+      amount: 0
+      stat: 4
+    - kind: 8
+      relic: {fileID: 0}
+      spell: {fileID: 0}
+      spellPool: []
+      spellChoiceCount: 3
+      encounter: {fileID: 0}
+      flag: PilgrimMet
+      amount: 0
+      stat: 4
+  - title: "\uD5C8\uB9AC\uC758 \uC5EC\uBE44\uB97C \uAC15\uC81C\uB85C \uAC70\uB454\uB2E4."
+    description: "\uACE8\uB4DC +18"
+    goldCost: 0
+    hpCost: 0
+    maxHpCost: 0
+    consumeHealingPotion: 0
+    requiredPower: 0
+    requiredRelic: {fileID: 0}
+    requiredPerk: 
+    requiredFlag: 
+    supply: {fileID: 0}
+    supplyCost: 0
+    nextPage: -1
+    failurePage: -1
+    resultText: "\uB178\uC778\uC774 \uB3CC\uC790\uB8E8\uB97C \uACE0\uCCD0 \uC7A1\uB294
+      \uC0AC\uC774 \uD5C8\uB9AC\uC758 \uC5EC\uBE44\uC8FC\uBA38\uB2C8\uB97C \uAC70\uB480\uB2E4.
+      \uBE48 \uD5C8\uB9AC\uB97C \uB9CC\uC9C4 \uADF8\uAC00 \uB098\uB97C \uBD24\uB2E4.
+      \u201C\uADF8 \uC0AC\uB78C\uB4E4 \uBAAB\uC740 \uC190\uB300\uC9C0 \uB9D0\uAC8C.\u201D
+      \uADF8\uB294 \uB3CC\uC790\uB8E8\uB9CC \uB04C\uC5B4\uC548\uACE0 \uB0B4 \uACC1\uC744
+      \uD53C\uD574 \uB5A0\uB0AC\uB2E4."
+    resultingWorldObject: {fileID: 0}
+    removeWorldObject: 1
+    useWorldObject: 0
+    leaveUnresolved: 0
+    revisitTextKey: ui.encounter.revisit.Pilgrim.0.1
+    requirements: []
+    effects:
+    - kind: 5
+      relic: {fileID: 0}
+      spell: {fileID: 0}
+      spellPool: []
+      spellChoiceCount: 3
+      encounter: {fileID: 0}
+      flag: 
+      amount: 18
+      stat: 0
+  - title: "\uD68C\uC218\uACAC\uC5D0\uAC8C \uC548\uC804\uD55C \uCABD \uB0C4\uC0C8\uB97C
+      \uB9E1\uAC8C \uD55C\uB2E4."
+    description: "\uC21C\uB840\uC790\uC758 \uC11C\uC57D \uD68D\uB4DD \xB7 \uCCB4\uB825
+      +12"
+    goldCost: 0
+    hpCost: 0
+    maxHpCost: 0
+    consumeHealingPotion: 0
+    requiredPower: 0
+    requiredRelic: {fileID: 11400000, guid: 9c0582da6d2611148855c1129d34d491, type: 2}
+    requiredPerk: 
+    requiredFlag: 
+    supply: {fileID: 0}
+    supplyCost: 0
+    nextPage: -1
+    failurePage: -1
+    resultText: "\uD68C\uC218\uACAC\uC774 \uB04A\uAE34 \uACE0\uC090\uC640 \uD1B5\uB85C
+      \uBC14\uB2E5\uC744 \uBC88\uAC08\uC544 \uB9E1\uC558\uB2E4. \uB178\uC778\uC740
+      \uB140\uC11D\uC774 \uD0DD\uD55C \uCABD\uC758 \uBA3C\uC9C0\uC640 \uBC1C\uC790\uAD6D\uC744
+      \uC0B4\uD53C\uACE0 \uACE0\uAC1C\uB97C \uB044\uB355\uC778\uB2E4. \uB0B4 \uC0C1\uCC98\uC5D0
+      \uB0A8\uC740 \uC5F0\uACE0\uB97C \uB098\uB220 \uBC14\uB974\uACE0 \uD68C\uC218\uD45C\uC7A5\uC744
+      \uAC74\uB138\uB2E4. \uAC1C\uB97C \uB0B4 \uACC1\uC5D0 \uB3CC\uB824\uB193\uACE0,
+      \uADF8\uAC00 \uC790\uB8E8\uB97C \uBA54\uACE0 \uCC9C\uCC9C\uD788 \uB5A0\uB0AC\uB2E4."
+    resultingWorldObject: {fileID: 0}
+    removeWorldObject: 1
+    useWorldObject: 0
+    leaveUnresolved: 0
+    revisitTextKey: ui.encounter.revisit.Pilgrim.0.2
+    requirements: []
+    effects:
+    - kind: 0
+      relic: {fileID: 11400000, guid: 3a6e8f90b4471ea4dab5aeb6d4053371, type: 2}
+      spell: {fileID: 0}
+      spellPool: []
+      spellChoiceCount: 3
+      encounter: {fileID: 0}
+      flag: 
+      amount: 0
+      stat: 4
+    - kind: 6
+      relic: {fileID: 0}
+      spell: {fileID: 0}
+      spellPool: []
+      spellChoiceCount: 3
+      encounter: {fileID: 0}
+      flag: 
+      amount: 12
+      stat: 4
+    - kind: 8
+      relic: {fileID: 0}
+      spell: {fileID: 0}
+      spellPool: []
+      spellChoiceCount: 3
+      encounter: {fileID: 0}
+      flag: PilgrimMet
+      amount: 0
+      stat: 4
+  - title: "\uB5A0\uB09C\uB2E4."
+    description: 
+    goldCost: 0
+    hpCost: 0
+    maxHpCost: 0
+    consumeHealingPotion: 0
+    requiredPower: 0
+    requiredRelic: {fileID: 0}
+    requiredPerk: 
+    requiredFlag: 
+    supply: {fileID: 0}
+    supplyCost: 0
+    nextPage: -1
+    failurePage: -1
+    resultText: "\uB354 \uB2E4\uAC00\uAC00\uC9C0 \uC54A\uACE0 \uAE38\uC744 \uBE44\uCF30\uB2E4.
+      \uC544\uC9C1 \uACB0\uC815\uC744 \uB0B4\uB9AC\uC9C0\uB294 \uC54A\uC558\uB2E4."
+    resultingWorldObject: {fileID: 0}
+    removeWorldObject: 0
+    useWorldObject: 0
+    leaveUnresolved: 1
+    revisitTextKey: 
+    requirements: []
+    effects: []
+  pages:
+  - narrative: "\uB178\uC778\uC774 \uB3CC\uC790\uB8E8\uB97C \uB0B4\uB824\uB193\uACE0
+      \uD5C8\uB9AC\uB97C \uD3B8\uB2E4. \uC790\uB8E8 \uC548\uC758 \uB3CC\uB9C8\uB2E4
+      \uC774\uB984\uACFC \uB0A0\uC9DC\uAC00 \uC9E7\uAC8C \uC0C8\uACA8\uC838 \uC788\uB2E4.
+      \uC791\uC740 \uC720\uD488\uB4E4\uC740 \uCC9C\uC5D0 \uB530\uB85C \uC2F8\uC600\uB2E4.\n\n\u201C\uBAB8\uC744
+      \uBABB \uBE7C\uB0B4\uBA74 \uC774\uB984\uC774\uB77C\uB3C4 \uAC00\uC838\uAC00\uC57C\uC9C0.
+      \uBC16\uC5D0\uC11C\uB294 \uC774\uAC78 \uBCF4\uACE0 \uADC0\uD658\uAE08\uC744
+      \uB0B4\uC8FC\uAC70\uB4E0.\u201D\n\n\uADF8\uAC00 \uBAA9\uC758 \uB2F3\uC740 \uD68C\uC218\uD45C\uB97C
+      \uBCF4\uC5EC \uC900\uB2E4.\n\n\u201C\uC774\uBC88\uC5D4 \uC9D0\uC774 \uBB34\uAC81\uAD70.
+      \uC5EC\uBE44\uB97C \uC880 \uBCF4\uD0DC \uC8FC\uACA0\uB098. \uC774 \uD45C\uC7A5\uC740
+      \uB300\uC2E0 \uB9E1\uACA8\uB3C4 \uC88B\uB124. \uB098\uB294 \uB2E4\uC74C \uC9D0\uC5D0
+      \uC0C8\uB85C \uBC1B\uC73C\uBA74 \uB3FC.\u201D"
+    illustration: {fileID: 21300000, guid: 0640b813254b6dc438986781fd7620a5, type: 3}
+    options:
+    - title: "\uC5EC\uBE44\uB97C \uBCF4\uD0E0\uB2E4"
+      description: "\uC21C\uB840\uC790\uC758 \uC11C\uC57D \uD68D\uB4DD"
+      goldCost: 25
+      hpCost: 0
+      maxHpCost: 0
+      consumeHealingPotion: 0
+      requiredPower: 0
+      requiredRelic: {fileID: 0}
+      requiredPerk: 
+      requiredFlag: 
+      supply: {fileID: 0}
+      supplyCost: 0
+      nextPage: -1
+      failurePage: -1
+      resultText: "\uC21C\uB840\uC790\uB294 \uC5EC\uBE44\uB97C \uBC1B\uC544 \uD488\uC5D0
+        \uB123\uACE0 \uC791\uC740 \uD45C\uC2DD\uC744 \uAC74\uB138\uB2E4. \uB3CC\uC790\uB8E8\uB97C
+        \uACE0\uCCD0 \uBA58 \uADF8\uAC00 \uB3CC\uC544\uAC08 \uAE38\uB85C \uD5A5\uD588\uB2E4."
+      resultingWorldObject: {fileID: 0}
+      removeWorldObject: 1
+      useWorldObject: 0
+      leaveUnresolved: 0
+      revisitTextKey: ui.encounter.revisit.Pilgrim.0.0
+      requirements: []
+      effects:
+      - kind: 0
+        relic: {fileID: 11400000, guid: 3a6e8f90b4471ea4dab5aeb6d4053371, type: 2}
+        spell: {fileID: 0}
+        spellPool: []
+        spellChoiceCount: 3
+        encounter: {fileID: 0}
+        flag: 
+        amount: 0
+        stat: 4
+      - kind: 8
+        relic: {fileID: 0}
+        spell: {fileID: 0}
+        spellPool: []
+        spellChoiceCount: 3
+        encounter: {fileID: 0}
+        flag: PilgrimMet
+        amount: 0
+        stat: 4
+    - title: "\uD5C8\uB9AC\uC758 \uC5EC\uBE44\uB97C \uAC15\uC81C\uB85C \uAC70\uB454\uB2E4."
+      description: "\uACE8\uB4DC +18"
+      goldCost: 0
+      hpCost: 0
+      maxHpCost: 0
+      consumeHealingPotion: 0
+      requiredPower: 0
+      requiredRelic: {fileID: 0}
+      requiredPerk: 
+      requiredFlag: 
+      supply: {fileID: 0}
+      supplyCost: 0
+      nextPage: -1
+      failurePage: -1
+      resultText: "\uB178\uC778\uC774 \uB3CC\uC790\uB8E8\uB97C \uACE0\uCCD0 \uC7A1\uB294
+        \uC0AC\uC774 \uD5C8\uB9AC\uC758 \uC5EC\uBE44\uC8FC\uBA38\uB2C8\uB97C \uAC70\uB480\uB2E4.
+        \uBE48 \uD5C8\uB9AC\uB97C \uB9CC\uC9C4 \uADF8\uAC00 \uB098\uB97C \uBD24\uB2E4.
+        \u201C\uADF8 \uC0AC\uB78C\uB4E4 \uBAAB\uC740 \uC190\uB300\uC9C0 \uB9D0\uAC8C.\u201D
+        \uADF8\uB294 \uB3CC\uC790\uB8E8\uB9CC \uB04C\uC5B4\uC548\uACE0 \uB0B4 \uACC1\uC744
+        \uD53C\uD574 \uB5A0\uB0AC\uB2E4."
+      resultingWorldObject: {fileID: 0}
+      removeWorldObject: 1
+      useWorldObject: 0
+      leaveUnresolved: 0
+      revisitTextKey: ui.encounter.revisit.Pilgrim.0.1
+      requirements: []
+      effects:
+      - kind: 5
+        relic: {fileID: 0}
+        spell: {fileID: 0}
+        spellPool: []
+        spellChoiceCount: 3
+        encounter: {fileID: 0}
+        flag: 
+        amount: 18
+        stat: 0
+    - title: "\uD68C\uC218\uACAC\uC5D0\uAC8C \uC548\uC804\uD55C \uCABD \uB0C4\uC0C8\uB97C
+        \uB9E1\uAC8C \uD55C\uB2E4."
+      description: "\uC21C\uB840\uC790\uC758 \uC11C\uC57D \uD68D\uB4DD \xB7 \uCCB4\uB825
+        +12"
+      goldCost: 0
+      hpCost: 0
+      maxHpCost: 0
+      consumeHealingPotion: 0
+      requiredPower: 0
+      requiredRelic: {fileID: 11400000, guid: 9c0582da6d2611148855c1129d34d491, type: 2}
+      requiredPerk: 
+      requiredFlag: 
+      supply: {fileID: 0}
+      supplyCost: 0
+      nextPage: -1
+      failurePage: -1
+      resultText: "\uD68C\uC218\uACAC\uC774 \uB04A\uAE34 \uACE0\uC090\uC640 \uD1B5\uB85C
+        \uBC14\uB2E5\uC744 \uBC88\uAC08\uC544 \uB9E1\uC558\uB2E4. \uB178\uC778\uC740
+        \uB140\uC11D\uC774 \uD0DD\uD55C \uCABD\uC758 \uBA3C\uC9C0\uC640 \uBC1C\uC790\uAD6D\uC744
+        \uC0B4\uD53C\uACE0 \uACE0\uAC1C\uB97C \uB044\uB355\uC778\uB2E4. \uB0B4 \uC0C1\uCC98\uC5D0
+        \uB0A8\uC740 \uC5F0\uACE0\uB97C \uB098\uB220 \uBC14\uB974\uACE0 \uD68C\uC218\uD45C\uC7A5\uC744
+        \uAC74\uB138\uB2E4. \uAC1C\uB97C \uB0B4 \uACC1\uC5D0 \uB3CC\uB824\uB193\uACE0,
+        \uADF8\uAC00 \uC790\uB8E8\uB97C \uBA54\uACE0 \uCC9C\uCC9C\uD788 \uB5A0\uB0AC\uB2E4."
+      resultingWorldObject: {fileID: 0}
+      removeWorldObject: 1
+      useWorldObject: 0
+      leaveUnresolved: 0
+      revisitTextKey: ui.encounter.revisit.Pilgrim.0.2
+      requirements: []
+      effects:
+      - kind: 0
+        relic: {fileID: 11400000, guid: 3a6e8f90b4471ea4dab5aeb6d4053371, type: 2}
+        spell: {fileID: 0}
+        spellPool: []
+        spellChoiceCount: 3
+        encounter: {fileID: 0}
+        flag: 
+        amount: 0
+        stat: 4
+      - kind: 6
+        relic: {fileID: 0}
+        spell: {fileID: 0}
+        spellPool: []
+        spellChoiceCount: 3
+        encounter: {fileID: 0}
+        flag: 
+        amount: 12
+        stat: 4
+      - kind: 8
+        relic: {fileID: 0}
+        spell: {fileID: 0}
+        spellPool: []
+        spellChoiceCount: 3
+        encounter: {fileID: 0}
+        flag: PilgrimMet
+        amount: 0
+        stat: 4
+    - title: "\uB5A0\uB09C\uB2E4."
+      description: 
+      goldCost: 0
+      hpCost: 0
+      maxHpCost: 0
+      consumeHealingPotion: 0
+      requiredPower: 0
+      requiredRelic: {fileID: 0}
+      requiredPerk: 
+      requiredFlag: 
+      supply: {fileID: 0}
+      supplyCost: 0
+      nextPage: -1
+      failurePage: -1
+      resultText: "\uB354 \uB2E4\uAC00\uAC00\uC9C0 \uC54A\uACE0 \uAE38\uC744 \uBE44\uCF30\uB2E4.
+        \uC544\uC9C1 \uACB0\uC815\uC744 \uB0B4\uB9AC\uC9C0\uB294 \uC54A\uC558\uB2E4."
+      resultingWorldObject: {fileID: 0}
+      removeWorldObject: 0
+      useWorldObject: 0
+      leaveUnresolved: 1
+      revisitTextKey: 
+      requirements: []
+      effects: []
+    routes: []
+  entryRoutes: []

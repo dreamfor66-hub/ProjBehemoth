@@ -23,13 +23,15 @@ namespace DungeonSlash
         public ArcadePresentation presentation;
         private CombatSpriteAnimator animator;
         private float attackUntil;
+        public Func<float> CombatClock { get; set; }
+        private float PoseTime => CombatClock != null ? CombatClock() : Time.time;
         private MonsterData boundData;
         private MonsterRuntime boundRuntime;
         private float authoredNameWidth,authoredTimeWidth;
         private RectTransform captionOverlay;
         private void OnDisable(){if(captionOverlay!=null)captionOverlay.gameObject.SetActive(false);}
         private void OnDestroy(){if(captionOverlay!=null)Destroy(captionOverlay.gameObject);}
-        public void PlayAttack(float seconds=.4f){attackUntil=Time.time+seconds;if(animator!=null)animator.Play(animator.library,CombatVisualState.Attack,true);}
+        public void PlayAttack(float seconds=.4f){attackUntil=PoseTime+seconds;if(animator!=null)animator.Play(animator.library,CombatVisualState.Attack,true);}
         public void PlayDead(){if(boundData!=null)Animate(boundData,CombatVisualState.Dead);}
         private void Animate(MonsterData data,CombatVisualState state)
         {
@@ -81,7 +83,7 @@ namespace DungeonSlash
             var library = runtime.Data.combatAnimation;
             // A break interrupts even an attack painting that has not timed out yet.
             if (runtime.IsStunned) attackUntil = 0f;
-            var pose = !runtime.IsAlive ? CombatVisualState.Dead : runtime.IsStunned ? CombatVisualState.Stunned : Time.time < attackUntil ? CombatVisualState.Attack
+            var pose = !runtime.IsAlive ? CombatVisualState.Dead : runtime.IsStunned ? CombatVisualState.Stunned : PoseTime < attackUntil ? CombatVisualState.Attack
                 : runtime.State is MonsterState.Charging or MonsterState.Attacking ? CombatVisualState.Ready : CombatVisualState.Idle;
             var sprite = library != null ? library.For(pose) : runtime.Data.portrait;
             if (sprite == null && library != null) sprite = library.idle;

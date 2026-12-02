@@ -11,12 +11,12 @@ namespace DungeonSlash
         {
             target = null; position = default;
             if (!CanThrowPotion) return false;
-            RectTransformUtility.ScreenPointToLocalPointInRectangle(sceneView.LogicalArea, screen, sceneView.UiCamera, out var local);
+            sceneView.TryScreenToLogical(screen, sceneView.UiCamera, out var local);
             var monster = activeMonsters.Where(m => m.Runtime.IsAlive && m.Runtime.Data.OverlapsArea(local, 0, m.Position, m.VisualScale))
                 .OrderBy(m => Vector2.Distance(local, m.Position)).FirstOrDefault();
             if (monster == null) return false;
             target = monster.Runtime;
-            position = RectTransformUtility.WorldToScreenPoint(sceneView.UiCamera, sceneView.LogicalArea.TransformPoint(monster.Position));
+            position = RectTransformUtility.WorldToScreenPoint(sceneView.UiCamera, sceneView.LogicalArea.TransformPoint(sceneView.LogicalToPresentation(monster.Position)));
             return true;
         }
 

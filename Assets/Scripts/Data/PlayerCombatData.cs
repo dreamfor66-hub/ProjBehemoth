@@ -38,9 +38,9 @@ namespace DungeonSlash
         [Header("Attacks")]
         [Range(0,1)] public float criticalChance;
         [Min(1)] public float criticalDamageMultiplier = 1.5f;
-        public HitData normalHit = HitData.Fixed(12);
+        public HitData normalHit = HitData.Fixed(12, HitFxType.Weak);
         public float baseAttackDamage { get => normalHit.damage.amount; set => normalHit.damage.amount = value; }
-        public HitData chargeHit = HitData.Fixed(28);
+        public HitData chargeHit = HitData.Fixed(28, HitFxType.Strong);
         public float baseChargeDamage { get => chargeHit.damage.amount; set => chargeHit.damage.amount = value; }
         [Min(.01f)] public float attackCooldown = .5f;
         [Min(.01f)] public float chargeDuration = .75f;

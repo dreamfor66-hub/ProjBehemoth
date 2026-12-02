@@ -5,13 +5,15 @@ namespace DungeonSlash
 {
     public enum EventEncounterKind { Object, Person, Creature, Hostile }
     public enum EventRoomLayout { Any, Alcove }
-    public enum EventEffectKind { Relic, SharedRelicChoice, ExclusiveChoice, PerkChoice, SpellChoice, Gold, Heal, Stat, SetFlag, RemoveFlag, Fight, SacrificeRelic, RemovePerk, UpgradePerk, Burden, GoldDebt, Potion, LearnSpell, RandomSharedRelic }
+    public enum EventHostility { None, Plunder, Ambush }
+    public enum EventEffectKind { Relic, SharedRelicChoice, ExclusiveChoice, PerkChoice, SpellChoice, Gold, Heal, Stat, SetFlag, RemoveFlag, Fight, SacrificeRelic, RemovePerk, UpgradePerk, Burden, GoldDebt, Potion, LearnSpell, RandomSharedRelic, Perk }
     [Serializable]
     public sealed class EventEffect
     {
         public EventEffectKind kind;
         public EquipmentData relic;
         public SpellData spell;
+        public PerkData perk;
         [Tooltip("Optional authored candidates for SpellChoice; empty uses the shared low-tier spell pool.")]
         public List<SpellData> spellPool = new();
         [Min(1)] public int spellChoiceCount = 3;
@@ -19,11 +21,14 @@ namespace DungeonSlash
         public string flag;
         public float amount;
         public ModifierKind stat;
+        [Tooltip("Optional authored opening attack. A fight with this hit enters combat immediately and applies the shared HitData path once.")]
+        public HitData openingHit;
     }
     [Serializable]
     public sealed class EventOption
     {
         public string title;
+        public EventHostility hostility;
         [TextArea(5, 12)] public string description;
         [Min(0)] public int goldCost;
         [Min(0)] public float hpCost;
@@ -98,6 +103,8 @@ namespace DungeonSlash
         public EventEncounterKind encounterKind;
         [TextArea(3, 7), Tooltip("Authoring context: reason for entering, objective and what the player can infer. Not shown as exposition.")]
         public string authoringLore;
+        [Min(0), Tooltip("Additional gold found when murdering and looting this NPC; normal event rewards are derived from its authored outcomes.")]
+        public int plunderBonusGold = 20;
         public EventRoomLayout roomLayout;
         [Tooltip("Optional complete room paintings, act 1 / 2 / 3, on each installed floor's camera.")]
         public Sprite[] roomInteriors = new Sprite[3];

@@ -12,6 +12,44 @@ namespace DungeonSlash
         public FloorArtwork[] artwork;
         public Image[] doorLayers;
         public RoomApertureShadow[] apertureShadows;
+        [System.Serializable]
+        public sealed class ForegroundPainting
+        {
+            public Sprite background, left, right;
+            [HideInInspector] public Rect leftPlacement, rightPlacement;
+        }
+        [Sirenix.OdinInspector.TableList(AlwaysExpanded = true, DrawScrollView = true, MaxScrollViewHeight = 240)]
+        public ForegroundPainting[] foregroundPaintings;
+        public Image leftPillar, rightPillar;
+
+        public void RefreshForeground()
+        {
+            ForegroundPainting match = null;
+            if (background != null && foregroundPaintings != null)
+                foreach (var entry in foregroundPaintings)
+                    if (entry != null && entry.background == background.sprite) { match = entry; break; }
+            ShowPillar(leftPillar, match?.left, match?.leftPlacement ?? default);
+            ShowPillar(rightPillar, match?.right, match?.rightPlacement ?? default);
+        }
+        private void ShowPillar(Image image, Sprite sprite, Rect placement)
+        {
+            if (image == null) return;
+            image.enabled = sprite != null;
+            image.sprite = sprite;
+            image.color = background != null ? background.color : Color.white;
+            if (sprite == null) return;
+            var rect = image.rectTransform;
+            // Register PNGs to the background's rendered rectangle. The parent HUD
+            // snaps to pixels; each cropped image must not round its edges separately.
+            var authored = background.rectTransform.rect;
+            var rendered = background.GetPixelAdjustedRect();
+            Vector2 Anchor(Vector2 point) => new Vector2(
+                (rendered.xMin - authored.xMin + rendered.width * point.x) / authored.width,
+                (rendered.yMin - authored.yMin + rendered.height * point.y) / authored.height);
+            rect.anchorMin = Anchor(placement.min);
+            rect.anchorMax = Anchor(placement.max);
+            rect.offsetMin = rect.offsetMax = Vector2.zero;
+        }
         private int current = -1;
         private ExplorationView exploration;
         private void OnDisable()
@@ -75,6 +113,7 @@ namespace DungeonSlash
                 background.color=theme!=null&&theme.useFloorLighting?art.NeutralObjectIllumination:Color.white;
                 // Swap artwork without overwriting the authored RectTransform layout.
                 if(current!=index||background.sprite!=walls){background.sprite=walls;current=index;}
+                RefreshForeground();
                 VisibleDoorMask=ConnectionMask(state);
                 if(wallMarks==null)wallMarks=background.GetComponentInChildren<RoomWallMarkLayer>(true);
                 if(wallMarks!=null)wallMarks.Show(theme,state,VisibleDoorMask,art.NeutralObjectIllumination);
@@ -108,6 +147,7 @@ namespace DungeonSlash
             if(stages==null||stages.Length==0)return;
             var legacy=Mathf.Clamp(floor-1,0,stages.Length-1);
             if(legacy!=current){current=legacy;background.sprite=stages[legacy];}
+            RefreshForeground();
         }
         public static int ConnectionMask(DungeonRunState state)
         {

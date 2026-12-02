@@ -112,6 +112,7 @@ MonoBehaviour:
     \uD3D0\uAE30\uD55C\uB2E4. \uC5B4\uB290 \uC120\uD0DD\uC774\uB4E0 \uAE08\uACE0\uB294
     \uC544\uB798\uB85C \uB5A8\uC5B4\uC838 \uAC19\uC740 \uB300\uC0C1\uC5D0 \uC7AC\uB3C4\uC804\uD558\uC9C0
     \uBABB\uD55C\uB2E4."
+  plunderBonusGold: 20
   roomLayout: 0
   roomInteriors:
   - {fileID: 0}
@@ -147,6 +148,7 @@ MonoBehaviour:
   forbiddenFlag: 
   options:
   - title: "\uBC1B\uCE68\uD310\uC744 \uBC84\uD2F0\uBA70 \uAE08\uD654\uB97C \uAEBC\uB0B8\uB2E4."
+    hostility: 0
     description: "\uCCB4\uB825 14 \uC9C0\uBD88 \xB7 \uACE8\uB4DC +110"
     goldCost: 0
     hpCost: 14
@@ -176,13 +178,29 @@ MonoBehaviour:
     - kind: 5
       relic: {fileID: 0}
       spell: {fileID: 0}
+      perk: {fileID: 0}
       spellPool: []
       spellChoiceCount: 3
       encounter: {fileID: 0}
       flag: 
       amount: 110
       stat: 4
+      openingHit:
+        hitId: 0
+        damage:
+          basis: 0
+          amount: 0
+          variables: []
+          count: 1
+          maximum: 0
+          multiplyByBuffStacks: 0
+          scale: 0
+          scaleRatio: 0
+          guardAmount: -1
+        hitFxType: 1
+        hitApplyBuff: []
   - title: "\uC190\uC744 \uB300\uC9C0 \uC54A\uACE0 \uBB3C\uB7EC\uC120\uB2E4."
+    hostility: 0
     description: 
     goldCost: 0
     hpCost: 0
@@ -222,6 +240,7 @@ MonoBehaviour:
     illustration: {fileID: 21300000, guid: 75ee655cd79396742b85260e1c1ccd87, type: 3}
     options:
     - title: "\uBC1B\uCE68\uD310\uC744 \uBC84\uD2F0\uBA70 \uAE08\uD654\uB97C \uAEBC\uB0B8\uB2E4."
+      hostility: 0
       description: "\uCCB4\uB825 14 \uC9C0\uBD88 \xB7 \uACE8\uB4DC +110"
       goldCost: 0
       hpCost: 14
@@ -251,13 +270,29 @@ MonoBehaviour:
       - kind: 5
         relic: {fileID: 0}
         spell: {fileID: 0}
+        perk: {fileID: 0}
         spellPool: []
         spellChoiceCount: 3
         encounter: {fileID: 0}
         flag: 
         amount: 110
         stat: 4
+        openingHit:
+          hitId: 0
+          damage:
+            basis: 0
+            amount: 0
+            variables: []
+            count: 1
+            maximum: 0
+            multiplyByBuffStacks: 0
+            scale: 0
+            scaleRatio: 0
+            guardAmount: -1
+          hitFxType: 1
+          hitApplyBuff: []
     - title: "\uC190\uC744 \uB300\uC9C0 \uC54A\uACE0 \uBB3C\uB7EC\uC120\uB2E4."
+      hostility: 0
       description: 
       goldCost: 0
       hpCost: 0
